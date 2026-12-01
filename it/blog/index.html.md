@@ -44,7 +44,7 @@ Source: https://traveldocumentvault.com/it/blog/
 
 ##
 
-[Documenti di ViaggioCarta d'Identità SEE: Cos'è e Quando BastaCosa vale come carta d'identità SEE, dove sostituisce il passaporto in Europa e quando ti serve comunque il passaporto.5 ottobre 20266 min di lettura](https://traveldocumentvault.com/it/blog/national-id-card-travel-europe/)
+[Documenti di ViaggioCarta d’identità SEE: quale documento serve per viaggiare?Il modulo di prenotazione chiede una carta d’identità SEE? Scopri quale documento selezionare e quando usare il passaporto.5 ottobre 20266 min di lettura](https://traveldocumentvault.com/it/blog/national-id-card-travel-europe/)
 
 ##
 

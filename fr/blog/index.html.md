@@ -44,7 +44,7 @@ Source: https://traveldocumentvault.com/fr/blog/
 
 ##
 
-[Documents de voyageCarte d'identité EEE : ce qu'elle est et quand elle suffitCe qui compte comme carte d'identité de l'EEE, où elle remplace le passeport en Europe, et quand vous devrez tout de même avoir votre passeport sur vous.5 octobre 20266 min de lecture](https://traveldocumentvault.com/fr/blog/national-id-card-travel-europe/)
+[Documents de voyageCarte d’identité de l’EEE : quel document présenter en voyage ?Votre formulaire de réservation demande une carte d’identité de l’EEE ? Voyez quel document choisir et quand utiliser votre passeport.5 octobre 20266 min de lecture](https://traveldocumentvault.com/fr/blog/national-id-card-travel-europe/)
 
 ##
 

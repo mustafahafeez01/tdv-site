@@ -44,7 +44,7 @@ Source: https://traveldocumentvault.com/pt/blog/
 
 ##
 
-[Documentos de ViagemCartão de Identidade do EEE: O Que É e Quando BastaO que conta como cartão de identidade do EEE, onde substitui o passaporte na Europa, e quando ainda vai precisar do passaporte consigo.5 de outubro de 20266 min de leitura](https://traveldocumentvault.com/pt/blog/national-id-card-travel-europe/)
+[Documentos de ViagemCartão de identidade do EEE: que documento usar para viajar?O formulário de reserva pede um cartão de identidade do EEE? Saiba a que documento se refere e quando precisa do passaporte.5 de outubro de 20266 min de leitura](https://traveldocumentvault.com/pt/blog/national-id-card-travel-europe/)
 
 ##
 

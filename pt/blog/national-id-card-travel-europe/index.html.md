@@ -1,52 +1,39 @@
-# Cartão de Identidade do EEE: O Que É e Quando Basta
+# Cartão de identidade do EEE: que documento usar para viajar?
 
-> O que conta como cartão de identidade do EEE, onde substitui o passaporte na Europa, e quando ainda vai precisar do passaporte consigo.
+> O formulário de reserva pede um cartão de identidade do EEE? Saiba a que documento se refere e quando precisa do passaporte.
 
 Source: https://traveldocumentvault.com/pt/blog/national-id-card-travel-europe/
 
 ---
 
-![Um pai e uma criança numa plataforma de comboio banhada de sol, a segurar um cartão de identidade e um passaporte antes de uma viagem pela Europa](https://traveldocumentvault.com/blog/national-id-card-travel-europe/cover.jpg)
-
 ## Pontos-Chave
 
-- **Os cidadãos da UE e do EEE podem viajar pela Europa só com o cartão de identidade nacional** — não é preciso passaporte para atravessar fronteiras Schengen.
-- O seu cartão tem de ser válido no dia em que viaja, mas **não precisa de 6 meses de validade restante** como alguns passaportes exigem para destinos fora da Europa.
-- **Cada companhia aérea define a sua própria política de documentos.** A maioria aceita o cartão de identidade em voos intraeuropeus, mas confirme sempre com a sua companhia antes de reservar.
+- O formulário de reserva pede um cartão de identidade do EEE? É o documento de identidade nacional que um país do Espaço Económico Europeu emite para os seus cidadãos.
+- Se tiver nacionalidade de um país da UE, pode viajar na UE e para a Islândia, o Listenstaine, a Noruega e a Suíça com cartão de identidade nacional ou passaporte válido. Verifique também a data do regresso. Cada criança precisa do seu próprio documento.
+- Para a maioria das visitas ao Reino Unido, é preciso um passaporte. O cartão de passaporte irlandês também é aceite. Há exceções para certos titulares de cartões nacionais, por exemplo alguns viajantes com estatuto de residente permanente ou provisório.
 - Um cartão de identidade danificado, desbotado ou com danos por água pode suscitar dúvidas ou ser recusado na fronteira mesmo que não tenha expirado, por isso substituiríamos um cartão gasto antes de viajar.
-- Ao contrário do passaporte, **o cartão de identidade nacional expira num ciclo mais curto.** O Travel Document Vault acompanha os dois documentos em separado para não perder o prazo mais curto do seu cartão.
 
-Se é cidadão da UE e está a planear uma viagem a outro país europeu, provavelmente tem um cartão de identidade nacional. E já deve ter pensado se leva o cartão, o passaporte, ou os dois. A resposta direta é esta: dentro da UE e do EEE, o cartão de identidade chega sozinho para viajar, porque este artigo é escrito especificamente para cidadãos da UE e do EEE. Um leitor britânico ou americano não tem um cartão de identidade nacional para viajar, por isso, se for o seu caso, o passaporte é a sua única opção de qualquer forma.
+![Um pai e uma criança numa plataforma de comboio banhada de sol, a segurar um cartão de identidade e um passaporte antes de uma viagem pela Europa](https://traveldocumentvault.com/blog/national-id-card-travel-europe/cover.jpg)
 
-No resto da Europa, as regras são claras e mais simples do que a maioria pensa. A confusão costuma vir das companhias aéreas, que sobrepõem as suas próprias exigências às da lei. Perceber a diferença entre o que a Europa exige legalmente e o que a sua companhia aérea pede evita um aperto de última hora no check-in.
+O EEE inclui a UE, a Islândia, o Listenstaine e a Noruega. O documento depende da sua nacionalidade e do itinerário. Se vai viajar com passaporte, introduza os dados do que vai levar.
 
 ## Quando um cartão de identidade da UE é suficiente
 
-Dentro da UE e do EEE, um cartão de identidade nacional válido é um documento de viagem completo. Pode atravessar fronteiras entre estados-membros da UE, Noruega, Islândia, Listenstaine e Suíça só com o cartão. Não precisa do passaporte. O cartão tem de ser válido no dia em que chega — ao contrário do passaporte para alguns destinos, não existe uma «regra dos 6 meses» para viajar pela Europa com cartão de identidade.
-
-Um cartão que expira amanhã continua, tecnicamente, a ser um documento de viagem válido hoje. Ainda assim, renová-lo com bastante antecedência continua a ser boa ideia, porque um cartão perto de expirar tem mais probabilidade de ser questionado na fronteira, e os cartões danificados são recusados mesmo que ainda não tenham expirado.
-
-É no espaço Schengen que esta flexibilidade mais importa. Como cidadão da UE com cartão de identidade válido, normalmente pode circular entre países Schengen sem apresentar documentos na fronteira. Ao viajar de ou para a Irlanda ou Chipre, que não aboliram os controlos nas fronteiras internas, continua a apresentar o passaporte ou o cartão de identidade.
+Se tiver nacionalidade de um país da UE, pode viajar na UE e para a Islândia, o Listenstaine, a Noruega e a Suíça com cartão de identidade nacional ou passaporte válido. Verifique também a data do regresso. Cada criança precisa do seu próprio documento. [Your Europe](https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm).
 
 ## O que conta como cartão de identidade nacional do EEE
 
-Quando um formulário de reserva ou um agente de check-in pede um «cartão de identidade nacional do EEE», refere-se ao cartão de identidade que o seu próprio país emite aos seus cidadãos, o que indica a sua nacionalidade. O EEE é composto pelos 27 países da UE mais a Islândia, o Listenstaine e a Noruega; a Suíça fica fora, mas as orientações [Your Europe](https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm) da Comissão Europeia confirmam que os cidadãos da UE também podem viajar para lá com um cartão de identidade nacional.
+- Cartão de identidade nacional: escolha esta opção se um país do EEE lhe emitiu o cartão como cidadão e o documento é aceite para o seu trajeto.
+- Passaporte: escolha esta opção se vai viajar com esse documento.
+- Título de residência: confirme se precisa de o apresentar com o passaporte. A carta de condução e o cartão bancário não são documentos de viagem. [Your Europe](https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/).
 
-Um cartão de residência mostra onde vive, não a sua nacionalidade, por isso viaja junto com o passaporte em vez de o substituir. O [governo britânico](https://www.gov.uk/foreign-travel-advice/spain/entry-requirements) indica aos residentes britânicos em Espanha que apresentem prova de residência, como o cartão TIE, ao mostrar o passaporte no controlo fronteiriço espanhol. As cartas de condução, cartões bancários e cartões fiscais também não contam, e a Your Europe avisa que podem ser recusados como prova de identidade.
-
-O atual cartão da UE é fácil de reconhecer. Tem o tamanho de um cartão bancário, tem uma zona de leitura ótica (as linhas de código que um leitor lê), e mostra o código de duas letras do país emissor dentro de um retângulo azul rodeado por 12 estrelas amarelas na frente. Um chip no interior guarda a sua fotografia e duas impressões digitais.
-
-Os cartões mais antigos são os que costumam criar problemas. Segundo o [regulamento da UE sobre cartões de identidade](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R1157), um cartão sem zona de leitura ótica funcional, ou abaixo do padrão mínimo internacional de segurança, deixou de ser válido até 3 de agosto de 2026, mesmo que a data impressa seja posterior. A maioria dos outros cartões de formato antigo mantém-se válida até à data de validade impressa ou até 3 de agosto de 2031, o que ocorrer primeiro. Se o seu cartão for anterior ao código rodeado de estrelas e não tiver zona de leitura ótica, nós renovaríamos já, em vez de arriscar no embarque.
-
-Para o Reino Unido, o cartão geralmente não funciona. O Reino Unido geralmente só aceita um cartão de identidade da UE, do EEE ou suíço para grupos limitados, como pessoas com estatuto settled ou pre-settled, por isso confirme no [GOV.UK](https://www.gov.uk/guidance/visiting-the-uk-as-an-eu-eea-or-swiss-citizen) antes de uma viagem ao Reino Unido.
+Alguns cartões antigos da UE perderam a validade antes da data impressa. O artigo 5.º do regulamento em vigor estabelece prazos segundo os elementos de segurança e prevê uma exceção para alguns titulares mais velhos. Consulte a autoridade emissora. [EU 2025/1208](https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX%3A32025R1208).
 
 ## Quando precisa do passaporte em vez disso
 
-Para a maioria dos destinos fora da UE e do EEE, o cartão de identidade nacional não é reconhecido como documento de viagem válido. Os requisitos de entrada variam consoante o país e a nacionalidade — confirmar as orientações oficiais de imigração do seu destino antes de viajar é a única forma de ter a certeza. O passaporte é o que a maioria dos sistemas de imigração em todo o mundo espera.
+Para a maioria das visitas ao Reino Unido, é preciso um passaporte. O cartão de passaporte irlandês também é aceite. Há exceções para certos titulares de cartões nacionais, por exemplo alguns viajantes com estatuto de residente permanente ou provisório. [GOV.UK](https://www.gov.uk/guidance/visiting-the-uk-as-an-eu-eea-or-swiss-citizen).
 
-Alguns estados-membros da UE têm acordos bilaterais com certos países fora da Europa que permitem a entrada com cartão de identidade nacional, mas estes variam consoante a nacionalidade e mudam ao longo do tempo. Se vai viajar para fora da Europa, leve o passaporte e confirme os requisitos de entrada do seu destino específico junto das orientações oficiais de imigração desse país antes de reservar.
-
-Fora da UE e do EEE, alguns países aceitam certos cartões de identidade, mas as regras variam, por isso consulte as orientações oficiais do país. Muitas vezes, é mais simples levar o passaporte junto com o cartão de identidade sempre que viaja fora do seu país de origem, mesmo que a lei diga que o cartão sozinho chega.
+Consulte os requisitos oficiais para a sua nacionalidade, destino e escalas. Se mudar de documento depois de reservar, confirme os dados com a companhia aérea.
 
 ![Diagrama que compara quando um cartão de identidade nacional geralmente serve, para viagens dentro da UE, do EEE e da Suíça, com quando levar o passaporte: a maioria das viagens fora da Europa, um cartão danificado, ou uma companhia aérea que pede um](https://traveldocumentvault.com/blog/national-id-card-travel-europe/id-card-or-passport-pt.jpg) Dentro da UE e do EEE o cartão geralmente serve; fora da Europa, leve o passaporte.
 
@@ -69,11 +56,7 @@ Abordamos isto em detalhe no nosso guia sobre [gestão de passaportes em famíli
 
 ## Se o cartão for recusado no check-in ou na fronteira
 
-Se o seu cartão de identidade for recusado, as suas opções dependem do que mais tiver consigo. Um passaporte adicional costuma permitir-lhe viajar na mesma, desde que seja válido e cumpra os requisitos de entrada do destino. Só com o cartão de identidade na mão, porém, não há rede de segurança: não pode atravessar a fronteira, e os agentes podem não aceitar outro documento.
-
-A abordagem mais prática é levar tanto o cartão de identidade como o passaporte quando viajar internacionalmente, mesmo dentro da Europa.
-
-Nenhum dos dois ocupa muito espaço, e ter ambos evita que um documento danificado ou questionado ponha fim à sua viagem. Se o seu cartão for recusado por ser ilegível, o passaporte torna-se a sua reserva.
+Se o cartão for recusado, pergunte à companhia aérea ou à autoridade fronteiriça qual é o documento exigido. Um passaporte válido pode servir se cumprir as condições de entrada.
 
 ## Dois documentos, duas datas de validade
 
@@ -88,7 +71,7 @@ Comece hoje: pegue no seu cartão de identidade, verifique a data de validade e 
 Fontes oficiais
 
 - [Your Europe (EU): Travel documents for EU nationals](https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm)
-- [EU law: Regulation 2019/1157 on identity cards](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R1157)
+- [EU 2025/1208](https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX%3A32025R1208)
 - [UK Government: Visiting the UK as an EU, EEA or Swiss citizen](https://www.gov.uk/guidance/visiting-the-uk-as-an-eu-eea-or-swiss-citizen)
 - [UK Foreign Office: Spain entry requirements](https://www.gov.uk/foreign-travel-advice/spain/entry-requirements)
 
@@ -96,19 +79,19 @@ Fontes oficiais
 
 ### O que é um cartão de identidade nacional do EEE?
 
-É o cartão de identidade nacional que um país do EEE (a UE mais a Islândia, o Listenstaine e a Noruega) emite aos seus próprios cidadãos, indicando a sua nacionalidade. Um cidadão da UE pode usá-lo em vez do passaporte para viajar pela UE, Islândia, Listenstaine, Noruega e Suíça. Um cartão de residência, uma carta de condução ou um cartão bancário não são isso, e os cartões antigos da UE sem zona de leitura ótica funcional deixaram de ser válidos até 3 de agosto de 2026.
+O formulário de reserva pede um cartão de identidade do EEE? É o documento de identidade nacional que um país do Espaço Económico Europeu emite para os seus cidadãos.
 
 ### Posso viajar para outro país da UE só com o meu cartão de identidade nacional?
 
-Sim, os cidadãos da UE e do EEE podem viajar para outros países da UE e do EEE com um cartão de identidade nacional válido, sem passaporte. Não precisa do seu passaporte para atravessar fronteiras dentro do espaço Schengen. O cartão tem de ser válido no dia em que viaja.
+Se tiver nacionalidade de um país da UE, pode viajar na UE e para a Islândia, o Listenstaine, a Noruega e a Suíça com cartão de identidade nacional ou passaporte válido. Verifique também a data do regresso. Cada criança precisa do seu próprio documento.
 
 ### Preciso de levar o cartão de identidade e o passaporte ao mesmo tempo para viajar pela Europa?
 
-Não. Dentro da UE e do EEE, um cartão de identidade nacional válido é suficiente para atravessar fronteiras. No entanto, se o seu cartão ficar danificado ou se perder, ter o passaporte como reserva pode evitar o cancelamento de uma viagem. Para viajar fora da Europa, geralmente é necessário um passaporte.
+Se tiver nacionalidade de um país da UE, pode viajar na UE e para a Islândia, o Listenstaine, a Noruega e a Suíça com cartão de identidade nacional ou passaporte válido. Verifique também a data do regresso. Cada criança precisa do seu próprio documento.
 
 ### Posso usar o meu cartão de identidade nacional para voar dentro da Europa?
 
-A maioria das companhias aéreas aceita o cartão de identidade nacional em voos dentro da Europa, mas a política varia consoante a companhia. Confirme sempre com a sua companhia aérea antes de reservar. O balcão de check-in não é o momento para descobrir que o seu cartão não é aceite.
+Consulte os requisitos oficiais para a sua nacionalidade, destino e escalas. Se mudar de documento depois de reservar, confirme os dados com a companhia aérea.
 
 ### O que devo verificar no meu cartão de identidade nacional antes de viajar?
 
@@ -116,7 +99,7 @@ Verifique que o cartão não está danificado, desbotado, ou difícil de ler. Te
 
 ### O que acontece se o meu cartão de identidade nacional for recusado na fronteira?
 
-Se o seu cartão for recusado, poderá conseguir usar o passaporte, se o tiver consigo. Se não tiver nem um cartão válido nem passaporte, não vai conseguir atravessar a fronteira e terá de organizar outra forma de viajar. A opção mais fiável é levar ambos os documentos, se possível, sobretudo se algum estiver perto de expirar ou mostrar sinais de desgaste.
+Se o cartão for recusado, pergunte à companhia aérea ou à autoridade fronteiriça qual é o documento exigido. Um passaporte válido pode servir se cumprir as condições de entrada.
 
 ## Artigos Relacionados
 

@@ -60,7 +60,7 @@ Every page listed below is also available as clean markdown: append `index.html.
 - [Why I Built Travel Document Vault: For the Parent Who Remembers Everything](https://traveldocumentvault.com/blog/why-i-built-travel-document-vault/index.html.md)
 - [Is the UK ETA Linked to Your Passport? Yes, to the Number](https://traveldocumentvault.com/blog/uk-eta-passport-rules/index.html.md)
 - [Applying for a Child's First Passport](https://traveldocumentvault.com/blog/child-first-passport-application/index.html.md)
-- [EEA National ID Card: What It Is and When It Is Enough](https://traveldocumentvault.com/blog/national-id-card-travel-europe/index.html.md)
+- [What Is an EEA National ID Card? What Counts for Travel](https://traveldocumentvault.com/blog/national-id-card-travel-europe/index.html.md)
 - [Proof of Onward Travel: What Actually Counts](https://traveldocumentvault.com/blog/proof-of-onward-travel/index.html.md)
 - [Can You Renew Your Passport Early, Before It Expires?](https://traveldocumentvault.com/blog/renew-passport-before-expiry/index.html.md)
 - [How Long Is an ESTA Valid? What Ends It Early](https://traveldocumentvault.com/blog/how-long-is-esta-valid/index.html.md)

@@ -44,7 +44,7 @@ Source: https://traveldocumentvault.com/ja/blog/
 
 ##
 
-[旅行書類EEA国民IDカードとは：それだけで足りる場面EEA国民IDカードとして認められるものは何か、ヨーロッパでパスポートの代わりに使える場面、そしてそれでもパスポートが必要な場面を解説します。出発前のカードの状態や期限の確認、チェックインで拒否された場合の対応も紹介します。2026年10月5日読了時間 6分](https://traveldocumentvault.com/ja/blog/national-id-card-travel-europe/)
+[旅行書類EEAの国民IDカードとは？旅行で使える書類の選び方予約フォームにEEAの国民IDカードと表示されたら、どの書類を指すのか、いつパスポートが必要なのかを確認しましょう。2026年10月5日読了時間 6分](https://traveldocumentvault.com/ja/blog/national-id-card-travel-europe/)
 
 ##
 

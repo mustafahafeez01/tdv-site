@@ -44,7 +44,7 @@ Source: https://traveldocumentvault.com/de/blog/
 
 ##
 
-[ReisedokumenteEWR-Personalausweis: Was er ist und wann er ausreichtWas als EWR-Personalausweis zählt, wo er in Europa statt des Reisepasses funktioniert, und wann Sie den Reisepass trotzdem bei sich brauchen.5. Oktober 20266 Min. Lesezeit](https://traveldocumentvault.com/de/blog/national-id-card-travel-europe/)
+[ReisedokumenteEWR-Personalausweis: Welches Dokument gilt für die Reise?Im Buchungsformular steht EWR-Personalausweis? Hier erfahren Sie, was damit gemeint ist und wann Sie Ihren Reisepass brauchen.5. Oktober 20266 Min. Lesezeit](https://traveldocumentvault.com/de/blog/national-id-card-travel-europe/)
 
 ##
 

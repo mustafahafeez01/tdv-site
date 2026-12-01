@@ -44,7 +44,7 @@ Source: https://traveldocumentvault.com/ko/blog/
 
 ##
 
-[여행 서류EEA 국민 ID 카드란: 카드만으로 충분한 경우EEA 국민 ID 카드로 인정되는 것은 무엇인지, 유럽 전역에서 여권 대신 쓸 수 있는 경우, 그리고 그래도 여권을 챙겨야 하는 경우를 정리했습니다. 카드의 상태와 유효기간 확인도 다룹니다.2026년 10월 5일6분 읽기](https://traveldocumentvault.com/ko/blog/national-id-card-travel-europe/)
+[여행 서류EEA 국가 신분증이란? 여행할 때 어떤 서류를 써야 할까?예약 양식에서 EEA 국가 신분증을 요구하나요? 어떤 서류를 말하는지, 언제 여권이 필요한지 확인하세요.2026년 10월 5일6분 읽기](https://traveldocumentvault.com/ko/blog/national-id-card-travel-europe/)
 
 ##
 

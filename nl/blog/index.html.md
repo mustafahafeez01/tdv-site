@@ -44,7 +44,7 @@ Source: https://traveldocumentvault.com/nl/blog/
 
 ##
 
-[ReisdocumentenEER-identiteitskaart: wat die is en wanneer die volstaatWat telt als een EER-identiteitskaart, waar die in Europa een paspoort vervangt, en wanneer je toch je paspoort nodig hebt.5 oktober 20266 min leestijd](https://traveldocumentvault.com/nl/blog/national-id-card-travel-europe/)
+[ReisdocumentenEER-identiteitskaart: welk document heb je nodig voor je reis?Vraagt je boekingsformulier om een EER-identiteitskaart? Lees welk document wordt bedoeld en wanneer je een paspoort nodig hebt.5 oktober 20266 min leestijd](https://traveldocumentvault.com/nl/blog/national-id-card-travel-europe/)
 
 ##
 

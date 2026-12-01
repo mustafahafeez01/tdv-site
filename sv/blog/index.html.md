@@ -44,7 +44,7 @@ Source: https://traveldocumentvault.com/sv/blog/
 
 ##
 
-[ResehandlingarNationellt EES-ID-kort: vad det är och när det räckerVad som räknas som ett EES-ID-kort, var det gäller i stället för pass i Europa, och när du ändå behöver passet med dig.5 oktober 20266 min läsning](https://traveldocumentvault.com/sv/blog/national-id-card-travel-europe/)
+[ResehandlingarNationellt EES-id-kort: vilket dokument behöver du på resan?Står det nationellt EES-id-kort i bokningsformuläret? Se vilket dokument du ska välja och när passet behövs.5 oktober 20266 min läsning](https://traveldocumentvault.com/sv/blog/national-id-card-travel-europe/)
 
 ##
 

@@ -44,7 +44,7 @@ Source: https://traveldocumentvault.com/id/blog/
 
 ##
 
-[Dokumen PerjalananKartu Identitas Nasional EEA: Apa Itu dan Kapan Sudah CukupApa yang termasuk kartu identitas nasional EEA, di mana kartu ini bisa dipakai ganti paspor di Eropa, dan kapan Anda tetap harus membawa paspor.5 Oktober 20266 menit baca](https://traveldocumentvault.com/id/blog/national-id-card-travel-europe/)
+[Dokumen PerjalananKartu identitas EEA: dokumen mana yang dipakai saat bepergian?Formulir pemesanan meminta kartu identitas EEA? Kenali dokumen yang dimaksud dan kapan Anda perlu memakai paspor.5 Oktober 20266 menit baca](https://traveldocumentvault.com/id/blog/national-id-card-travel-europe/)
 
 ##
 

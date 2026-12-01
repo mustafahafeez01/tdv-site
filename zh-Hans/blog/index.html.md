@@ -44,7 +44,7 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/
 
 ##
 
-[旅行证件欧洲经济区国民身份证：它是什么，什么时候够用什么样的证件算欧洲经济区国民身份证，在欧洲哪些地方可以代替护照使用，哪些情况下仍需随身携带护照。本文还说明如何核对卡片的有效期和状态、留意儿童证件的到期日，以及在值机或边境被拒收时如何处理，出发前把身份证与护照一起检查。2026年10月5日6 分钟阅读](https://traveldocumentvault.com/zh-Hans/blog/national-id-card-travel-europe/)
+[旅行证件欧洲经济区国民身份证是什么？出行时该用哪种证件？订票表格要求欧洲经济区国民身份证？了解它指哪种证件，以及何时需要使用护照。2026年10月5日6 分钟阅读](https://traveldocumentvault.com/zh-Hans/blog/national-id-card-travel-europe/)
 
 ##
 

@@ -44,7 +44,7 @@ Source: https://traveldocumentvault.com/da/blog/
 
 ##
 
-[RejsedokumenterNationalt EØS-ID-kort: hvad det er, og hvornår det er nokHvad der tæller som et EØS-ID-kort, hvor det gælder i stedet for et pas i Europa, og hvornår du stadig skal have passet med.5. oktober 20266 min læsning](https://traveldocumentvault.com/da/blog/national-id-card-travel-europe/)
+[RejsedokumenterNationalt EØS-id-kort: hvilket dokument skal du rejse med?Spørger din booking efter et nationalt EØS-id-kort? Se, hvad feltet betyder, og hvornår du skal bruge passet.5. oktober 20266 min læsning](https://traveldocumentvault.com/da/blog/national-id-card-travel-europe/)
 
 ##
 

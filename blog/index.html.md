@@ -44,7 +44,7 @@ Source: https://traveldocumentvault.com/blog/
 
 ##
 
-[Travel Documents EEA National ID Card: What It Is and When It Is Enough What counts as an EEA national ID card, where it works instead of a passport across Europe, and when you will still need the passport with you. October 5, 20266 min read](https://traveldocumentvault.com/blog/national-id-card-travel-europe/)
+[Travel Documents What Is an EEA National ID Card? What Counts for Travel Does your booking form ask for an EEA national ID card? See which document counts, when you can travel with it, and when to use your passport. October 5, 20266 min read](https://traveldocumentvault.com/blog/national-id-card-travel-europe/)
 
 ##
 
