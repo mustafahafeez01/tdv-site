@@ -46,7 +46,7 @@ Een paar dingen om vooraf te controleren. [Spoed- en snelserviceopties](https://
 
 Een beschadigd paspoort betekent meestal ook dat je persoonlijk moet aanvragen in plaats van per post. In sommige landen zit het loket voor spoedgevallen op een heel andere locatie dan waar je gewoon een aanvraag indient, en aan het verkeerde loket verschijnen kost je een dag die je waarschijnlijk niet hebt.
 
-Start het proces zodra je de schade ontdekt. **Wij zouden er zelfs geen dag mee wachten om dat telefoontje te plegen.** Vluchten boeken en hopen dat de vernieuwing op tijd rond is, is een gok die vaak misgaat, zeker in de zomer wanneer paspoortinstanties overbelast zijn.
+Start het proces zodra je de schade ontdekt. **Ik zou er zelfs geen dag mee wachten om dat telefoontje te plegen.** Vluchten boeken en hopen dat de vernieuwing op tijd rond is, is een gok die vaak misgaat, zeker in de zomer wanneer paspoortinstanties overbelast zijn.
 
 ## Bij de gate houdt eerlijkheid je opties open
 
@@ -89,7 +89,7 @@ Scan je paspoort vandaag, voordat je het nodig hebt.
 
 Zodra je je nieuwe paspoort hebt, kun je [de vervaldatum bijhouden samen met die van de andere paspoorten in je gezin](https://traveldocumentvault.com/nl/blog/family-passport-management/).
 
-**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. We controleren wat we publiceren, en we kunnen er alsnog naast zitten of verouderd zijn. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
+**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. Ik controleer wat ik publiceer, maar ik kan ernaast zitten of informatie kan verouderd raken. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
 
 Officiële bronnen
 

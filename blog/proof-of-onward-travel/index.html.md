@@ -44,7 +44,7 @@ Where they overlap is the destination's own rules. The [Schengen Borders Code](h
 
 ![Sketchnote comparing the airline check at check-in, which applies the destination's rules and decides whether you board, with the border check on arrival, which decides whether you enter](https://traveldocumentvault.com/blog/proof-of-onward-travel/two-checks.jpg) The airline checks before you board; the border officer decides on arrival.
 
-The checks also cover different ground. An airline that accepts your onward ticket hasn't vouched for the rest of your entry, such as passport validity or a [visa you might need](https://traveldocumentvault.com/blog/visa-vs-passport/). A border officer may not ask about onward travel at all. For the full set of documents worth having with you, see our guide to [what documents to carry when travelling internationally](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/).
+The checks also cover different ground. An airline that accepts your onward ticket hasn't vouched for the rest of your entry, such as passport validity or a [visa you might need](https://traveldocumentvault.com/blog/visa-vs-passport/). A border officer may not ask about onward travel at all. For the full set of documents worth having with you, see my guide to [what documents to carry when travelling internationally](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/).
 
 **Travel Document Vault** stores your airline tickets and hotel reservations on your device, encrypted and accessible without signal - so you can show proof at the gate whenever asked. [Download on the App Store](https://apps.apple.com/app/apple-store/id6757014877?pt=128401792&ct=blog&mt=8) and [Google Play](https://play.google.com/store/apps/details?id=com.mustafahafeez.traveldocumentvault&referrer=utm_source%3Dtraveldocumentvault.com%26utm_medium%3Dweb%26utm_campaign%3Dblog).
 
@@ -54,7 +54,7 @@ A one-way ticket isn't a problem in itself. Onward travel rules are generally wr
 
 If you're visiting with an open-ended plan, the honest options are the simplest ones. Book the onward journey you actually expect to take. If your dates aren't fixed, a fare that lets you change the date keeps a real plan flexible without turning it into fiction.
 
-What we'd steer clear of is a ticket you never intend to use, bought only to show at the desk. Presenting that to a border officer as your plan could be read as misrepresenting your intentions, which would be a far bigger problem than a missing booking.
+What I'd steer clear of is a ticket you never intend to use, bought only to show at the desk. Presenting that to a border officer as your plan could be read as misrepresenting your intentions, which would be a far bigger problem than a missing booking.
 
 ## If You Are Asked and Cannot Produce It
 

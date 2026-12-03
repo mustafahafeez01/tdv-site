@@ -111,7 +111,7 @@ Olika resor kräver olika uppsättningar handlingar, vilket tabellen nedan visar
 
 Är en resa redan bokad är det enda som är värt att göra i dag att ta fram alla pass som berörs och kontrollera utgångsdatumet mot resmålets krav, inte bara mot dina resdatum.
 
-**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Vi kontrollerar det vi publicerar, och vi kan ändå ha fel eller vara inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
+**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Jag kontrollerar det jag publicerar, men uppgifter kan ändå vara fel eller inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
 
 Officiella källor
 

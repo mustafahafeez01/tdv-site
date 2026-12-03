@@ -52,13 +52,13 @@ O TripCase agrupou vários trabalhos diferentes numa única app gratuita. Nenhum
 
 ![Diagrama das quatro tarefas da TripCase depois do seu encerramento a 1 de abril de 2025: alertas de voo para a Flighty, itinerário para a TripIt, documentos para a Travel Document Vault, partilha da viagem para uma pasta partilhada](https://traveldocumentvault.com/blog/tripcase-alternative/tripcase-timeline-alternatives-pt.jpg) O mapa de substituição num só olhar: quatro tarefas, quatro ferramentas, cada uma a fazer bem uma coisa.
 
-| O trabalho | O que o TripCase fazia | Melhor substituição agora | Custo |
+| O trabalho | O que o TripCase fazia | Opção a considerar | Custo |
 |---|---|---|---|
-| Alertas de voos | Atrasos em tempo real e mudanças de porta de embarque | Flighty | Nível gratuito; subscrição paga disponível |
-| Análise de email-para-itinerário | Encaminhe uma confirmação, a viagem constrói-se a si própria | TripIt ou Tripsy | TripIt tem um nível gratuito; consulte o site para os preços Pro atuais |
-| Cronologia de viagem | Uma vista cronológica por viagem | TripIt | Incluído no acima |
-| Armazenamento de documentos de viagem | O Document Vault: passaportes, vistos, cartões de embarque | Travel Document Vault | Compra única |
-| Partilha de viagem | Seguidores viam o seu itinerário em direto | Partilha TripIt (confirme o plano), ou uma pasta partilhada | Varia consoante o plano |
+| Alertas de voos | Atrasos em tempo real e mudanças de porta de embarque | [Flighty (iPhone)](https://apps.apple.com/us/app/flighty-live-flight-tracker/id1358823008) | Seguimento de voos gratuito. Os avisos push são uma funcionalidade do Flighty Pro. |
+| Análise de email-para-itinerário | Encaminhe uma confirmação, a viagem constrói-se a si própria | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) ou [Tripsy (iPhone)](https://apps.apple.com/us/app/tripsy-travel-planner/id1429967544) | [TripIt Free / Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) |
+| Cronologia de viagem | Uma vista cronológica por viagem | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) | Incluído no acima |
+| Armazenamento de documentos de viagem | O Document Vault: passaportes, vistos, cartões de embarque | Travel Document Vault | Utilização inicial gratuita. A versão Pro vitalícia tem um pagamento único. |
+| Partilha de viagem | Seguidores viam o seu itinerário em direto | Partilha [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) (confirme o plano), ou uma pasta partilhada | Varia consoante o plano |
 
 Alertas de voos e análise de itinerários são conveniências — genuinamente úteis — e devem estar na nuvem porque apenas importam enquanto uma viagem está em direto. O armazenamento de documentos, porém, é diferente: é o único trabalho onde perder acesso realmente custa algo que não consegue reagendar.
 
@@ -78,7 +78,11 @@ O TripCase desapareceu, e as suas funcionalidades estão espalhadas por outras a
 
 Comece hoje com uma auditoria simples: onde está cada digitalização do seu passaporte, cada PDF de visto, cada cartão de identidade do seu filho atualmente, e o que lhe acontece se esse serviço desaparece com alguns meses de aviso. O nosso [lista de verificação de documentos de viagem](https://traveldocumentvault.com/pt/blog/travel-document-checklist/) é um lugar prático para começar.
 
-**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verificamos o que publicamos e ainda assim podemos estar errados ou desatualizados. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
+O TripIt Pro inclui alertas de voo em tempo real e lembretes de renovação do passaporte. [TripIt Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-)
+
+[Compare aplicações para documentos de viagem](https://traveldocumentvault.com/pt/compare/)
+
+**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verifico o que publico, mas posso enganar-me ou a informação pode ficar desatualizada. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
 
 ## Perguntas Frequentes
 

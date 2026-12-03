@@ -52,7 +52,7 @@ Voor een cruise die aan de voorwaarden voldoet staat de regeling voor terugkeer 
 
 Dat beantwoordt de vraag over de Amerikaanse grens, maar daarmee is nog niet de hele cruise geregeld. Uw schip en de landen op de vaarroute kunnen eigen eisen stellen. De [cruiserichtlijnen van het Amerikaanse ministerie van Buitenlandse Zaken](https://travel.state.gov/en/international-travel/planning/safety-tips/cruise-ships.html) geven aan dat een cruisemaatschappij een paspoortboekje kan vereisen, zelfs als grensautoriteiten dat niet doen.
 
-Het Amerikaanse ministerie van Buitenlandse Zaken raadt ook aan een boekje mee te nemen voor het geval u onverwacht naar huis moet vliegen. Wij zouden dat advies opvolgen voor een gezinscruise naar het buitenland en de vereisten altijd controleren aan de hand van uw eigen boeking, in plaats van wat bij de cruise van een vriend werkte.
+Het Amerikaanse ministerie van Buitenlandse Zaken raadt ook aan een boekje mee te nemen voor het geval u onverwacht naar huis moet vliegen. Ik zou dat advies opvolgen voor een gezinscruise naar het buitenland en de vereisten altijd controleren aan de hand van uw eigen boeking, in plaats van wat bij de cruise van een vriend werkte.
 
 ## Vliegen binnen de VS? Beide gelden als identiteitsbewijs
 
@@ -70,7 +70,7 @@ Denk aan een gezin waarin één ouder regelmatig met de auto de Canadese grens o
 
 Controleer de actuele aanvraagrichtlijnen en tarieven van het Amerikaanse ministerie van Buitenlandse Zaken voordat u een aanvraag indient. Ga er met name niet van uit dat de aanvraag voor een kind dezelfde verlengingsprocedure volgt als die voor een volwassene; gebruik de richtlijnen voor de leeftijd en situatie van dat kind.
 
-Als het document van een kind moet worden vervangen, legt onze gids over [Amerikaanse paspoortaanvragen voor kinderen onder de 16 jaar](/nl/blog/us-child-passport-renewal-under-16/) die afzonderlijke procedure uit. Wanneer één ouder met kinderen reist, is de [gids voor een toestemmingsverklaring voor reizen met kinderen](/nl/blog/child-travel-consent-letter/) een ander nuttig onderdeel van de voorbereiding.
+Als het document van een kind moet worden vervangen, legt mijn gids over [Amerikaanse paspoortaanvragen voor kinderen onder de 16 jaar](/nl/blog/us-child-passport-renewal-under-16/) die afzonderlijke procedure uit. Wanneer één ouder met kinderen reist, is de [gids voor een toestemmingsverklaring voor reizen met kinderen](/nl/blog/child-travel-consent-letter/) een ander nuttig onderdeel van de voorbereiding.
 
 ## Maak per reiziger een documentenlijst
 

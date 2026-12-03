@@ -59,7 +59,7 @@ Una foto de tu pasaporte en una biblioteca de fotos normal o una carpeta sincron
 
 Una bóveda cifrada en el dispositivo antes de subirla llega como texto cifrado. Quien entre por la fuerza en la cuenta de la nube encuentra un archivo que no puede abrir. La protección viaja con el archivo, en lugar de depender de la cuenta donde termina.
 
-Por eso la versión honesta de «¿es segura la nube?» es esta: la nube es una dirección de entrega, no un modelo de seguridad. Lo que importa es el estado en el que llega el archivo. Si tuviéramos que elegir una opción por defecto, elegiríamos la configuración que cifra el archivo antes de que salga del teléfono. Nuestra [comparación de los principales lugares donde la gente guarda escaneos de pasaporte](https://traveldocumentvault.com/es/blog/safest-way-to-store-passport-digitally/) repasa las ventajas y desventajas de cada uno.
+Por eso la versión honesta de «¿es segura la nube?» es esta: la nube es una dirección de entrega, no un modelo de seguridad. Lo que importa es el estado en el que llega el archivo. Si tuviéramos que elegir una opción por defecto, elegiría la configuración que cifra el archivo antes de que salga del teléfono. Nuestra [comparación de los principales lugares donde la gente guarda escaneos de pasaporte](https://traveldocumentvault.com/es/blog/safest-way-to-store-passport-digitally/) repasa las ventajas y desventajas de cada uno.
 
 | Qué respaldas | Estado al llegar | Quién puede leerlo | Si la cuenta es vulnerada |
 |---|---|---|---|
@@ -106,7 +106,7 @@ Una última nota sobre las expectativas. La copia de seguridad es una capa de se
 
 Nada de esto es dramático, y esa es precisamente la idea. Las familias que salen bien paradas de un robo de teléfono en el extranjero casi nunca son las que reaccionaron de forma brillante. Son las que pasaron veinte minutos sin nada de especial en la mesa de la cocina quince días antes. Si todavía no lo has hecho, configura hoy tu copia de seguridad y anota dónde guardas el código de recuperación.
 
-**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Revisamos lo que publicamos, y aun así podemos equivocarnos o quedarnos desactualizados. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
+**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Compruebo lo que publico, pero puedo equivocarme o la información puede quedarse desactualizada. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
 
 Fuentes oficiales
 

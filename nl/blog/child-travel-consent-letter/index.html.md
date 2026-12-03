@@ -77,7 +77,7 @@ Zelfs goed voorbereide gezinnen maken fouten die tot afwijzing aan de grens leid
 2. **Vage reisdata.** Uitdrukkingen als "zomer 2026" zijn te vaag. Gebruik exacte vertrek- en terugkeerdata.
 3. **Niet ondertekend door de afwezige ouder.** Een brief die alleen door de reizende ouder is ondertekend, is waardeloos. Beide ouders (of voogden) moeten ondertekenen als beiden ouderlijk gezag hebben.
 4. **Ontbrekende notarisatie wanneer vereist.** Wordt een brief met een getuige bij de ondertekening gevraagd, dan kan een brief zonder getuige worden geweigerd.
-5. **Verouderde handtekening.** Wij zouden een recent ondertekende brief meenemen.
+5. **Verouderde handtekening.** Ik zou een recent ondertekende brief meenemen.
 6. **Verkeerd paspoortnummer of naam van het kind.** Zelfs kleine afwijkingen wekken achterdocht en veroorzaken vertragingen.
 7. **Onvolledige bestemmingslijst.** Als de brief "Europa" zegt maar geen specifieke landen noemt, kan hij worden afgewezen.
 8. **Geen uitdrukkelijke toestemmingsverklaring.** De brief moet duidelijk vermelden dat de afwezige ouder toestemming geeft voor deze specifieke reis.
@@ -124,7 +124,7 @@ Loop in de dagen voor vertrek deze checklist door:
 
 Loop deze lijst door voordat je de deur uit gaat, niet bij de incheckbalie, want een veranderd paspoortnummer is het detail dat gezinnen het vaakst over het hoofd zien.
 
-**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. We controleren wat we publiceren, en we kunnen er alsnog naast zitten of verouderd zijn. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
+**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. Ik controleer wat ik publiceer, maar ik kan ernaast zitten of informatie kan verouderd raken. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
 
 Officiële bronnen
 
@@ -149,7 +149,7 @@ Grensfunctionarissen kunnen toegang weigeren of het kind verhinderen te reizen. 
 
 ### Hoe lang is een toestemmingsbrief voor kinderreizen geldig?
 
-Er is geen vaste geldigheidsduur. Canada noemt er geen in zijn richtlijnen. Wij zouden een recent ondertekende brief meenemen, liefst van de afgelopen paar maanden, en de regels van de bestemming controleren. Laat een nieuwe brief opstellen als het paspoort van je kind is vernieuwd, want de oude vermeldt het oude paspoortnummer.
+Er is geen vaste geldigheidsduur. Canada noemt er geen in zijn richtlijnen. Ik zou een recent ondertekende brief meenemen, liefst van de afgelopen paar maanden, en de regels van de bestemming controleren. Laat een nieuwe brief opstellen als het paspoort van je kind is vernieuwd, want de oude vermeldt het oude paspoortnummer.
 
 ### Kun je een toestemmingsbrief voor kinderreizen digitaal bewaren?
 

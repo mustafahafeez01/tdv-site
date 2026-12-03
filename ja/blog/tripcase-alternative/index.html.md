@@ -52,13 +52,13 @@ TripCase は複数の異なるジョブを 1 つの無料アプリにバンド�
 
 ![TripCaseが2025年4月1日のシャットダウン後に分かれた四つの役割を示す図:フライト通知はFlightyへ、旅程管理はTripItへ、書類管理はTravel Document Vaultへ、旅程の共有は共有フォルダへ](https://traveldocumentvault.com/blog/tripcase-alternative/tripcase-timeline-alternatives-ja.jpg) 乗り換え先が一目でわかる図:四つの役割、四つのツール、それぞれが一つのことを得意とする
 
-| ジョブ | TripCase が実行した内容 | 今の最良の代替案 | 価格 |
+| ジョブ | TripCase が実行した内容 | 検討できる選択肢 | 価格 |
 |---|---|---|---|
-| フライト アラート | リアルタイムの遅延とゲート変更 | Flighty | 無料レベル。有料サブスクリプション (価格は異なる) |
-| メール から 旅程解析 | 確認を転送すると、旅程が自動で構築される | TripIt または Tripsy | TripIt は無料レベルを持っています。Pro は有料 |
-| 旅程タイムライン | 旅程ごとに 1 つの時系列ビュー | TripIt | 上記に含まれます |
-| 旅行書類ストレージ | Document Vault: パスポート、ビザ、搭乗券 | Travel Document Vault | 買い切り |
-| 旅程共有 | フォロワーはあなたのライブ旅程を見ました | TripIt 共有 (プランを確認)、または共有フォルダー | プランにより異なる |
+| フライト アラート | リアルタイムの遅延とゲート変更 | [Flighty (iPhone)](https://apps.apple.com/us/app/flighty-live-flight-tracker/id1358823008) | フライトのリアルタイム追跡は無料です。プッシュ通知は Flighty Pro の機能です。 |
+| メール から 旅程解析 | 確認を転送すると、旅程が自動で構築される | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) または [Tripsy (iPhone)](https://apps.apple.com/us/app/tripsy-travel-planner/id1429967544) | [TripIt Free / Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) |
+| 旅程タイムライン | 旅程ごとに 1 つの時系列ビュー | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) | 上記に含まれます |
+| 旅行書類ストレージ | Document Vault: パスポート、ビザ、搭乗券 | Travel Document Vault | 無料で使い始められます。Pro の永続ライセンスは買い切りです。 |
+| 旅程共有 | フォロワーはあなたのライブ旅程を見ました | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) 共有 (プランを確認)、または共有フォルダー | プランにより異なる |
 
 フライト アラートと旅程解析は利便性です（本当に有用なものです）そして旅程がライブしている間だけ重要だため、クラウドに属しています。しかし、ドキュメント ストレージは異なります。これは、アクセスを失うことが実際にスケジュール変更できないコストをかける唯一のタスクです。
 
@@ -78,7 +78,11 @@ TripCase は消えて、その機能は他のアプリに散ります。しか�
 
 今日、簡単な監査から始めてください。パスポートの各スキャン、各ビザ PDF、各子供の ID は現在どこに保存されており、そのサービスが数か月の通知で消えた場合、それに何が起こりますか。[旅行書類チェックリスト](https://traveldocumentvault.com/ja/blog/travel-document-checklist/) は始めるのに実用的な場所です。
 
-**この記事に頼る前に:** これはブログであり、公式な情報源ではありません。ルールや細かい条件は変わりますし、あなたの状況は違うかもしれません。掲載内容は確認していますが、それでも誤りや古い情報が含まれる可能性があります。ここに書かれていることがご自身の予定に関わるなら、行動に移す前に担当する機関に確認してください。
+TripIt Pro では運航情報のリアルタイム通知とパスポート更新の通知を利用できます。 [TripIt Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-)
+
+[渡航書類の管理アプリを比較する](https://traveldocumentvault.com/ja/compare/)
+
+**この記事に頼る前に:** これはブログであり、公式な情報源ではありません。ルールや細かい条件は変わりますし、あなたの状況は違うかもしれません。掲載内容は私が確認していますが、誤りがあったり、情報が古くなったりする場合があります。ここに書かれていることがご自身の予定に関わるなら、行動に移す前に担当する機関に確認してください。
 
 ## よくある質問
 

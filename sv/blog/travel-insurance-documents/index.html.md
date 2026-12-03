@@ -16,7 +16,7 @@ Source: https://traveldocumentvault.com/sv/blog/travel-insurance-documents/
 
 ![förälder och trött barn sitter i ett stillsamt väntrumsstöd på en klinik på natten, föräldern läser lugnt sin försäkring på telefonen](https://traveldocumentvault.com/blog/travel-insurance-documents/cover.jpg)
 
-Vi skulle spara reseförsäkringens handlingar offline och packa en papperskopia före avresan, med försäkringsnummer, försäkringsbevis och numret till larmcentralen samlade. Här går vi igenom vad du bör spara, hur du testar åtkomsten utan internet och hur du läser anvisningarna för skadeanmälan, inklusive hur du tar reda på larmcentralens öppettider.
+Jag skulle spara reseförsäkringens handlingar offline och packa en papperskopia före avresan, med försäkringsnummer, försäkringsbevis och numret till larmcentralen samlade. Här går vi igenom vad du bör spara, hur du testar åtkomsten utan internet och hur du läser anvisningarna för skadeanmälan, inklusive hur du tar reda på larmcentralens öppettider.
 
 ## Vad som faktiskt händer när du behöver din försäkring
 
@@ -60,9 +60,9 @@ Spara handlingarna på tre ställen så att du har reservkopior.
 
 ### Offline på din telefon
 
-Ladda ner PDF-filen direkt till telefonen så att hela försäkringsdokumentet finns sparat där. Ta skärmbilder av viktig information, som försäkringsnumret och numret till larmcentralen. Vi skulle testa båda innan vi packar: stäng av WiFi och mobildata och öppna hela dokumentet och skärmbilderna i de appar du tänker använda.
+Ladda ner PDF-filen direkt till telefonen så att hela försäkringsdokumentet finns sparat där. Ta skärmbilder av viktig information, som försäkringsnumret och numret till larmcentralen. Jag skulle testa båda innan vi packar: stäng av WiFi och mobildata och öppna hela dokumentet och skärmbilderna i de appar du tänker använda.
 
-Vi skulle döpa mappen till Försäkring – den här resan och öva på att hitta den före avresan.
+Jag skulle döpa mappen till Försäkring – den här resan och öva på att hitta den före avresan.
 
 ### Molnlagring med offlineåtkomst
 
@@ -144,7 +144,7 @@ Här är vad du ska göra före ditt flyg:
 
 Prova att hitta varje kopia innan du packar. Stäng av WiFi och mobildata en gång till och öppna de sparade filerna så att du vet att de fungerar offline.
 
-**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Vi kontrollerar det vi publicerar, och vi kan ändå ha fel eller vara inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
+**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Jag kontrollerar det jag publicerar, men uppgifter kan ändå vara fel eller inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
 
 Officiella källor
 

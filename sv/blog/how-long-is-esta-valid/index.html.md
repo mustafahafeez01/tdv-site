@@ -17,7 +17,7 @@ Source: https://traveldocumentvault.com/sv/blog/how-long-is-esta-valid/
 
 ![Handritad skiss av en förälder och två barn sedda bakifrån hemma som tittar ut genom ett fönster, håller ett amerikanskt pass och resedokument, ett barn pekar framåt, guldaccent på passryggen](https://traveldocumentvault.com/blog/how-long-is-esta-valid/cover.jpg)
 
-Ett ESTA gäller vanligtvis i två år från den dag det godkänns, eller tills det pass det är kopplat till går ut, beroende på vad som inträffar först. Har du redan ett påverkas det inte av avgiftsändringen den 16 oktober 2026, och du betalar det nya beloppet först nästa gång du ansöker. Det första vi skulle göra i dag är att slå upp utgångsdatumet för varje ESTA i familjen, eftersom varje persons klocka tickar för sig.
+Ett ESTA gäller vanligtvis i två år från den dag det godkänns, eller tills det pass det är kopplat till går ut, beroende på vad som inträffar först. Har du redan ett påverkas det inte av avgiftsändringen den 16 oktober 2026, och du betalar det nya beloppet först nästa gång du ansöker. Det första jag skulle göra i dag är att slå upp utgångsdatumet för varje ESTA i familjen, eftersom varje persons klocka tickar för sig.
 
 ## Ditt ESTA upphör efter två år eller när passet gör det
 
@@ -25,7 +25,7 @@ Regeln kommer från [US Customs and Border Protection (CBP)](https://www.cbp.gov
 
 ![Diagram över när ett ESTA slutar gälla: det upphör efter 2 år eller när passet går ut, det som inträffar först. Alla behöver sitt eget, även bebisar och barn, var och en på sitt eget pass. Nytt pass, nytt namn eller nytt medborgarskap innebär att man måste ansöka igen](https://traveldocumentvault.com/blog/how-long-is-esta-valid/esta-clock-sv.jpg) En klocka per resenär, och den överlever aldrig passet.
 
-CBP skickar också ett mejl till adressen i din ansökan när ditt ESTA är på väg att gå ut inom de kommande 30 dagarna. Vi skulle inte lita på det mejlet ensamt: det kan hamna i skräpposten eller en gammal inkorg, så notera datumet någonstans du ser det när du bokar.
+CBP skickar också ett mejl till adressen i din ansökan när ditt ESTA är på väg att gå ut inom de kommande 30 dagarna. Jag skulle inte lita på det mejlet ensamt: det kan hamna i skräpposten eller en gammal inkorg, så notera datumet någonstans du ser det när du bokar.
 
 Inom de två åren täcker ett ESTA så många resor du vill. Varje besök under [Visa Waiver Program](https://www.cbp.gov/travel/international-visitors/visa-waiver-program) är fortfarande begränsat till högst 90 dagar, och CBP är tydliga med att ett tvåårigt godkännande inte innebär en tvåårig vistelse.
 
@@ -76,9 +76,9 @@ Det är också där du kontrollerar en status. Välj "Check ESTA Status" (kontro
 
 ## Behåll en kopia av godkännandet, även om ingen frågar efter det
 
-Amerikanska bestämmelser kräver inte att du visar en utskriven ESTA-sida för att resa. CBP rekommenderar fortfarande att du skriver ut en kopia för egen del, och vi skulle gå ett steg längre och även spara godkännandet någonstans du kommer åt på telefonen. Där finns ansökningsnumret och utgångsdatumet, och det är de två uppgifter du behöver om du någon gång ska kontrollera en status eller planera nästa resa.
+Amerikanska bestämmelser kräver inte att du visar en utskriven ESTA-sida för att resa. CBP rekommenderar fortfarande att du skriver ut en kopia för egen del, och jag skulle gå ett steg längre och även spara godkännandet någonstans du kommer åt på telefonen. Där finns ansökningsnumret och utgångsdatumet, och det är de två uppgifter du behöver om du någon gång ska kontrollera en status eller planera nästa resa.
 
-## Vad vi skulle kontrollera den dag du bokar en USA-resa
+## Vad jag skulle kontrollera den dag du bokar en USA-resa
 
 Fyra kontroller tar några minuter:
 
@@ -91,7 +91,7 @@ Fyra kontroller tar några minuter:
 
 [Godkännande innebär att du är berättigad att resa](https://www.cbp.gov/travel/international-visitors/esta) under Visa Waiver Program, inte att du kommer att tillåtas resa in, eftersom CBP-tjänstemän fattar det beslutet när du anländer.
 
-**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Vi kontrollerar det vi publicerar, och vi kan ändå ha fel eller vara inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
+**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Jag kontrollerar det jag publicerar, men uppgifter kan ändå vara fel eller inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
 
 Officiella källor
 

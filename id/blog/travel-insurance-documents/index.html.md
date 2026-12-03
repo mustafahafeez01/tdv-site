@@ -144,7 +144,7 @@ Inilah yang harus dilakukan sebelum penerbangan Anda:
 
 Sebelum berkemas, coba temukan setiap salinan. Matikan lagi WiFi dan data seluler, lalu buka file yang tersimpan untuk memastikan semuanya tersedia offline.
 
-**Sebelum Anda mengandalkan ini:** ini blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Kami memeriksa apa yang kami terbitkan, dan tetap bisa keliru atau ketinggalan zaman. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
+**Sebelum Anda mengandalkan ini:** ini blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Saya memeriksa apa yang saya terbitkan, tetapi tetap bisa keliru atau informasinya bisa kedaluwarsa. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
 
 Sumber resmi
 

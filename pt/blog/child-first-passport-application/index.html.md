@@ -24,7 +24,7 @@ O que torna um primeiro pedido diferente é que está a comprovar a identidade d
 
 Estas duas coisas são muitas vezes confundidas, e cada uma importa por razões diferentes. **Consentimento para pedir** significa que ambos os pais concordam que a criança deve ter um passaporte. **Consentimento para viajar** significa que ambos os pais concordam que a criança deve fazer uma viagem específica — algo que pode ter de provar na fronteira se estiver a viajar sem o outro progenitor.
 
-Este artigo trata do consentimento para o pedido. A distinção importa porque pode precisar de um sem o outro. Uma criança pode ter um passaporte válido que ambos os pais concordaram em emitir, mas isso não significa automaticamente que ambos consentiram em todas as viagens. Consulte o nosso guia sobre [cartas de consentimento de viagem para crianças](https://traveldocumentvault.com/pt/blog/child-travel-consent-letter/) e sobre [viajar sem os dois pais](https://traveldocumentvault.com/pt/blog/travelling-child-without-both-parents/) para o lado da viagem desta equação.
+Este artigo trata do consentimento para o pedido. A distinção importa porque pode precisar de um sem o outro. Uma criança pode ter um passaporte válido que ambos os pais concordaram em emitir, mas isso não significa automaticamente que ambos consentiram em todas as viagens. Consulte o meu guia sobre [cartas de consentimento de viagem para crianças](https://traveldocumentvault.com/pt/blog/child-travel-consent-letter/) e sobre [viajar sem os dois pais](https://traveldocumentvault.com/pt/blog/travelling-child-without-both-parents/) para o lado da viagem desta equação.
 
 ## Por regra, todos os que têm responsabilidade parental têm de concordar
 
@@ -68,7 +68,7 @@ Os serviços de passaportes pedem três coisas quando se candidata ao primeiro p
 - brinquedos ou objetos no fundo (remova-os);
 - o fundo não estar claramente visível atrás da cabeça da criança (afaste-se ou ajuste o ângulo para que o fundo liso fique visível).
 
-Se o bebé adormecer ou chorar durante as tentativas, pare e tente noutra altura. O serviço de passaportes já viu todas as variações possíveis desta situação. Nós escolheríamos sempre uma nova tentativa com calma em vez de forçar uma fotografia desfocada. O serviço prefere ver uma imagem nítida de um bebé desperto a uma apressada de uma criança aflita.
+Se o bebé adormecer ou chorar durante as tentativas, pare e tente noutra altura. O serviço de passaportes já viu todas as variações possíveis desta situação. Nós escolheria sempre uma nova tentativa com calma em vez de forçar uma fotografia desfocada. O serviço prefere ver uma imagem nítida de um bebé desperto a uma apressada de uma criança aflita.
 
 ## Assinar sozinho costuma exigir prova legal
 
@@ -90,7 +90,7 @@ Assim que o passaporte for emitido e entregue, dedique cinco minutos a verificá
 
 **Verifique os nomes dos pais onde aparecerem.** Alguns países imprimem os nomes dos pais ou tutores no interior do passaporte da criança. Se estes nomes estiverem mal escritos ou incorretos, contacte o serviço para os corrigir.
 
-**Verifique a data de validade.** Isto é essencial para crianças, porque os [passaportes de crianças muitas vezes expiram mais cedo do que os de adultos](https://traveldocumentvault.com/pt/blog/family-passport-management/). Quando reservar uma viagem, precisa de saber exatamente quando este documento deixa de ser válido. Escreva a data e configure um lembrete no dia em que o passaporte chegar, e não só quando surgir uma viagem; é o hábito que recomendamos sempre aos pais. Um passaporte de criança que expira sem ninguém dar conta pode facilmente comprometer uma viagem.
+**Verifique a data de validade.** Isto é essencial para crianças, porque os [passaportes de crianças muitas vezes expiram mais cedo do que os de adultos](https://traveldocumentvault.com/pt/blog/family-passport-management/). Quando reservar uma viagem, precisa de saber exatamente quando este documento deixa de ser válido. Escreva a data e configure um lembrete no dia em que o passaporte chegar, e não só quando surgir uma viagem; é o hábito que recomendo sempre aos pais. Um passaporte de criança que expira sem ninguém dar conta pode facilmente comprometer uma viagem.
 
 Se algo estiver errado, contacte o serviço de passaportes o mais rápido possível. A gratuitidade da correção depende de quem cometeu o erro, e quanto mais tempo deixar passar, mais complicado se torna o processo. Quando estiver tudo certo, guarde logo o passaporte na pasta dos seus documentos, com uma nota da data de validade, para que a renovação não o apanhe de surpresa.
 

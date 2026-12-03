@@ -94,7 +94,7 @@ Opbevar alt dette ét tilgængeligt sted. Panikken ved at rode gennem din telefo
 
 Har du ikke sat det op endnu, så start i dag: scan fotosiden i hvert eneste pas i huset, også dem med mange års gyldighed tilbage, og læg kopierne ét krypteret sted, før du booker næste rejse.
 
-**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Vi kontrollerer det, vi udgiver, og vi kan stadig tage fejl eller være forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
+**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Jeg tjekker det, jeg udgiver, men oplysninger kan stadig være forkerte eller forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
 
 Officielle kilder
 

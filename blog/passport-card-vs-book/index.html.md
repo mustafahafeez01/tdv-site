@@ -13,7 +13,7 @@
 
 Choose for the journey you are actually taking, including the way home. A family driving to Canada has different decisions to make from one flying overseas or boarding a cruise.
 
-Prefer to watch? Our short video explains the book-or-card choice for US citizens. Read the full journey comparison below.
+Prefer to watch? My short video explains the book-or-card choice for US citizens. Read the full journey comparison below.
 
 ![Watercolour video preview of a family at an airport with a symbolic passport book and card.](short-poster.jpg) Advertisement. The short version, in under a minute. Voices are AI-generated. The video plays from YouTube and loads only when you press play, at which point YouTube may set cookies.
 
@@ -36,7 +36,7 @@ This comparison concerns US citizens using US documents. If someone in your fami
 
 Read the row for your outward journey, then read the one for your return. A document that works at a land border is not necessarily enough at an airport. If a flight is part of the plan, write down whether it stays within the US or crosses an international border.
 
-For a family choosing one format for varied travel, we'd start with passport books. You may have other document options for a road trip or cruise, depending on the route. It leaves you fewer document decisions to revisit when a future holiday involves flying.
+For a family choosing one format for varied travel, I'd start with passport books. You may have other document options for a road trip or cruise, depending on the route. It leaves you fewer document decisions to revisit when a future holiday involves flying.
 
 ## Driving to Canada? Check both borders
 
@@ -56,7 +56,7 @@ For a qualifying cruise, the regulation allows specified citizenship evidence wi
 
 That answers the US border question, but it does not settle the whole cruise. Your ship and the countries on its itinerary can have their own requirements. The [State Department's cruise guidance](https://travel.state.gov/en/international-travel/planning/safety-tips/cruise-ships.html) says a cruise company may require a passport book even where border authorities do not.
 
-The State Department also recommends taking a book in case you need to fly home unexpectedly. We'd follow that advice for a family cruise abroad, checking the requirements against the actual booking rather than what worked for a friend's sailing.
+The State Department also recommends taking a book in case you need to fly home unexpectedly. I'd follow that advice for a family cruise abroad, checking the requirements against the actual booking rather than what worked for a friend's sailing.
 
 ## Flying within the US? Either can serve as ID
 
@@ -74,7 +74,7 @@ Consider a household where one parent regularly drives across the Canadian borde
 
 Check the State Department's current application guidance and fees before applying. In particular, do not assume a child's application follows an adult renewal process; use the guidance for that child's age and circumstances.
 
-If a child's document needs replacing, our guide to [US passport applications for children under 16](/blog/us-child-passport-renewal-under-16/) explains that separate task. When one parent is travelling with children, the [child travel consent letter guide](/blog/child-travel-consent-letter/) is another useful part of the preparation.
+If a child's document needs replacing, my guide to [US passport applications for children under 16](/blog/us-child-passport-renewal-under-16/) explains that separate task. When one parent is travelling with children, the [child travel consent letter guide](/blog/child-travel-consent-letter/) is another useful part of the preparation.
 
 ## Make a document list for each traveller
 
@@ -94,7 +94,7 @@ The State Department recommends separate passport copies and a saved phone photo
 
 If you use [Travel Document Vault](/) for document records and expiry dates, keep those records alongside your family's list. Carry the physical documents your journey requires, with backup copies kept separately.
 
-Our guides to [digital passport copies](/blog/digital-passport-copy-valid/) and [family passport management](/blog/family-passport-management/) cover that part in more detail. For this decision, start with one task: write down every leg of the trip for every person, then choose the documents that cover it.
+My guides to [digital passport copies](/blog/digital-passport-copy-valid/) and [family passport management](/blog/family-passport-management/) cover that part in more detail. For this decision, start with one task: write down every leg of the trip for every person, then choose the documents that cover it.
 
 ## Frequently Asked Questions
 

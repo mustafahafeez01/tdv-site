@@ -42,7 +42,7 @@ Book rejseforsikring, når du booker flyrejser, ikke en uge før afrejse. Sørg 
 
 På dette tidspunkt har du stadig tid til at ordne tingene. Sagsbehandlingstider ændrer sig, og dit lands pasmyndighed offentliggør sit eget aktuelle tal. Tjek altid den officielle hjemmeside for aktuelle tider, før du ansøger.
 
-Vi ville forny ethvert pas, der udløber inden for 12 måneder, nu. Børns pas udløber hurtigere ([britiske børnepas gælder i 5 år](https://www.gov.uk/get-a-child-passport) mod 10 for voksne, og flere andre lande fungerer på samme måde), og forældre overser ofte dette vindue. For ansøgere i New Zealand, tjek New Zealand Passport Office for aktuelle sagsbehandlingstider.
+Jeg ville forny ethvert pas, der udløber inden for 12 måneder, nu. Børns pas udløber hurtigere ([britiske børnepas gælder i 5 år](https://www.gov.uk/get-a-child-passport) mod 10 for voksne, og flere andre lande fungerer på samme måde), og forældre overser ofte dette vindue. For ansøgere i New Zealand, tjek New Zealand Passport Office for aktuelle sagsbehandlingstider.
 
 Indsend eventuelle visumansøgninger, der kræver forberedelsestid, og tjek hos den udstedende myndighed, hvor lang tid det aktuelt tager. Forbered understøttende dokumenter: kontoudtog, bekræftelser på indkvartering, bevis for videre rejse. Book en biometritid i forvejen, hvis visummet kræver det.
 
@@ -111,7 +111,7 @@ Forskellige rejser kræver forskellige sæt dokumenter, som tabellen herunder vi
 
 Er en rejse allerede booket, er det ene, der er værd at gøre i dag, at tage hvert pas frem og tjekke udløbsdatoen mod destinationens krav, ikke kun mod dine rejsedatoer.
 
-**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Vi kontrollerer det, vi udgiver, og vi kan stadig tage fejl eller være forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
+**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Jeg tjekker det, jeg udgiver, men oplysninger kan stadig være forkerte eller forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
 
 Officielle kilder
 

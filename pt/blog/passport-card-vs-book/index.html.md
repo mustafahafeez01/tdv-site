@@ -32,7 +32,7 @@ Esta comparação diz respeito a cidadãos dos EUA que utilizam documentos dos E
 
 Leia a linha correspondente à viagem de ida e, em seguida, a do regresso. Um documento aceite numa fronteira terrestre não é necessariamente suficiente num aeroporto. Se o plano incluir um voo, anote se este decorre dentro dos EUA ou se atravessa uma fronteira internacional.
 
-Para uma família que escolha um único formato para viagens variadas, começaríamos pelas cadernetas de passaporte. Poderá ter outras opções documentais para uma viagem de carro ou um cruzeiro, consoante o itinerário. Assim, terá menos decisões documentais a rever quando umas férias futuras incluírem voos.
+Para uma família que escolha um único formato para viagens variadas, começaria pelas cadernetas de passaporte. Poderá ter outras opções documentais para uma viagem de carro ou um cruzeiro, consoante o itinerário. Assim, terá menos decisões documentais a rever quando umas férias futuras incluírem voos.
 
 ## Vai de carro para o Canadá? Verifique ambas as fronteiras
 
@@ -70,7 +70,7 @@ Considere um agregado familiar em que um dos progenitores atravessa regularmente
 
 Consulte as orientações e taxas de pedido em vigor do Departamento de Estado antes de apresentar o pedido. Em particular, não presuma que o pedido de uma criança segue o processo de renovação de adulto; siga as orientações correspondentes à idade e às circunstâncias da criança.
 
-Se for necessário substituir o documento de uma criança, o nosso guia sobre [pedidos de passaporte dos EUA para crianças com menos de 16 anos](/pt/blog/us-child-passport-renewal-under-16/) explica esse procedimento separado. Quando apenas um dos progenitores viaja com crianças, o [guia sobre a declaração de autorização de viagem para menores](/pt/blog/child-travel-consent-letter/) é outra parte útil da preparação.
+Se for necessário substituir o documento de uma criança, o meu guia sobre [pedidos de passaporte dos EUA para crianças com menos de 16 anos](/pt/blog/us-child-passport-renewal-under-16/) explica esse procedimento separado. Quando apenas um dos progenitores viaja com crianças, o [guia sobre a declaração de autorização de viagem para menores](/pt/blog/child-travel-consent-letter/) é outra parte útil da preparação.
 
 ## Faça uma lista de documentos para cada viajante
 

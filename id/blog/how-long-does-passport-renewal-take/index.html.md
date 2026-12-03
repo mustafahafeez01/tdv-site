@@ -82,7 +82,7 @@ Anda sudah memesan perjalanan dalam waktu dekat dan paspor Anda akan segera keda
 
 Ambil paspor Anda hari ini dan periksa berapa bulan masa berlakunya yang tersisa dibandingkan dengan perjalanan Anda berikutnya. Jika selisihnya terlihat mepet, anggap itu tanda untuk memulai perpanjangan sekarang, bukan mendekati keberangkatan.
 
-**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Kami memeriksa apa yang kami terbitkan, dan tetap bisa keliru atau ketinggalan zaman. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
+**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Saya memeriksa apa yang saya terbitkan, tetapi tetap bisa keliru atau informasinya bisa kedaluwarsa. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
 
 Sumber resmi
 

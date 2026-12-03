@@ -16,7 +16,7 @@ Source: https://traveldocumentvault.com/blog/travel-insurance-documents/
 
 ![a parent and sleepy child sit in a quiet clinic waiting room at night, the parent calmly reading their insurance policy on a glowing phone screen](https://traveldocumentvault.com/blog/travel-insurance-documents/cover.jpg)
 
-We'd save your travel insurance documents offline and pack a paper backup before leaving, with your policy number, proof of cover and emergency assistance number together. Here we'll cover what to save, testing offline access and reading claim instructions, including finding out when the assistance line is open.
+I'd save your travel insurance documents offline and pack a paper backup before leaving, with your policy number, proof of cover and emergency assistance number together. Here I'll cover what to save, testing offline access and reading claim instructions, including finding out when the assistance line is open.
 
 ## What Actually Happens When You Need Your Insurance
 
@@ -60,9 +60,9 @@ Instead, store your documents in three places for redundancy.
 
 ### Offline on Your Phone
 
-Download the PDF directly to your phone so the full policy is saved there. Save screenshots of critical information, including the policy number and emergency line. We'd test both before packing, with WiFi and mobile data off, opening the full document and screenshots in your chosen apps.
+Download the PDF directly to your phone so the full policy is saved there. Save screenshots of critical information, including the policy number and emergency line. I'd test both before packing, with WiFi and mobile data off, opening the full document and screenshots in your chosen apps.
 
-We'd label their folder Insurance - this trip, then practise finding it before leaving.
+I'd label their folder Insurance - this trip, then practise finding it before leaving.
 
 ### Cloud with Offline Access
 
@@ -150,7 +150,7 @@ Keep your own passport and visa dates on your phone, with reminders before they 
 
 ![Get it on Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
 
-**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. We check what we publish, and we can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
+**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. I check what I publish, and I can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
 
 Official sources
 

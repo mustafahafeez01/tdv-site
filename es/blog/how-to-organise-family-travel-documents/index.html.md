@@ -26,7 +26,7 @@ Esta guía cubre todo el sistema; para profundizar en una parte concreta, como l
 
 Depende de dónde vayas, pero para la mayoría de viajes familiares internacionales la lista es más larga de lo que la gente espera. Aquí está la lista de verificación básica de documentos de viaje para familias, empezando por los documentos de identidad que todos necesitan:
 
-- Pasaportes para cada miembro de la familia (comprueba la validez frente a las normas de entrada del destino mucho antes de reservar; empezaríamos tres meses antes)
+- Pasaportes para cada miembro de la familia (comprueba la validez frente a las normas de entrada del destino mucho antes de reservar; empezaría tres meses antes)
 - Visados, si son requeridos por el país de destino
 - Tarjetas de identificación nacional si se aceptan en lugar de pasaportes (viaje Schengen para ciudadanos de la UE)
 
@@ -97,7 +97,7 @@ Aquí está el patrón de fallo que atrapa a las familias: renuevas tu propio pa
 - **Hoja de cálculo:** Funciona bien si realmente la mantienes. Una fila por documento por persona, la fecha de vencimiento, y una fórmula que destaque cualquier cosa que venza dentro de 12 meses.
 - **Aplicación dedicada:** Travel Document Vault programa recordatorios de pasaporte desde ocho meses antes del vencimiento, con alertas a intervalos más cercanos. Escanea un pasaporte y confirma o introduce su fecha de vencimiento; tú decides si activas los recordatorios.
 
-Cualquiera de estos tres enfoques funcionará, pero nosotros elegiríamos por defecto el que envía el recordatorio automáticamente, porque una hoja de cálculo solo sirve si te acuerdas de abrirla. Lo más importante es elegir uno que se ajuste a cómo ya operas y realmente adherirse a él.
+Cualquiera de estos tres enfoques funcionará, pero nosotros elegiría por defecto el que envía el recordatorio automáticamente, porque una hoja de cálculo solo sirve si te acuerdas de abrirla. Lo más importante es elegir uno que se ajuste a cómo ya operas y realmente adherirse a él.
 
 ## Lista de verificación de documentos previo al viaje para familias
 
@@ -126,7 +126,7 @@ Ejecuta esta lista cuando reserves —no la noche anterior a que te vayas. Eso e
 
 Si todavía no lo has hecho, elige el único lugar donde vivirán los pasaportes y programa hoy un recordatorio de caducidad para el documento que esté más cerca de vencer.
 
-**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Revisamos lo que publicamos, y aun así podemos equivocarnos o quedarnos desactualizados. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
+**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Compruebo lo que publico, pero puedo equivocarme o la información puede quedarse desactualizada. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
 
 Fuentes oficiales
 

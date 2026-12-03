@@ -66,7 +66,7 @@ Das ist das praktische Argument dafür, alle drei Termine an einem Ort zu verwal
 
 ## Prüfen Sie das Datum Ihres Führerscheins vor dem Ihres Internationalen Führerscheins
 
-Wir würden diese Punkte in dieser Reihenfolge prüfen, und das Datum des Führerscheins vor allem, was auf dem Internationalen Führerschein aufgedruckt ist.
+Ich würde diese Punkte in dieser Reihenfolge prüfen, und das Datum des Führerscheins vor allem, was auf dem Internationalen Führerschein aufgedruckt ist.
 
 **Ob Sie überhaupt einen Führerschein brauchen.** [Manche Länder akzeptieren einen nationalen Führerschein allein](https://www.gov.uk/driving-abroad), und das Land, in dem Sie fahren, legt die Anforderung fest, nicht das Land, das Ihren Führerschein ausgestellt hat.
 
@@ -100,7 +100,7 @@ Finden Sie heraus, welche Stelle in dem Land, das Ihren Führerschein ausgestell
 
 Nehmen Sie heute Ihren Führerschein und, falls vorhanden, Ihren Internationalen Führerschein zur Hand und legen Sie die beiden Ablaufdaten nebeneinander. Bei einem Wiener Führerschein ist das frühere der beiden das Datum, an dem er tatsächlich endet.
 
-**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Wir prüfen, was wir veröffentlichen, und können trotzdem falsch liegen oder veraltet sein. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
+**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Ich prüfe, was ich veröffentliche. Trotzdem können sich Fehler einschleichen oder Angaben veralten. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
 
 Offizielle Quellen
 

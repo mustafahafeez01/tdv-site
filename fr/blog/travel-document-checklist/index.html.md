@@ -42,7 +42,7 @@ Réservez une assurance voyage quand vous réservez les vols, pas une semaine av
 
 À ce stade, vous avez toujours le temps de corriger les choses. Les délais de renouvellement changent, et l'autorité des passeports de votre pays publie son propre chiffre actuel. Consultez toujours le site officiel pour les délais actuels avant de demander.
 
-Nous renouvellerions dès maintenant tout passeport expirant dans 12 mois. Les passeports des enfants expirent plus vite ([au Royaume-Uni, ils sont valables 5 ans](https://www.gov.uk/get-a-child-passport) contre 10 pour les adultes, et plusieurs autres pays fonctionnent de la même façon) et les parents manquent fréquemment la fenêtre. Pour les demandeurs de Nouvelle-Zélande, vérifiez l'Office des passeports de Nouvelle-Zélande pour les délais actuels.
+Je renouvellerais dès maintenant tout passeport expirant dans 12 mois. Les passeports des enfants expirent plus vite ([au Royaume-Uni, ils sont valables 5 ans](https://www.gov.uk/get-a-child-passport) contre 10 pour les adultes, et plusieurs autres pays fonctionnent de la même façon) et les parents manquent fréquemment la fenêtre. Pour les demandeurs de Nouvelle-Zélande, vérifiez l'Office des passeports de Nouvelle-Zélande pour les délais actuels.
 
 Soumettez toute demande de visa qui demande du délai, et vérifiez auprès de l'autorité qui la délivre le temps actuellement nécessaire. Préparez les documents justificatifs : relevés bancaires, confirmations d'hébergement, preuve de voyage ultérieur. Réservez une rendez-vous de biométrie à l'avance si le visa l'exige.
 
@@ -111,7 +111,7 @@ Les différents voyages nécessitent des ensembles de documents différents, com
 
 Si un voyage est déjà réservé, la seule chose qui vaut la peine d'être faite dès aujourd'hui est de sortir chaque passeport concerné et de vérifier sa date d'expiration au regard des exigences de la destination, et pas seulement de vos dates de voyage.
 
-**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Nous vérifions ce que nous publions, et nous pouvons quand même nous tromper ou être dépassés. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
+**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Je vérifie ce que je publie, avec un risque d’erreur ou d’information périmée. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
 
 Sources officielles
 

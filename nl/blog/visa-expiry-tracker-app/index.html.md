@@ -75,9 +75,9 @@ Met al deze complexiteit in gedachten moet een goede app voor visumvervaldatums 
 4. **Houd voor Schengenreizen een logboek bij van in- en uitreisdatums.** Gebruik de officiële calculator van de Europese Commissie om je resterende dagen te controleren vóór elke reis die volgt op recente Schengenreizen.
 5. **Stel ruim vóór je maximale verblijfsdeadline een herinnering in.** Dat geeft je tijd om een vertrek zonder haast te regelen, vooral als de vervoersmogelijkheden op je bestemming beperkt zijn.
 
-Vergelijk vandaag nog de vervaldatum van je paspoort met je visumdata: zelfs een geldig visum brengt je er niet doorheen als je paspoort te snel na je geplande vertrek verloopt, en precies die mismatch behandelt onze gids over [de 6 maanden-paspoortregel](https://traveldocumentvault.com/nl/blog/passport-expiry-6-month-rule/).
+Vergelijk vandaag nog de vervaldatum van je paspoort met je visumdata: zelfs een geldig visum brengt je er niet doorheen als je paspoort te snel na je geplande vertrek verloopt, en precies die mismatch behandelt mijn gids over [de 6 maanden-paspoortregel](https://traveldocumentvault.com/nl/blog/passport-expiry-6-month-rule/).
 
-**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. We controleren wat we publiceren, en we kunnen er alsnog naast zitten of verouderd zijn. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
+**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. Ik controleer wat ik publiceer, maar ik kan ernaast zitten of informatie kan verouderd raken. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
 
 Officiële bronnen
 

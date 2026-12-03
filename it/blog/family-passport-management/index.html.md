@@ -94,7 +94,7 @@ Tieni tutto in un unico posto a cui accedi facilmente. Frugare nel telefono o ne
 
 Se non l'hai ancora impostato, comincia oggi: scansiona la pagina con la foto di ogni passaporto che hai in casa, anche quelli con ancora anni di validità, e metti le copie in un unico posto crittografato prima di prenotare il prossimo viaggio.
 
-**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controlliamo quello che pubblichiamo, e possiamo comunque sbagliare o essere superati. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
+**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controllo quello che pubblico, ma posso sbagliare o avere informazioni non aggiornate. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
 
 Fonti ufficiali
 

@@ -66,7 +66,7 @@ Si vous avez deux nationalités, réfléchissez à celle avec laquelle vous alle
 
 ## Un passeport renouvelé doit être ajouté au compte avant de voyager avec
 
-Si vous avez renouvelé votre passeport, le nouveau doit être ajouté à votre compte avant que vous ne voyagiez avec, et GOV.UK indique que vous pouvez mettre à jour vous-même le numéro de passeport et la date d'expiration sur votre compte. Avec un passeport biométrique, vous pouvez aussi mettre à jour vous-même votre nom et votre nationalité ; tout le reste nécessite que UK Visas and Immigration procède au changement pour vous. Si le renouvellement est encore devant vous, notre guide pour [renouveler son passeport avant son expiration](https://traveldocumentvault.com/fr/blog/renew-passport-before-expiry/) détaille quand commencer, et le nouveau passeport est ajouté directement à votre compte dès son arrivée.
+Si vous avez renouvelé votre passeport, le nouveau doit être ajouté à votre compte avant que vous ne voyagiez avec, et GOV.UK indique que vous pouvez mettre à jour vous-même le numéro de passeport et la date d'expiration sur votre compte. Avec un passeport biométrique, vous pouvez aussi mettre à jour vous-même votre nom et votre nationalité ; tout le reste nécessite que UK Visas and Immigration procède au changement pour vous. Si le renouvellement est encore devant vous, mon guide pour [renouveler son passeport avant son expiration](https://traveldocumentvault.com/fr/blog/renew-passport-before-expiry/) détaille quand commencer, et le nouveau passeport est ajouté directement à votre compte dès son arrivée.
 
 Sources officielles
 

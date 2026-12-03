@@ -28,7 +28,7 @@ Satisfazer um não vincula o outro.
 
 ## Viaja Um Só Progenitor: Comece Pela Carta de Consentimento
 
-Se é o único progenitor a viajar e o outro está vivo, de boa saúde e simplesmente não vai nesta viagem, o documento que a maioria das fronteiras espera é uma carta de consentimento, e explicamos exatamente o que deve dizer, quando precisa de ser reconhecida notarialmente e os erros que levam à rejeição destas cartas no nosso guia completo sobre a [carta de consentimento de viagem para crianças](https://traveldocumentvault.com/pt/blog/child-travel-consent-letter/).
+Se é o único progenitor a viajar e o outro está vivo, de boa saúde e simplesmente não vai nesta viagem, o documento que a maioria das fronteiras espera é uma carta de consentimento, e explicamos exatamente o que deve dizer, quando precisa de ser reconhecida notarialmente e os erros que levam à rejeição destas cartas no meu guia completo sobre a [carta de consentimento de viagem para crianças](https://traveldocumentvault.com/pt/blog/child-travel-consent-letter/).
 
 Há mais duas coisas, para além dessa carta, que vale a pena levar junto com ela. Leve a certidão de nascimento do seu filho, já que uma carta de consentimento nomeia uma criança e um progenitor, e a certidão de nascimento é o que vos liga desde logo. Alguns países também esperam que a carta reflita [todas as pessoas que têm responsabilidade parental](https://www.gov.uk/permission-take-child-abroad), não só o progenitor indicado no passaporte, o que pode incluir um padrasto, madrasta ou tutor, consoante a situação legal da sua família. Vale a pena confirmar se isto se aplica a si junto da autoridade de imigração do seu destino em vez de presumir, já que varia consoante o país e as circunstâncias.
 
@@ -36,7 +36,7 @@ Há mais duas coisas, para além dessa carta, que vale a pena levar junto com el
 
 A guarda exclusiva não elimina automaticamente a necessidade de consentimento. As orientações canadianas recomendam uma carta de consentimento sempre que seja possível ou seguro, mesmo quando uma decisão sobre responsabilidades parentais permite a um progenitor tomar sozinho as decisões sobre viagens. Se a decisão deixar ao outro progenitor direitos de visita ou contacto, ainda vale a pena levar uma carta da parte dele.
 
-Viaje com a decisão, ou com uma cópia certificada desta. De nada serve guardada numa gaveta em casa. Os agentes que perguntam procuram normalmente uma resposta simples a uma única questão: se este adulto tem a autoridade legal para tomar esta decisão por esta criança. Se a sua situação de guarda mudou recentemente, nós levaríamos a decisão mais recente.
+Viaje com a decisão, ou com uma cópia certificada desta. De nada serve guardada numa gaveta em casa. Os agentes que perguntam procuram normalmente uma resposta simples a uma única questão: se este adulto tem a autoridade legal para tomar esta decisão por esta criança. Se a sua situação de guarda mudou recentemente, nós levaria a decisão mais recente.
 
 ## Quando o outro progenitor faleceu: leve a certidão de óbito
 
@@ -70,7 +70,7 @@ Se aparecer um número de telefone numa carta de consentimento ou numa decisão 
 
 ## Um Conjunto de Documentos Para Cada Situação
 
-Cada situação acima precisa do seu próprio pequeno conjunto de documentos, e é fácil perder a noção de qual documento corresponde a qual viagem depois de as circunstâncias de uma família terem mudado mais do que uma vez. Use isto como ponto de partida, e não como substituto de verificar os requisitos próprios do seu destino, o que vale a pena fazer sempre, em vez de presumir que a viagem do ano passado ainda se aplica, e se alguma vez tiver dúvidas sobre qual conjunto se ajusta ao seu caso, nós levaríamos o documento a mais em vez de o deixar para trás.
+Cada situação acima precisa do seu próprio pequeno conjunto de documentos, e é fácil perder a noção de qual documento corresponde a qual viagem depois de as circunstâncias de uma família terem mudado mais do que uma vez. Use isto como ponto de partida, e não como substituto de verificar os requisitos próprios do seu destino, o que vale a pena fazer sempre, em vez de presumir que a viagem do ano passado ainda se aplica, e se alguma vez tiver dúvidas sobre qual conjunto se ajusta ao seu caso, nós levaria o documento a mais em vez de o deixar para trás.
 
 | Situação | Documentos a levar |
 |---|---|
@@ -80,9 +80,9 @@ Cada situação acima precisa do seu próprio pequeno conjunto de documentos, e 
 | Apelido diferente do da criança | Certidão de nascimento completa da criança, certidão de casamento ou divórcio se aplicável |
 | Viaja um avô, familiar ou tutor, nenhum progenitor está presente | Carta de consentimento assinada por cada pessoa que tem responsabilidade parental ou pelas decisões relativas à criança e não viaja com ela, certidão de nascimento da criança, qualquer decisão judicial relevante |
 
-A nossa[lista de verificação de documentos de viagem](https://traveldocumentvault.com/pt/blog/travel-document-checklist/) cobre o que levar para além desta situação específica, e o nosso guia para [organizar os documentos de viagem da família](https://traveldocumentvault.com/pt/blog/how-to-organise-family-travel-documents/) explica como manter organizados os documentos de cada membro da família entre viagens, não só o que está a preparar agora. Seja qual for o conjunto que se aplica à sua família, reúna-o hoje: junte cada documento da tabela acima à certidão de nascimento do seu filho e guarde o conjunto completo num só sítio antes de a próxima viagem ficar reservada.
+A nossa[lista de verificação de documentos de viagem](https://traveldocumentvault.com/pt/blog/travel-document-checklist/) cobre o que levar para além desta situação específica, e o meu guia para [organizar os documentos de viagem da família](https://traveldocumentvault.com/pt/blog/how-to-organise-family-travel-documents/) explica como manter organizados os documentos de cada membro da família entre viagens, não só o que está a preparar agora. Seja qual for o conjunto que se aplica à sua família, reúna-o hoje: junte cada documento da tabela acima à certidão de nascimento do seu filho e guarde o conjunto completo num só sítio antes de a próxima viagem ficar reservada.
 
-**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verificamos o que publicamos e ainda assim podemos estar errados ou desatualizados. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
+**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verifico o que publico, mas posso enganar-me ou a informação pode ficar desatualizada. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
 
 Fontes oficiais
 

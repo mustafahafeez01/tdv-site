@@ -44,7 +44,7 @@ Där de överlappar är resmålets egna regler. [Schengens gränskodex](https://
 
 ![Ett diagram som jämför flygbolagets kontroll vid incheckning, som tillämpar resmålets regler och avgör om du får gå ombord, med gränskontrollen vid ankomst, som avgör om du får resa in i landet](https://traveldocumentvault.com/blog/proof-of-onward-travel/two-checks-sv.jpg) Flygbolaget kontrollerar innan du går ombord, gränskontrollen avgör vid ankomst.
 
-Kontrollerna täcker också olika saker. Ett flygbolag som godtar din vidarebiljett har inte intygat resten av din inresa, som passets giltighet eller ett [visum du kan behöva](https://traveldocumentvault.com/sv/blog/visa-vs-passport/). En gränstjänsteman kanske inte frågar om vidare resa alls. Se vår guide om [vilka handlingar du bör ha med dig vid internationella resor](https://traveldocumentvault.com/sv/blog/what-documents-to-carry-when-travelling-internationally/) för hela listan över vad som är värt att ha med sig.
+Kontrollerna täcker också olika saker. Ett flygbolag som godtar din vidarebiljett har inte intygat resten av din inresa, som passets giltighet eller ett [visum du kan behöva](https://traveldocumentvault.com/sv/blog/visa-vs-passport/). En gränstjänsteman kanske inte frågar om vidare resa alls. Se min guide om [vilka handlingar du bör ha med dig vid internationella resor](https://traveldocumentvault.com/sv/blog/what-documents-to-carry-when-travelling-internationally/) för hela listan över vad som är värt att ha med sig.
 
 **Travel Document Vault** lagrar dina flygbiljetter och hotellbokningar på din enhet, krypterat och tillgängligt utan signal, så att du kan visa bevis vid gaten när du blir tillfrågad. [Ladda ner i App Store](https://apps.apple.com/app/apple-store/id6757014877?pt=128401792&ct=blog&mt=8) och [Google Play](https://play.google.com/store/apps/details?id=com.mustafahafeez.traveldocumentvault&referrer=utm_source%3Dtraveldocumentvault.com%26utm_medium%3Dweb%26utm_campaign%3Dblog).
 
@@ -54,7 +54,7 @@ En enkel biljett är inte i sig ett problem. Regler om vidare resa är i allmän
 
 Besöker du med en plan utan fastställt datum är de ärliga alternativen de enklaste. Boka den vidare resa du faktiskt räknar med att göra. Är dina datum inte fastställda håller en biljett som tillåter datumändring en verklig plan flexibel utan att göra den till en fiktion.
 
-Det vi skulle undvika är en biljett du aldrig har tänkt använda, köpt enbart för att visas upp vid disken. Att presentera den för en gränstjänsteman som din plan skulle kunna uppfattas som att du vilseleder om dina avsikter, vilket vore ett betydligt större problem än en saknad bokning.
+Det jag skulle undvika är en biljett du aldrig har tänkt använda, köpt enbart för att visas upp vid disken. Att presentera den för en gränstjänsteman som din plan skulle kunna uppfattas som att du vilseleder om dina avsikter, vilket vore ett betydligt större problem än en saknad bokning.
 
 ## Om du blir tillfrågad och inte kan visa upp det
 

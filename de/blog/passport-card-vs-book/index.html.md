@@ -52,7 +52,7 @@ Für eine berechtigte Kreuzfahrt lässt die Vorschrift bei der Wiedereinreise in
 
 Das beantwortet die Frage zur US-Grenze, regelt aber nicht die gesamte Kreuzfahrt. Ihr Schiff und die Länder auf der Route können eigene Anforderungen stellen. Die [Kreuzfahrthinweise des US-Außenministeriums](https://travel.state.gov/en/international-travel/planning/safety-tips/cruise-ships.html) weisen darauf hin, dass eine Reederei ein Reisepassheft verlangen kann, selbst wenn die Grenzbehörden dies nicht tun.
 
-Das US-Außenministerium empfiehlt außerdem die Mitnahme eines Passhefts, falls Sie unerwartet nach Hause fliegen müssen. Wir würden diesem Rat bei einer Familienkreuzfahrt ins Ausland folgen und die Anforderungen anhand der tatsächlichen Buchung prüfen – nicht danach, was auf der Reise von Bekannten funktioniert hat.
+Das US-Außenministerium empfiehlt außerdem die Mitnahme eines Passhefts, falls Sie unerwartet nach Hause fliegen müssen. Ich würde diesem Rat bei einer Familienkreuzfahrt ins Ausland folgen und die Anforderungen anhand der tatsächlichen Buchung prüfen – nicht danach, was auf der Reise von Bekannten funktioniert hat.
 
 ## Inlandsflug in den USA? Beide dienen als Ausweis
 
@@ -70,7 +70,7 @@ Denken Sie an einen Haushalt, in dem ein Elternteil regelmäßig mit dem Auto ü
 
 Prüfen Sie vor der Antragstellung die aktuellen Antragsrichtlinien und Gebühren des US-Außenministeriums. Gehen Sie insbesondere nicht davon aus, dass der Antrag für ein Kind dem Verlängerungsverfahren für Erwachsene folgt; richten Sie sich nach den Vorgaben für das Alter und die Umstände des jeweiligen Kindes.
 
-Wenn das Dokument eines Kindes ersetzt werden muss, erklärt unser Ratgeber zu [US-Reisepassanträgen für Kinder unter 16 Jahren](/de/blog/us-child-passport-renewal-under-16/) diesen gesonderten Ablauf. Wenn ein Elternteil mit Kindern reist, ist der [Ratgeber zur Reisevollmacht für Kinder](/de/blog/child-travel-consent-letter/) ein weiterer nützlicher Teil der Vorbereitung.
+Wenn das Dokument eines Kindes ersetzt werden muss, erklärt mein Ratgeber zu [US-Reisepassanträgen für Kinder unter 16 Jahren](/de/blog/us-child-passport-renewal-under-16/) diesen gesonderten Ablauf. Wenn ein Elternteil mit Kindern reist, ist der [Ratgeber zur Reisevollmacht für Kinder](/de/blog/child-travel-consent-letter/) ein weiterer nützlicher Teil der Vorbereitung.
 
 ## Erstellen Sie eine Dokumentenliste für jede reisende Person
 

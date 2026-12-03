@@ -60,13 +60,13 @@ Vuxenpass gäller vanligen i 10 år, medan körkortets giltighetstid varierar kr
 
 Ingenting talar om för dig när det kortaste av dem går ut. Din körkortsmyndighet skriver till dig om körkortet, och passpåminnelsen, om du satt en sådan, ligger i din kalender, men tillståndet har oftast ingen som håller koll på det alls, eftersom det köptes för en enda semester och sedan lades i en låda.
 
-Passet är oftast det datum folk faktiskt håller koll på, och det finns en anledning till det: reglerna kring det är strängare och mer kända. Vill du ha detaljerna om just den klockan går vår guide till [hur länge ett pass gäller för resor](https://traveldocumentvault.com/sv/blog/how-long-is-passport-valid-for-travel/) igenom kraven på återstående giltighetstid som ställer till det vid incheckningen. Körkortet och tillståndet får sällan samma uppmärksamhet, vilket är varför det är de som hinner löpa ut.
+Passet är oftast det datum folk faktiskt håller koll på, och det finns en anledning till det: reglerna kring det är strängare och mer kända. Vill du ha detaljerna om just den klockan går min guide till [hur länge ett pass gäller för resor](https://traveldocumentvault.com/sv/blog/how-long-is-passport-valid-for-travel/) igenom kraven på återstående giltighetstid som ställer till det vid incheckningen. Körkortet och tillståndet får sällan samma uppmärksamhet, vilket är varför det är de som hinner löpa ut.
 
 Det är det praktiska argumentet för att hålla alla tre datum på ett och samma ställe. Travel Document Vault, på [App Store](https://apps.apple.com/app/apple-store/id6757014877?pt=128401792&ct=blog&mt=8) och [Google Play](https://play.google.com/store/apps/details?id=com.mustafahafeez.traveldocumentvault&referrer=utm_source%3Dtraveldocumentvault.com%26utm_medium%3Dweb%26utm_campaign%3Dblog%26utm_content%3Dblog), sparar handlingarna på din egen enhet och håller koll på varje sparat utgångsdatum separat. Du kan kontrollera tillståndets utgångsdatum tillsammans med körkortets och passets.
 
 ## Kontrollera körkortets datum före tillståndets
 
-Vi skulle kontrollera dem i den här ordningen, och körkortets datum före allt som står tryckt på tillståndet.
+Jag skulle kontrollera dem i den här ordningen, och körkortets datum före allt som står tryckt på tillståndet.
 
 **Om du överhuvudtaget behöver ett tillstånd.** [Vissa länder godtar ett nationellt körkort på egen hand](https://www.gov.uk/driving-abroad), och det är landet du kör i som avgör kravet, inte det som utfärdade ditt körkort.
 
@@ -100,7 +100,7 @@ Ta reda på vilken instans som utfärdar tillstånd i landet som utfärdade ditt
 
 Ta fram ditt körkort och ditt tillstånd, om du har ett, redan i dag och lägg de två utgångsdatumen bredvid varandra. På ett Wien-tillstånd är det datum som kommer först det då tillståndet verkligen upphör.
 
-**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Vi kontrollerar det vi publicerar, och vi kan ändå ha fel eller vara inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du agerar.
+**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Jag kontrollerar det jag publicerar, men uppgifter kan ändå vara fel eller inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du agerar.
 
 Officiella källor
 

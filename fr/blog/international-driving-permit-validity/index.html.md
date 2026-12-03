@@ -60,13 +60,13 @@ Les passeports d'adultes sont couramment valables 10 ans, tandis que la durée d
 
 Rien ne vous prévient quand le plus court de ces délais arrive à échéance. Votre autorité de délivrance des permis vous écrit au sujet de votre permis national, et le rappel pour le passeport, si vous en avez programmé un, figure dans votre calendrier, mais le PCI, lui, n'a généralement personne pour le surveiller, car il a été acheté pour des vacances puis rangé dans un tiroir.
 
-Le passeport est généralement la date que l'on surveille, et ce n'est pas un hasard : les règles qui l'entourent sont plus strictes et mieux connues. Si vous voulez le détail sur cette horloge en particulier, notre guide sur la [durée de validité d'un passeport pour voyager](https://traveldocumentvault.com/fr/blog/how-long-is-passport-valid-for-travel/) couvre les exigences de mois de validité qui piègent les voyageurs à l'enregistrement. Le permis national et le PCI reçoivent rarement la même attention, ce qui explique qu'ils soient ceux qui expirent sans qu'on s'en aperçoive.
+Le passeport est généralement la date que l'on surveille, et ce n'est pas un hasard : les règles qui l'entourent sont plus strictes et mieux connues. Si vous voulez le détail sur cette horloge en particulier, mon guide sur la [durée de validité d'un passeport pour voyager](https://traveldocumentvault.com/fr/blog/how-long-is-passport-valid-for-travel/) couvre les exigences de mois de validité qui piègent les voyageurs à l'enregistrement. Le permis national et le PCI reçoivent rarement la même attention, ce qui explique qu'ils soient ceux qui expirent sans qu'on s'en aperçoive.
 
 C'est l'argument pratique pour garder ces trois dates au même endroit. Travel Document Vault, disponible sur l'[App Store](https://apps.apple.com/app/apple-store/id6757014877?pt=128401792&ct=blog&mt=8) et [Google Play](https://play.google.com/store/apps/details?id=com.mustafahafeez.traveldocumentvault&referrer=utm_source%3Dtraveldocumentvault.com%26utm_medium%3Dweb%26utm_campaign%3Dblog%26utm_content%3Dblog), conserve les documents sur votre appareil et suit chaque date d’expiration enregistrée séparément. Vous pouvez vérifier l’expiration du PCI avec celles de votre permis de conduire et de votre passeport.
 
 ## Vérifiez la date de votre permis de conduire avant celle de votre permis international
 
-Nous vérifierions ces points dans cet ordre, et la date du permis de conduire avant tout ce qui est imprimé sur le permis international.
+Je vérifierais ces points dans cet ordre, et la date du permis de conduire avant tout ce qui est imprimé sur le permis international.
 
 **Si vous avez besoin d'un permis, tout simplement.** [Certains pays acceptent un permis national seul](https://www.gov.uk/driving-abroad), et c'est le pays où vous conduisez qui fixe l'exigence, pas celui qui a délivré votre permis.
 
@@ -94,13 +94,13 @@ Recherchez « permis de conduire international » et vous tomberez sur des sites
 
 Cette licence n'existe pas. Les permis délivrés au titre des conventions de 1926, 1949 et 1968, par le canal désigné par votre pays, sont les documents décrits par ces conventions. La convention de Vienne de 1968 fixe un maximum de trois ans : toute offre de 10 ou 20 ans porte donc sur un document qui sort de ce cadre.
 
-Si vous préparez une liste plus large avant le départ plutôt que de vous concentrer uniquement sur la conduite, notre [liste de contrôle des documents de voyage international](https://traveldocumentvault.com/fr/blog/travel-document-checklist/) détaille ce qu'il faut rassembler avant de prendre l'avion, et notre article sur les [documents que l'on oublie](https://traveldocumentvault.com/fr/blog/what-documents-to-carry-when-travelling-internationally/) explique où conserver chacun d'eux une fois en déplacement.
+Si vous préparez une liste plus large avant le départ plutôt que de vous concentrer uniquement sur la conduite, notre [liste de contrôle des documents de voyage international](https://traveldocumentvault.com/fr/blog/travel-document-checklist/) détaille ce qu'il faut rassembler avant de prendre l'avion, et mon article sur les [documents que l'on oublie](https://traveldocumentvault.com/fr/blog/what-documents-to-carry-when-travelling-internationally/) explique où conserver chacun d'eux une fois en déplacement.
 
 Renseignez-vous sur l'organisme qui délivre les permis dans le pays qui a émis votre permis de conduire, et adressez-vous à cet organisme. Si un site refuse de préciser au titre de quelle convention son document est délivré, cela répond déjà à la question.
 
 Aujourd'hui, sortez votre permis de conduire et votre permis international, si vous en avez un, et placez les deux dates d'expiration côte à côte. Avec un permis de Vienne, la première des deux à arriver est la date à laquelle il prend réellement fin.
 
-**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Nous vérifions ce que nous publions, et nous pouvons quand même nous tromper ou être dépassés. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
+**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Je vérifie ce que je publie, avec un risque d’erreur ou d’information périmée. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
 
 Sources officielles
 

@@ -109,7 +109,7 @@ Tem viagem marcada nas próximas semanas e o seu passaporte está prestes a expi
 
 Pegue hoje no seu passaporte e veja quantos meses de validade lhe restam face à sua próxima viagem. Se essa margem parecer apertada, encare-o como o sinal para começar a renovação já, e não perto da partida.
 
-**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verificamos o que publicamos e ainda assim podemos estar errados ou desatualizados. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
+**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verifico o que publico, mas posso enganar-me ou a informação pode ficar desatualizada. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
 
 Fontes oficiais
 

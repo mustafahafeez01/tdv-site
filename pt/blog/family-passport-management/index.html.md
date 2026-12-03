@@ -94,7 +94,7 @@ Guarde todos estes num local acessível. O pânico de revolver no seu telemóvel
 
 Se ainda não montou isto, comece hoje: digitalize a página da fotografia de cada passaporte da casa, mesmo os que ainda têm anos de validade, e guarde as cópias num único local encriptado antes de reservar a próxima viagem.
 
-**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verificamos o que publicamos e ainda assim podemos estar errados ou desatualizados. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
+**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verifico o que publico, mas posso enganar-me ou a informação pode ficar desatualizada. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
 
 Fontes oficiais
 

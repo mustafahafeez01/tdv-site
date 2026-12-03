@@ -12,7 +12,7 @@ Source: https://traveldocumentvault.com/blog/passport-name-change-after-marriage
 - The name on your passport must match the name on your bookings, so the passport follows whichever name you travel in.
 - After the ceremony, send your **marriage or civil partnership certificate** with the application.
 - Applying before the ceremony gets you a **post-dated passport**, cancels your old one, and can complicate visas.
-- With a honeymoon close to the wedding, we'd travel in your current name and apply once you're home.
+- With a honeymoon close to the wedding, I'd travel in your current name and apply once you're home.
 
 ![Watercolour sketch of a family of three seen from behind at an airport window in morning light, one adult holding a gold passport](https://traveldocumentvault.com/blog/passport-name-change-after-marriage/cover.jpg)
 
@@ -20,9 +20,9 @@ Getting married changes nothing on a British passport by itself. HM Passport Off
 
 This guide covers British passports only. Other countries' passport offices set their own rules, and the principle that the passport follows the name you travel in is the part most likely to carry over.
 
-Short on time? Our short video covers the main point in under a minute.
+Short on time? My short video covers the main point in under a minute.
 
-![Preview of our short video: getting married doesn't mean a new passport, only if you change the name you use](https://traveldocumentvault.com/blog/passport-name-change-after-marriage/short-poster.jpg) The short version, in under a minute. Voices are AI-generated. The video plays from YouTube and loads only when you press play, at which point YouTube may set cookies.
+![Preview of my short video: getting married doesn't mean a new passport, only if you change the name you use](https://traveldocumentvault.com/blog/passport-name-change-after-marriage/short-poster.jpg) The short version, in under a minute. Voices are AI-generated. The video plays from YouTube and loads only when you press play, at which point YouTube may set cookies.
 
 ## Marrying Alone Doesn't Mean a New Passport
 
@@ -30,7 +30,7 @@ Short on time? Our short video covers the main point in under a minute.
 
 The same GOV.UK page says you'll need a new passport to travel abroad or prove your identity once you change your name. The reason is one plain rule: the name on your passport must match the one you use when you book your travel. Plenty of people keep travelling in their old name for months after the wedding, and that's fine as long as the tickets say the same thing as the passport.
 
-When the two don't line up, the trouble shows up at check-in rather than at the border. We've covered [what happens when a ticket name and passport name don't match](https://traveldocumentvault.com/blog/passport-expired-what-to-do/) in a separate guide.
+When the two don't line up, the trouble shows up at check-in rather than at the border. I've covered [what happens when a ticket name and passport name don't match](https://traveldocumentvault.com/blog/passport-expired-what-to-do/) in a separate guide.
 
 ## After the Ceremony, Your Certificate Does the Work
 
@@ -42,7 +42,7 @@ The new passport is a different document in more ways than the name. It won't ha
 
 Visas need a closer look. GOV.UK warns that unexpired visas in your old passport may become invalid if you change your name, and tells you to check with the embassy or consulate that issued them. For a standard renewal, [the renewal page](https://www.gov.uk/renew-adult-passport/renew) says you can send the old passport with the visa attached, get it back, and use the visa by carrying both passports. Whether that still works after a name change is the issuing country's call, so ask them first.
 
-HMPO's [service standards](https://www.gov.uk/government/organisations/hm-passport-office/about-our-services) say you'll usually get your passport within 3 weeks, and longer if it needs more information or an interview. We cover what else can slow an application down in [how long passport renewal takes](https://traveldocumentvault.com/blog/how-long-does-passport-renewal-take/). GOV.UK's advice is not to book travel until you have the new passport in your hand.
+HMPO's [service standards](https://www.gov.uk/government/organisations/hm-passport-office/about-our-services) say you'll usually get your passport within 3 weeks, and longer if it needs more information or an interview. I cover what else can slow an application down in [how long passport renewal takes](https://traveldocumentvault.com/blog/how-long-does-passport-renewal-take/). GOV.UK's advice is not to book travel until you have the new passport in your hand.
 
 ## Before the Ceremony, You Get a Post-Dated Passport
 
@@ -54,15 +54,15 @@ What comes back is post-dated. GOV.UK is direct about it: you cannot use the new
 
 There's a second catch with visas. GOV.UK says some countries will not issue visas for post-dated passports, and tells you to check with that country's embassy or consulate. If your honeymoon needs a visa arranged in advance, ask that question before you apply, not after the passport arrives.
 
-## For a Honeymoon Soon After the Wedding, We'd Keep Your Current Name
+## For a Honeymoon Soon After the Wedding, I'd Keep Your Current Name
 
-Our view: if the honeymoon follows the wedding within a few weeks, book it in the name on your current passport, travel on that passport, and apply for the new name once you're home. Marrying doesn't make your current passport invalid, and a booking in your current name matches it.
+My view: if the honeymoon follows the wedding within a few weeks, book it in the name on your current passport, travel on that passport, and apply for the new name once you're home. Marrying doesn't make your current passport invalid, and a booking in your current name matches it.
 
 That order means you're never left without a usable passport in the run-up to the wedding, and you skip the post-dated document along with the visa question it raises. It also avoids the trap GOV.UK warns about, a booking made in a new name for a passport that doesn't exist yet and won't share the old one's number.
 
 Applying early still makes sense for some couples. If the trip is months away, needs no advance visa, and you want the new name on it, the post-dated route gets you there. Just book once the passport is in your hand.
 
-If your surname will differ from your children's after the wedding, that's common at borders and usually easy to explain. Our guide to [travelling with a child without both parents](https://traveldocumentvault.com/blog/travelling-child-without-both-parents/) covers what to carry.
+If your surname will differ from your children's after the wedding, that's common at borders and usually easy to explain. My guide to [travelling with a child without both parents](https://traveldocumentvault.com/blog/travelling-child-without-both-parents/) covers what to carry.
 
 Keep your own passport and visa dates on your phone, with reminders before they expire.
 

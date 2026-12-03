@@ -16,7 +16,7 @@ Source: https://traveldocumentvault.com/pt/blog/travel-insurance-documents/
 
 ![um pai e uma criança sonolenta sentados à noite numa sala de espera de uma clínica tranquila, o pai a ler calmamente a sua apólice de seguro num telemóvel iluminado](https://traveldocumentvault.com/blog/travel-insurance-documents/cover.jpg)
 
-Guardaríamos os documentos do seguro de viagem offline e prepararíamos uma cópia de segurança em papel antes de partir, reunindo o número da apólice, o comprovativo de cobertura e o número de assistência de emergência. Aqui explicamos o que guardar, como testar o acesso offline e como ler as instruções para pedir um reembolso, incluindo onde encontrar o horário da linha de assistência.
+Guardaríamos os documentos do seguro de viagem offline e prepararia uma cópia de segurança em papel antes de partir, reunindo o número da apólice, o comprovativo de cobertura e o número de assistência de emergência. Aqui explicamos o que guardar, como testar o acesso offline e como ler as instruções para pedir um reembolso, incluindo onde encontrar o horário da linha de assistência.
 
 ## O Que Realmente Acontece Quando Precisa do Seu Seguro
 
@@ -144,7 +144,7 @@ Eis o que fazer antes do seu voo:
 
 Antes de fazer as malas, experimente encontrar cada cópia. Volte a desligar o WiFi e os dados móveis e abra os ficheiros guardados para garantir que estão disponíveis offline.
 
-**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verificamos o que publicamos e ainda assim podemos estar errados ou desatualizados. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
+**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verifico o que publico, mas posso enganar-me ou a informação pode ficar desatualizada. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
 
 Fontes oficiais
 

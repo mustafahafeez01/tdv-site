@@ -25,7 +25,7 @@ Ein ESTA gilt in der Regel zwei Jahre ab dem Tag der Genehmigung, oder bis der P
 
 ![Diagramm, wann ein ESTA ungültig wird: es endet nach 2 Jahren oder wenn der Pass abläuft, je nachdem, was früher eintritt. Jeder braucht sein eigenes, auch Babys und Kinder, jeder mit eigenem Pass. Ein neuer Pass, ein neuer Name oder eine neue Staatsangehörigkeit bedeutet, neu zu beantragen](https://traveldocumentvault.com/blog/how-long-is-esta-valid/esta-clock-de.jpg) Eine Uhr pro Reisendem, die den Pass nie überlebt.
 
-Die CBP schickt außerdem eine E-Mail an die in Ihrem Antrag angegebene Adresse, wenn Ihr ESTA innerhalb der nächsten 30 Tage abläuft. Wir würden uns nicht allein auf diese E-Mail verlassen: Sie kann im Spam oder in einem alten Postfach landen, also notieren Sie sich das Datum irgendwo, wo Sie es bei der Buchung sehen.
+Die CBP schickt außerdem eine E-Mail an die in Ihrem Antrag angegebene Adresse, wenn Ihr ESTA innerhalb der nächsten 30 Tage abläuft. Ich würde uns nicht allein auf diese E-Mail verlassen: Sie kann im Spam oder in einem alten Postfach landen, also notieren Sie sich das Datum irgendwo, wo Sie es bei der Buchung sehen.
 
 Innerhalb dieser zwei Jahre deckt ein ESTA so viele Reisen ab, wie Sie möchten. Jeder Aufenthalt im Rahmen des Programms für visafreies Reisen ([Visa Waiver Program](https://www.cbp.gov/travel/international-visitors/visa-waiver-program)) bleibt weiterhin auf 90 Tage oder weniger begrenzt, und die CBP stellt klar, dass eine zweijährige Genehmigung keinen zweijährigen Aufenthalt bedeutet.
 
@@ -76,7 +76,7 @@ Dort prüfen Sie auch einen Status. Wählen Sie „Check ESTA Status“ (ESTA-St
 
 ## Bewahren Sie eine Kopie der Genehmigung auf, auch wenn niemand danach fragt
 
-US-Vorschriften verlangen nicht, dass Sie eine ausgedruckte ESTA-Seite zum Reisen vorzeigen. Die CBP empfiehlt trotzdem, eine Kopie für Ihre Unterlagen auszudrucken, und wir würden noch einen Schritt weiter gehen und die Genehmigung auch irgendwo griffbereit auf dem Telefon aufbewahren. Sie enthält die Antragsnummer und das Ablaufdatum, die beiden Dinge, die Sie brauchen, wenn Sie jemals einen Status prüfen oder die nächste Reise planen müssen.
+US-Vorschriften verlangen nicht, dass Sie eine ausgedruckte ESTA-Seite zum Reisen vorzeigen. Die CBP empfiehlt trotzdem, eine Kopie für Ihre Unterlagen auszudrucken, und ich würde noch einen Schritt weiter gehen und die Genehmigung auch irgendwo griffbereit auf dem Telefon aufbewahren. Sie enthält die Antragsnummer und das Ablaufdatum, die beiden Dinge, die Sie brauchen, wenn Sie jemals einen Status prüfen oder die nächste Reise planen müssen.
 
 ## Was wir am Tag der Buchung einer USA-Reise prüfen würden
 
@@ -91,7 +91,7 @@ Vier Prüfungen dauern ein paar Minuten:
 
 [Die Genehmigung bedeutet, dass Sie zum Reisen](https://www.cbp.gov/travel/international-visitors/esta) im Rahmen des Programms für visafreies Reisen berechtigt sind, nicht, dass Sie einreisen dürfen, denn diese Entscheidung treffen CBP-Beamte bei Ihrer Ankunft.
 
-**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Wir prüfen, was wir veröffentlichen, und können trotzdem falsch liegen oder veraltet sein. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
+**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Ich prüfe, was ich veröffentliche. Trotzdem können sich Fehler einschleichen oder Angaben veralten. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
 
 Offizielle Quellen
 

@@ -79,7 +79,7 @@ Even well-prepared families trip up in predictable ways. These are the most freq
 2. **Vague travel dates.** Phrases like "summer 2026" are too broad. Use exact departure and return dates.
 3. **Unsigned by the absent parent.** A letter signed only by the travelling parent is worthless. Both parents (or legal guardians) must sign if both have legal custody.
 4. **Missing notarisation when required.** Where a witnessed letter is asked for, an unwitnessed one may be refused.
-5. **Outdated signature.** We'd carry a recently signed letter.
+5. **Outdated signature.** I'd carry a recently signed letter.
 6. **Wrong passport number or child name.** Even small mismatches raise red flags and cause delays.
 7. **Incomplete destination list.** If the letter says "Europe" but does not name specific countries, it can be rejected.
 8. **No explicit permission statement.** The letter must clearly state the absent parent consents to this trip.
@@ -129,7 +129,7 @@ Keep your own passport and visa dates on your phone, with reminders before they 
 
 ![Get it on Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
 
-**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. We check what we publish, and we can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
+**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. I check what I publish, and I can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
 
 Official sources
 
@@ -154,7 +154,7 @@ Border officers may refuse entry or prevent the child from travelling. Common re
 
 ### How long is a child travel consent letter valid for?
 
-There is no single validity period. Canada's guidance gives none. We'd carry a recently signed letter, ideally within the last few months, and check your destination's rules. If the child's passport is renewed, get a fresh letter, because the old one will show the old passport number.
+There is no single validity period. Canada's guidance gives none. I'd carry a recently signed letter, ideally within the last few months, and check your destination's rules. If the child's passport is renewed, get a fresh letter, because the old one will show the old passport number.
 
 ### Can you store a child travel consent letter digitally?
 

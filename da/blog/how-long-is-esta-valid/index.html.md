@@ -17,7 +17,7 @@ Source: https://traveldocumentvault.com/da/blog/how-long-is-esta-valid/
 
 ![Håndtegnet skitse af en forælder og to børn set bagfra hjemme, kigger ud af et vindue, holder et amerikansk pas og rejsedokumenter, et barn peger fremad, guldaccent på passets ryg](https://traveldocumentvault.com/blog/how-long-is-esta-valid/cover.jpg)
 
-Et ESTA er typisk gyldigt i to år fra den dag, det godkendes, eller indtil det pas, det er knyttet til, udløber, alt efter hvad der sker først. Har du allerede et, påvirker gebyrændringen den 16. oktober 2026 det ikke, og du betaler først det nye beløb, næste gang du ansøger. Det første, vi ville gøre i dag, er at tjekke udløbsdatoen på hvert ESTA i familien, for hver persons ur kører for sig.
+Et ESTA er typisk gyldigt i to år fra den dag, det godkendes, eller indtil det pas, det er knyttet til, udløber, alt efter hvad der sker først. Har du allerede et, påvirker gebyrændringen den 16. oktober 2026 det ikke, og du betaler først det nye beløb, næste gang du ansøger. Det første, jeg ville gøre i dag, er at tjekke udløbsdatoen på hvert ESTA i familien, for hver persons ur kører for sig.
 
 ## Dit ESTA ophører efter to år, eller når passet udløber
 
@@ -25,7 +25,7 @@ Et ESTA er typisk gyldigt i to år fra den dag, det godkendes, eller indtil det 
 
 ![Diagram over hvornår et ESTA ophører: det udløber efter 2 år eller når passet udløber, det der sker først. Alle skal have sit eget, også babyer og børn, hver på sit eget pas. Nyt pas, nyt navn eller nyt statsborgerskab betyder, at man skal ansøge igen](https://traveldocumentvault.com/blog/how-long-is-esta-valid/esta-clock-da.jpg) Et ur per rejsende, og det overlever aldrig passet.
 
-CBP sender også en mail til den adresse, der står i din ansøgning, når dit ESTA er ved at udløbe inden for de næste 30 dage. Vi ville ikke stole på den mail alene: den kan lande i spam eller en gammel indbakke, så notér datoen et sted, du ser det, når du booker.
+CBP sender også en mail til den adresse, der står i din ansøgning, når dit ESTA er ved at udløbe inden for de næste 30 dage. Jeg ville ikke stole på den mail alene: den kan lande i spam eller en gammel indbakke, så notér datoen et sted, du ser det, når du booker.
 
 Inden for de to år dækker et ESTA lige så mange rejser, du vil. Hvert besøg under [Visa Waiver Program](https://www.cbp.gov/travel/international-visitors/visa-waiver-program) er stadig begrænset til højst 90 dage, og CBP er tydelige: en toårig godkendelse betyder ikke et toårigt ophold.
 
@@ -76,9 +76,9 @@ Det er også der, du tjekker en status. Vælg "Check ESTA Status" (tjek ESTA-sta
 
 ## Gem en kopi af godkendelsen, selv hvis ingen spørger om den
 
-Amerikanske regler kræver ikke, at du viser en udskrevet ESTA-side for at rejse. CBP anbefaler stadig at udskrive en kopi til dit eget brug, og vi ville gå et skridt videre og også gemme godkendelsen et sted, du kan nå på telefonen. Den har ansøgningsnummeret og udløbsdatoen, og det er de to oplysninger, du har brug for, hvis du på et tidspunkt skal tjekke en status eller planlægge den næste rejse.
+Amerikanske regler kræver ikke, at du viser en udskrevet ESTA-side for at rejse. CBP anbefaler stadig at udskrive en kopi til dit eget brug, og jeg ville gå et skridt videre og også gemme godkendelsen et sted, du kan nå på telefonen. Den har ansøgningsnummeret og udløbsdatoen, og det er de to oplysninger, du har brug for, hvis du på et tidspunkt skal tjekke en status eller planlægge den næste rejse.
 
-## Det vi ville tjekke den dag du booker en USA-rejse
+## Det jeg ville tjekke den dag du booker en USA-rejse
 
 Fire tjek tager et par minutter:
 
@@ -91,7 +91,7 @@ Fire tjek tager et par minutter:
 
 [Godkendelse betyder, at du er berettiget til at rejse](https://www.cbp.gov/travel/international-visitors/esta) under Visa Waiver Program, ikke at du får tilladelse til at rejse ind, da CBP's officerer træffer den beslutning, når du ankommer.
 
-**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Vi kontrollerer det, vi udgiver, og vi kan stadig tage fejl eller være forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
+**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Jeg tjekker det, jeg udgiver, men oplysninger kan stadig være forkerte eller forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
 
 Officielle kilder
 

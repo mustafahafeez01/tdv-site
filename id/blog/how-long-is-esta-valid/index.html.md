@@ -25,7 +25,7 @@ ESTA biasanya berlaku selama dua tahun dari hari disetujui, atau sampai paspor y
 
 ![Diagram kapan ESTA berhenti berlaku: berakhir setelah 2 tahun atau saat paspor kedaluwarsa, mana yang lebih dulu. Semua orang perlu ESTA sendiri, termasuk bayi dan anak-anak, masing-masing dengan paspor sendiri. Paspor baru, nama baru, atau kewarganegaraan baru berarti harus mengajukan lagi](https://traveldocumentvault.com/blog/how-long-is-esta-valid/esta-clock-id.jpg) Satu masa berlaku per pelancong, dan tidak pernah melebihi paspornya.
 
-CBP juga mengirim email ke alamat email yang Anda cantumkan di permohonan ketika ESTA Anda akan kedaluwarsa dalam 30 hari ke depan. Kami tidak akan mengandalkan email itu saja, karena bisa masuk ke folder spam atau kotak masuk lama yang tidak Anda pantau, jadi catat tanggalnya di tempat yang akan Anda lihat saat memesan perjalanan.
+CBP juga mengirim email ke alamat email yang Anda cantumkan di permohonan ketika ESTA Anda akan kedaluwarsa dalam 30 hari ke depan. Saya tidak akan mengandalkan email itu saja, karena bisa masuk ke folder spam atau kotak masuk lama yang tidak Anda pantau, jadi catat tanggalnya di tempat yang akan Anda lihat saat memesan perjalanan.
 
 Dalam dua tahun itu, satu ESTA bisa dipakai untuk berapa kali pun perjalanan. Setiap kunjungan di bawah program bebas visa ([Visa Waiver Program](https://www.cbp.gov/travel/international-visitors/visa-waiver-program)) tetap dibatasi 90 hari atau kurang, dan CBP menegaskan bahwa persetujuan dua tahun tidak berarti Anda bisa tinggal selama dua tahun.
 
@@ -47,7 +47,7 @@ Tidak ada perpanjangan. CBP menyatakan otorisasi yang ada tidak dapat diperpanja
 
 CBP mencantumkan empat situasi yang membuat Anda memerlukan otorisasi perjalanan baru:
 
-- **Paspor baru.** CBP menyatakan paspor baru, atau perubahan apa pun pada informasi paspor Anda, berarti harus mengajukan lagi. Artikel kami tentang [memperpanjang paspor sebelum kedaluwarsa](https://traveldocumentvault.com/id/blog/renew-passport-before-expiry/) membahas apa lagi yang berubah dengan nomor paspor baru.
+- **Paspor baru.** CBP menyatakan paspor baru, atau perubahan apa pun pada informasi paspor Anda, berarti harus mengajukan lagi. Artikel saya tentang [memperpanjang paspor sebelum kedaluwarsa](https://traveldocumentvault.com/id/blog/renew-passport-before-expiry/) membahas apa lagi yang berubah dengan nomor paspor baru.
 - **Perubahan nama.**
 - **Perubahan negara kewarganegaraan.**
 - **Jawaban yang berubah** untuk salah satu pertanyaan kelayakan ya-atau-tidak pada permohonan.
@@ -76,7 +76,7 @@ Di situs itu pula Anda memeriksa status. Pilih "Check ESTA Status" (Periksa Stat
 
 ## Simpan Salinan Persetujuan, Meski Tidak Ada yang Memintanya
 
-Regulasi AS tidak mewajibkan Anda menunjukkan halaman ESTA yang dicetak untuk bepergian. CBP tetap menyarankan mencetak satu salinan untuk catatan Anda, dan kami akan melangkah lebih jauh dengan menyimpan persetujuan itu di tempat yang bisa Anda buka dari ponsel juga. Di dalamnya ada nomor permohonan dan tanggal kedaluwarsa, dua hal yang Anda perlukan jika suatu saat harus memeriksa status atau merencanakan perjalanan berikutnya.
+Regulasi AS tidak mewajibkan Anda menunjukkan halaman ESTA yang dicetak untuk bepergian. CBP tetap menyarankan mencetak satu salinan untuk catatan Anda, dan saya akan melangkah lebih jauh dengan menyimpan persetujuan itu di tempat yang bisa Anda buka dari ponsel juga. Di dalamnya ada nomor permohonan dan tanggal kedaluwarsa, dua hal yang Anda perlukan jika suatu saat harus memeriksa status atau merencanakan perjalanan berikutnya.
 
 ## Yang Akan Kami Periksa pada Hari Anda Memesan Perjalanan ke AS
 
@@ -91,7 +91,7 @@ Empat pemeriksaan ini hanya butuh beberapa menit:
 
 [Persetujuan berarti Anda memenuhi syarat untuk bepergian di bawah program bebas visa](https://www.cbp.gov/travel/international-visitors/esta), bukan berarti Anda pasti diizinkan masuk, karena petugas CBP yang membuat keputusan itu saat Anda tiba.
 
-**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya bisa berubah, dan situasi Anda mungkin berbeda. Kami memeriksa apa yang kami terbitkan, tetapi kami tetap bisa salah atau informasinya sudah usang. Jika ada hal di sini yang penting bagi rencana Anda, konfirmasikan dengan otoritas yang menanganinya sebelum Anda bertindak.
+**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya bisa berubah, dan situasi Anda mungkin berbeda. Saya memeriksa apa yang saya terbitkan, tetapi tetap bisa keliru atau informasinya bisa kedaluwarsa. Jika ada hal di sini yang penting bagi rencana Anda, konfirmasikan dengan otoritas yang menanganinya sebelum Anda bertindak.
 
 Sumber resmi
 

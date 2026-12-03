@@ -28,7 +28,7 @@ Att uppfylla ett krav binder inte det andra.
 
 ## Att Resa med Endast En Förälder: Börja med Samtyckesbrevet
 
-Om du är den enda föräldern som reser och den andra föräldern lever, mår bra och helt enkelt inte är med på just den här resan, är dokumentet de flesta gränser förväntar sig ett samtyckesbrev, och vi går igenom exakt vad det måste innehålla, när det behöver bestyrkas av notarius publicus och vilka misstag som gör att brev avvisas i vår fullständiga guide till [samtyckesbrev för barns resor](https://traveldocumentvault.com/sv/blog/child-travel-consent-letter/).
+Om du är den enda föräldern som reser och den andra föräldern lever, mår bra och helt enkelt inte är med på just den här resan, är dokumentet de flesta gränser förväntar sig ett samtyckesbrev, och jag går igenom exakt vad det måste innehålla, när det behöver bestyrkas av notarius publicus och vilka misstag som gör att brev avvisas i vår fullständiga guide till [samtyckesbrev för barns resor](https://traveldocumentvault.com/sv/blog/child-travel-consent-letter/).
 
 Två saker ligger utanför det brevet och är värda att ta med sig ändå. Packa barnets födelsebevis, eftersom ett samtyckesbrev namnger ett barn och en förälder, och födelsebeviset är det som knyter er samman i första hand. Vissa länder förväntar sig också att brevet ska återspegla [alla som har vårdnaden](https://www.gov.uk/permission-take-child-abroad), inte bara föräldern som står på passet, vilket kan inkludera en styvförälder eller vårdnadshavare beroende på din familjs juridiska situation. Om det gäller dig är det bättre att kontrollera med destinationens immigrationsmyndighet än att anta det, eftersom det varierar mellan länder och situationer.
 
@@ -58,9 +58,9 @@ Ditt barns fullständiga födelsebevis, det som namnger dig som förälder, visa
 
 ## Morföräldrar, släktingar och vårdnadshavare: vem ska skriva under samtyckesbrevet
 
-När en mor- eller farförälder, moster, morbror eller familjevän reser med ett barn och ingen av föräldrarna är med på resan rekommenderar Kanadas riktlinjer samtycke från varje person som inte följer med och som har rätt att fatta beslut för barnet. Formatet är samma [samtyckesbrev](https://traveldocumentvault.com/sv/blog/child-travel-consent-letter/) som vi går igenom i sin helhet på annan plats, men vilka som ska skriva under beror i allmänhet på vem som har föräldraansvar eller rätt att fatta beslut för barnet, med kontaktuppgifter för var och en.
+När en mor- eller farförälder, moster, morbror eller familjevän reser med ett barn och ingen av föräldrarna är med på resan rekommenderar Kanadas riktlinjer samtycke från varje person som inte följer med och som har rätt att fatta beslut för barnet. Formatet är samma [samtyckesbrev](https://traveldocumentvault.com/sv/blog/child-travel-consent-letter/) som jag går igenom i sin helhet på annan plats, men vilka som ska skriva under beror i allmänhet på vem som har föräldraansvar eller rätt att fatta beslut för barnet, med kontaktuppgifter för var och en.
 
-Den medföljande vuxna bör också ta med barnets födelsebevis och vara redo att förklara relationen i enkla ord om det frågas, för «familjevän» tenderar att väcka fler frågor än «morförälder» även när båda bär identiska papper. Vi skulle också ha flygbolagets papper redo vid incheckningen.
+Den medföljande vuxna bör också ta med barnets födelsebevis och vara redo att förklara relationen i enkla ord om det frågas, för «familjevän» tenderar att väcka fler frågor än «morförälder» även när båda bär identiska papper. Jag skulle också ha flygbolagets papper redo vid incheckningen.
 
 ## Om Frågor Kommer Ändå
 
@@ -80,9 +80,9 @@ Varje situation ovan behöver sitt eget lilla paket papper, och det är lätt at
 | Annat efternamn än ditt barns | Barnets fullständiga födelsebevis, vigsel- eller skilsmässobevis om tillämpligt |
 | Mor-/farförälder, släkting eller vårdnadshavare reser, ingen av föräldrarna närvarande | Samtyckesbrev undertecknat av varje person som inte följer med och som har föräldraansvar eller rätt att fatta beslut för barnet, barnets födelsebevis, eventuella relevanta domstolsbeslut |
 
-Vår bredare [checklista för resehandlingar](https://traveldocumentvault.com/sv/blog/travel-document-checklist/) går igenom vad du ska packa utöver den här specifika situationen, och vår guide till [att organisera familjens resehandlingar](https://traveldocumentvault.com/sv/blog/how-to-organise-family-travel-documents/) går igenom hur du håller varje familjemedlems papper i ordning mellan resor, inte bara den du packar för just nu. Vilket paket som än gäller för din familj, samla ihop det i dag: para ihop varje dokument i tabellen ovan med ditt barns födelsebevis och lägg hela uppsättningen på ett ställe innan nästa resa bokas.
+Vår bredare [checklista för resehandlingar](https://traveldocumentvault.com/sv/blog/travel-document-checklist/) går igenom vad du ska packa utöver den här specifika situationen, och min guide till [att organisera familjens resehandlingar](https://traveldocumentvault.com/sv/blog/how-to-organise-family-travel-documents/) går igenom hur du håller varje familjemedlems papper i ordning mellan resor, inte bara den du packar för just nu. Vilket paket som än gäller för din familj, samla ihop det i dag: para ihop varje dokument i tabellen ovan med ditt barns födelsebevis och lägg hela uppsättningen på ett ställe innan nästa resa bokas.
 
-**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Vi kontrollerar det vi publicerar, och vi kan ändå ha fel eller vara inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du agerar.
+**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Jag kontrollerar det jag publicerar, men uppgifter kan ändå vara fel eller inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du agerar.
 
 Officiella källor
 
@@ -101,7 +101,7 @@ Om den andra föräldern har avlidit och du har ensam rätt att fatta beslut fö
 
 ### Kan mitt barn resa utomlands med morföräldrar eller en annan släkting?
 
-Ja, så länge gällande regler följs. Kanadas riktlinjer rekommenderar samtycke från varje person som inte följer med och som har rätt att fatta beslut för barnet. Den medföljande vuxna bör också ta med kontaktuppgifter för var och en och en kopia av barnets födelsebevis. Vi skulle också ha flygbolagets papper redo.
+Ja, så länge gällande regler följs. Kanadas riktlinjer rekommenderar samtycke från varje person som inte följer med och som har rätt att fatta beslut för barnet. Den medföljande vuxna bör också ta med kontaktuppgifter för var och en och en kopia av barnets födelsebevis. Jag skulle också ha flygbolagets papper redo.
 
 ### Kan ett annat efternamn än mitt barns orsaka problem på flygplatsen?
 

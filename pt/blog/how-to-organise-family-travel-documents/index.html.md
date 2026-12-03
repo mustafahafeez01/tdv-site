@@ -26,7 +26,7 @@ Este guia cobre o sistema inteiro; para saber mais sobre um ponto específico, c
 
 Depende de onde está a ir, mas para a maioria das viagens internacionais em família a lista é mais longa do que as pessoas esperam. Aqui está a lista de verificação de documentos de viagem essencial para famílias, a começar pelos documentos de identidade de que todos precisam:
 
-- Passaportes para cada membro da família (verifique a validade face às regras de entrada do destino com antecedência, antes de reservar; começaríamos três meses antes)
+- Passaportes para cada membro da família (verifique a validade face às regras de entrada do destino com antecedência, antes de reservar; começaria três meses antes)
 - Vistos, se exigidos pelo país de destino
 - Cartões de identidade nacionais se forem aceites em vez de passaportes (viagem Schengen para cidadãos da UE)
 
@@ -97,7 +97,7 @@ Aqui está o padrão de falha que apanha famílias: renova o seu próprio passap
 - **Folha de cálculo:** Funciona bem se realmente vai mantê-la. Uma linha por documento por pessoa, a data de validade, e uma fórmula que realça qualquer coisa expirando nos próximos 12 meses.
 - **Aplicação dedicada:** Travel Document Vault agenda lembretes para passaportes a partir de oito meses antes do fim da validade, com alertas em intervalos mais próximos. Digitalize um passaporte e confirme ou introduza a data de validade; pode escolher se pretende ativar os lembretes.
 
-Qualquer uma destas três abordagens funcionará, mas por defeito escolheríamos a que envia o lembrete automaticamente, já que uma folha de cálculo só ajuda se se lembrar de a abrir. O que mais importa é escolher uma que se adeque à forma como já opera e realmente cumprir com ela.
+Qualquer uma destas três abordagens funcionará, mas por defeito escolheria a que envia o lembrete automaticamente, já que uma folha de cálculo só ajuda se se lembrar de a abrir. O que mais importa é escolher uma que se adeque à forma como já opera e realmente cumprir com ela.
 
 ## Lista de Verificação de Documentos Pré-Viagem para Famílias
 
@@ -126,7 +126,7 @@ Execute esta lista de verificação quando reserva — não a noite anterior ao 
 
 Se ainda não o fez, escolha o único local onde os passaportes vão ficar e defina hoje um lembrete de validade para o documento que estiver mais perto de expirar.
 
-**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verificamos o que publicamos e ainda assim podemos estar errados ou desatualizados. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
+**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verifico o que publico, mas posso enganar-me ou a informação pode ficar desatualizada. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
 
 Fontes oficiais
 

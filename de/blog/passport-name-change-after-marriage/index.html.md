@@ -58,7 +58,7 @@ Mit dieser Reihenfolge stehen Sie vor der Hochzeit nie ohne nutzbaren Reisepass 
 
 Für manche Paare ist früh beantragen trotzdem sinnvoll. Liegt die Reise Monate entfernt, braucht sie kein Visum im Voraus und soll der neue Name darin stehen, führt der Weg mit Vordatierung ans Ziel. Buchen Sie aber erst, wenn der Reisepass in Ihrer Hand ist.
 
-Wenn Ihr Nachname nach der Hochzeit von dem Ihrer Kinder abweicht, ist das an Grenzen häufig und meist leicht zu erklären. Unser Ratgeber zum [Reisen mit einem Kind ohne beide Elternteile](https://traveldocumentvault.com/de/blog/travelling-child-without-both-parents/) sagt, was Sie dabeihaben sollten.
+Wenn Ihr Nachname nach der Hochzeit von dem Ihrer Kinder abweicht, ist das an Grenzen häufig und meist leicht zu erklären. Mein Ratgeber zum [Reisen mit einem Kind ohne beide Elternteile](https://traveldocumentvault.com/de/blog/travelling-child-without-both-parents/) sagt, was Sie dabeihaben sollten.
 
 Offizielle Quellen
 

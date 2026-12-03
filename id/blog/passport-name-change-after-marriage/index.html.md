@@ -12,7 +12,7 @@ Source: https://traveldocumentvault.com/id/blog/passport-name-change-after-marri
 - Nama di paspor harus sama dengan nama di pemesanan Anda, jadi paspor mengikuti nama mana pun yang Anda pakai untuk bepergian.
 - Setelah upacara, kirim **akta nikah atau akta kemitraan sipil** bersama permohonan.
 - Mengajukan sebelum upacara menghasilkan **paspor post-dated**, membatalkan paspor lama, dan bisa merumitkan urusan visa.
-- Jika bulan madu dekat dengan hari pernikahan, kami menyarankan bepergian dengan nama Anda saat ini dan mengajukan setelah Anda pulang.
+- Jika bulan madu dekat dengan hari pernikahan, saya menyarankan bepergian dengan nama Anda saat ini dan mengajukan setelah Anda pulang.
 
 ![Sketsa cat air sebuah keluarga beranggotakan tiga orang dilihat dari belakang di jendela bandara pada cahaya pagi, salah satu orang dewasa memegang paspor emas](https://traveldocumentvault.com/blog/passport-name-change-after-marriage/cover.jpg)
 
@@ -50,7 +50,7 @@ Paspor yang dikembalikan bersifat post-dated, yaitu tanggal berlakunya baru dimu
 
 Ada kendala kedua soal visa. GOV.UK menyatakan beberapa negara tidak akan menerbitkan visa untuk paspor post-dated, dan meminta Anda bertanya kepada kedutaan atau konsulat negara itu. Jika bulan madu Anda memerlukan visa yang diurus sebelumnya, ajukan pertanyaan itu sebelum mengajukan permohonan, bukan setelah paspor tiba.
 
-## Untuk Bulan Madu Tak Lama Setelah Pernikahan, Kami Akan Tetap Memakai Nama Anda Saat Ini
+## Untuk Bulan Madu Tak Lama Setelah Pernikahan, Saya akan Tetap Memakai Nama Anda Saat Ini
 
 Pendapat kami: jika bulan madu berlangsung dalam beberapa minggu setelah pernikahan, pesan atas nama yang tertera di paspor Anda saat ini, bepergian dengan paspor itu, lalu ajukan nama baru setelah Anda pulang. Menikah tidak membuat paspor Anda saat ini tidak sah, dan pemesanan atas nama Anda saat ini sesuai dengannya.
 
@@ -58,7 +58,7 @@ Dengan urutan itu, Anda tidak akan sampai tanpa paspor yang bisa dipakai menjela
 
 Mengajukan lebih awal tetap masuk akal bagi sebagian pasangan. Jika perjalanannya masih berbulan-bulan lagi, tidak memerlukan visa yang diurus sebelumnya, dan Anda ingin nama baru tertera di sana, jalur post-dated bisa mengantar Anda ke sana. Cukup lakukan pemesanan setelah paspor ada di tangan.
 
-Jika nama keluarga Anda akan berbeda dari nama anak-anak setelah pernikahan, hal itu umum di perbatasan dan biasanya mudah dijelaskan. Panduan kami tentang [bepergian dengan anak tanpa kedua orang tua](https://traveldocumentvault.com/id/blog/travelling-child-without-both-parents/) membahas apa yang perlu dibawa.
+Jika nama keluarga Anda akan berbeda dari nama anak-anak setelah pernikahan, hal itu umum di perbatasan dan biasanya mudah dijelaskan. Panduan saya tentang [bepergian dengan anak tanpa kedua orang tua](https://traveldocumentvault.com/id/blog/travelling-child-without-both-parents/) membahas apa yang perlu dibawa.
 
 Sumber resmi
 

@@ -46,7 +46,7 @@ Qualquer passaporte que expire nos próximos 12 meses: inicie o processo de reno
 
 Submeta qualquer candidatura de visto com uma janela de processamento de quatro ou mais semanas. Prepare documentos de apoio: extractos bancários, confirmações de alojamento, prova de viagem contínua. Reserve uma consulta de biometria com antecedência se o visto o exigir.
 
-Para famílias: se uma criança está a viajar com apenas um progenitor ou outro adulto, recomendamos preparar uma carta de consentimento de viagem de criança agora. Incluir o nome completo e data de nascimento da criança, detalhes de contacto de ambos os progenitores, datas de viagem, destinos e assinatura do progenitor ausente. Alguns destinos também pedem que a carta tenha assinatura reconhecida, por isso confirme as regras de entrada.
+Para famílias: se uma criança está a viajar com apenas um progenitor ou outro adulto, recomendo preparar uma carta de consentimento de viagem de criança agora. Incluir o nome completo e data de nascimento da criança, detalhes de contacto de ambos os progenitores, datas de viagem, destinos e assinatura do progenitor ausente. Alguns destinos também pedem que a carta tenha assinatura reconhecida, por isso confirme as regras de entrada.
 
 ## Um Mês Antes: Confirmar e Consolidar
 
@@ -111,7 +111,7 @@ Diferentes viagens precisam de diferentes conjuntos de documentos, como mostra a
 
 Se já tem uma viagem reservada, a única coisa que vale a pena fazer hoje é pegar em todos os documentos de viagem que vai usar e confirmar a data de validade face ao requisito do destino, e não apenas face às datas da viagem.
 
-**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verificamos o que publicamos e ainda assim podemos estar errados ou desatualizados. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
+**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verifico o que publico, mas posso enganar-me ou a informação pode ficar desatualizada. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
 
 Fontes oficiais
 

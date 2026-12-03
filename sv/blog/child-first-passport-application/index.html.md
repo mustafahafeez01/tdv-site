@@ -24,7 +24,7 @@ Det som gör en förstagångsansökan annorlunda är att du bevisar barnets iden
 
 De här två sakerna blandas ofta ihop, och de spelar roll av olika skäl. **Samtycke att ansöka** betyder att båda föräldrarna är överens om att barnet ska få ett pass. **Samtycke att resa** betyder att båda föräldrarna är överens om att barnet ska göra en specifik resa – vilket du kan behöva bevisa vid gränsen om du reser utan den andra föräldern.
 
-Den här artikeln handlar om samtycket till ansökan. Skillnaden spelar roll eftersom du kan behöva det ena utan det andra. Ett barn kan ha ett giltigt pass som båda föräldrarna gick med på att utfärda, men det betyder inte automatiskt att båda föräldrarna har samtyckt till varje resa. Se vår guide till [samtyckesbrev för barns resor](https://traveldocumentvault.com/sv/blog/child-travel-consent-letter/) och [att resa utan båda föräldrarna](https://traveldocumentvault.com/sv/blog/travelling-child-without-both-parents/) för resedelen av frågan.
+Den här artikeln handlar om samtycket till ansökan. Skillnaden spelar roll eftersom du kan behöva det ena utan det andra. Ett barn kan ha ett giltigt pass som båda föräldrarna gick med på att utfärda, men det betyder inte automatiskt att båda föräldrarna har samtyckt till varje resa. Se min guide till [samtyckesbrev för barns resor](https://traveldocumentvault.com/sv/blog/child-travel-consent-letter/) och [att resa utan båda föräldrarna](https://traveldocumentvault.com/sv/blog/travelling-child-without-both-parents/) för resedelen av frågan.
 
 ## Som standard måste alla med föräldraansvar samtycka
 

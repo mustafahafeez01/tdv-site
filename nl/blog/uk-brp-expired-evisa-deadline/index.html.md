@@ -30,7 +30,7 @@ GOV.UK kiest zijn woorden zorgvuldig. Je kunt je verlopen BRP mogelijk 24 maande
 
 Veel mensen horen de datum van december en laten het daarbij. De afgedrukte datum is degene die gezinnen verrast. Neem de vervaldatum op je kaart en tel er 24 maanden bij op: valt dat vóór 31 december 2026, dan is dat je echte grens, en die kan dichterbij zijn dan je denkt.
 
-Wij zouden deze week het account van elk gezinslid opzetten, beginnend bij wie de kaart heeft met de oudste afgedrukte vervaldatum, want die loopt waarschijnlijk als eerste af. Voordat je begint, verzamel je drie dingen per persoon: de kaart (of een geldig paspoort en een referentienummer), een telefoonnummer en e-mailadres voor het account, en het paspoort waarmee ze de volgende keer reizen. Voor een kind kunnen de telefoon en e-mail van jou zijn. Met dat alles bij de hand kun je het gezin één account per keer afwerken.
+Ik zou deze week het account van elk gezinslid opzetten, beginnend bij wie de kaart heeft met de oudste afgedrukte vervaldatum, want die loopt waarschijnlijk als eerste af. Voordat je begint, verzamel je drie dingen per persoon: de kaart (of een geldig paspoort en een referentienummer), een telefoonnummer en e-mailadres voor het account, en het paspoort waarmee ze de volgende keer reizen. Voor een kind kunnen de telefoon en e-mail van jou zijn. Met dat alles bij de hand kun je het gezin één account per keer afwerken.
 
 ## Een verlopen BRP is maar voor drie dingen bruikbaar
 
@@ -42,7 +42,7 @@ Zodra je binnen bent, is het account de manier waarop je dagelijks je status bew
 
 ## Ook een paspoort en een referentienummer openen een UKVI-account
 
-Is je kaart kwijt, of zijn de 24 maanden al voorbij, dan zit je niet vast. [GOV.UK](https://www.gov.uk/evisa/set-up-ukvi-account) accepteert bij het aanmaken van een account nog twee andere combinaties: een geldig paspoort plus je visumaanvraagnummer, of een geldig paspoort plus je BRP-nummer. Het BRP-nummer staat op de kaart zelf afgedrukt, dus wij zouden het ergens veilig opschrijven terwijl je de kaart nog in handen hebt.
+Is je kaart kwijt, of zijn de 24 maanden al voorbij, dan zit je niet vast. [GOV.UK](https://www.gov.uk/evisa/set-up-ukvi-account) accepteert bij het aanmaken van een account nog twee andere combinaties: een geldig paspoort plus je visumaanvraagnummer, of een geldig paspoort plus je BRP-nummer. Het BRP-nummer staat op de kaart zelf afgedrukt, dus ik zou het ergens veilig opschrijven terwijl je de kaart nog in handen hebt.
 
 Heb je geen geldig paspoort en geen verlopen BRP, dan zegt GOV.UK dat je je identiteit op een andere manier kunt bevestigen. De pagina geeft de stappen niet en verwijst naar de webchat van UK Visas and Immigration, dus dat is de plek om te beginnen.
 
@@ -54,19 +54,19 @@ Het voelt vreemd om een kaart te melden die niet meer werkt, maar GOV.UK zegt da
 
 GOV.UK zegt dat gezinsleden die ten laste zijn hun eigen UKVI-account nodig hebben om bij hun eVisa te komen, dus het account van een ouder dekt niet het hele gezin. Het account van elk kind wordt apart aangemaakt. Een ouder kan het account van een kind wel aanmaken en beheren met zijn eigen telefoonnummer en e-mailadres, wat alles in dezelfde handen houdt.
 
-Zodra je kind 18 wordt, moeten de accountgegevens overgaan naar zijn eigen telefoon en e-mail. Het is een klein klusje en makkelijk te vergeten. Wij zouden het noteren naast de vervaldatum van zijn paspoort, waar je het opnieuw zult zien.
+Zodra je kind 18 wordt, moeten de accountgegevens overgaan naar zijn eigen telefoon en e-mail. Het is een klein klusje en makkelijk te vergeten. Ik zou het noteren naast de vervaldatum van zijn paspoort, waar je het opnieuw zult zien.
 
 ## Om te reizen moet het paspoort waarmee je vliegt op je UKVI-account staan
 
 [GOV.UK](https://www.gov.uk/evisa/travel-with-evisa) is hier direct over: je moet reizen met een geldig paspoort of reisdocument dat je aan je UKVI-account hebt toegevoegd. Je eVisa wordt gecontroleerd wanneer je het Verenigd Koninkrijk verlaat en binnenkomt, door een grensambtenaar of bij de eGates, en wanneer je bij je vervoerder incheckt om naar het Verenigd Koninkrijk terug te keren. Die controles raadplegen je eVisa via het paspoort op je account. Komen de gegevens op je account niet precies overeen met de passagiersinformatie die je aan de vervoerder hebt gegeven, dan kan het zijn dat de vervoerder je niet laat reizen, en kun je ook worden tegengehouden aan de grens van het Verenigd Koninkrijk.
 
-Log voor een reis in, bevestig dat het paspoort op het account dat is waarmee je reist, en vraag een deelcode aan. Een code is 90 dagen geldig en kan meer dan één keer worden gebruikt, en een luchtvaartmaatschappij of grensbeambte kan ernaar vragen. Wij zouden hem vóór het boeken aanvragen, niet in de rij op het vliegveld.
+Log voor een reis in, bevestig dat het paspoort op het account dat is waarmee je reist, en vraag een deelcode aan. Een code is 90 dagen geldig en kan meer dan één keer worden gebruikt, en een luchtvaartmaatschappij of grensbeambte kan ernaar vragen. Ik zou hem vóór het boeken aanvragen, niet in de rij op het vliegveld.
 
 Heb je twee nationaliteiten, denk dan na over met welk paspoort je daadwerkelijk boekt. Is een daarvan Brits of Iers, dan zegt GOV.UK dat je helemaal geen eVisa nodig hebt en op dat paspoort kunt reizen. Een UKVI-account kan meer dan één paspoort bevatten, maar dat van je boeking moet erop staan. Veelreizigers die voor verschillende reizen tussen paspoorten wisselen, doen er goed aan beide toe te voegen en het account te controleren voor elke boeking in plaats van eens per jaar.
 
 ## Een verlengd paspoort moet worden toegevoegd voordat je ermee reist
 
-Heb je je paspoort verlengd, dan moet het nieuwe op je account staan voordat je ermee vliegt, en GOV.UK zegt dat je het paspoortnummer en de vervaldatum zelf op je account kunt bijwerken. Met een biometrisch paspoort kun je ook je naam en nationaliteit zelf bijwerken; voor al het andere moet UK Visas and Immigration de wijziging voor je doorvoeren. Moet je nog verlengen, dan behandelt onze gids over [een paspoort verlengen voordat het verloopt](https://traveldocumentvault.com/nl/blog/renew-passport-before-expiry/) wanneer je moet beginnen, en gaat het nieuwe paspoort direct op je account zodra het binnenkomt.
+Heb je je paspoort verlengd, dan moet het nieuwe op je account staan voordat je ermee vliegt, en GOV.UK zegt dat je het paspoortnummer en de vervaldatum zelf op je account kunt bijwerken. Met een biometrisch paspoort kun je ook je naam en nationaliteit zelf bijwerken; voor al het andere moet UK Visas and Immigration de wijziging voor je doorvoeren. Moet je nog verlengen, dan behandelt mijn gids over [een paspoort verlengen voordat het verloopt](https://traveldocumentvault.com/nl/blog/renew-passport-before-expiry/) wanneer je moet beginnen, en gaat het nieuwe paspoort direct op je account zodra het binnenkomt.
 
 Officiële bronnen
 

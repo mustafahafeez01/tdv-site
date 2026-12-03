@@ -144,7 +144,7 @@ Aquí está lo que debes hacer antes de tu vuelo:
 
 Antes de hacer la maleta, prueba a encontrar cada copia. Desactiva de nuevo el WiFi y los datos móviles y abre los archivos guardados para asegurarte de que puedes consultarlos sin conexión.
 
-**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Revisamos lo que publicamos, y aun así podemos equivocarnos o quedarnos desactualizados. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
+**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Compruebo lo que publico, pero puedo equivocarme o la información puede quedarse desactualizada. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
 
 Fuentes oficiales
 

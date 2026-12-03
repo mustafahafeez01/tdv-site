@@ -100,7 +100,7 @@ Sie haben Reisen für die nächsten paar Wochen gebucht und Ihr Reisepass läuft
 
 Holen Sie heute Ihren eigenen Reisepass hervor und prüfen Sie, wie viele Monate er im Verhältnis zu Ihrer nächsten Reise noch hat. Sieht der Abstand knapp aus, nehmen Sie das als Zeichen, die Erneuerung jetzt zu beginnen und nicht erst kurz vor der Abreise.
 
-**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Wir prüfen, was wir veröffentlichen, und können trotzdem falsch liegen oder veraltet sein. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
+**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Ich prüfe, was ich veröffentliche. Trotzdem können sich Fehler einschleichen oder Angaben veralten. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
 
 Offizielle Quellen
 

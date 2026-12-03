@@ -111,7 +111,7 @@ Diversi viaggi hanno bisogno di diversi set di documenti, come mostra la tabella
 
 Se un viaggio è già prenotato, l'unica cosa che vale la pena fare oggi è prendere ogni passaporto coinvolto e controllarne la scadenza rispetto al requisito della destinazione, non solo rispetto alle date del viaggio.
 
-**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controlliamo quello che pubblichiamo, e possiamo comunque sbagliare o essere superati. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
+**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controllo quello che pubblico, ma posso sbagliare o avere informazioni non aggiornate. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
 
 Fonti ufficiali
 

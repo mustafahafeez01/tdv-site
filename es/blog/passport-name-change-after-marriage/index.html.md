@@ -52,13 +52,13 @@ Hay un segundo inconveniente con los visados. GOV.UK dice que algunos países no
 
 ## Si la luna de miel es poco después de la boda, mantendríamos tu nombre actual
 
-Nuestra opinión: si la luna de miel llega pocas semanas después de la boda, resérvala con el nombre de tu pasaporte actual, viaja con ese pasaporte y solicita el nombre nuevo cuando vuelvas a casa. Casarse no invalida tu pasaporte actual, y una reserva con tu nombre actual coincide con él.
+Mi opinión: si la luna de miel llega pocas semanas después de la boda, resérvala con el nombre de tu pasaporte actual, viaja con ese pasaporte y solicita el nombre nuevo cuando vuelvas a casa. Casarse no invalida tu pasaporte actual, y una reserva con tu nombre actual coincide con él.
 
 Con ese orden nunca te quedas sin un pasaporte utilizable en los días previos a la boda, y te ahorras el documento con fecha posterior junto con la cuestión del visado que plantea. También evitas la trampa de la que advierte GOV.UK: una reserva a nombre nuevo para un pasaporte que aún no existe y que no compartirá el número del anterior.
 
 Solicitarlo pronto sigue teniendo sentido para algunas parejas. Si el viaje queda a varios meses, no necesita visado previo y quieres llevar el nombre nuevo, la vía de la fecha posterior te lleva hasta ahí. Eso sí, reserva cuando ya tengas el pasaporte en la mano.
 
-Si tu apellido va a ser distinto del de tus hijos después de la boda, es algo habitual en las fronteras y normalmente fácil de explicar. Nuestra guía sobre [viajar con un menor sin ambos progenitores](https://traveldocumentvault.com/es/blog/travelling-child-without-both-parents/) cubre qué llevar.
+Si tu apellido va a ser distinto del de tus hijos después de la boda, es algo habitual en las fronteras y normalmente fácil de explicar. Mi guía sobre [viajar con un menor sin ambos progenitores](https://traveldocumentvault.com/es/blog/travelling-child-without-both-parents/) cubre qué llevar.
 
 Fuentes oficiales
 

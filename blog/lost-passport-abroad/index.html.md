@@ -36,7 +36,7 @@ Check everywhere before assuming the worst - jacket pockets, every bag compartme
 
 ## Step 2: File a Police Report Immediately
 
-Go to the nearest police station and report the passport lost or stolen. Your insurer will usually want it for a claim, and some embassies ask for it, though not all do: [the Government of Canada](https://travel.gc.ca/assistance/if-things-go-wrong/stolen-belongings), for example, says it isn't required for passport replacement. We'd do it within the hour if possible, while the details are still fresh in your mind.
+Go to the nearest police station and report the passport lost or stolen. Your insurer will usually want it for a claim, and some embassies ask for it, though not all do: [the Government of Canada](https://travel.gc.ca/assistance/if-things-go-wrong/stolen-belongings), for example, says it isn't required for passport replacement. I'd do it within the hour if possible, while the details are still fresh in your mind.
 
 Ask for a written copy with a case number, and request an English translation if one's available. Take a photo of it and keep multiple copies safe.
 
@@ -68,7 +68,7 @@ What you will typically need (confirm with your embassy before visiting):
 
 Report the loss to your travel insurer as soon as possible. Some policies cover passport replacement costs, and sometimes extra accommodation if you are delayed. Check yours. Keep every receipt for a claim, along with the police report number, which insurers often ask for.
 
-You can make that call sooner if the policy number and the 24-hour hotline are already to hand rather than buried in an inbox you cannot reach. Our guide to [which travel insurance documents to save before you go](https://traveldocumentvault.com/blog/travel-insurance-documents/) lists what to keep offline.
+You can make that call sooner if the policy number and the 24-hour hotline are already to hand rather than buried in an inbox you cannot reach. My guide to [which travel insurance documents to save before you go](https://traveldocumentvault.com/blog/travel-insurance-documents/) lists what to keep offline.
 
 ## Step 6: Check Your Visa Situation
 
@@ -88,7 +88,7 @@ Keep your own passport and visa dates on your phone, with reminders before they 
 
 ![Get it on Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
 
-**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. We check what we publish, and we can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
+**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. I check what I publish, and I can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
 
 Official sources
 

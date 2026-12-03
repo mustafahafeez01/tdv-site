@@ -36,7 +36,7 @@ Leta överallt innan du drar den värsta slutsatsen – jackfickor, alla fack i 
 
 ## Steg 2: Gör en polisanmälan omedelbart
 
-Gå till närmaste polisstation och anmäl passet som förlorat eller stulet. Ditt försäkringsbolag vill vanligtvis ha den här anmälan för ett anspråk, och en del ambassader begär den, men inte alla: [den kanadensiska regeringen](https://travel.gc.ca/assistance/if-things-go-wrong/stolen-belongings) uppger exempelvis att den inte krävs för att ersätta passet. Vi skulle göra det inom en timme om det går, medan detaljerna fortfarande är färska i minnet.
+Gå till närmaste polisstation och anmäl passet som förlorat eller stulet. Ditt försäkringsbolag vill vanligtvis ha den här anmälan för ett anspråk, och en del ambassader begär den, men inte alla: [den kanadensiska regeringen](https://travel.gc.ca/assistance/if-things-go-wrong/stolen-belongings) uppger exempelvis att den inte krävs för att ersätta passet. Jag skulle göra det inom en timme om det går, medan detaljerna fortfarande är färska i minnet.
 
 Be om en skriftlig kopia med ärendenummer, och fråga om en engelsk översättning finns att få. Fotografera anmälan och spara flera kopior på säkert ställe.
 
@@ -68,7 +68,7 @@ Vad du vanligtvis behöver (bekräfta med din ambassad innan du besöker den):
 
 Anmäl förlusten till ditt reseförsäkringsbolag så snart som möjligt. Vissa försäkringar täcker kostnaden för att ersätta passet och ibland extra boendekostnader om du blir försenad. Kontrollera din försäkring. Spara alla kvitton för ett eventuellt ersättningsanspråk, tillsammans med polisanmälans ärendenummer, som försäkringsbolag ofta begär.
 
-Du kan ringa det samtalet snabbare om försäkringsnumret och dygnet-runt-jourlinjen redan finns till hands i stället för begravda i en inkorg du inte kommer åt. Vår guide om [vilka reseförsäkringshandlingar du bör spara innan du reser](https://traveldocumentvault.com/sv/blog/travel-insurance-documents/) listar vad du bör ha offline.
+Du kan ringa det samtalet snabbare om försäkringsnumret och dygnet-runt-jourlinjen redan finns till hands i stället för begravda i en inkorg du inte kommer åt. Min guide om [vilka reseförsäkringshandlingar du bör spara innan du reser](https://traveldocumentvault.com/sv/blog/travel-insurance-documents/) listar vad du bör ha offline.
 
 ## Steg 6: Kontrollera din visumsituation
 
@@ -82,7 +82,7 @@ Om du tappar ett pass i Thailand som innehåller ett giltigt multipel-inresevisu
 
 När du har ditt nödpass, bekräfta utresekraven med lokala myndigheter om det behövs, och boka om eller bekräfta sedan din resa hem. När du är tillbaka ansöker du om ett fullständigt nytt pass hos din officiella passmyndighet, och skannar in det, tillsammans med resten av dina resehandlingar, i en krypterad säkerhetskopia samma dag som det kommer.
 
-**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Vi kontrollerar det vi publicerar, och vi kan ändå ha fel eller vara inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
+**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Jag kontrollerar det jag publicerar, men uppgifter kan ändå vara fel eller inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
 
 Officiella källor
 

@@ -55,7 +55,7 @@ Traitez donc ce code comme la seule chose à ne pas rater :
 
 Cela dépend entièrement de ce qui arrive dans le cloud, et c'est une question qui concerne l'application plutôt que le cloud lui-même.
 
-Une photo de votre passeport dans une bibliothèque de photos ordinaire ou un dossier synchronisé arrive lisible. Elle réside dans un compte protégé par un mot de passe que vous avez peut-être réutilisé. Selon le service, elle peut être indexée ou affichée sous forme de vignette, et quiconque accède à ce compte voit une copie nette de la page d'identité. Nous avons détaillé à quoi ressemble concrètement cette exposition dans [stocker un passeport dans Google Photos](https://traveldocumentvault.com/fr/blog/is-it-safe-to-store-passport-in-google-photos/). C'est un risque réel, et c'est la configuration que la plupart des familles utilisent sans jamais l'avoir vraiment choisie.
+Une photo de votre passeport dans une bibliothèque de photos ordinaire ou un dossier synchronisé arrive lisible. Elle réside dans un compte protégé par un mot de passe que vous avez peut-être réutilisé. Selon le service, elle peut être indexée ou affichée sous forme de vignette, et quiconque accède à ce compte voit une copie nette de la page d'identité. J’ai détaillé à quoi ressemble concrètement cette exposition dans [stocker un passeport dans Google Photos](https://traveldocumentvault.com/fr/blog/is-it-safe-to-store-passport-in-google-photos/). C'est un risque réel, et c'est la configuration que la plupart des familles utilisent sans jamais l'avoir vraiment choisie.
 
 Un coffre chiffré sur l'appareil avant l'envoi arrive sous forme de texte chiffré. Quiconque s'introduit dans le compte cloud trouve un fichier qu'il ne peut pas ouvrir. La protection voyage avec le fichier, plutôt que de dépendre du compte où il atterrit.
 
@@ -106,7 +106,7 @@ Une dernière remarque sur les attentes. La sauvegarde est une couche de sécuri
 
 Rien de tout cela n'est spectaculaire, et c'est bien l'idée. Les familles qui s'en sortent bien après le vol d'un téléphone à l'étranger ne sont presque jamais celles qui ont réagi brillamment sur le moment. Ce sont celles qui ont passé vingt minutes sans éclat à la table de la cuisine deux semaines plus tôt. Si vous ne l'avez pas encore fait, configurez votre sauvegarde aujourd'hui et notez où se trouve le code de récupération.
 
-**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Nous vérifions ce que nous publions, et nous pouvons quand même nous tromper ou être dépassés. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
+**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Je vérifie ce que je publie, avec un risque d’erreur ou d’information périmée. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
 
 Sources officielles
 

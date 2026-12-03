@@ -26,7 +26,7 @@ Ce guide couvre l'ensemble du système; pour approfondir un point précis, comme
 
 Cela dépend de votre destination, mais pour la plupart des voyages internationaux en famille, la liste est plus longue que les gens ne s'y attendent. Voici la liste de contrôle des documents de voyage fondamentale pour les familles, en commençant par les documents d'identité dont tout le monde a besoin:
 
-- Passeports pour tous les membres de la famille (vérifiez la validité selon les conditions d'entrée de la destination bien avant de réserver ; nous commencerions trois mois à l'avance)
+- Passeports pour tous les membres de la famille (vérifiez la validité selon les conditions d'entrée de la destination bien avant de réserver ; je commencerais trois mois à l'avance)
 - Visas, s'ils sont exigés par le pays de destination
 - Cartes d'identité nationales si elles sont acceptées à la place des passeports (voyages Schengen pour les citoyens de l'UE)
 
@@ -97,7 +97,7 @@ Voici le modèle d'échec qui attrape les familles: vous renouvelez votre propre
 - **Feuille de calcul:** Fonctionne bien si vous la maintenez réellement. Une ligne par document par personne, la date d'expiration, et une formule qui met en évidence tout ce qui expire dans les 12 mois.
 - **Application dédiée:** Travel Document Vault programme des rappels de passeport dès huit mois avant l’expiration, puis à intervalles plus rapprochés. Scannez un passeport et confirmez ou saisissez sa date d’expiration ; vous choisissez d’activer ou non les rappels.
 
-N'importe laquelle de ces trois approches fonctionne, mais nous choisirions par défaut celle qui envoie le rappel automatiquement, car une feuille de calcul n'aide que si vous pensez à l'ouvrir. Ce qui compte avant tout est de choisir celle qui correspond à votre fonctionnement et de vous y tenir réellement.
+N'importe laquelle de ces trois approches fonctionne, mais je choisirais par défaut celle qui envoie le rappel automatiquement, car une feuille de calcul n'aide que si vous pensez à l'ouvrir. Ce qui compte avant tout est de choisir celle qui correspond à votre fonctionnement et de vous y tenir réellement.
 
 ## Liste de contrôle pré-voyage pour les familles
 
@@ -126,7 +126,7 @@ Exécutez cette liste lorsque vous réservez — pas la nuit avant de partir. C'
 
 Si ce n'est pas déjà fait, choisissez l'endroit unique où vivront les passeports, et programmez dès aujourd'hui un rappel d'expiration pour le document qui arrive le plus tôt à échéance.
 
-**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Nous vérifions ce que nous publions, et nous pouvons quand même nous tromper ou être dépassés. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
+**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Je vérifie ce que je publie, avec un risque d’erreur ou d’information périmée. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
 
 Sources officielles
 

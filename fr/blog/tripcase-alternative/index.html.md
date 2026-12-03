@@ -52,13 +52,13 @@ TripCase a regroupé plusieurs tâches différentes dans une application gratuit
 
 ![Diagramme des quatre tâches de TripCase après sa fermeture le 1er avril 2025 : alertes de vol vers Flighty, itinéraire vers TripIt, documents vers Travel Document Vault, partage de voyage vers un dossier partagé](https://traveldocumentvault.com/blog/tripcase-alternative/tripcase-timeline-alternatives-fr.jpg) La carte de remplacement en un coup d'œil : quatre tâches, quatre outils, chacun excellant dans son rôle.
 
-| La tâche | Ce que TripCase faisait | Meilleur remplacement maintenant | Coût |
+| La tâche | Ce que TripCase faisait | Option à envisager | Coût |
 |---|---|---|---|
-| Alertes de vol | Retards et changements de porte en temps réel | Flighty | Niveau gratuit ; abonnement payant disponible |
-| Analyse d'email en itinéraire | Transférez une confirmation, le voyage se construit tout seul | TripIt ou Tripsy | TripIt a un niveau gratuit ; consultez son site pour les tarifs Pro actuels |
-| Chronologie du voyage | Une vue chronologique unique par voyage | TripIt | Inclus avec ce qui précède |
-| Stockage des documents de voyage | Le coffre-fort de documents : passeports, visas, cartes d'embarquement | Travel Document Vault | Achat unique, sans abonnement |
-| Partage de voyage | Les followers voyaient votre itinéraire en direct | Partage TripIt (vérifiez quel forfait) ou dossier partagé | Varie selon le forfait |
+| Alertes de vol | Retards et changements de porte en temps réel | [Flighty (iPhone)](https://apps.apple.com/us/app/flighty-live-flight-tracker/id1358823008) | Suivi des vols gratuit. Les notifications push font partie de Flighty Pro. |
+| Analyse d'email en itinéraire | Transférez une confirmation, le voyage se construit tout seul | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) ou [Tripsy (iPhone)](https://apps.apple.com/us/app/tripsy-travel-planner/id1429967544) | [TripIt Free / Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) |
+| Chronologie du voyage | Une vue chronologique unique par voyage | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) | Inclus avec ce qui précède |
+| Stockage des documents de voyage | Le coffre-fort de documents : passeports, visas, cartes d'embarquement | Travel Document Vault | Accès gratuit pour commencer. Pro à vie s’achète en une seule fois. |
+| Partage de voyage | Les followers voyaient votre itinéraire en direct | Partage [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) (vérifiez quel forfait) ou dossier partagé | Varie selon le forfait |
 
 Les alertes de vol et l'analyse des itinéraires sont des commodités — vraiment utiles — et elles appartiennent au cloud car elles ne sont pertinentes que pendant un voyage. Le stockage des documents, cependant, est différent : c'est la seule tâche où perdre l'accès vous coûte réellement quelque chose que vous ne pouvez pas reprogrammer.
 
@@ -78,7 +78,11 @@ TripCase a disparu, et ses fonctionnalités sont maintenant dispersées dans d'a
 
 Commencez dès aujourd'hui par un simple audit : où chaque analyse de votre passeport, chaque PDF de visa, chaque pièce d'identité d'enfant vit actuellement, et qu'advient-il de celui-ci si ce service disparaît avec quelques mois de préavis ? Notre [liste de contrôle des documents de voyage](https://traveldocumentvault.com/fr/blog/travel-document-checklist/) est un endroit pratique pour commencer.
 
-**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Nous vérifions ce que nous publions, et nous pouvons quand même nous tromper ou être dépassés. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
+TripIt Pro inclut des alertes de vol en temps réel et des rappels de renouvellement du passeport. [TripIt Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-)
+
+[Comparer les applications de documents de voyage](https://traveldocumentvault.com/fr/compare/)
+
+**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Je vérifie ce que je publie, avec un risque d’erreur ou d’information périmée. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
 
 ## Questions fréquemment posées
 

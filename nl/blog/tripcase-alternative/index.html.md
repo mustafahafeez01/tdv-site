@@ -52,13 +52,13 @@ TripCase bundelde verschillende taken in één gratis app. Geen enkele huidige a
 
 ![Diagram van de vier taken van TripCase na de stopzetting op 1 april 2025: vluchtwaarschuwingen naar Flighty, reisschema naar TripIt, documenten naar Travel Document Vault, reis delen naar een gedeelde map](https://traveldocumentvault.com/blog/tripcase-alternative/tripcase-timeline-alternatives-nl.jpg) De vervangkaart in één overzicht: vier taken, vier tools, elk goed in één ding.
 
-| De taak | Wat TripCase deed | Beste vervanging nu | Kosten |
+| De taak | Wat TripCase deed | Mogelijke vervanger | Kosten |
 |---|---|---|---|
-| Vluchtmeldingen | Realtime vertragingen en gatewijzigingen | Flighty | Gratis niveau; betaald abonnement beschikbaar |
-| Verwerking van bevestigingsmails naar reisplan | Stuur een bevestiging door, de reis bouwt zichzelf op | TripIt of Tripsy | TripIt heeft een gratis niveau; check de site voor actuele Pro-prijzen |
-| Reistijdlijn | Eén chronologisch overzicht per reis | TripIt | Inbegrepen bij bovenstaande |
-| Opslag van reisdocumenten | De Document Vault: paspoorten, visa, instapkaarten | Travel Document Vault | Eenmalige aankoop, geen abonnement |
-| Reisdeling | Volgers zagen je actuele reisplan | TripIt-deling (check welk abonnement), of een gedeelde map | Verschilt per abonnement |
+| Vluchtmeldingen | Realtime vertragingen en gatewijzigingen | [Flighty (iPhone)](https://apps.apple.com/us/app/flighty-live-flight-tracker/id1358823008) | Gratis live vluchttracking. Pushmeldingen horen bij Flighty Pro. |
+| Verwerking van bevestigingsmails naar reisplan | Stuur een bevestiging door, de reis bouwt zichzelf op | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) of [Tripsy (iPhone)](https://apps.apple.com/us/app/tripsy-travel-planner/id1429967544) | [TripIt Free / Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) |
+| Reistijdlijn | Eén chronologisch overzicht per reis | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) | Inbegrepen bij bovenstaande |
+| Opslag van reisdocumenten | De Document Vault: paspoorten, visa, instapkaarten | Travel Document Vault | Gratis beginnen. Levenslang Pro is een eenmalige aankoop. |
+| Reisdeling | Volgers zagen je actuele reisplan | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-)-deling (check welk abonnement), of een gedeelde map | Verschilt per abonnement |
 
 Vluchtmeldingen en reisplanverwerking zijn gemakken – echt nuttige ook – en horen thuis in de cloud omdat ze alleen belangrijk zijn zolang een reis actueel is. Documentopslag is anders: dat is de ene taak waarbij verloren toegang je daadwerkelijk iets kost dat je niet opnieuw kunt plannen.
 
@@ -78,7 +78,11 @@ TripCase is verdwenen, en de functies ervan zijn nu verspreid over andere apps. 
 
 Begin vandaag nog met een eenvoudige inventarisatie: waar leeft elke scan van je paspoort, elk visum-PDF, elk ID van je kind op dit moment, en wat gebeurt daarmee als die dienst met een paar maanden kennisgeving verdwijnt? Onze [checklist voor reisdocumenten](https://traveldocumentvault.com/nl/blog/travel-document-checklist/) is een praktisch startpunt.
 
-**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. We controleren wat we publiceren, en we kunnen er alsnog naast zitten of verouderd zijn. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
+TripIt Pro biedt actuele vluchtmeldingen en herinneringen om je paspoort te vernieuwen. [TripIt Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-)
+
+[Vergelijk apps voor reisdocumenten](https://traveldocumentvault.com/nl/compare/)
+
+**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. Ik controleer wat ik publiceer, maar ik kan ernaast zitten of informatie kan verouderd raken. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
 
 ## Veelgestelde vragen
 

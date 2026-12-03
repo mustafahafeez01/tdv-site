@@ -77,7 +77,7 @@ Même les familles bien préparées commettent des erreurs qui conduisent au rej
 2. **Dates de voyage vagues.** Des expressions comme « été 2026 » sont trop larges. Utilisez les dates exactes de départ et de retour.
 3. **Non signé par le parent absent.** Une lettre signée uniquement par le parent voyageur est inutile. Les deux parents (ou tuteurs légaux) doivent signer si les deux ont la garde légale.
 4. **Absence de notarisation quand requise.** Lorsqu'une signature devant témoin est demandée, une lettre sans témoin peut être refusée.
-5. **Signature dépassée.** Nous emporterions une lettre signée récemment.
+5. **Signature dépassée.** J’emporterais une lettre signée récemment.
 6. **Numéro de passeport ou nom d'enfant incorrect.** Même les petites divergences lèvent des drapeaux rouges et causent des retards.
 7. **Liste de destination incomplète.** Si la lettre dit « Europe » mais ne nomme pas des pays spécifiques, elle peut être rejetée.
 8. **Aucune déclaration de permission explicite.** La lettre doit clairement indiquer que le parent absent accepte ce voyage.
@@ -123,7 +123,7 @@ Dans les jours avant le départ, passez en revue cette liste de vérification :
 
 Passez cette liste en revue avant de quitter la maison, pas au comptoir d'enregistrement, car un numéro de passeport modifié est le détail que les familles oublient le plus souvent.
 
-**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Nous vérifions ce que nous publions, et nous pouvons quand même nous tromper ou être dépassés. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
+**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Je vérifie ce que je publie, avec un risque d’erreur ou d’information périmée. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
 
 Sources officielles
 
@@ -148,7 +148,7 @@ Les agents des frontières peuvent refuser l'entrée ou empêcher l'enfant de vo
 
 ### Combien de temps une lettre de consentement pour voyage d'enfant est-elle valide ?
 
-Il n'existe pas de durée de validité universelle. Les conseils du Canada n'en précisent pas. Nous emporterions une lettre signée récemment, idéalement au cours des derniers mois, après avoir vérifié les règles de la destination. Si le passeport de l'enfant est renouvelé, faites une nouvelle lettre : l'ancienne porte l'ancien numéro de passeport.
+Il n'existe pas de durée de validité universelle. Les conseils du Canada n'en précisent pas. J’emporterais une lettre signée récemment, idéalement au cours des derniers mois, après avoir vérifié les règles de la destination. Si le passeport de l'enfant est renouvelé, faites une nouvelle lettre : l'ancienne porte l'ancien numéro de passeport.
 
 ### Pouvez-vous stocker une lettre de consentement pour voyage d'enfant numériquement ?
 

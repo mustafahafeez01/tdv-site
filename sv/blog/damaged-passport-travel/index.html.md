@@ -46,7 +46,7 @@ Några saker att kontrollera innan du går dit. [Snabbspår och expresstjänster
 
 Ett skadat pass innebär också oftast att du måste ansöka personligen i stället för per post. I vissa länder är det ett helt annat kontor som hanterar brådskande ärenden än det som bara tar emot ansökningar, och dyker du upp vid fel disk kostar det dig en dag du förmodligen inte har.
 
-Sätt igång processen i samma stund du upptäcker skadan. **Vi skulle inte vänta ens en dag med det samtalet.** Att boka flyg och hoppas att förnyelsen hinner klart i tid är ett vad som ofta går fel, särskilt på sommaren när passmyndigheterna är hårt belastade.
+Sätt igång processen i samma stund du upptäcker skadan. **Jag skulle inte vänta ens en dag med det samtalet.** Att boka flyg och hoppas att förnyelsen hinner klart i tid är ett vad som ofta går fel, särskilt på sommaren när passmyndigheterna är hårt belastade.
 
 ## Vid gaten håller ärlighet dina alternativ öppna
 
@@ -89,7 +89,7 @@ Skanna ditt pass i dag, innan du behöver det.
 
 När du får ditt nya pass kan du [hålla koll på utgångsdatumet tillsammans med datumen för familjens övriga pass](https://traveldocumentvault.com/sv/blog/family-passport-management/).
 
-**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Vi kontrollerar det vi publicerar, och vi kan ändå ha fel eller vara inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
+**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Jag kontrollerar det jag publicerar, men uppgifter kan ändå vara fel eller inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
 
 Officiella källor
 

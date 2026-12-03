@@ -98,7 +98,7 @@ Grenswachten kunnen bij aankomst nog steeds om een van deze documenten vragen, z
 
 De praktische taak voor vandaag: pak je paspoort erbij en controleer het aan de hand van de geldigheidsregel hierboven; dat moet bij elke aanvrager als eerste op orde zijn.
 
-**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. We controleren wat we publiceren, en we kunnen er alsnog naast zitten of verouderd zijn. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
+**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. Ik controleer wat ik publiceer, maar ik kan ernaast zitten of informatie kan verouderd raken. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
 
 Officiële bronnen
 

@@ -77,7 +77,7 @@ Beleuchtungsprobleme können zu einer Ablehnung führen. Schatten über Ihrem Ge
 
 Fensterlich ist Ihre beste Wahl. Positionieren Sie sich senkrecht zum Fenster für gleichmäßige Beleuchtung über Ihr Gesicht und um harte Schatten unter den Augen oder an einer Seite zu vermeiden. Bewölkte Tage funktionieren besonders gut, weil Wolken das Licht gleichmäßig diffundieren, ohne die Härte der direkten Sonne. Vermeiden Sie die Aufnahme mittags in voller Sonne, was zu ungünstigen Schatten neigt und Sie zum Blinzeln bringt.
 
-Verwenden Sie niemals den Kamerablitz Ihres Telefons. Blitz neigt dazu, harte Schatten zu erzeugen, die Hautfarbe zu waschen und verursacht oft Rote-Augen-Effekt. Wenn Ihr Raum dunkel ist, bewegen Sie sich näher zum Fenster oder wählen Sie eine andere Tageszeit. Wir würden das Foto vor dem Einreichen bei guter Beleuchtung neu aufnehmen.
+Verwenden Sie niemals den Kamerablitz Ihres Telefons. Blitz neigt dazu, harte Schatten zu erzeugen, die Hautfarbe zu waschen und verursacht oft Rote-Augen-Effekt. Wenn Ihr Raum dunkel ist, bewegen Sie sich näher zum Fenster oder wählen Sie eine andere Tageszeit. Ich würde das Foto vor dem Einreichen bei guter Beleuchtung neu aufnehmen.
 
 Verwenden Sie ein Stativ oder lehnen Sie Ihr Telefon gegen ein stabiles Objekt, damit Sie beide Hände haben, um Ihr Gesicht richtig zu positionieren. Dies stellt auch sicher, dass die Kamera eben ist und auf Ihr Gesicht fokussiert. Wenn Sie das Telefon halten müssen, lassen Sie jemand anderen das Foto machen, um Kameraverwacklungen und ungleichmäßige Rahmung zu vermeiden.
 
@@ -91,7 +91,7 @@ Die Kameras der meisten modernen Smartphones bieten für ein Passfoto ausreichen
 
 - **Schatten im Gesicht:** Verursacht durch Seitenlicht oder harte Lichtquellen. Positionieren Sie sich senkrecht zum Fenster für gleichmäßige Beleuchtung, und überprüfen Sie, dass Ihre Ohren und Wangenknochen gleichmäßig beleuchtet sind.
 - **Falsche Fotodimensionen:** Das Foto entspricht nicht den Spezifikationen Ihres Landes (Anforderungen unterscheiden sich je nach Land). GOV.UK weist Antragstellende an, mit dem eigenen Gerät aufgenommene digitale Fotos für britische Pässe nicht zuzuschneiden.
-- **Lächeln oder ungewöhnlicher Ausdruck:** GOV.UK verlangt in der Regel einen neutralen Ausdruck, mit einer Ausnahme für Kinder unter 6. Wir würden vorher einen ruhigen, geradeaus gerichteten Blick im Spiegel üben – ernst, nicht streng.
+- **Lächeln oder ungewöhnlicher Ausdruck:** GOV.UK verlangt in der Regel einen neutralen Ausdruck, mit einer Ausnahme für Kinder unter 6. Ich würde vorher einen ruhigen, geradeaus gerichteten Blick im Spiegel üben – ernst, nicht streng.
 - **Brille mit Glanz:** Glanz auf den Gläsern verdeckt Ihre Augen. Entweder entfernen Sie Ihre Brille oder passen Sie den Winkel an, um die Reflexion zu beseitigen. Einige Behörden, darunter die britische, bitten Sie, keine Brille zu tragen, außer es ist nötig, daher überprüfen Sie zuerst die aktuellen Regeln Ihrer Behörde.
 - **Unscharfes oder unfokussiertes Bild:** Bewegungs- oder Fokussprobleme während der Aufnahme. Verwenden Sie ein Stativ oder ein stabiles Objekt, um Ihr Telefon zu stützen, tippen Sie auf den Bildschirm, um auf Ihrem Gesicht zu fokussieren, und vermeiden Sie jede Bewegung während der Aufnahme.
 - **Falscher Hintergrund:** Farbiger Hintergrund, Muster oder ungleichmäßiger heller Hintergrund. Eine einfache, helle Plakatwand oder ein Bettlaken in dem von Ihrer Behörde verlangten Farbton funktioniert am besten – stellen Sie sicher, dass keine sichtbare Textur oder Schatten vorhanden sind.
@@ -103,7 +103,7 @@ GOV.UK weist Antragstellende an, mit dem eigenen Gerät aufgenommene digitale Fo
 
 ### Zuschneidungs-Tools
 
-Wir würden uns vor dem Einsatz eines Zuschneidewerkzeugs nach den Formatvorgaben der Behörde richten. GOV.UK weist Antragstellende an, mit dem eigenen Gerät aufgenommene digitale Fotos nicht zuzuschneiden.
+Ich würde uns vor dem Einsatz eines Zuschneidewerkzeugs nach den Formatvorgaben der Behörde richten. GOV.UK weist Antragstellende an, mit dem eigenen Gerät aufgenommene digitale Fotos nicht zuzuschneiden.
 
 ### Drucken vs. digitale Einreichung
 
@@ -123,7 +123,7 @@ Wenn Ihre Behörde ein Foto zu Hause erlaubt, stellen Sie sicher, dass Sie Folge
 
 Wenn Ihre Behörde Fotos zu Hause erlaubt und Sie gutes Fensterlicht haben, würden wir es zu Hause versuchen. Wenn Sie sich bei Ihrem Aufbau nicht sicher sind oder unter Zeitdruck stehen, würden wir einen Fotoanbieter nach der Bearbeitungsdauer fragen und danach, ob er die Fotovorgaben Ihrer Behörde einhält.
 
-**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Wir prüfen, was wir veröffentlichen, und können trotzdem falsch liegen oder veraltet sein. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
+**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Ich prüfe, was ich veröffentliche. Trotzdem können sich Fehler einschleichen oder Angaben veralten. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
 
 Offizielle Quellen
 

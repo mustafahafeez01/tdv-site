@@ -77,7 +77,7 @@ Angesichts der oben genannten Komplexität braucht eine gute Visa-Ablauf-Tracker
 
 Prüfen Sie heute das Ablaufdatum Ihres Passes gegen Ihre Visumdaten: Auch ein gültiges Visum bringt Sie nicht durch die Kontrolle, wenn Ihr Pass zu bald nach Ihrer geplanten Abreise abläuft, genau diese Diskrepanz behandelt unser Leitfaden zur [6-Monats-Passtregel](https://traveldocumentvault.com/de/blog/passport-expiry-6-month-rule/).
 
-**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Wir prüfen, was wir veröffentlichen, und können trotzdem falsch liegen oder veraltet sein. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
+**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Ich prüfe, was ich veröffentliche. Trotzdem können sich Fehler einschleichen oder Angaben veralten. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
 
 Offizielle Quellen
 

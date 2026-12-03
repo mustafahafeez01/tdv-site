@@ -52,13 +52,13 @@ TripCase 将几个不同的工作捆绑到一个免费应用中。目前没有�
 
 ![示意图：TripCase在2025年4月1日关闭后拆分出的四项任务——航班提醒交给Flighty，行程管理交给TripIt，文件存储交给Travel Document Vault，行程共享交给共享文件夹](https://traveldocumentvault.com/blog/tripcase-alternative/tripcase-timeline-alternatives-zh-Hans.jpg) 一目了然的替代方案图：四项任务，四款工具，各自专注做好一件事。
 
-| 工作 | TripCase 做了什么 | 现在最佳替代品 | 成本 |
+| 工作 | TripCase 做了什么 | 可以考虑的选项 | 成本 |
 |---|---|---|---|
-| 航班提醒 | 实时延误和登机口变更 | Flighty | 免费级别；付费订阅（价格各异） |
-| 电子邮件到行程的解析 | 转发确认，行程自己建立 | TripIt 或 Tripsy | TripIt 有免费级别；Pro 为付费 |
-| 行程时间线 | 每个行程一个按时间顺序排列的视图 | TripIt | 包含在上述中 |
-| 旅行文件存储 | 文件保险柜：护照、签证、登机牌 | Travel Document Vault | 一次性购买 |
-| 行程共享 | 跟随者看到您的实时行程 | TripIt 共享（请核对所需套餐）或共享文件夹 | 因套餐而异 |
+| 航班提醒 | 实时延误和登机口变更 | [Flighty (iPhone)](https://apps.apple.com/us/app/flighty-live-flight-tracker/id1358823008) | 实时航班追踪免费。推送通知是 Flighty Pro 功能。 |
+| 电子邮件到行程的解析 | 转发确认，行程自己建立 | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) 或 [Tripsy (iPhone)](https://apps.apple.com/us/app/tripsy-travel-planner/id1429967544) | [TripIt Free / Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) |
+| 行程时间线 | 每个行程一个按时间顺序排列的视图 | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) | 包含在上述中 |
+| 旅行文件存储 | 文件保险柜：护照、签证、登机牌 | Travel Document Vault | 可以免费开始使用。终身 Pro 只需付费一次。 |
+| 行程共享 | 跟随者看到您的实时行程 | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) 共享（请核对所需套餐）或共享文件夹 | 因套餐而异 |
 
 航班提醒和行程解析是便利——确实很有用的便利——它们属于云中，因为它们仅在行程进行中才重要。但文件存储则不同：这是唯一一项任务，其中失去访问权限实际上会损失您无法重新安排的东西。
 
@@ -78,7 +78,11 @@ TripCase 已经消失，它的功能现在分散在其他应用中。但有一�
 
 今天就从一个简单的审计开始：您护照的每份扫描件、每个签证 PDF、每个孩子的身份证目前存储在哪里，如果该服务在几个月的通知后消失会发生什么。我们的[旅行文件清单](https://traveldocumentvault.com/zh-Hans/blog/travel-document-checklist/)是很好的起点。
 
-**在依据本文行动之前：**这是一个博客，不是官方来源。规则和细节会变化，你的情况也可能不同。我们会核对所发布的内容，但仍可能出错或过时。如果这里的内容对你的安排很重要，请在行动前向主管机构核实。
+TripIt Pro 提供实时航班通知和护照更新提醒。 [TripIt Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-)
+
+[比较旅行证件管理应用](https://traveldocumentvault.com/zh-Hans/compare/)
+
+**在依据本文行动之前：**这是一个博客，不是官方来源。规则和细节会变化，你的情况也可能不同。我会核对发布的内容，但信息仍有可能出错或过时。如果这里的内容对你的安排很重要，请在行动前向主管机构核实。
 
 ## 常见问题
 

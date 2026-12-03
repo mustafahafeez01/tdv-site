@@ -32,7 +32,7 @@ Ce comparatif concerne les citoyens américains utilisant des documents américa
 
 Lisez la ligne correspondant à votre trajet aller, puis celle correspondant à votre retour. Un document valable à une frontière terrestre ne suffit pas nécessairement à l’aéroport. Si le voyage inclut un vol, notez s’il reste à l’intérieur des États-Unis ou s’il franchit une frontière internationale.
 
-Pour une famille qui choisit un seul format afin de couvrir des voyages variés, nous commencerions par des livrets de passeport. Vous pouvez disposer d’autres options de documents pour un trajet en voiture ou une croisière selon l’itinéraire. Cela vous évite d’avoir à revoir vos choix de documents lorsque de futures vacances incluent l’avion.
+Pour une famille qui choisit un seul format afin de couvrir des voyages variés, je commencerais par des livrets de passeport. Vous pouvez disposer d’autres options de documents pour un trajet en voiture ou une croisière selon l’itinéraire. Cela vous évite d’avoir à revoir vos choix de documents lorsque de futures vacances incluent l’avion.
 
 ## Vous partez au Canada en voiture ? Vérifiez les deux frontières
 
@@ -70,7 +70,7 @@ Prenons un foyer où l’un des parents traverse régulièrement la frontière c
 
 Consultez les consignes et les frais en vigueur du département d’État avant de déposer une demande. En particulier, ne partez pas du principe que la demande d’un enfant suit la procédure de renouvellement d’un adulte ; appliquez les consignes correspondant à l’âge et à la situation de cet enfant.
 
-Si le document d’un enfant doit être remplacé, notre guide sur [les demandes de passeport américain pour les enfants de moins de 16 ans](/fr/blog/us-child-passport-renewal-under-16/) explique cette démarche distincte. Lorsqu’un seul parent voyage avec des enfants, le [guide sur l’autorisation de voyage pour enfant](/fr/blog/child-travel-consent-letter/) constitue un autre élément utile de la préparation.
+Si le document d’un enfant doit être remplacé, mon guide sur [les demandes de passeport américain pour les enfants de moins de 16 ans](/fr/blog/us-child-passport-renewal-under-16/) explique cette démarche distincte. Lorsqu’un seul parent voyage avec des enfants, le [guide sur l’autorisation de voyage pour enfant](/fr/blog/child-travel-consent-letter/) constitue un autre élément utile de la préparation.
 
 ## Établissez une liste de documents pour chaque voyageur
 

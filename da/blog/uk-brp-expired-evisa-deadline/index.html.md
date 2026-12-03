@@ -30,7 +30,7 @@ GOV.UK's formulering er forsigtig. Du kan muligvis bruge dit udløbne BRP i 24 m
 
 Mange hører decemberdatoen og stopper der. Det er den trykte dato, der overrasker familierne. Tag udløbsdatoen på dit kort og læg 24 måneder til: lander det før 31. december 2026, er det din virkelige grænse, og den kan ligge tættere på, end du tror.
 
-Vi ville sætte hver familiemedlems konto op allerede denne uge, med start hos den, der har kortet med den ældste trykte udløbsdato, da det er det, der sandsynligvis løber ud først. Før du sætter dig, så find tre ting for hver person: deres kort (eller et gyldigt pas og et referencenummer), et telefonnummer og en mailadresse til kontoen, samt det pas, de skal rejse på næste gang. For et barn kan telefonnummeret og mailen være dine egne. Med det ved hånden kan du arbejde dig igennem familien, en konto ad gangen.
+Jeg ville sætte hver familiemedlems konto op allerede denne uge, med start hos den, der har kortet med den ældste trykte udløbsdato, da det er det, der sandsynligvis løber ud først. Før du sætter dig, så find tre ting for hver person: deres kort (eller et gyldigt pas og et referencenummer), et telefonnummer og en mailadresse til kontoen, samt det pas, de skal rejse på næste gang. For et barn kan telefonnummeret og mailen være dine egne. Med det ved hånden kan du arbejde dig igennem familien, en konto ad gangen.
 
 ## Et udløbet BRP er kun godt til tre ting
 
@@ -42,7 +42,7 @@ Når du er inde, er kontoen den måde, du beviser din status på i det daglige. 
 
 ## Et pas og et referencenummer åbner også en UKVI-konto
 
-Hvis dit kort er blevet væk, eller dets 24 måneder allerede er udløbet, sidder du ikke fast. [GOV.UK](https://www.gov.uk/evisa/set-up-ukvi-account) accepterer to andre kombinationer, når du opretter en konto: et gyldigt pas plus dit visumansøgningsnummer, eller et gyldigt pas plus dit BRP-nummer. BRP-nummeret står trykt på selve kortet, så vi ville skrive det ned et sikkert sted, mens du stadig har kortet i hånden.
+Hvis dit kort er blevet væk, eller dets 24 måneder allerede er udløbet, sidder du ikke fast. [GOV.UK](https://www.gov.uk/evisa/set-up-ukvi-account) accepterer to andre kombinationer, når du opretter en konto: et gyldigt pas plus dit visumansøgningsnummer, eller et gyldigt pas plus dit BRP-nummer. BRP-nummeret står trykt på selve kortet, så jeg ville skrive det ned et sikkert sted, mens du stadig har kortet i hånden.
 
 Hvis du hverken har et gyldigt pas eller et udløbet BRP, siger GOV.UK, at du kan bekræfte din identitet på en anden måde. Siden beskriver ikke trinene og henviser til UK Visas and Immigrations webchat, så det er der, du skal starte.
 
@@ -54,19 +54,19 @@ Det føles underligt at anmelde et kort, der ikke længere fungerer, men GOV.UK 
 
 GOV.UK siger, at medfølgende familiemedlemmer skal have deres egne UKVI-konti for at nå deres eVisa, så en forælders konto dækker ikke hele familien. Hvert barns konto oprettes separat. En forælder kan dog oprette og administrere et barns konto med forælderens eget telefonnummer og mailadresse, hvilket holder det hele i ét par hænder.
 
-Når dit barn fylder 18, bør kontooplysningerne overføres til deres egen telefon og mail. Det er en lille opgave og let at glemme. Vi ville notere det ved siden af deres pas' udløbsdato, hvor du vil se det igen.
+Når dit barn fylder 18, bør kontooplysningerne overføres til deres egen telefon og mail. Det er en lille opgave og let at glemme. Jeg ville notere det ved siden af deres pas' udløbsdato, hvor du vil se det igen.
 
 ## For at rejse skal det pas, du flyver på, være på din UKVI-konto
 
 [GOV.UK](https://www.gov.uk/evisa/travel-with-evisa) er direkte om dette: du skal rejse med et gyldigt pas eller rejsedokument, som du har tilføjet til din UKVI-konto. Dit eVisa kontrolleres, når du forlader og rejser ind i Storbritannien, af en grænsebetjent eller ved eGates, og når du tjekker ind hos din transportør for at rejse tilbage til Storbritannien. Disse kontroller aflæser dit eVisa via passet på din konto. Hvis oplysningerne på din konto ikke nøjagtigt matcher de passageroplysninger, du gav transportøren, kan transportøren afvise at lade dig rejse, og du kan også blive holdt tilbage ved den britiske grænse.
 
-Før en rejse, log ind, bekræft at passet på kontoen er det, du skal rejse med, og få en share code. En kode gælder i 90 dage og kan bruges mere end én gang, og et flyselskab eller en grænsebetjent kan bede om at se den. Vi ville hente den før booking, ikke i køen i lufthavnen.
+Før en rejse, log ind, bekræft at passet på kontoen er det, du skal rejse med, og få en share code. En kode gælder i 90 dage og kan bruges mere end én gang, og et flyselskab eller en grænsebetjent kan bede om at se den. Jeg ville hente den før booking, ikke i køen i lufthavnen.
 
 Hvis du har to nationaliteter, så tænk over, hvilket pas du rent faktisk booker med. Hvis et af dem er britisk eller irsk, siger GOV.UK, at du ikke behøver noget eVisa overhovedet og kan rejse på det pas i stedet. En UKVI-konto kan rumme mere end ét pas, men det, der er på din booking, skal være det, der findes der. Hyppige rejsende, der skifter mellem pas på forskellige rejser, bør tilføje begge og derefter tjekke kontoen før hver booking i stedet for én gang om året.
 
 ## Et fornyet pas skal tilføjes, før du rejser på det
 
-Har du fornyet dit pas, skal det nye tilføjes til din konto, før du flyver med det, og GOV.UK siger, at du selv kan opdatere pasnummer og udløbsdato på din konto. Med et biometrisk pas kan du også selv opdatere navn og nationalitet; alt andet kræver, at UK Visas and Immigration foretager ændringen for dig. Hvis fornyelsen stadig ligger forude, går vores guide til at [forny passet, før det udløber](https://traveldocumentvault.com/da/blog/renew-passport-before-expiry/) igennem, hvornår du bør starte, og det nye pas lægges direkte på din konto, når det ankommer.
+Har du fornyet dit pas, skal det nye tilføjes til din konto, før du flyver med det, og GOV.UK siger, at du selv kan opdatere pasnummer og udløbsdato på din konto. Med et biometrisk pas kan du også selv opdatere navn og nationalitet; alt andet kræver, at UK Visas and Immigration foretager ændringen for dig. Hvis fornyelsen stadig ligger forude, går min guide til at [forny passet, før det udløber](https://traveldocumentvault.com/da/blog/renew-passport-before-expiry/) igennem, hvornår du bør starte, og det nye pas lægges direkte på din konto, når det ankommer.
 
 Officielle kilder
 

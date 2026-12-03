@@ -52,13 +52,13 @@ TripCase packade ihop flera olika uppgifter i en gratis app. Ingen app i dag gö
 
 ![Diagram över TripCases fyra uppgifter efter nedstängningen 1 april 2025: flygaviseringar till Flighty, resplan till TripIt, handlingar till Travel Document Vault, resedelning till en delad mapp](https://traveldocumentvault.com/blog/tripcase-alternative/tripcase-timeline-alternatives-sv.jpg) Ersättningskartan i ett ögonkast: fyra uppgifter, fyra verktyg, var och en gör en sak bra.
 
-| Uppgiften | Vad TripCase gjorde | Bästa ersättning nu | Kostnad |
+| Uppgiften | Vad TripCase gjorde | Alternativ att överväga | Kostnad |
 |---|---|---|---|
-| Flygaviseringar | Förseningar och gateändringar i realtid | Flighty | Gratisnivå; betald prenumeration tillgänglig |
-| Parsning av bokningsmejl till resplan | Vidarebefordra en bekräftelse, resan byggs automatiskt | TripIt eller Tripsy | TripIt har en gratisnivå; kontrollera aktuellt Pro-pris på deras webbplats |
-| Resans tidslinje | En kronologisk vy per resa | TripIt | Ingår i ovanstående |
-| Förvaring av resehandlingar | Document Vault: pass, visum, boardingkort | Travel Document Vault | Engångsköp, ingen prenumeration |
-| Reseddelning | Följare kunde se din pågående resplan | TripIt-delning (kontrollera vilken plan), eller en delad mapp | Varierar efter plan |
+| Flygaviseringar | Förseningar och gateändringar i realtid | [Flighty (iPhone)](https://apps.apple.com/us/app/flighty-live-flight-tracker/id1358823008) | Gratis flygspårning i realtid. Pushnotiser ingår i Flighty Pro. |
+| Parsning av bokningsmejl till resplan | Vidarebefordra en bekräftelse, resan byggs automatiskt | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) eller [Tripsy (iPhone)](https://apps.apple.com/us/app/tripsy-travel-planner/id1429967544) | [TripIt Free / Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) |
+| Resans tidslinje | En kronologisk vy per resa | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) | Ingår i ovanstående |
+| Förvaring av resehandlingar | Document Vault: pass, visum, boardingkort | Travel Document Vault | Gratis att börja. Pro på livstid är ett engångsköp. |
+| Reseddelning | Följare kunde se din pågående resplan | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-)-delning (kontrollera vilken plan), eller en delad mapp | Varierar efter plan |
 
 Flygaviseringar och resplansparsning är bekvämligheter – genuint användbara sådana – och de hör hemma i molnet eftersom de bara spelar roll medan en resa pågår. Dokumentförvaring är däremot annorlunda: det är den enda uppgiften där förlorad åtkomst faktiskt kostar dig något du inte kan boka om.
 
@@ -78,7 +78,11 @@ TripCase är borta, och dess funktioner är utspridda över andra appar nu. Men 
 
 Börja med en enkel genomgång i dag: var lever varje skanning av ditt pass, varje visum-PDF, varje barns ID just nu, och vad händer med den om tjänsten försvinner med några månaders varsel? Vår [checklista för resehandlingar](https://traveldocumentvault.com/sv/blog/travel-document-checklist/) är en praktisk startpunkt.
 
-**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Vi kontrollerar det vi publicerar, och vi kan ändå ha fel eller vara inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
+TripIt Pro ger flygaviseringar i realtid och påminnelser om passförnyelse. [TripIt Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-)
+
+[Jämför appar för resehandlingar](https://traveldocumentvault.com/sv/compare/)
+
+**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Jag kontrollerar det jag publicerar, men uppgifter kan ändå vara fel eller inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
 
 ## Vanliga frågor
 

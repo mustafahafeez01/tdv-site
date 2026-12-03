@@ -60,13 +60,13 @@ Paspoorten van volwassenen zijn doorgaans 10 jaar geldig, terwijl de geldigheid 
 
 Niets waarschuwt je wanneer de kortste van die drie afloopt. Je rijbewijsinstantie schrijft je aan over het rijbewijs, en de paspoortherinnering, als je die hebt ingesteld, staat in je agenda, maar het internationale rijbewijs houdt meestal niemand in de gaten, omdat het voor één vakantie is gekocht en daarna in een la is beland.
 
-Het paspoort is meestal de datum die mensen wél bijhouden, en daar is een reden voor: de regels eromheen zijn strenger en beter bekend. Wil je specifiek weten hoe die klok werkt, dan gaat onze gids over [hoe lang een paspoort geldig blijft voor reizen](https://traveldocumentvault.com/nl/blog/how-long-is-passport-valid-for-travel/) in op de eis van resterende geldigheidsmaanden waar mensen bij het inchecken tegenaan lopen. Het rijbewijs en het internationale rijbewijs krijgen zelden dezelfde aandacht, en dat is precies waarom die vaak verlopen.
+Het paspoort is meestal de datum die mensen wél bijhouden, en daar is een reden voor: de regels eromheen zijn strenger en beter bekend. Wil je specifiek weten hoe die klok werkt, dan gaat mijn gids over [hoe lang een paspoort geldig blijft voor reizen](https://traveldocumentvault.com/nl/blog/how-long-is-passport-valid-for-travel/) in op de eis van resterende geldigheidsmaanden waar mensen bij het inchecken tegenaan lopen. Het rijbewijs en het internationale rijbewijs krijgen zelden dezelfde aandacht, en dat is precies waarom die vaak verlopen.
 
 Dat is het praktische argument om alle drie de data op één plek bij te houden. Travel Document Vault, te vinden in de [App Store](https://apps.apple.com/app/apple-store/id6757014877?pt=128401792&ct=blog&mt=8) en op [Google Play](https://play.google.com/store/apps/details?id=com.mustafahafeez.traveldocumentvault&referrer=utm_source%3Dtraveldocumentvault.com%26utm_medium%3Dweb%26utm_campaign%3Dblog%26utm_content%3Dblog), bewaart de documenten op je eigen apparaat en houdt elke opgeslagen vervaldatum apart bij. Je kunt de vervaldatum van het internationale rijbewijs naast die van je rijbewijs en paspoort controleren.
 
 ## Check de datum van je rijbewijs vóór die van je internationale rijbewijs
 
-Wij zouden dit in deze volgorde checken, en de datum van je rijbewijs vóór alles wat op het internationale rijbewijs staat gedrukt.
+Ik zou dit in deze volgorde checken, en de datum van je rijbewijs vóór alles wat op het internationale rijbewijs staat gedrukt.
 
 **Of je überhaupt een internationaal rijbewijs nodig hebt.** [Sommige landen accepteren je eigen rijbewijs zonder meer](https://www.gov.uk/driving-abroad), en het land waar je rijdt bepaalt de eis, niet het land dat je rijbewijs heeft afgegeven.
 
@@ -100,7 +100,7 @@ Zoek uit welke instantie internationale rijbewijzen afgeeft in het land dat je r
 
 Pak vandaag je rijbewijs en, als je die hebt, je internationale rijbewijs, en leg de twee vervaldatums naast elkaar. Bij een Weens internationaal rijbewijs is de datum die het eerst komt de datum waarop het echt eindigt.
 
-**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. We controleren wat we publiceren, en we kunnen er alsnog naast zitten of verouderd zijn. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
+**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. Ik controleer wat ik publiceer, maar ik kan ernaast zitten of informatie kan verouderd raken. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
 
 Officiële bronnen
 

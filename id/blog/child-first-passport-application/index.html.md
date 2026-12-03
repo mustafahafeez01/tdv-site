@@ -24,7 +24,7 @@ Yang membuat permohonan pertama kali berbeda adalah Anda harus membuktikan ident
 
 Dua hal ini sering tertukar, dan masing-masing penting karena alasan berbeda. **Persetujuan untuk mengajukan** berarti kedua orang tua setuju anak sebaiknya memiliki paspor. **Persetujuan untuk bepergian** berarti kedua orang tua setuju anak boleh melakukan perjalanan tertentu, yang mungkin perlu Anda buktikan di perbatasan jika bepergian tanpa orang tua lainnya.
 
-Artikel ini membahas persetujuan untuk pengajuan. Perbedaan ini penting karena Anda mungkin memerlukan salah satunya tanpa yang lain. Seorang anak bisa memiliki paspor yang sah karena kedua orang tua setuju untuk menerbitkannya, tetapi itu tidak otomatis berarti kedua orang tua menyetujui setiap perjalanan. Lihat panduan kami tentang [surat izin perjalanan anak](https://traveldocumentvault.com/id/blog/child-travel-consent-letter/) dan [bepergian dengan anak tanpa kedua orang tua](https://traveldocumentvault.com/id/blog/travelling-child-without-both-parents/) untuk sisi perjalanannya.
+Artikel ini membahas persetujuan untuk pengajuan. Perbedaan ini penting karena Anda mungkin memerlukan salah satunya tanpa yang lain. Seorang anak bisa memiliki paspor yang sah karena kedua orang tua setuju untuk menerbitkannya, tetapi itu tidak otomatis berarti kedua orang tua menyetujui setiap perjalanan. Lihat panduan saya tentang [surat izin perjalanan anak](https://traveldocumentvault.com/id/blog/child-travel-consent-letter/) dan [bepergian dengan anak tanpa kedua orang tua](https://traveldocumentvault.com/id/blog/travelling-child-without-both-parents/) untuk sisi perjalanannya.
 
 ## Secara Umum, Semua Orang yang Memiliki Tanggung Jawab Orang Tua Harus Setuju
 

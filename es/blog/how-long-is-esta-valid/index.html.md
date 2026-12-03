@@ -47,7 +47,7 @@ No existe la prórroga. La CBP dice que las autorizaciones existentes no se pued
 
 La CBP enumera cuatro situaciones en las que necesitas una nueva autorización de viaje:
 
-- **Un pasaporte nuevo.** La CBP dice que un pasaporte nuevo, o cualquier cambio en los datos de tu pasaporte, significa volver a solicitarla. Nuestro artículo sobre cómo [renovar el pasaporte antes de que caduque](https://traveldocumentvault.com/es/blog/renew-passport-before-expiry/) explica qué más cambia con un número de pasaporte nuevo.
+- **Un pasaporte nuevo.** La CBP dice que un pasaporte nuevo, o cualquier cambio en los datos de tu pasaporte, significa volver a solicitarla. Mi artículo sobre cómo [renovar el pasaporte antes de que caduque](https://traveldocumentvault.com/es/blog/renew-passport-before-expiry/) explica qué más cambia con un número de pasaporte nuevo.
 - **Un cambio de nombre.**
 - **Un cambio de país de nacionalidad.**
 - **Una respuesta distinta** a cualquiera de las preguntas de elegibilidad de sí o no de la solicitud.
@@ -78,7 +78,7 @@ Ahí es también donde compruebas un estado. Elige «Check ESTA Status» (compro
 
 La normativa estadounidense no exige mostrar una página de ESTA impresa para viajar. La CBP sigue recomendando imprimir una copia para tus archivos, y nosotros iríamos un paso más allá y guardaríamos la aprobación también en algún sitio accesible desde el móvil. Contiene el número de solicitud y la fecha de caducidad, las dos cosas que querrás si alguna vez necesitas comprobar un estado o planear el siguiente viaje.
 
-## Qué comprobaríamos el día en que reservas un viaje a Estados Unidos
+## Qué comprobaría el día en que reservas un viaje a Estados Unidos
 
 Cuatro comprobaciones llevan unos minutos:
 
@@ -91,7 +91,7 @@ Cuatro comprobaciones llevan unos minutos:
 
 [La aprobación significa que cumples los requisitos para viajar](https://www.cbp.gov/travel/international-visitors/esta) dentro del programa de exención de visado, no que vayas a ser admitido, ya que esa decisión la toman los agentes de la CBP a tu llegada.
 
-**Antes de confiar en esto:** es un blog, no una fuente oficial. Las normas y los detalles cambian, y tu situación puede ser distinta. Comprobamos lo que publicamos, pero aun así podemos equivocarnos o quedarnos desactualizados. Si algo de esto importa para tus planes, confírmalo con la autoridad que se encarga del asunto antes de actuar.
+**Antes de confiar en esto:** es un blog, no una fuente oficial. Las normas y los detalles cambian, y tu situación puede ser distinta. Compruebo lo que publico, pero puedo equivocarme o la información puede quedarse desactualizada. Si algo de esto importa para tus planes, confírmalo con la autoridad que se encarga del asunto antes de actuar.
 
 Fuentes oficiales
 

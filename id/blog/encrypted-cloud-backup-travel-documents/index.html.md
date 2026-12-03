@@ -10,7 +10,7 @@ Source: https://traveldocumentvault.com/id/blog/encrypted-cloud-backup-travel-do
 
 - **"Cadangan terenkripsi" baru berarti sesuatu setelah Anda tahu siapa yang memegang kuncinya.** Jika perusahaan bisa membaca dokumen Anda, enkripsi itu hanya menjaga dokumen dari orang asing, bukan dari perusahaan itu sendiri.
 - Cadangan yang dienkripsi di ponsel Anda sebelum diunggah akan sampai ke cloud sebagai data yang tidak bisa dibaca. Penyedia penyimpanan hanya memegang ciphertext, bukan paspor Anda.
-- **Tanpa akun berarti tanpa reset kata sandi.** Jika Anda kehilangan kode pemulihan dan akses ke semua perangkat yang masih bisa membuka vault, kami tidak bisa memulihkan cadangan terenkripsi. Itu adalah kompromi yang memang disengaja.
+- **Tanpa akun berarti tanpa reset kata sandi.** Jika Anda kehilangan kode pemulihan dan akses ke semua perangkat yang masih bisa membuka vault, saya tidak bisa memulihkan cadangan terenkripsi. Itu adalah kompromi yang memang disengaja.
 - Tulis kode itu sebelum Anda bergantung pada cadangan, simpan jauh dari ponsel, dan baca ulang sekali untuk memastikan tulisannya masih jelas terbaca.
 - Cadangan bawaan sistem ponsel memasang ulang aplikasi tetapi tidak bisa mengembalikan dokumen Anda, karena cadangan sistem tidak memindahkan kunci enkripsi yang terikat pada perangkat.
 
@@ -38,7 +38,7 @@ Jadi pertanyaan yang layak diajukan pada aplikasi mana pun cukup singkat: **siap
 
 Travel Document Vault tidak memerlukan akun aplikasi untuk menyimpan dokumen di perangkat Anda. Fitur opsional [cadangan cloud](https://traveldocumentvault.com/id/cloud-backup/) memerlukan Pro dan kode pemulihan Anda untuk membuka kunci enkripsi cloud. Aplikasi membuat kode 24 karakter ini saat Anda mengatur PIN. Vault terenkripsi itu kemudian dikirim ke **iCloud Anda sendiri di iPhone dan iPad, atau Google Drive Anda sendiri di Android**, bukan ke kami.
 
-Konsekuensinya tidak terelakkan. **Jika Anda kehilangan kode pemulihan dan akses ke semua perangkat yang masih bisa membuka vault, kami tidak bisa memulihkan cadangan terenkripsi.** Tidak ada tautan reset, karena tidak ada akun untuk menautkannya. Tidak ada tiket dukungan yang bisa memulihkannya, karena kami memang tidak pernah memegangnya dan sama sekali tidak bisa menebaknya.
+Konsekuensinya tidak terelakkan. **Jika Anda kehilangan kode pemulihan dan akses ke semua perangkat yang masih bisa membuka vault, saya tidak bisa memulihkan cadangan terenkripsi.** Tidak ada tautan reset, karena tidak ada akun untuk menautkannya. Tidak ada tiket dukungan yang bisa memulihkannya, karena kami memang tidak pernah memegangnya dan sama sekali tidak bisa menebaknya.
 
 Itu terdengar keras kalau dituliskan, dan lebih baik jujur soal ini daripada menguburnya di halaman pengaturan. Ini kompromi yang sama seperti kunci rumah: gembok baru berguna karena tidak ada tukang kunci mana pun di dunia yang menyimpan cadangannya, dan itulah tepatnya alasan mengapa kehilangan kunci Anda menjadi masalah Anda sendiri.
 
@@ -59,7 +59,7 @@ Foto paspor Anda di galeri foto biasa atau folder yang tersinkron akan sampai da
 
 Vault yang dienkripsi di perangkat sebelum diunggah akan sampai sebagai ciphertext. Orang yang berhasil membobol akun cloud hanya menemukan file yang tidak bisa dibukanya. Perlindungan itu melekat pada file itu sendiri, bukan bergantung pada akun tempat file itu berlabuh.
 
-Itu sebabnya versi jujur dari pertanyaan "apakah cloud aman" adalah: cloud itu hanya alamat pengiriman, bukan model keamanan. Yang penting adalah kondisi file itu saat sampai di sana. Kalau harus memilih satu pengaturan bawaan, kami akan memilih yang mengenkripsi file sebelum file itu meninggalkan ponsel. [Perbandingan tempat-tempat utama orang menyimpan pindaian paspor](https://traveldocumentvault.com/id/blog/safest-way-to-store-passport-digitally/) kami membahas kelebihan dan kekurangan masing-masing.
+Itu sebabnya versi jujur dari pertanyaan "apakah cloud aman" adalah: cloud itu hanya alamat pengiriman, bukan model keamanan. Yang penting adalah kondisi file itu saat sampai di sana. Kalau harus memilih satu pengaturan bawaan, saya akan memilih yang mengenkripsi file sebelum file itu meninggalkan ponsel. [Perbandingan tempat-tempat utama orang menyimpan pindaian paspor](https://traveldocumentvault.com/id/blog/safest-way-to-store-passport-digitally/) saya membahas kelebihan dan kekurangan masing-masing.
 
 | Yang Anda cadangkan | Kondisi saat tiba | Siapa yang bisa membacanya | Jika akun dibobol |
 |---|---|---|---|
@@ -106,7 +106,7 @@ Satu catatan terakhir soal ekspektasi. Cadangan adalah lapisan keamanan, dan tid
 
 Tidak ada yang dramatis dari semua ini, dan justru itulah intinya. Keluarga yang bisa menghadapi ponsel yang dicuri di luar negeri dengan baik hampir tidak pernah mereka yang bereaksi cemerlang saat itu terjadi. Mereka adalah yang menghabiskan dua puluh menit yang biasa-biasa saja di meja dapur dua minggu sebelumnya. Kalau Anda belum melakukannya, aktifkan cadangan Anda hari ini dan catat di mana kode pemulihan disimpan.
 
-**Sebelum Anda mengandalkan ini:** ini blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Kami memeriksa apa yang kami terbitkan, dan tetap bisa keliru atau ketinggalan zaman. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
+**Sebelum Anda mengandalkan ini:** ini blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Saya memeriksa apa yang saya terbitkan, tetapi tetap bisa keliru atau informasinya bisa kedaluwarsa. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
 
 Sumber resmi
 
@@ -120,7 +120,7 @@ Artinya salinan diacak di ponsel Anda sebelum dikirim ke mana pun, menggunakan k
 
 ### Apa yang terjadi jika saya kehilangan kunci cadangan saya?
 
-Jika Anda kehilangan kode pemulihan dan akses ke semua perangkat yang masih bisa membuka vault, kami tidak bisa memulihkan cadangan terenkripsi. Tidak ada akun, tidak ada reset kata sandi, dan tidak ada jalur dukungan yang bisa memulihkannya, karena kode pemulihan memang tidak pernah sampai ke kami sejak awal. Itu adalah kompromi yang sengaja dipilih, agar tidak ada pihak lain pun yang bisa membaca dokumen Anda. Tulis kode itu sebelum Anda mengandalkan cadangan, simpan di tempat yang terpisah dari ponsel Anda, dan baca ulang sekali untuk memastikan Anda benar-benar bisa membacanya.
+Jika Anda kehilangan kode pemulihan dan akses ke semua perangkat yang masih bisa membuka vault, saya tidak bisa memulihkan cadangan terenkripsi. Tidak ada akun, tidak ada reset kata sandi, dan tidak ada jalur dukungan yang bisa memulihkannya, karena kode pemulihan memang tidak pernah sampai ke kami sejak awal. Itu adalah kompromi yang sengaja dipilih, agar tidak ada pihak lain pun yang bisa membaca dokumen Anda. Tulis kode itu sebelum Anda mengandalkan cadangan, simpan di tempat yang terpisah dari ponsel Anda, dan baca ulang sekali untuk memastikan Anda benar-benar bisa membacanya.
 
 ### Apakah cadangan cloud aman untuk pindaian paspor?
 

@@ -66,7 +66,7 @@ Os EUA têm regras próprias para a renovação de um passaporte expirado, inclu
 
 O [governo do Canadá](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/renew-adult-passport.html) permite a renovação se o seu último passaporte era um passaporte de adulto emitido quando tinha pelo menos 16 anos. Também tem de ter sido emitido nos 15 anos anteriores ao pedido e ter validade de 5 ou 10 anos. Pode [renovar online](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/renew-adult-passport/submit-form-fees/renew-online.html) se o seu passaporte expirar nos próximos seis meses ou já tiver expirado, desde que a sua morada e endereço postal estejam no Canadá. Os passaportes de crianças não podem ser renovados, por isso uma criança precisa de um novo pedido.
 
-Se o seu passaporte expirou há anos, veja primeiro a data de emissão, porque o limite de 15 anos nos EUA e no Canadá conta a partir da emissão, não da expiração. Depois verifique os prazos atuais antes de reservar, algo que o nosso guia sobre [quanto tempo demora a renovação do passaporte](https://traveldocumentvault.com/pt/blog/how-long-does-passport-renewal-take/) detalha país a país.
+Se o seu passaporte expirou há anos, veja primeiro a data de emissão, porque o limite de 15 anos nos EUA e no Canadá conta a partir da emissão, não da expiração. Depois verifique os prazos atuais antes de reservar, algo que o meu guia sobre [quanto tempo demora a renovação do passaporte](https://traveldocumentvault.com/pt/blog/how-long-does-passport-renewal-take/) detalha país a país.
 
 ## Outros Problemas de Passaporte Que Afastam Viajantes
 
@@ -108,7 +108,7 @@ A causa raiz é normalmente a mesma: sem lembrete em lugar. Defina um lembrete d
 
 Faça isto para cada passaporte no seu agregado separadamente. Os passaportes infantis expiram mais rápido — muitas vezes 5 anos versus 10 para adultos — e são os mais frequentemente omitidos. **Tire hoje todos os passaportes da gaveta e verifique a data de expiração, não apenas a página da fotografia.**
 
-**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verificamos o que publicamos e ainda assim podemos estar errados ou desatualizados. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
+**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verifico o que publico, mas posso enganar-me ou a informação pode ficar desatualizada. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
 
 Fontes oficiais
 

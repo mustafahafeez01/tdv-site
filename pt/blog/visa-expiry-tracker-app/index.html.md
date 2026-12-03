@@ -75,9 +75,9 @@ Dada a complexidade acima, uma boa aplicação de rastreamento de visto precisa 
 4. **Para viagem Schengen, mantenha um registo de datas de entrada e saída.** Utilize a calculadora oficial da Comissão Europeia para verificar os seus dias restantes antes de qualquer viagem que se siga a viagem recente em Schengen.
 5. **Defina um lembrete pelo menos 2 semanas antes do seu prazo de permanência máxima.** Isto dá-lhe tempo para arranjar uma partida sem pressa, especialmente se as opções de transporte no seu destino são limitadas.
 
-Verifique hoje a validade do seu passaporte face às datas do seu visto: mesmo um visto válido não o fará passar se o seu passaporte expirar demasiado cedo após a sua partida planeada, que é exatamente a incompatibilidade que o nosso guia para a [regra do passaporte de 6 meses](https://traveldocumentvault.com/pt/blog/passport-expiry-6-month-rule/) explica.
+Verifique hoje a validade do seu passaporte face às datas do seu visto: mesmo um visto válido não o fará passar se o seu passaporte expirar demasiado cedo após a sua partida planeada, que é exatamente a incompatibilidade que o meu guia para a [regra do passaporte de 6 meses](https://traveldocumentvault.com/pt/blog/passport-expiry-6-month-rule/) explica.
 
-**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verificamos o que publicamos e ainda assim podemos estar errados ou desatualizados. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
+**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verifico o que publico, mas posso enganar-me ou a informação pode ficar desatualizada. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
 
 Fontes oficiais
 

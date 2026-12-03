@@ -104,7 +104,7 @@ Keep your own passport and visa dates on your phone, with reminders before they 
 
 ![Get it on Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
 
-**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. We check what we publish, and we can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
+**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. I check what I publish, and I can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
 
 Official sources
 

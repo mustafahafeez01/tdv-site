@@ -46,7 +46,7 @@ Ada beberapa hal yang perlu dipastikan sebelum Anda pergi. [Layanan cepat atau p
 
 Paspor yang rusak juga biasanya berarti Anda harus mengajukan permohonan langsung, bukan lewat pos. Di beberapa negara, kantor yang menangani kasus mendesak sama sekali berbeda dari kantor yang hanya menerima permohonan biasa, dan datang ke loket yang salah akan menghabiskan satu hari yang mungkin tidak Anda miliki.
 
-Mulai proses ini begitu Anda menemukan kerusakannya. **Kami tidak akan menunda bahkan satu hari pun untuk menghubungi mereka.** Memesan penerbangan dan berharap proses perpanjangan selesai tepat waktu adalah taruhan yang sering gagal, terutama pada musim panas ketika kantor paspor sedang sangat sibuk.
+Mulai proses ini begitu Anda menemukan kerusakannya. **Saya tidak akan menunda bahkan satu hari pun untuk menghubungi mereka.** Memesan penerbangan dan berharap proses perpanjangan selesai tepat waktu adalah taruhan yang sering gagal, terutama pada musim panas ketika kantor paspor sedang sangat sibuk.
 
 ## Di Gerbang, Kejujuran Menjaga Pilihan Anda Tetap Terbuka
 
@@ -89,7 +89,7 @@ Pindai paspor Anda hari ini, sebelum Anda membutuhkannya.
 
 Setelah paspor baru Anda tiba, Anda dapat [memantau tanggal kedaluwarsanya bersama tanggal kedaluwarsa paspor anggota keluarga yang lain](https://traveldocumentvault.com/id/blog/family-passport-management/).
 
-**Sebelum Anda mengandalkan ini:** ini blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Kami memeriksa apa yang kami terbitkan, dan tetap bisa keliru atau ketinggalan zaman. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
+**Sebelum Anda mengandalkan ini:** ini blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Saya memeriksa apa yang saya terbitkan, tetapi tetap bisa keliru atau informasinya bisa kedaluwarsa. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
 
 Sumber resmi
 

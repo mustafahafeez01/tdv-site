@@ -36,7 +36,7 @@ Prüfen Sie überall, bevor Sie das Schlimmste annehmen – Jackentaschen, jedes
 
 ## Schritt 2: Erstatten Sie sofort eine Polizeianzeige
 
-Gehen Sie zur nächsten Polizeiwache und melden Sie den Pass als verloren oder gestohlen. Ihr Versicherer wird den Bericht meist für einen Anspruch verlangen, und manche Botschaften fragen danach, aber nicht alle: [Die kanadische Regierung](https://travel.gc.ca/assistance/if-things-go-wrong/stolen-belongings) etwa sagt, er sei für den Passersatz nicht erforderlich. Wir würden die Anzeige möglichst innerhalb einer Stunde erstatten, solange die Einzelheiten noch frisch in Erinnerung sind.
+Gehen Sie zur nächsten Polizeiwache und melden Sie den Pass als verloren oder gestohlen. Ihr Versicherer wird den Bericht meist für einen Anspruch verlangen, und manche Botschaften fragen danach, aber nicht alle: [Die kanadische Regierung](https://travel.gc.ca/assistance/if-things-go-wrong/stolen-belongings) etwa sagt, er sei für den Passersatz nicht erforderlich. Ich würde die Anzeige möglichst innerhalb einer Stunde erstatten, solange die Einzelheiten noch frisch in Erinnerung sind.
 
 Fragen Sie nach einer schriftlichen Kopie mit einem Aktenzeichen. Fragen Sie nach einer englischen Fassung oder Übersetzung, falls möglich. Machen Sie ein Foto davon und bewahren Sie mehrere Kopien sicher auf.
 
@@ -82,7 +82,7 @@ Wenn Sie einen Pass in Thailand verlieren, der ein gültiges Mehrfach-Einreise-V
 
 Sobald Sie Ihr Notfallreisedokument haben, bestätigen Sie die Ausreiseanforderungen mit der örtlichen Einwanderung falls nötig, buchen Sie dann um oder bestätigen Sie Ihre Heimreise. Sobald Sie zurück sind, beantragen Sie einen vollständigen Passersatz durch Ihre offizielle Passbehörde und scannen ihn gemeinsam mit Ihren übrigen Reisedokumenten noch am Tag seines Eintreffens in ein verschlüsseltes Backup.
 
-**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Wir prüfen, was wir veröffentlichen, und können trotzdem falsch liegen oder veraltet sein. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
+**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Ich prüfe, was ich veröffentliche. Trotzdem können sich Fehler einschleichen oder Angaben veralten. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
 
 Offizielle Quellen
 

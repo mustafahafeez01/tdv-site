@@ -94,7 +94,7 @@ Mantén todos estos en un lugar accesible. El pánico de hurgar en tu teléfono 
 
 Si todavía no lo has montado, empieza hoy: escanea la página de la foto de cada pasaporte de la casa, incluso los que aún tienen años de validez, y guarda las copias en un único lugar cifrado antes de reservar el próximo viaje.
 
-**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Revisamos lo que publicamos, y aun así podemos equivocarnos o quedarnos desactualizados. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
+**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Compruebo lo que publico, pero puedo equivocarme o la información puede quedarse desactualizada. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
 
 Fuentes oficiales
 

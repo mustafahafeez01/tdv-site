@@ -77,7 +77,7 @@ Bahkan keluarga yang sudah siap dengan baik pun membuat kesalahan yang menyebabk
 2. **Tanggal perjalanan yang samar.** Frasa seperti "musim panas 2026" terlalu luas. Gunakan tanggal keberangkatan dan kembali yang pasti.
 3. **Tidak ditandatangani oleh orang tua yang tidak ikut serta.** Surat yang hanya ditandatangani oleh orang tua yang bepergian tidak berguna. Kedua orang tua (atau wali hukum) harus menandatangani jika keduanya memiliki hak asuh hukum.
 4. **Notarisasi yang hilang saat diperlukan.** Jika surat dengan tanda tangan yang disaksikan diminta, surat tanpa saksi mungkin ditolak.
-5. **Tanda tangan usang.** Kami menyarankan membawa surat yang baru ditandatangani.
+5. **Tanda tangan usang.** Saya menyarankan membawa surat yang baru ditandatangani.
 6. **Nomor paspor atau nama anak yang salah.** Bahkan ketidakcocokan kecil menimbulkan kecurigaan dan menyebabkan penundaan.
 7. **Daftar tujuan yang tidak lengkap.** Jika surat menyebutkan "Eropa" tetapi tidak menyebutkan negara spesifik, surat itu dapat ditolak.
 8. **Tidak ada pernyataan izin yang tegas.** Surat harus dengan jelas menyatakan bahwa orang tua yang tidak ikut serta menyetujui perjalanan spesifik ini.
@@ -123,7 +123,7 @@ Pada hari-hari sebelum keberangkatan, lakukan daftar periksa ini:
 
 Periksa daftar ini sebelum Anda meninggalkan rumah, bukan di meja check-in, karena nomor paspor yang berubah adalah detail yang paling sering terlewat oleh keluarga.
 
-**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Kami memeriksa apa yang kami terbitkan, dan tetap bisa keliru atau ketinggalan zaman. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
+**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Saya memeriksa apa yang saya terbitkan, tetapi tetap bisa keliru atau informasinya bisa kedaluwarsa. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
 
 Sumber resmi
 
@@ -148,7 +148,7 @@ Petugas perbatasan dapat menolak masuk atau mencegah anak bepergian. Alasan peno
 
 ### Berapa lama surat izin perjalanan anak berlaku?
 
-Tidak ada masa berlaku yang seragam. Panduan Kanada tidak menetapkan batas waktu. Kami menyarankan membawa surat yang baru ditandatangani, idealnya dalam beberapa bulan terakhir, dan memeriksa aturan negara tujuan. Jika paspor anak diperbarui, buat surat baru karena surat lama mencantumkan nomor paspor lama.
+Tidak ada masa berlaku yang seragam. Panduan Kanada tidak menetapkan batas waktu. Saya menyarankan membawa surat yang baru ditandatangani, idealnya dalam beberapa bulan terakhir, dan memeriksa aturan negara tujuan. Jika paspor anak diperbarui, buat surat baru karena surat lama mencantumkan nomor paspor lama.
 
 ### Bisakah surat izin perjalanan anak disimpan secara digital?
 

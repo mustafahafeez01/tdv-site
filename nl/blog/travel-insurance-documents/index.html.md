@@ -16,7 +16,7 @@ Source: https://traveldocumentvault.com/nl/blog/travel-insurance-documents/
 
 ![ouder en slaperig kind zitten 's nachts in een stille kliniekwachtkamer terwijl de ouder rustig hun verzekeringspolis op een gloeiend telefoonscherm leest](https://traveldocumentvault.com/blog/travel-insurance-documents/cover.jpg)
 
-Wij zouden vóór vertrek je reisverzekeringsdocumenten offline opslaan en een papieren back-up meenemen, met je polisnummer, bewijs van dekking en het nummer van de alarmcentrale bij elkaar. Hier lees je wat je bewaart, hoe je offline toegang test en waar je de instructies voor claims vindt, inclusief de openingstijden van de alarmcentrale.
+Ik zou vóór vertrek je reisverzekeringsdocumenten offline opslaan en een papieren back-up meenemen, met je polisnummer, bewijs van dekking en het nummer van de alarmcentrale bij elkaar. Hier lees je wat je bewaart, hoe je offline toegang test en waar je de instructies voor claims vindt, inclusief de openingstijden van de alarmcentrale.
 
 ## Wat gebeurt er als je je verzekering nodig hebt
 
@@ -60,9 +60,9 @@ Bewaar je documenten op drie plekken, zodat je een back-up hebt.
 
 ### Offline op je telefoon
 
-Download de PDF rechtstreeks naar je telefoon, zodat de volledige polis daar is opgeslagen. Maak screenshots van belangrijke gegevens, zoals je polisnummer en het nummer van de alarmcentrale. Wij zouden beide vóór het inpakken testen: zet wifi en mobiele data uit en open het volledige document en de screenshots in de apps die je gebruikt.
+Download de PDF rechtstreeks naar je telefoon, zodat de volledige polis daar is opgeslagen. Maak screenshots van belangrijke gegevens, zoals je polisnummer en het nummer van de alarmcentrale. Ik zou beide vóór het inpakken testen: zet wifi en mobiele data uit en open het volledige document en de screenshots in de apps die je gebruikt.
 
-Wij zouden de map Verzekering - deze reis noemen en vóór vertrek even oefenen om hem terug te vinden.
+Ik zou de map Verzekering - deze reis noemen en vóór vertrek even oefenen om hem terug te vinden.
 
 ### Cloud met offline toegang
 
@@ -144,7 +144,7 @@ Dit is wat je doet voordat je vlucht:
 
 Probeer vóór het inpakken elke kopie terug te vinden. Zet wifi en mobiele data nog eens uit en open de opgeslagen bestanden om zeker te weten dat ze offline beschikbaar zijn.
 
-**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. We controleren wat we publiceren, en we kunnen er alsnog naast zitten of verouderd zijn. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
+**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. Ik controleer wat ik publiceer, maar ik kan ernaast zitten of informatie kan verouderd raken. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
 
 Officiële bronnen
 

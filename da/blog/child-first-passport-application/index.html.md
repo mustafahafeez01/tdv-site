@@ -24,7 +24,7 @@ Det, der gør en førstegangsansøgning anderledes, er, at du beviser barnets id
 
 Disse to ting bliver ofte forvekslet, og de betyder noget af forskellige grunde. **Samtykke til at ansøge** betyder, at begge forældre er enige om, at barnet skal have et pas. **Samtykke til at rejse** betyder, at begge forældre er enige om, at barnet skal på en bestemt tur – hvilket du måske skal bevise ved grænsen, hvis du rejser uden den anden forælder.
 
-Denne artikel handler om samtykket til ansøgningen. Sondringen betyder noget, fordi du måske har brug for det ene uden det andet. Et barn kan have et gyldigt pas, som begge forældre gik med til at udstede, men det betyder ikke automatisk, at begge forældre har samtykket til hver eneste tur. Se vores guide til [samtykkebrev til børns rejser](https://traveldocumentvault.com/da/blog/child-travel-consent-letter/) og [at rejse uden begge forældre](https://traveldocumentvault.com/da/blog/travelling-child-without-both-parents/) for rejsesiden af sagen.
+Denne artikel handler om samtykket til ansøgningen. Sondringen betyder noget, fordi du måske har brug for det ene uden det andet. Et barn kan have et gyldigt pas, som begge forældre gik med til at udstede, men det betyder ikke automatisk, at begge forældre har samtykket til hver eneste tur. Se min guide til [samtykkebrev til børns rejser](https://traveldocumentvault.com/da/blog/child-travel-consent-letter/) og [at rejse uden begge forældre](https://traveldocumentvault.com/da/blog/travelling-child-without-both-parents/) for rejsesiden af sagen.
 
 ## Som udgangspunkt skal alle med forældreansvar give samtykke
 
@@ -68,7 +68,7 @@ Det er her, mange førstegangsansøgninger går galt. En baby eller et lille bar
 - Legetøj eller genstande i baggrunden (fjern dem først).
 - Den ensfarvede baggrund er ikke tydeligt synlig bag barnets hoved (træd et skridt tilbage, eller juster vinklen).
 
-Falder babyen i søvn eller græder under forsøgene, så stop og prøv igen en anden gang. Dit pasudstedende kontor har set alle variationer af dette. Vi ville altid vælge et roligt nyt forsøg frem for at presse et sløret foto igennem. Kontoret vil hellere se et klart billede af en vågen baby end et forhastet af et barn, der er ked af det.
+Falder babyen i søvn eller græder under forsøgene, så stop og prøv igen en anden gang. Dit pasudstedende kontor har set alle variationer af dette. Jeg ville altid vælge et roligt nyt forsøg frem for at presse et sløret foto igennem. Kontoret vil hellere se et klart billede af en vågen baby end et forhastet af et barn, der er ked af det.
 
 ## At underskrive alene kræver som regel juridisk dokumentation
 

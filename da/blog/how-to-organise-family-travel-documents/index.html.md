@@ -26,7 +26,7 @@ Denne guide dækker hele systemet; vil I have mere om ét bestemt område, som f
 
 Det afhænger af, hvor I skal hen, men for de fleste internationale familierejser er listen længere end folk regner med. Her er kernelisten, og den starter med de identitetsdokumenter, alle har brug for:
 
-- Pas til hvert familiemedlem (tjek gyldigheden op mod destinationens indrejseregler, i god tid før I booker; vi ville starte tre måneder før afrejse)
+- Pas til hvert familiemedlem (tjek gyldigheden op mod destinationens indrejseregler, i god tid før I booker; jeg ville starte tre måneder før afrejse)
 - Visa, hvis destinationslandet kræver det
 - Nationale ID-kort, hvis de accepteres i stedet for pas (Schengen-rejser for EU-borgere)
 
@@ -97,7 +97,7 @@ Her er mønstret, der fanger familier: I fornyer jeres eget pas, opdaterer kalen
 - **Regneark:** Virker godt, hvis I rent faktisk vedligeholder det. Én række pr. dokument pr. person, udløbsdatoen, og en formel, der markerer alt, der udløber inden for 12 måneder.
 - **Dedikeret app:** Travel Document Vault planlægger paspåmindelser fra otte måneder før udløb med advarsler med tættere intervaller. Scan et pas, og bekræft eller indtast udløbsdatoen; I vælger selv, om påmindelser skal slås til.
 
-Alle tre metoder virker, men vi ville som udgangspunkt vælge den, der sender påmindelsen automatisk, for et regneark hjælper kun, hvis I husker at åbne det. Det vigtigste er at vælge den, der passer til, hvordan I allerede gør tingene, og rent faktisk holde fast i den.
+Alle tre metoder virker, men jeg ville som udgangspunkt vælge den, der sender påmindelsen automatisk, for et regneark hjælper kun, hvis I husker at åbne det. Det vigtigste er at vælge den, der passer til, hvordan I allerede gør tingene, og rent faktisk holde fast i den.
 
 ## Tjekliste før afrejse for familier
 
@@ -126,7 +126,7 @@ Kør denne tjekliste igennem, når I booker – ikke aftenen før afrejse. Det e
 
 Hvis I ikke allerede har gjort det, så vælg det ene sted, passene skal bo, og sæt i dag en udløbspåmindelse for det dokument, der er tættest på at udløbe.
 
-**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Vi kontrollerer det, vi udgiver, og vi kan stadig tage fejl eller være forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
+**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Jeg tjekker det, jeg udgiver, men oplysninger kan stadig være forkerte eller forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
 
 Officielle kilder
 
@@ -142,7 +142,7 @@ Grunddokumenterne til international familierejse er pas, visum (hvis det kræves
 
 ### Er det sikkert at gemme digitale kopier af rejsedokumenter?
 
-Digitale kopier er nyttige som backup, men erstatter ikke originalerne ved grænsekontrol. Hvor sikkert det er, afhænger helt af, hvor I opbevarer dem – krypterede apps på enheden er langt sikrere end et almindeligt fotobibliotek eller ukrypteret cloud-lagring. Vores guide til [den sikreste måde at gemme et pas digitalt](https://traveldocumentvault.com/da/blog/safest-way-to-store-passport-digitally/) sammenligner de vigtigste muligheder.
+Digitale kopier er nyttige som backup, men erstatter ikke originalerne ved grænsekontrol. Hvor sikkert det er, afhænger helt af, hvor I opbevarer dem – krypterede apps på enheden er langt sikrere end et almindeligt fotobibliotek eller ukrypteret cloud-lagring. Min guide til [den sikreste måde at gemme et pas digitalt](https://traveldocumentvault.com/da/blog/safest-way-to-store-passport-digitally/) sammenligner de vigtigste muligheder.
 
 ### Hvad er den bedste måde at organisere pas for en familie?
 

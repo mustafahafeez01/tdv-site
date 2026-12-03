@@ -77,7 +77,7 @@ Problemen met de belichting kunnen tot afwijzing leiden. Schaduwen op het gezich
 
 Raamlicht is je beste optie. Ga loodrecht op het raam staan voor een gelijkmatige belichting van je gezicht en om harde schaduwen onder je ogen of aan één kant te voorkomen. Bewolkte dagen werken bijzonder goed omdat de wolken het licht gelijkmatig verstrooien zonder de felheid van direct zonlicht. Vermijd fotograferen rond het middaguur in fel zonlicht, wat vaak onflatteuze schaduwen creëert en je doet knijpen met je ogen.
 
-Gebruik nooit de flitser van je telefoon. Flits creëert vaak harde schaduwen, wast de huidtint uit en veroorzaakt vaak rode ogen. Is je kamer donker, kom dan dichter bij het raam of kies een ander moment van de dag. Wij zouden de foto opnieuw maken bij goed licht voordat we hem indienen.
+Gebruik nooit de flitser van je telefoon. Flits creëert vaak harde schaduwen, wast de huidtint uit en veroorzaakt vaak rode ogen. Is je kamer donker, kom dan dichter bij het raam of kies een ander moment van de dag. Ik zou de foto opnieuw maken bij goed licht voordat we hem indienen.
 
 Gebruik een statief of zet je telefoon tegen een stabiel voorwerp, zodat je beide handen vrij hebt om je gezicht correct te positioneren. Dit zorgt er ook voor dat de camera recht staat en op je gezicht is scherpgesteld. Moet je de telefoon zelf vasthouden, laat dan iemand anders de foto nemen om cameratrilling en een scheve uitsnede te voorkomen.
 
@@ -91,7 +91,7 @@ De meeste moderne smartphonecamera's hebben ruim voldoende resolutie voor een pa
 
 - **Schaduwen op het gezicht:** Veroorzaakt door zijlicht of felle lichtbronnen. Ga loodrecht op een raam staan voor gelijkmatige belichting, en controleer of je oren en jukbeenderen gelijkmatig belicht zijn.
 - **Onjuiste fotoafmetingen:** De foto komt niet overeen met de specificatie van je land (eisen verschillen per land). GOV.UK zegt dat je digitale foto's voor het VK die je met je eigen toestel maakt niet mag bijsnijden.
-- **Glimlachen of een ongebruikelijke uitdrukking:** GOV.UK vereist doorgaans een neutrale gezichtsuitdrukking, met een uitzondering voor kinderen jonger dan 6 jaar. Wij zouden vooraf een rustige, rechte blik oefenen voor een spiegel – streef naar serieus, niet streng.
+- **Glimlachen of een ongebruikelijke uitdrukking:** GOV.UK vereist doorgaans een neutrale gezichtsuitdrukking, met een uitzondering voor kinderen jonger dan 6 jaar. Ik zou vooraf een rustige, rechte blik oefenen voor een spiegel – streef naar serieus, niet streng.
 - **Bril met glans:** Glans op de glazen verbergt je ogen. Doe je bril af of pas de hoek aan om reflectie te voorkomen. Sommige instanties, waaronder de Britse, vragen je geen bril te dragen tenzij het niet anders kan, dus controleer eerst de actuele regels van je instantie.
 - **Wazige of onscherpe foto:** Beweging of scherpstelproblemen tijdens het maken van de foto. Gebruik een statief of stabiel voorwerp om je telefoon te ondersteunen, tik op het scherm om op je gezicht scherp te stellen, en vermijd elke beweging tijdens de opname.
 - **Verkeerde achtergrond:** Gekleurde achtergrond, patroon of ongelijke witte achtergrond. Een effen, licht posterbord of laken in de kleur die je instantie voorschrijft werkt het best – zorg dat er geen zichtbare textuur of schaduwen zijn.
@@ -103,7 +103,7 @@ GOV.UK zegt dat je digitale foto's die je met je eigen toestel maakt niet mag bi
 
 ### Bijsnijtools
 
-Wij zouden de instructies van de instantie over het formaat volgen voordat we een bijsnijtool gebruiken. GOV.UK zegt dat je digitale foto's die je met je eigen toestel maakt niet mag bijsnijden.
+Ik zou de instructies van de instantie over het formaat volgen voordat we een bijsnijtool gebruiken. GOV.UK zegt dat je digitale foto's die je met je eigen toestel maakt niet mag bijsnijden.
 
 ### Printen versus digitaal indienen
 
@@ -123,7 +123,7 @@ Als je instantie thuisfoto's toestaat, zorg dan dat je het volgende klaar hebt s
 
 Als je instantie thuisfoto's toestaat en je goed daglicht bij een raam hebt, zouden we het thuis proberen. Ben je niet zeker van je opstelling, of zit je krap in de tijd, dan zouden we een fotoaanbieder vragen naar de levertijd en of die de fotoregels van je instantie volgt.
 
-**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. We controleren wat we publiceren, en we kunnen er alsnog naast zitten of verouderd zijn. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
+**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. Ik controleer wat ik publiceer, maar ik kan ernaast zitten of informatie kan verouderd raken. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
 
 Officiële bronnen
 

@@ -94,7 +94,7 @@ Gardez tous ces éléments dans un seul endroit accessible. La panique de fouill
 
 Si vous ne l'avez pas encore fait, commencez dès aujourd'hui : scannez la page photo de chaque passeport de la maison, même ceux qui ont encore des années devant eux, et rangez les copies au même endroit chiffré avant de réserver le prochain voyage.
 
-**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Nous vérifions ce que nous publions, et nous pouvons quand même nous tromper ou être dépassés. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
+**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Je vérifie ce que je publie, avec un risque d’erreur ou d’information périmée. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
 
 Sources officielles
 

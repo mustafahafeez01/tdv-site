@@ -10,7 +10,7 @@ Source: https://traveldocumentvault.com/fr/blog/us-child-passport-renewal-under-
 
 - Un passeport d'enfant américain délivré avant 16 ans **ne peut pas être renouvelé** - il faut en demander un nouveau.
 - La démarche est **la même que pour la première demande de passeport** : en personne, avec les deux parents.
-- Un passeport d'enfant est **valable cinq ans**, donc nous commencerions la demande suivante environ neuf mois avant son expiration.
+- Un passeport d'enfant est **valable cinq ans**, donc je commencerais la demande suivante environ neuf mois avant son expiration.
 - Les deux parents doivent participer, sauf si l'un donne son **consentement écrit notarié** ou en cas de preuve d'autorité exclusive.
 - À 16 ou 17 ans, l'adolescent fait la demande en personne et peut signer sa propre demande, mais un parent peut tout de même devoir donner son consentement.
 - Un passeport délivré à 16 ans ou plus est valable dix ans et peut généralement être renouvelé comme celui d'un adulte.
@@ -27,7 +27,7 @@ Un passeport délivré à un enfant de moins de 16 ans est valable cinq ans à p
 
 ![Schéma comparant les passeports américains selon l'âge. Moins de 16 ans : valable cinq ans, ne peut pas être renouvelé, nouvelle demande en personne avec les deux parents. À 16 ou 17 ans : valable dix ans ; un passeport délivré avant 16 ans signifie refaire une demande, et un parent signe une déclaration ou assiste au rendez-vous. Si le dernier passeport a été délivré à 16 ans ou plus, le renouvellement peut être possible](https://traveldocumentvault.com/blog/us-child-passport-renewal-under-16/child-passport-route-fr.jpg) Seize ans, la limite : avant, chaque nouveau passeport repart de zéro.
 
-Le moment précis des 16 ans compte plus que ce que la plupart des parents imaginent. Un passeport délivré à 15 ans reste un passeport d'enfant : cinq ans, et pas de renouvellement à l'expiration. Un passeport délivré quelques mois plus tard, après l'anniversaire, est valable dix ans et peut généralement être renouvelé comme celui d'un adulte. Une courte attente peut transformer un passeport de cinq ans en passeport de dix ans, donc en l'absence de voyage prévu, nous vérifierions la date d'anniversaire avant de prendre rendez-vous pour un jeune de 15 ans.
+Le moment précis des 16 ans compte plus que ce que la plupart des parents imaginent. Un passeport délivré à 15 ans reste un passeport d'enfant : cinq ans, et pas de renouvellement à l'expiration. Un passeport délivré quelques mois plus tard, après l'anniversaire, est valable dix ans et peut généralement être renouvelé comme celui d'un adulte. Une courte attente peut transformer un passeport de cinq ans en passeport de dix ans, donc en l'absence de voyage prévu, je vérifierais la date d'anniversaire avant de prendre rendez-vous pour un jeune de 15 ans.
 
 ## Pourquoi le renouvellement par courrier et en ligne ne s'applique pas
 
@@ -63,11 +63,11 @@ Le passeport délivré à 16 ou 17 ans est valable dix ans. À son expiration, l
 
 ## Planifier la prochaine demande
 
-Les documents à fournir suivent le même processus qu'une première demande de passeport d'enfant, donc notre article sur [la demande du premier passeport d'un enfant](https://traveldocumentvault.com/fr/blog/child-first-passport-application/) est l'endroit où vérifier la liste complète et les règles de consentement. Les frais dépendent de l'âge de l'enfant, et le département d'État publie les montants et délais de traitement actuels, qui changent, donc vérifiez les deux avant de prendre rendez-vous.
+Les documents à fournir suivent le même processus qu'une première demande de passeport d'enfant, donc mon article sur [la demande du premier passeport d'un enfant](https://traveldocumentvault.com/fr/blog/child-first-passport-application/) est l'endroit où vérifier la liste complète et les règles de consentement. Les frais dépendent de l'âge de l'enfant, et le département d'État publie les montants et délais de traitement actuels, qui changent, donc vérifiez les deux avant de prendre rendez-vous.
 
-Avec plusieurs enfants, les dates se décalent. Des passeports délivrés à quelques années d'écart nécessitent chacun la participation des deux parents, à des moments séparés, à moins d'anticiper. Quand le passeport d'un enfant arrive à échéance, nous vérifierions aussi celui des autres, pour qu'un second rendez-vous commun n'arrive jamais par surprise.
+Avec plusieurs enfants, les dates se décalent. Des passeports délivrés à quelques années d'écart nécessitent chacun la participation des deux parents, à des moments séparés, à moins d'anticiper. Quand le passeport d'un enfant arrive à échéance, je vérifierais aussi celui des autres, pour qu'un second rendez-vous commun n'arrive jamais par surprise.
 
-Ce qui fait la différence, c'est de commencer tôt. Nous commencerions environ neuf mois avant l'expiration du passeport d'un enfant : assez de temps pour trouver un rendez-vous que les deux parents peuvent honorer, faire signer une éventuelle déclaration notariée, et avoir encore le temps si quelque chose doit être refait. Notre article sur [le moment où renouveler un passeport avant son expiration](https://traveldocumentvault.com/fr/blog/renew-passport-before-expiry/) détaille ce calendrier.
+Ce qui fait la différence, c'est de commencer tôt. Je commencerais environ neuf mois avant l'expiration du passeport d'un enfant : assez de temps pour trouver un rendez-vous que les deux parents peuvent honorer, faire signer une éventuelle déclaration notariée, et avoir encore le temps si quelque chose doit être refait. Mon article sur [le moment où renouveler un passeport avant son expiration](https://traveldocumentvault.com/fr/blog/renew-passport-before-expiry/) détaille ce calendrier.
 
 Sources officielles
 

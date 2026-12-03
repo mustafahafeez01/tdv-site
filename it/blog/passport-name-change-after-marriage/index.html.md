@@ -58,7 +58,7 @@ In questo ordine non resti mai senza un passaporto utilizzabile nel periodo che 
 
 Per alcune coppie fare domanda in anticipo ha comunque senso. Se il viaggio è tra molti mesi, non richiede un visto da ottenere prima e vuoi il nuovo nome sul passaporto, la strada del passaporto con data posticipata funziona. Prenota solo quando hai il passaporto in mano.
 
-Se dopo le nozze il tuo cognome sarà diverso da quello dei tuoi figli, è una situazione comune alle frontiere e di solito facile da spiegare. La nostra guida a [viaggiare con un figlio senza entrambi i genitori](https://traveldocumentvault.com/it/blog/travelling-child-without-both-parents/) spiega cosa portare con sé.
+Se dopo le nozze il tuo cognome sarà diverso da quello dei tuoi figli, è una situazione comune alle frontiere e di solito facile da spiegare. La mia guida a [viaggiare con un figlio senza entrambi i genitori](https://traveldocumentvault.com/it/blog/travelling-child-without-both-parents/) spiega cosa portare con sé.
 
 Fonti ufficiali
 

@@ -10,7 +10,7 @@ Source: https://traveldocumentvault.com/blog/encrypted-cloud-backup-travel-docum
 
 - **"Encrypted backup" only means something once you know who holds the key.** If the company can read your documents, the encryption is guarding them from strangers, not from the company.
 - A backup encrypted on your phone before upload reaches the cloud as unreadable data. The storage provider holds ciphertext, not your passport.
-- **No account means no password reset.** Lose the recovery code and access to every device that can still open the vault and we cannot recover the encrypted backup. That is the deliberate trade.
+- **No account means no password reset.** Lose the recovery code and access to every device that can still open the vault and I cannot recover the encrypted backup. That is the deliberate trade.
 - Write the code down before you depend on the backup, keep it away from the phone, and read it back once to check it is legible.
 - A system device backup reinstalls the app but cannot bring your documents back, because system backups do not transfer the device-bound encryption key.
 
@@ -34,11 +34,11 @@ So the question worth asking of any app is short: **who holds the key?** Everyth
 
 ![Two columns compared side by side: a photo backup arriving in the cloud still readable with the company holding the key, next to an encrypted backup arriving as scrambled blocks with the key staying on the phone](https://traveldocumentvault.com/blog/encrypted-cloud-backup-travel-documents/encrypted-backup-figure.jpg) Same cloud, different answer. The file goes up either way; what changes is who can open it.
 
-## The Recovery Code, and Why We Can't Reset It
+## The Recovery Code, and Why I Can't Reset It
 
 Travel Document Vault needs no app account to store documents on your device. Its optional [cloud backup](https://traveldocumentvault.com/cloud-backup/) requires Pro and your recovery code, which protects the cloud encryption key. The app creates this 24-character code when you set your PIN. The encrypted vault then goes to **your own iCloud** on iPhone and iPad, or **your own Google Drive** on Android, rather than to us.
 
-The consequence is unavoidable. If you lose the recovery code and access to every device that can still open the vault, **we cannot recover the encrypted backup**. There is no reset link, because there is no account to attach it to. There is no support ticket that recovers it, because we have never held it and cannot begin to guess it.
+The consequence is unavoidable. If you lose the recovery code and access to every device that can still open the vault, **I cannot recover the encrypted backup**. There is no reset link, because there is no account to attach it to. There is no support ticket that recovers it, because I have never held it and cannot begin to guess it.
 
 That sounds harsh written down, and it is worth being honest about it rather than burying it in a settings screen. It is the same trade you make with a house key: the lock is only worth having because no locksmith on earth keeps a spare, and that is exactly why losing yours is your problem.
 
@@ -55,11 +55,11 @@ So treat the code as the one thing to get right:
 
 It depends completely on what reaches the cloud. That's a question about the app you're using, not about the cloud itself.
 
-A photo of your passport in an ordinary photo library or a synced folder arrives readable. It sits in an account protected by a password you may have reused. Depending on the service, it may be indexed or shown as a thumbnail, and anyone who gets into that account sees a clean copy of the identity page. We went through what that exposure actually looks like in [storing a passport in Google Photos](https://traveldocumentvault.com/blog/is-it-safe-to-store-passport-in-google-photos/). That is a genuine risk, and it is the setup most families are running without ever having chosen it.
+A photo of your passport in an ordinary photo library or a synced folder arrives readable. It sits in an account protected by a password you may have reused. Depending on the service, it may be indexed or shown as a thumbnail, and anyone who gets into that account sees a clean copy of the identity page. I went through what that exposure actually looks like in [storing a passport in Google Photos](https://traveldocumentvault.com/blog/is-it-safe-to-store-passport-in-google-photos/). That is a genuine risk, and it is the setup most families are running without ever having chosen it.
 
 A vault encrypted on the device before upload arrives as ciphertext. Someone who breaks into the cloud account finds a file they cannot open. The protection travels with the file rather than depending on the account it lands in.
 
-Which is why the honest version of "is the cloud safe" is: the cloud is a delivery address, not a security model. What matters is the state the file is in when it gets there. If we had to pick a default, we'd pick whichever setup encrypts the file before it leaves the phone. Our [comparison of the main places people keep passport scans](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/) goes through the trade-offs of each one.
+Which is why the honest version of "is the cloud safe" is: the cloud is a delivery address, not a security model. What matters is the state the file is in when it gets there. If I had to pick a default, I'd pick whichever setup encrypts the file before it leaves the phone. Our [comparison of the main places people keep passport scans](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/) goes through the trade-offs of each one.
 
 | What you back up | State on arrival | Who can read it | If the account is breached |
 |---|---|---|---|
@@ -112,7 +112,7 @@ Keep your own passport and visa dates on your phone, with reminders before they 
 
 ![Get it on Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
 
-**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. We check what we publish, and we can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
+**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. I check what I publish, and I can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
 
 Official sources
 
@@ -126,7 +126,7 @@ It means the copy is scrambled on your phone before it goes anywhere, using a ke
 
 ### What happens if I lose my backup key?
 
-If you lose the recovery code and access to every device that can still open the vault, we cannot recover the encrypted backup. There is no account, no password reset, and no support route that recovers it, because the recovery code never reaches us in the first place. That is the deliberate trade for nobody else being able to read your documents either. Write the code down before you rely on the backup, keep it somewhere separate from your phone, and read it back once to check you can.
+If you lose the recovery code and access to every device that can still open the vault, I cannot recover the encrypted backup. There is no account, no password reset, and no support route that recovers it, because the recovery code never reaches us in the first place. That is the deliberate trade for nobody else being able to read your documents either. Write the code down before you rely on the backup, keep it somewhere separate from your phone, and read it back once to check you can.
 
 ### Is cloud backup safe for passport scans?
 

@@ -47,7 +47,7 @@ Il n'existe aucune prolongation. La CBP indique que les autorisations existantes
 
 La CBP liste quatre situations où une nouvelle autorisation de voyage est nécessaire :
 
-- **Un nouveau passeport.** La CBP indique qu'un nouveau passeport, ou toute modification des informations de votre passeport, signifie refaire une demande. Notre article sur le fait de [renouveler son passeport avant son expiration](https://traveldocumentvault.com/fr/blog/renew-passport-before-expiry/) détaille ce qui change d'autre avec un nouveau numéro de passeport.
+- **Un nouveau passeport.** La CBP indique qu'un nouveau passeport, ou toute modification des informations de votre passeport, signifie refaire une demande. Mon article sur le fait de [renouveler son passeport avant son expiration](https://traveldocumentvault.com/fr/blog/renew-passport-before-expiry/) détaille ce qui change d'autre avec un nouveau numéro de passeport.
 - **Un changement de nom.**
 - **Un changement de pays de nationalité.**
 - **Une réponse modifiée** à l'une des questions d'éligibilité par oui ou non de la demande.
@@ -78,7 +78,7 @@ C'est aussi là que vous vérifiez un statut. Choisissez « Check ESTA Status »
 
 La réglementation américaine n'exige pas de présenter une page ESTA imprimée pour voyager. La CBP recommande néanmoins d'en imprimer une copie pour vos archives, et nous irions encore plus loin en conservant aussi l'approbation quelque part d'accessible sur votre téléphone. Elle contient le numéro de la demande et la date d'expiration, les deux informations dont vous aurez besoin si vous devez un jour vérifier un statut ou planifier le prochain voyage.
 
-## Ce que nous vérifierions le jour où vous réservez un voyage aux États-Unis
+## Ce que je vérifierais le jour où vous réservez un voyage aux États-Unis
 
 Quatre vérifications prennent quelques minutes :
 
@@ -91,7 +91,7 @@ Quatre vérifications prennent quelques minutes :
 
 [L'approbation signifie que vous êtes éligible à voyager](https://www.cbp.gov/travel/international-visitors/esta) dans le cadre du programme d'exemption de visa, pas que vous serez admis, puisque cette décision revient aux agents de la CBP à votre arrivée.
 
-**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Nous vérifions ce que nous publions, et nous pouvons quand même nous tromper ou être dépassés. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
+**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Je vérifie ce que je publie, avec un risque d’erreur ou d’information périmée. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
 
 Sources officielles
 

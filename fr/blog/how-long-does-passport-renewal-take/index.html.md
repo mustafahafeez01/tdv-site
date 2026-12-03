@@ -109,7 +109,7 @@ Vous avez un voyage prévu dans les prochaines semaines et votre passeport est s
 
 Sortez votre propre passeport aujourd'hui et vérifiez combien de mois il lui reste réellement par rapport à votre prochain voyage. Si cet écart paraît juste, prenez-le comme le signal pour lancer le renouvellement dès maintenant plutôt qu'à l'approche du départ.
 
-**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Nous vérifions ce que nous publions, et nous pouvons quand même nous tromper ou être dépassés. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
+**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Je vérifie ce que je publie, avec un risque d’erreur ou d’information périmée. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
 
 Sources officielles
 

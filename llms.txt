@@ -17,6 +17,7 @@ Every page listed below is also available as clean markdown: append `index.html.
 - [Homepage](https://traveldocumentvault.com/index.html.md)
 - [Features](https://traveldocumentvault.com/features/index.html.md)
 - [Why Us](https://traveldocumentvault.com/why-us/index.html.md)
+- [Compare travel document apps](https://traveldocumentvault.com/compare/index.html.md)
 - [Pricing (one-time purchase, no subscription)](https://traveldocumentvault.com/pricing/index.html.md)
 - [FAQ](https://traveldocumentvault.com/faq/index.html.md)
 - [Blog](https://traveldocumentvault.com/blog/index.html.md)

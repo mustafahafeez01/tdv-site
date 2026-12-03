@@ -59,7 +59,7 @@ Uma fotografia do seu passaporte numa biblioteca de fotos comum ou numa pasta si
 
 Um cofre encriptado no dispositivo antes do envio chega como texto cifrado. Quem invadir a conta na cloud encontra um ficheiro que não consegue abrir. A proteção viaja com o ficheiro, em vez de depender da conta onde este acaba por ficar.
 
-É por isso que a versão honesta de "a cloud é segura" é esta: a cloud é um endereço de entrega, não um modelo de segurança. O que importa é o estado em que o ficheiro chega até lá. Se tivéssemos de escolher uma opção por defeito, escolheríamos a configuração que encripta o ficheiro antes de ele sair do telemóvel. A nossa [comparação dos principais sítios onde as pessoas guardam digitalizações do passaporte](https://traveldocumentvault.com/pt/blog/safest-way-to-store-passport-digitally/) percorre as vantagens e desvantagens de cada um.
+É por isso que a versão honesta de "a cloud é segura" é esta: a cloud é um endereço de entrega, não um modelo de segurança. O que importa é o estado em que o ficheiro chega até lá. Se tivéssemos de escolher uma opção por defeito, escolheria a configuração que encripta o ficheiro antes de ele sair do telemóvel. A nossa [comparação dos principais sítios onde as pessoas guardam digitalizações do passaporte](https://traveldocumentvault.com/pt/blog/safest-way-to-store-passport-digitally/) percorre as vantagens e desvantagens de cada um.
 
 | O que guarda | Estado à chegada | Quem o consegue ler | Se a conta for comprometida |
 |---|---|---|---|
@@ -106,7 +106,7 @@ Uma última nota sobre expectativas. A cópia de segurança é uma camada de pro
 
 Nada disto é dramático, e essa é precisamente a ideia. As famílias que lidam bem com um telemóvel roubado no estrangeiro quase nunca são as que reagiram de forma brilhante. São as que passaram vinte minutos sem grande importância à mesa da cozinha duas semanas antes. Se ainda não o fez, configure hoje a sua cópia de segurança e escreva onde guarda o código de recuperação.
 
-**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verificamos o que publicamos e ainda assim podemos estar errados ou desatualizados. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
+**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verifico o que publico, mas posso enganar-me ou a informação pode ficar desatualizada. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
 
 Fontes oficiais
 

@@ -17,7 +17,7 @@ Source: https://traveldocumentvault.com/blog/how-long-is-esta-valid/
 
 ![A parent and two children seen from behind at home looking out a window, holding a US passport and travel documents, one child pointing ahead, gold accent on the passport spine](https://traveldocumentvault.com/blog/how-long-is-esta-valid/cover.jpg)
 
-An ESTA typically lasts two years from the day it's approved, or until the passport it's linked to expires, whichever comes first. If you already hold one, the fee change on 16 October 2026 doesn't touch it, and you only pay the new amount when you next apply. The one thing we'd do today is look up the expiry date on every ESTA in the family, because each person's clock runs on its own.
+An ESTA typically lasts two years from the day it's approved, or until the passport it's linked to expires, whichever comes first. If you already hold one, the fee change on 16 October 2026 doesn't touch it, and you only pay the new amount when you next apply. The one thing I'd do today is look up the expiry date on every ESTA in the family, because each person's clock runs on its own.
 
 ## Your ESTA ends at two years or when your passport does
 
@@ -25,7 +25,7 @@ An ESTA typically lasts two years from the day it's approved, or until the passp
 
 ![Diagram of when an ESTA stops working: it ends after 2 years or when your passport expires, whichever comes first. Everyone needs their own, babies and children too, each on their own passport. A new passport, new name or new citizenship means applying again](https://traveldocumentvault.com/blog/how-long-is-esta-valid/esta-clock.jpg) One clock per traveller, and it never outlives the passport.
 
-CBP also emails the address on your application when your ESTA is due to expire within the next 30 days. We wouldn't rely on that email alone: it can land in spam or an old inbox, so note the date somewhere you'll see it when you book.
+CBP also emails the address on your application when your ESTA is due to expire within the next 30 days. I wouldn't rely on that email alone: it can land in spam or an old inbox, so note the date somewhere you'll see it when you book.
 
 Inside those two years, one ESTA covers as many trips as you like. Each visit under the [Visa Waiver Program](https://www.cbp.gov/travel/international-visitors/visa-waiver-program) is still limited to 90 days or less, and CBP is clear that a two-year approval doesn't mean a two-year stay.
 
@@ -47,7 +47,7 @@ There's no extension. CBP says existing authorisations can't be extended, and yo
 
 CBP lists four situations where you need a new travel authorisation:
 
-- **A new passport.** CBP says a new passport, or any change to your passport information, means applying again. Our post on [renewing before your passport expires](https://traveldocumentvault.com/blog/renew-passport-before-expiry/) covers what else changes with a new passport number.
+- **A new passport.** CBP says a new passport, or any change to your passport information, means applying again. My post on [renewing before your passport expires](https://traveldocumentvault.com/blog/renew-passport-before-expiry/) covers what else changes with a new passport number.
 - **A change of name.**
 - **A change of country of citizenship.**
 - **A changed answer** to any of the yes-or-no eligibility questions on the application.
@@ -76,9 +76,9 @@ That's also where you check a status. Choose "Check ESTA Status", then "Check In
 
 ## Keep a copy of the approval, even though nobody asks for it
 
-US regulations don't require you to show a printed ESTA page to travel. CBP still recommends printing a copy for your records, and we'd go one step further and keep the approval somewhere you can reach on your phone too. It has the application number and the expiry date, which are the two things you'll want if you ever need to check a status or plan the next trip.
+US regulations don't require you to show a printed ESTA page to travel. CBP still recommends printing a copy for your records, and I'd go one step further and keep the approval somewhere you can reach on your phone too. It has the application number and the expiry date, which are the two things you'll want if you ever need to check a status or plan the next trip.
 
-## What we'd check the day you book a US trip
+## What I'd check the day you book a US trip
 
 Four checks take a few minutes:
 
@@ -97,7 +97,7 @@ Keep your own passport and visa dates on your phone, with reminders before they 
 
 ![Get it on Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
 
-**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. We check what we publish, and we can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
+**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. I check what I publish, and I can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
 
 Official sources
 

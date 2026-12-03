@@ -66,7 +66,7 @@ USA har sine egne betingelser for fornyelse af et udløbet pas, herunder en græ
 
 [Canadas regering](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/renew-adult-passport.html) lader dig forny, hvis dit sidste pas var et voksenpas, udstedt da du var mindst 16 år. Det skal også have været udstedt inden for 15 år fra din ansøgningsdato og have en gyldighed på 5 eller 10 år. Du kan [forny online](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/renew-adult-passport/submit-form-fees/renew-online.html), hvis dit pas udløber inden for de næste seks måneder eller allerede er udløbet, forudsat at din hjemme- og postadresse er i Canada. Børnepas kan ikke fornyes, så et barn har brug for en ny ansøgning.
 
-Er dit pas udløbet for år tilbage, så tjek udstedelsesdatoen først, fordi 15-års-grænsen i USA og Canada tælles fra udstedelsen, ikke fra udløbet. Tjek derefter de aktuelle sagsbehandlingstider, før du booker, hvilket vores guide til [hvor lang tid en pasfornyelse tager](https://traveldocumentvault.com/da/blog/how-long-does-passport-renewal-take/) dækker land for land.
+Er dit pas udløbet for år tilbage, så tjek udstedelsesdatoen først, fordi 15-års-grænsen i USA og Canada tælles fra udstedelsen, ikke fra udløbet. Tjek derefter de aktuelle sagsbehandlingstider, før du booker, hvilket min guide til [hvor lang tid en pasfornyelse tager](https://traveldocumentvault.com/da/blog/how-long-does-passport-renewal-take/) dækker land for land.
 
 ## Andre pasproblemer, der får rejsende afvist
 
@@ -108,7 +108,7 @@ Grundårsagen er som regel den samme: ingen påmindelse sat op. Sæt en udløbsp
 
 Gør dette for hvert pas i din husstand hver for sig. Børns pas udløber hurtigere (ofte 5 år mod 10 for voksne) og er dem, der oftest bliver overset. **Tag hvert pas frem i dag, og tjek udløbsdatoen, ikke kun fotosiden.**
 
-**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Vi kontrollerer det, vi udgiver, og vi kan stadig tage fejl eller være forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
+**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Jeg tjekker det, jeg udgiver, men oplysninger kan stadig være forkerte eller forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
 
 Officielle kilder
 

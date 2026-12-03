@@ -123,7 +123,7 @@ Se a sua autoridade permitir fotos em casa, certifique-se de que tem o seguinte 
 
 Se a sua autoridade permitir fotos em casa e tiver boa luz natural de janela, nós experimentaríamos tirar a fotografia em casa. Se não confia na sua configuração ou tem um prazo apertado, perguntaríamos a um serviço de fotografia pelo prazo de entrega e se segue as regras da sua autoridade para fotos.
 
-**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verificamos o que publicamos e ainda assim podemos estar errados ou desatualizados. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
+**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verifico o que publico, mas posso enganar-me ou a informação pode ficar desatualizada. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
 
 Fontes oficiais
 

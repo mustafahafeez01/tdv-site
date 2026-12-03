@@ -68,7 +68,7 @@ Qué típicamente necesitarás (confirma con tu embajada antes de visitar):
 
 Reporta la pérdida a tu asegurador de viaje lo antes posible. Algunas pólizas cubren los costos de reemplazo del pasaporte y, a veces, alojamiento extra si sufres retrasos. Comprueba la tuya. Guarda cada recibo para una posible reclamación, junto con el número de referencia de la denuncia policial, que las aseguradoras suelen pedir.
 
-Puedes hacer esa llamada antes si ya tienes a mano el número de póliza y la línea de emergencia 24 horas, en lugar de tenerlos enterrados en un correo al que no puedes acceder. Nuestra guía sobre [qué documentos del seguro de viaje guardar antes de partir](https://traveldocumentvault.com/es/blog/travel-insurance-documents/) enumera qué conservar sin conexión.
+Puedes hacer esa llamada antes si ya tienes a mano el número de póliza y la línea de emergencia 24 horas, en lugar de tenerlos enterrados en un correo al que no puedes acceder. Mi guía sobre [qué documentos del seguro de viaje guardar antes de partir](https://traveldocumentvault.com/es/blog/travel-insurance-documents/) enumera qué conservar sin conexión.
 
 ## Paso 6: Verifica tu Situación de Visa
 
@@ -82,7 +82,7 @@ Si pierdes un pasaporte en Tailandia que contiene una visa válida de entrada m�
 
 Una vez que tengas tu documento de viaje de emergencia, confirma los requisitos de salida con la inmigración local si es necesario, luego reserva de nuevo o confirma tu viaje a casa. Una vez de vuelta, solicita un pasaporte de reemplazo completo a través de tu autoridad de pasaportes oficial y escanéalo, junto con el resto de tus documentos de viaje, en una copia de seguridad cifrada el mismo día en que llegue.
 
-**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Revisamos lo que publicamos, y aun así podemos equivocarnos o quedarnos desactualizados. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
+**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Compruebo lo que publico, pero puedo equivocarme o la información puede quedarse desactualizada. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
 
 Fuentes oficiales
 

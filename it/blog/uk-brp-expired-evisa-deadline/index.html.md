@@ -66,7 +66,7 @@ Se hai due cittadinanze, pensa a quale passaporto userai davvero per prenotare. 
 
 ## Un passaporto rinnovato va aggiunto prima di viaggiare con esso
 
-Se hai rinnovato il passaporto, quello nuovo deve essere inserito nel tuo account prima di volare con esso, e GOV.UK dice che puoi aggiornare tu stesso il numero del passaporto e la data di scadenza nel tuo account. Con un passaporto biometrico puoi anche aggiornare tu stesso nome e cittadinanza; qualsiasi altra modifica deve essere effettuata da UK Visas and Immigration. Se il rinnovo è ancora da fare, la nostra guida su [rinnovare il passaporto prima della scadenza](https://traveldocumentvault.com/it/blog/renew-passport-before-expiry/) spiega quando iniziare, e il nuovo passaporto va direttamente nel tuo account non appena arriva.
+Se hai rinnovato il passaporto, quello nuovo deve essere inserito nel tuo account prima di volare con esso, e GOV.UK dice che puoi aggiornare tu stesso il numero del passaporto e la data di scadenza nel tuo account. Con un passaporto biometrico puoi anche aggiornare tu stesso nome e cittadinanza; qualsiasi altra modifica deve essere effettuata da UK Visas and Immigration. Se il rinnovo è ancora da fare, la mia guida su [rinnovare il passaporto prima della scadenza](https://traveldocumentvault.com/it/blog/renew-passport-before-expiry/) spiega quando iniziare, e il nuovo passaporto va direttamente nel tuo account non appena arriva.
 
 Fonti ufficiali
 

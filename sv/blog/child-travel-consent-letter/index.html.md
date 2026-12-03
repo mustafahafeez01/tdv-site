@@ -77,7 +77,7 @@ Avgifter för bestyrkning varierar mellan länder och mellan olika jurister, och
 2. **Vaga resdatum.** Fraser som "sommaren 2026" är för generella. Använd exakta avrese- och hemresedatum.
 3. **Inte undertecknat av den frånvarande föräldern.** Ett brev undertecknat bara av den resande föräldern är värdelöst. Båda föräldrarna (eller vårdnadshavarna) måste skriva under om båda har vårdnad.
 4. **Saknad bestyrkning när det krävs.** När ett bevittnat brev krävs kan ett obevittnat brev underkännas.
-5. **Föråldrad underskrift.** Vi skulle ta med ett nyligen undertecknat brev.
+5. **Föråldrad underskrift.** Jag skulle ta med ett nyligen undertecknat brev.
 6. **Fel passnummer eller barnets namn.** Även små avvikelser väcker misstankar och orsakar förseningar.
 7. **Ofullständig resmålslista.** Om brevet säger "Europa" men inte namnger specifika länder kan det nekas.
 8. **Inget uttryckligt tillståndsuttalande.** Brevet måste tydligt ange att den frånvarande föräldern samtycker till just den här resan.
@@ -123,7 +123,7 @@ Under dagarna innan avresa, gå igenom den här checklistan:
 
 Gå igenom den här listan innan du lämnar hemmet, inte vid incheckningsdisken, eftersom ett ändrat passnummer är den detalj som familjer oftast missar.
 
-**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Vi kontrollerar det vi publicerar, och vi kan ändå ha fel eller vara inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
+**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Jag kontrollerar det jag publicerar, men uppgifter kan ändå vara fel eller inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
 
 Officiella källor
 
@@ -148,7 +148,7 @@ Gränspersonal kan neka inresa eller hindra barnet från att resa vidare. Vanlig
 
 ### Hur länge gäller ett samtyckesbrev för barns resor?
 
-Det finns ingen gemensam giltighetstid. Kanadas riktlinjer anger ingen. Vi skulle ta med ett nyligen undertecknat brev, helst från de senaste månaderna, och kontrollera resmålets regler. Förnyas barnets pass behövs ett nytt brev, eftersom det gamla visar det gamla passnumret.
+Det finns ingen gemensam giltighetstid. Kanadas riktlinjer anger ingen. Jag skulle ta med ett nyligen undertecknat brev, helst från de senaste månaderna, och kontrollera resmålets regler. Förnyas barnets pass behövs ett nytt brev, eftersom det gamla visar det gamla passnumret.
 
 ### Kan man spara ett samtyckesbrev för barns resor digitalt?
 

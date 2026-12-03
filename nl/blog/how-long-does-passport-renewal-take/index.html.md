@@ -82,7 +82,7 @@ Je hebt binnenkort een reis geboekt en je paspoort staat op het punt te verlopen
 
 Pak vandaag je eigen paspoort erbij en kijk hoeveel maanden het nog heeft, afgezet tegen je volgende reis. Ziet dat verschil er krap uit, beschouw het dan als je teken om de verlenging nu te starten in plaats van vlak voor vertrek.
 
-**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. We controleren wat we publiceren, en we kunnen er alsnog naast zitten of verouderd zijn. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
+**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. Ik controleer wat ik publiceer, maar ik kan ernaast zitten of informatie kan verouderd raken. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
 
 Officiële bronnen
 

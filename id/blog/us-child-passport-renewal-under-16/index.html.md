@@ -10,7 +10,7 @@ Source: https://traveldocumentvault.com/id/blog/us-child-passport-renewal-under-
 
 - Paspor anak AS yang diterbitkan sebelum usia 16 tahun **tidak bisa diperpanjang** - Anda mengajukan paspor baru sebagai gantinya.
 - Prosesnya **sama seperti pengajuan paspor pertama**: secara langsung, dengan kedua orang tua ikut serta.
-- Paspor anak **berlaku lima tahun**, jadi kami akan memulai pengajuan berikutnya sekitar sembilan bulan sebelum habis masa berlakunya.
+- Paspor anak **berlaku lima tahun**, jadi saya akan memulai pengajuan berikutnya sekitar sembilan bulan sebelum habis masa berlakunya.
 - Kedua orang tua harus ikut serta, kecuali salah satu memberikan **surat persetujuan tertulis yang dinotariskan** atau ada bukti hak asuh tunggal.
 - Di usia 16 atau 17 tahun, remaja mengajukan secara langsung dan bisa menandatangani permohonannya sendiri, tapi orang tua mungkin masih perlu memberikan persetujuan.
 - Paspor yang diterbitkan pada usia 16 tahun atau lebih berlaku sepuluh tahun dan umumnya bisa diperpanjang seperti paspor orang dewasa.
@@ -27,7 +27,7 @@ Paspor yang diterbitkan untuk anak di bawah 16 tahun berlaku lima tahun dari tan
 
 ![Diagram perbandingan paspor AS berdasarkan usia. Di bawah 16 tahun: berlaku lima tahun, tidak bisa diperpanjang, ajukan lagi secara langsung dengan kedua orang tua. Usia 16 atau 17: berlaku sepuluh tahun; paspor yang diterbitkan sebelum usia 16 berarti harus mengajukan lagi, dan orang tua menandatangani surat atau hadir. Jika paspor terakhir diterbitkan pada usia 16 atau lebih, perpanjangan mungkin bisa dilakukan](https://traveldocumentvault.com/blog/us-child-passport-renewal-under-16/child-passport-route-id.jpg) Enam belas adalah batasnya: sebelum itu, setiap paspor baru dimulai dari awal lagi.
 
-Waktu di sekitar ulang tahun ke-16 lebih penting daripada yang diperkirakan kebanyakan orang tua. Paspor yang diterbitkan saat usia 15 tahun tetap merupakan paspor anak: lima tahun, dan tidak bisa diperpanjang saat habis. Paspor yang diterbitkan beberapa bulan kemudian, setelah ulang tahun, berlaku sepuluh tahun dan umumnya bisa diperpanjang seperti paspor orang dewasa. Menunggu sebentar bisa mengubah paspor lima tahun menjadi paspor sepuluh tahun, jadi jika belum ada rencana perjalanan, kami akan memeriksa tanggal ulang tahun sebelum memesan jadwal untuk anak berusia 15 tahun.
+Waktu di sekitar ulang tahun ke-16 lebih penting daripada yang diperkirakan kebanyakan orang tua. Paspor yang diterbitkan saat usia 15 tahun tetap merupakan paspor anak: lima tahun, dan tidak bisa diperpanjang saat habis. Paspor yang diterbitkan beberapa bulan kemudian, setelah ulang tahun, berlaku sepuluh tahun dan umumnya bisa diperpanjang seperti paspor orang dewasa. Menunggu sebentar bisa mengubah paspor lima tahun menjadi paspor sepuluh tahun, jadi jika belum ada rencana perjalanan, saya akan memeriksa tanggal ulang tahun sebelum memesan jadwal untuk anak berusia 15 tahun.
 
 ## Mengapa Perpanjangan Lewat Pos dan Online Tidak Berlaku
 
@@ -39,7 +39,7 @@ Semua orang lainnya, termasuk setiap anak di bawah 16 tahun, mengajukan secara l
 
 Anak di bawah 16 tahun harus hadir secara langsung saat mengajukan paspor, kecuali seorang pejabat senior yang berwenang menerbitkan paspor (senior passport authorizing officer) secara khusus membebaskannya. Regulasi federal juga mewajibkan kedua orang tua, atau setiap wali hukum, untuk menandatangani permohonan atas nama anak, "baik mengajukan paspor untuk pertama kalinya atau untuk perpanjangan". Setiap orang tua juga menunjukkan bukti bahwa mereka adalah orang tua atau wali anak tersebut.
 
-Jika Anda berdua tidak bisa hadir di pertemuan yang sama, orang tua yang tidak bisa hadir bisa menandatangani surat pernyataan persetujuan untuk paspor tersebut, di hadapan notaris. Orang tua yang lain membawa pernyataan itu ke pertemuan bersama anak. Kami akan mengurus pernyataan yang dinotariskan lebih awal, karena itulah bagian yang paling mungkin menghambat prosesnya.
+Jika Anda berdua tidak bisa hadir di pertemuan yang sama, orang tua yang tidak bisa hadir bisa menandatangani surat pernyataan persetujuan untuk paspor tersebut, di hadapan notaris. Orang tua yang lain membawa pernyataan itu ke pertemuan bersama anak. Saya akan mengurus pernyataan yang dinotariskan lebih awal, karena itulah bagian yang paling mungkin menghambat prosesnya.
 
 ## Apa yang Dianggap sebagai Bukti Hak Asuh Tunggal
 
@@ -51,7 +51,7 @@ Jika pengaturan hak asuh Anda tidak jelas, hubungi State Department sebelum jadw
 
 ## Keadaan Keluarga Khusus Bisa Memungkinkan Satu Orang Tua Mengajukan
 
-Regulasi mengizinkan paspor diterbitkan ketika hanya satu orang tua yang menandatangani permohonan, dalam kasus keadaan keluarga yang mendesak atau khusus. Orang tua pemohon menyerahkan surat pernyataan yang menjelaskan situasinya, dan seorang pejabat senior yang berwenang menerbitkan paspor memutuskan. Tidak ada daftar periksa yang menjamin persetujuan, jadi kami tidak akan merencanakan perjalanan berdasarkan jalur ini tanpa berbicara dengan State Department terlebih dahulu.
+Regulasi mengizinkan paspor diterbitkan ketika hanya satu orang tua yang menandatangani permohonan, dalam kasus keadaan keluarga yang mendesak atau khusus. Orang tua pemohon menyerahkan surat pernyataan yang menjelaskan situasinya, dan seorang pejabat senior yang berwenang menerbitkan paspor memutuskan. Tidak ada daftar periksa yang menjamin persetujuan, jadi saya tidak akan merencanakan perjalanan berdasarkan jalur ini tanpa berbicara dengan State Department terlebih dahulu.
 
 ## Usia 16 atau 17: Pengajuan Baru, tapi Remaja Bisa Menandatangani Sendiri
 
@@ -63,11 +63,11 @@ Paspor yang diterbitkan pada usia 16 atau 17 tahun berlaku sepuluh tahun. Saat h
 
 ## Merencanakan Pengajuan Berikutnya
 
-Dokumen pendukung mengikuti proses yang sama seperti pengajuan paspor pertama anak, jadi panduan kami tentang [mengajukan paspor pertama anak](https://traveldocumentvault.com/id/blog/child-first-passport-application/) adalah tempat untuk memeriksa daftar lengkap dan aturan persetujuan. Biaya tergantung usia anak, dan State Department mempublikasikan jumlah dan waktu pemrosesan saat ini, yang bisa berubah, jadi periksa keduanya sebelum Anda memesan jadwal.
+Dokumen pendukung mengikuti proses yang sama seperti pengajuan paspor pertama anak, jadi panduan saya tentang [mengajukan paspor pertama anak](https://traveldocumentvault.com/id/blog/child-first-passport-application/) adalah tempat untuk memeriksa daftar lengkap dan aturan persetujuan. Biaya tergantung usia anak, dan State Department mempublikasikan jumlah dan waktu pemrosesan saat ini, yang bisa berubah, jadi periksa keduanya sebelum Anda memesan jadwal.
 
-Dengan lebih dari satu anak, tanggalnya akan berjauhan. Paspor yang diterbitkan dengan jarak beberapa tahun masing-masing memerlukan kedua orang tua, pada waktu yang berbeda, kecuali Anda merencanakannya. Saat paspor satu anak mendekati tanggal habis berlaku, kami akan memeriksa paspor anak-anak lainnya juga, sehingga pertemuan bersama kedua kalinya tidak pernah datang sebagai kejutan.
+Dengan lebih dari satu anak, tanggalnya akan berjauhan. Paspor yang diterbitkan dengan jarak beberapa tahun masing-masing memerlukan kedua orang tua, pada waktu yang berbeda, kecuali Anda merencanakannya. Saat paspor satu anak mendekati tanggal habis berlaku, saya akan memeriksa paspor anak-anak lainnya juga, sehingga pertemuan bersama kedua kalinya tidak pernah datang sebagai kejutan.
 
-Yang membuat perbedaan adalah memulai lebih awal. Kami akan mulai sekitar sembilan bulan sebelum paspor anak habis masa berlakunya: cukup waktu untuk menemukan jadwal yang cocok untuk kedua orang tua, mendapatkan surat pernyataan yang dinotariskan, dan masih punya waktu jika ada yang perlu diulang. Panduan kami tentang [kapan memperpanjang paspor sebelum kedaluwarsa](https://traveldocumentvault.com/id/blog/renew-passport-before-expiry/) membahas waktunya lebih detail.
+Yang membuat perbedaan adalah memulai lebih awal. Saya akan mulai sekitar sembilan bulan sebelum paspor anak habis masa berlakunya: cukup waktu untuk menemukan jadwal yang cocok untuk kedua orang tua, mendapatkan surat pernyataan yang dinotariskan, dan masih punya waktu jika ada yang perlu diulang. Panduan saya tentang [kapan memperpanjang paspor sebelum kedaluwarsa](https://traveldocumentvault.com/id/blog/renew-passport-before-expiry/) membahas waktunya lebih detail.
 
 Sumber resmi
 

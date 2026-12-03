@@ -80,7 +80,7 @@ Problemer med lyset kan føre til afvisning. Skygger i ansigtet, ujævn belysnin
 
 Vinduslys er dit bedste valg. Stil dig vinkelret på vinduet for jævn belysning af ansigtet og for at undgå hårde skygger under øjnene eller langs den ene side. Overskyede dage fungerer særligt godt, fordi skyerne spreder lyset jævnt uden det hårde ved direkte sol. Undgå at fotografere midt på dagen i skarpt sollys, som har tendens til at skabe uheldige skygger og få dig til at knibe øjnene sammen.
 
-Brug aldrig din telefons kamerablitz. Blitz skaber ofte hårde skygger, udvasker hudtonen og giver ofte røde øjne. Er rummet mørkt, så flyt dig tættere på vinduet, eller vælg et andet tidspunkt på dagen. Vi ville tage billedet om i godt lys, før vi sendte det ind.
+Brug aldrig din telefons kamerablitz. Blitz skaber ofte hårde skygger, udvasker hudtonen og giver ofte røde øjne. Er rummet mørkt, så flyt dig tættere på vinduet, eller vælg et andet tidspunkt på dagen. Jeg ville tage billedet om i godt lys, før vi sendte det ind.
 
 Brug et stativ, eller lad telefonen hvile mod en stabil genstand, så du har begge hænder fri til at positionere ansigtet korrekt. Det sikrer også, at kameraet er i vater og fokuseret på ansigtet. Skal du selv holde telefonen, så bed en anden om at tage billedet for at undgå kamerarysten og skæv billedudsnit.
 
@@ -94,7 +94,7 @@ De fleste moderne mobilkameraer har rigelig opløsning til et pasfoto. Før du f
 
 - **Skygger i ansigtet:** Skyldes sidelys eller hårde lyskilder. Stil dig vinkelret på et vindue for jævn belysning, og tjek at ører og kindben er jævnt oplyst.
 - **Forkerte fotomål:** Billedet matcher ikke dit lands specifikation (kravene varierer fra land til land). GOV.UK beder ansøgere om ikke at beskære digitale fotos taget med eget udstyr til britiske pas.
-- **Smil eller usædvanligt udtryk:** GOV.UK kræver som udgangspunkt et neutralt udtryk, med en undtagelse for børn under 6 år. Vi ville øve et roligt blik lige frem foran et spejl på forhånd – sigt efter alvorligt, ikke strengt.
+- **Smil eller usædvanligt udtryk:** GOV.UK kræver som udgangspunkt et neutralt udtryk, med en undtagelse for børn under 6 år. Jeg ville øve et roligt blik lige frem foran et spejl på forhånd – sigt efter alvorligt, ikke strengt.
 - **Briller med reflekser:** Reflekser i glassene skjuler øjnene. Tag enten brillerne af, eller juster vinklen for at fjerne reflekser. Mange myndigheder, heriblandt Storbritanniens, beder dig om ikke at have briller på, medmindre det er nødvendigt, så tjek din myndigheds aktuelle regler først.
 - **Sløret eller ufokuseret billede:** Bevægelse eller fokusproblemer under optagelsen. Brug et stativ eller en stabil genstand til at støtte telefonen, tryk på skærmen for at fokusere på ansigtet, og undgå enhver bevægelse under optagelsen.
 - **Forkert baggrund:** Farvet baggrund, mønster eller ujævn baggrund. En ensfarvet, lys plakatplade eller lagen i den nuance, din myndighed kræver, fungerer bedst – sørg for, at der ikke er synlig struktur eller skygger.
@@ -106,7 +106,7 @@ GOV.UK beder ansøgere om ikke at beskære digitale fotos taget med eget udstyr;
 
 ### Beskæringsværktøjer
 
-Vi ville følge myndighedens vejledning om format, før vi brugte et beskæringsværktøj. GOV.UK beder ansøgere om ikke at beskære digitale fotos taget med eget udstyr.
+Jeg ville følge myndighedens vejledning om format, før vi brugte et beskæringsværktøj. GOV.UK beder ansøgere om ikke at beskære digitale fotos taget med eget udstyr.
 
 ### Print vs. digital indsendelse
 
@@ -126,7 +126,7 @@ Hvis din myndighed tillader fotos taget derhjemme, skal du sikre dig, at du har 
 
 Hvis din myndighed tillader fotos taget derhjemme, og du har godt vindueslys, ville vi prøve at tage billedet hjemme. Er du ikke sikker på din opsætning, eller har du travlt med en frist, ville vi spørge en fotoudbyder om leveringstid, og om de følger din myndigheds fotokrav.
 
-**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Vi kontrollerer det, vi udgiver, og vi kan stadig tage fejl eller være forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
+**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Jeg tjekker det, jeg udgiver, men oplysninger kan stadig være forkerte eller forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
 
 Officielle kilder
 

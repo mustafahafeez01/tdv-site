@@ -60,13 +60,13 @@ Voksenpas gælder som regel i 10 år, mens kørekorts gyldighed varierer meget f
 
 Ingenting fortæller dig, hvornår det korteste af dem udløber. Din kørekortmyndighed skriver til dig om kørekortet, og pas-påmindelsen, hvis du sætter en, ligger i din kalender, men det internationale kørekort har som regel ingen, der holder øje med det overhovedet, fordi det blev købt til én ferie og siden lagt i en skuffe.
 
-Passet er som regel den dato, folk holder styr på, og der er en grund til det: reglerne omkring det er strengere og bedre kendt. Vil du have detaljerne om netop det ur, gennemgår vores guide til [hvor længe et pas er gyldigt til rejser](https://traveldocumentvault.com/da/blog/how-long-is-passport-valid-for-travel/) kravene om gyldighedsmåneder, der fanger folk ved indtjekningen. Kørekortet og det internationale kort får sjældent samme opmærksomhed, og det er derfor, det er dem, der udløber.
+Passet er som regel den dato, folk holder styr på, og der er en grund til det: reglerne omkring det er strengere og bedre kendt. Vil du have detaljerne om netop det ur, gennemgår min guide til [hvor længe et pas er gyldigt til rejser](https://traveldocumentvault.com/da/blog/how-long-is-passport-valid-for-travel/) kravene om gyldighedsmåneder, der fanger folk ved indtjekningen. Kørekortet og det internationale kort får sjældent samme opmærksomhed, og det er derfor, det er dem, der udløber.
 
 Det er det praktiske argument for at holde alle tre datoer samlet ét sted. Travel Document Vault, i [App Store](https://apps.apple.com/app/apple-store/id6757014877?pt=128401792&ct=blog&mt=8) og [Google Play](https://play.google.com/store/apps/details?id=com.mustafahafeez.traveldocumentvault&referrer=utm_source%3Dtraveldocumentvault.com%26utm_medium%3Dweb%26utm_campaign%3Dblog%26utm_content%3Dblog), gemmer dokumenterne på din enhed og holder styr på hver gemt udløbsdato for sig. Du kan tjekke det internationale kørekorts udløb sammen med dit kørekort og pas.
 
 ## Tjek kørekortets dato, før du tjekker kortets dato
 
-Vi ville tjekke dem i denne rækkefølge, og kørekortets dato før alt det, der står trykt på kortet.
+Jeg ville tjekke dem i denne rækkefølge, og kørekortets dato før alt det, der står trykt på kortet.
 
 **Om du overhovedet skal bruge et internationalt kørekort.** [Nogle lande accepterer et nationalt kørekort alene](https://www.gov.uk/driving-abroad), og det er landet, du kører i, der fastsætter kravet – ikke landet, der udstedte dit kørekort.
 
@@ -100,7 +100,7 @@ Find ud af, hvilket organ der udsteder kort i det land, der udstedte dit køreko
 
 Tag i dag dit kørekort og dit internationale kørekort frem, hvis du har et, og læg de to udløbsdatoer side om side. På et Wien-kort er den, der kommer først, den dato, hvor det reelt udløber.
 
-**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Vi kontrollerer det, vi udgiver, og vi kan stadig tage fejl eller være forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du handler.
+**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Jeg tjekker det, jeg udgiver, men oplysninger kan stadig være forkerte eller forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du handler.
 
 Officielle kilder
 

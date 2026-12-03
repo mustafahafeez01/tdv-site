@@ -60,13 +60,13 @@ Los pasaportes de adultos suelen durar 10 años, mientras que la validez del car
 
 Nada te avisa de cuándo se agota el más corto de esos plazos. La autoridad que emitió tu carné te escribe sobre él, y el recordatorio del pasaporte, si lo has programado, está en tu calendario, pero del permiso normalmente no está pendiente nadie, porque se compró para unas vacaciones concretas y después se guardó en un cajón.
 
-El pasaporte suele ser la fecha que la gente sí vigila, y hay un motivo: las normas que lo rodean son más estrictas y más conocidas. Si quieres el detalle de ese calendario en concreto, nuestra guía sobre [cuánto tiempo es válido un pasaporte para viajar](https://traveldocumentvault.com/es/blog/how-long-is-passport-valid-for-travel/) repasa los requisitos de meses de validez que pillan a la gente por sorpresa en el mostrador de facturación. El carné y el permiso rara vez reciben la misma atención, y por eso son los que acaban caducando.
+El pasaporte suele ser la fecha que la gente sí vigila, y hay un motivo: las normas que lo rodean son más estrictas y más conocidas. Si quieres el detalle de ese calendario en concreto, mi guía sobre [cuánto tiempo es válido un pasaporte para viajar](https://traveldocumentvault.com/es/blog/how-long-is-passport-valid-for-travel/) repasa los requisitos de meses de validez que pillan a la gente por sorpresa en el mostrador de facturación. El carné y el permiso rara vez reciben la misma atención, y por eso son los que acaban caducando.
 
 Ese es el argumento práctico para llevar las tres fechas en un solo sitio. Travel Document Vault, disponible en [App Store](https://apps.apple.com/app/apple-store/id6757014877?pt=128401792&ct=blog&mt=8) y [Google Play](https://play.google.com/store/apps/details?id=com.mustafahafeez.traveldocumentvault&referrer=utm_source%3Dtraveldocumentvault.com%26utm_medium%3Dweb%26utm_campaign%3Dblog%26utm_content%3Dblog), guarda los documentos en tu dispositivo y controla cada fecha de caducidad guardada por separado. Puedes consultar la caducidad del permiso junto a la del carné de conducir y la del pasaporte.
 
 ## Comprueba la Fecha de Tu Carné Antes que la del Permiso
 
-Nosotros comprobaríamos esto en este orden, y la fecha del carné antes que cualquier cosa impresa en el permiso.
+Nosotros comprobaría esto en este orden, y la fecha del carné antes que cualquier cosa impresa en el permiso.
 
 **Si de verdad necesitas un permiso.** [Algunos países aceptan el carné nacional por sí solo](https://www.gov.uk/driving-abroad), y es el país en el que conduces el que fija el requisito, no el que emitió tu carné.
 
@@ -100,7 +100,7 @@ Averigua qué organismo emite los permisos en el país que emitió tu carné, y 
 
 Hoy mismo, saca tu carné y tu permiso, si tienes uno, y pon las dos fechas de caducidad una junto a otra. En un permiso de Viena, la que llegue primero es la fecha en la que de verdad termina.
 
-**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Revisamos lo que publicamos, y aun así podemos equivocarnos o quedarnos desactualizados. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
+**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Compruebo lo que publico, pero puedo equivocarme o la información puede quedarse desactualizada. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
 
 Fuentes oficiales
 

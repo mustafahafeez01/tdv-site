@@ -26,7 +26,7 @@ Den här guiden går igenom hela systemet; vill ni läsa mer om en enskild del, 
 
 Det beror på vart ni ska, men för de flesta internationella familjeresor är listan längre än man tror. Här är grundchecklistan för familjens resehandlingar, med de identitetshandlingar som alla behöver först:
 
-- Pass för varje familjemedlem (kontrollera giltigheten mot resmålets inresekrav i god tid innan du bokar; vi skulle börja tre månader i förväg)
+- Pass för varje familjemedlem (kontrollera giltigheten mot resmålets inresekrav i god tid innan du bokar; jag skulle börja tre månader i förväg)
 - Visum, om destinationslandet kräver det
 - Nationella ID-kort om de godtas i stället för pass (Schengenresor för EU-medborgare)
 
@@ -97,7 +97,7 @@ Här är mönstret som fångar familjer på sängen: ni förnyar ert eget pass, 
 - **Kalkylblad:** Fungerar bra om ni faktiskt underhåller det. En rad per handling per person, utgångsdatumet, och en formel som markerar allt som går ut inom 12 månader.
 - **Dedikerad app:** Travel Document Vault schemalägger passpåminnelser från åtta månader före utgångsdatumet, med tätare intervall när datumet närmar sig. Skanna ett pass och bekräfta eller ange utgångsdatumet; du väljer själv om du vill aktivera påminnelser.
 
-Alla tre metoderna fungerar, men vi skulle välja den som skickar påminnelsen automatiskt, eftersom ett kalkylblad bara hjälper om ni kommer ihåg att öppna det. Viktigast är att välja en som passar hur ni redan gör saker och faktiskt hålla fast vid den.
+Alla tre metoderna fungerar, men jag skulle välja den som skickar påminnelsen automatiskt, eftersom ett kalkylblad bara hjälper om ni kommer ihåg att öppna det. Viktigast är att välja en som passar hur ni redan gör saker och faktiskt hålla fast vid den.
 
 ## Checklista inför resan för familjer
 
@@ -126,7 +126,7 @@ Kör igenom den här checklistan när ni bokar – inte kvällen innan avresa. D
 
 Om ni inte redan har gjort det, välj den enda plats där passen ska bo och ställ in en påminnelse om utgångsdatum i dag för den handling som är närmast att gå ut.
 
-**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Vi kontrollerar det vi publicerar, och vi kan ändå ha fel eller vara inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
+**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Jag kontrollerar det jag publicerar, men uppgifter kan ändå vara fel eller inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
 
 Officiella källor
 
@@ -142,7 +142,7 @@ Grunddokumenten för internationella familjeresor är pass, visum (om det krävs
 
 ### Är det säkert att spara digitala kopior av resehandlingar?
 
-Digitala kopior är bra som säkerhetskopior men ersätter inte originalen vid gränskontroll. Hur säkert det är beror helt på var ni förvarar dem – krypterade appar på enheten är betydligt säkrare än ett vanligt fotobibliotek eller okrypterad molnlagring. Vår guide om [det säkraste sättet att spara ett pass digitalt](https://traveldocumentvault.com/sv/blog/safest-way-to-store-passport-digitally/) jämför de vanligaste alternativen.
+Digitala kopior är bra som säkerhetskopior men ersätter inte originalen vid gränskontroll. Hur säkert det är beror helt på var ni förvarar dem – krypterade appar på enheten är betydligt säkrare än ett vanligt fotobibliotek eller okrypterad molnlagring. Min guide om [det säkraste sättet att spara ett pass digitalt](https://traveldocumentvault.com/sv/blog/safest-way-to-store-passport-digitally/) jämför de vanligaste alternativen.
 
 ### Vad är bästa sättet att organisera passen för en familj?
 

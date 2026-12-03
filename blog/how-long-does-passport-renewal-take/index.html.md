@@ -8,7 +8,7 @@ Source: https://traveldocumentvault.com/blog/how-long-does-passport-renewal-take
 
 ## Key Takeaways
 
-- How long renewal takes depends on your country, your situation, and the season you apply in - there's no single figure that stays accurate for long, so we've deliberately left one out of this guide.
+- How long renewal takes depends on your country, your situation, and the season you apply in - there's no single figure that stays accurate for long, so I've deliberately left one out of this guide.
 - Standard processing and faster services have different timetables. Faster routes depend on where you apply and which service you qualify for.
 - A handful of situations reliably slow things down: a name change, a first adult passport, a child's application, a lost or damaged passport, extra security checks, peak season, and applying from abroad.
 - The safest approach is to apply the moment your passport's remaining validity starts to look tight, working backwards from your actual travel date rather than guessing.
@@ -22,7 +22,7 @@ There isn't a single number, and any article that hands you one is quietly betti
 
 Processing times move with staffing, application volume, and the season, so a figure that's accurate today could easily be wrong within a few months. What doesn't change nearly as often is the shape of the decision itself: standard and faster routes depend on where you apply and which service you qualify for, and a specific set of situations reliably slows an application down no matter which country issued it. That's what this guide covers, along with exactly where to look up the number that applies to you.
 
-**Heads up:** We don't quote processing times here on purpose. They shift with the season and with staffing levels, and a figure that's correct today can be wrong within a few months. Your own passport authority (HM Passport Office, the US State Department, the Australian Passport Office, or your national equivalent) publishes the current number, and that's the only source worth trusting.
+**Heads up:** I don't quote processing times here on purpose. They shift with the season and with staffing levels, and a figure that's correct today can be wrong within a few months. Your own passport authority (HM Passport Office, the US State Department, the Australian Passport Office, or your national equivalent) publishes the current number, and that's the only source worth trusting.
 
 ## Standard and Faster Renewal Routes
 
@@ -60,13 +60,13 @@ Most delays don't come from the system generally being slow. They come from a sm
 
 ## Plan Backwards from Your Trip, Not From a Stranger's Timeline
 
-Work backwards from your travel date, not forwards from today. Decide the date you'd need the new passport in hand to feel comfortable, then apply as early before that as you reasonably can, because the bigger the buffer, the less any of the delay factors above can actually hurt you. We'd rather apply the moment a trip lands on the calendar than wait until the remaining validity starts to look tight. Where you have the choice, apply before you book: if your passport is already below the validity window many destinations require, renewing first means you're booking flights against a passport you know is valid, rather than hoping the renewal lands in time to match a ticket you've already paid for.
+Work backwards from your travel date, not forwards from today. Decide the date you'd need the new passport in hand to feel comfortable, then apply as early before that as you reasonably can, because the bigger the buffer, the less any of the delay factors above can actually hurt you. I'd rather apply the moment a trip lands on the calendar than wait until the remaining validity starts to look tight. Where you have the choice, apply before you book: if your passport is already below the validity window many destinations require, renewing first means you're booking flights against a passport you know is valid, rather than hoping the renewal lands in time to match a ticket you've already paid for.
 
 Be careful about borrowing someone else's timeline, too. A friend who renewed quickly last spring was probably applying with a straightforward adult renewal, in a quiet month, with no interview flag along the way, and none of those three variables automatically apply to your case. Your situation, your season, and your country's current backlog are the only inputs worth acting on.
 
 ## Skip Blog Figures, Check the Authority Directly
 
-This is the part we deliberately leave to the people who actually run the system: HM Passport Office in the UK, the State Department in the US, the Australian Passport Office in Australia, and in Canada, Immigration, Refugees and Citizenship Canada alongside Service Canada for in-person applications. Most other countries publish an equivalent figure through their own national passport or foreign affairs authority.
+This is the part I deliberately leave to the people who actually run the system: HM Passport Office in the UK, the State Department in the US, the Australian Passport Office in Australia, and in Canada, Immigration, Refugees and Citizenship Canada alongside Service Canada for in-person applications. Most other countries publish an equivalent figure through their own national passport or foreign affairs authority.
 
 A little context helps you use that number correctly. HM Passport Office runs a digital service for eligible adults applying from inside the UK, though anyone applying from abroad uses a separate overseas service instead. [Canada offers online renewal](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/renew-adult-passport.html) for eligible applicants who are not travelling in the next 20 business days, but that's only one of the conditions for applying online. For the US and Australia, check the official site for current eligibility and how to lodge. Wherever you apply, factor in mailing time on top of whatever IRCC publishes. These authorities are worth trusting because their figures move with real, current application volume rather than a stale average, so check immediately before you apply rather than weeks ahead.
 
@@ -88,7 +88,7 @@ Keep your own passport and visa dates on your phone, with reminders before they 
 
 ![Get it on Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
 
-**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. We check what we publish, and we can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
+**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. I check what I publish, and I can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
 
 Official sources
 
@@ -99,7 +99,7 @@ Official sources
 
 ### How long does passport renewal take in the US?
 
-There's no fixed number we can give you here, because US passport processing times vary. Expedited processing may be available. If your travel is genuinely imminent, check the State Department's current urgent and emergency appointment criteria and what evidence you'll need. Check travel.state.gov for the current figure before you apply.
+There's no fixed number I can give you here, because US passport processing times vary. Expedited processing may be available. If your travel is genuinely imminent, check the State Department's current urgent and emergency appointment criteria and what evidence you'll need. Check travel.state.gov for the current figure before you apply.
 
 ### How long does passport renewal take in the UK?
 

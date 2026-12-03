@@ -52,7 +52,7 @@ Ved et krydstogt, der opfylder betingelserne, tillader reglerne nærmere angivne
 
 Det besvarer spørgsmålet om den amerikanske grænse, men det afklarer ikke alle krav til krydstogtet. Dit skib og landene på ruten kan have deres egne krav. Det [amerikanske udenrigsministeriums krydstogtsvejledning](https://travel.state.gov/en/international-travel/planning/safety-tips/cruise-ships.html) oplyser, at et krydstogtsrederi kan kræve en pasbog, selv når grænsemyndighederne ikke gør.
 
-Det amerikanske udenrigsministerium anbefaler også at medbringe en pasbog, hvis du får brug for at flyve uventet hjem. Vi ville følge det råd på et familiekrydstogt til udlandet og tjekke kravene ud fra den konkrete booking frem for, hvad der fungerede på en vens sejlads.
+Det amerikanske udenrigsministerium anbefaler også at medbringe en pasbog, hvis du får brug for at flyve uventet hjem. Jeg ville følge det råd på et familiekrydstogt til udlandet og tjekke kravene ud fra den konkrete booking frem for, hvad der fungerede på en vens sejlads.
 
 ## Flyver du indenrigs i USA? Begge dele kan bruges som ID
 
@@ -70,7 +70,7 @@ Tænk på en husstand, hvor den ene forælder jævnligt kører over den canadisk
 
 Tjek det amerikanske udenrigsministeriums gældende ansøgningsvejledning og gebyrer, før du søger. Gå især ikke ud fra, at et barns ansøgning følger fornyelsesprocessen for voksne; brug vejledningen for barnets alder og konkrete forhold.
 
-Hvis et barns dokument skal erstattes, gennemgår vores guide til [amerikanske pasansøgninger for børn under 16 år](/da/blog/us-child-passport-renewal-under-16/) den særskilte proces. Når én forælder rejser med børn, er [guiden om samtykkeerklæring til børns rejser](/da/blog/child-travel-consent-letter/) en anden nyttig del af forberedelsen.
+Hvis et barns dokument skal erstattes, gennemgår min guide til [amerikanske pasansøgninger for børn under 16 år](/da/blog/us-child-passport-renewal-under-16/) den særskilte proces. Når én forælder rejser med børn, er [guiden om samtykkeerklæring til børns rejser](/da/blog/child-travel-consent-letter/) en anden nyttig del af forberedelsen.
 
 ## Lav en dokumentliste for hver rejsende
 

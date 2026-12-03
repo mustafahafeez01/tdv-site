@@ -52,13 +52,13 @@ TripCase는 여러 다른 작업을 하나의 무료 앱에 묶었습니다. 현
 
 ![TripCase가 2025년 4월 1일 서비스를 종료한 뒤 네 가지 역할이 나뉘는 모습을 보여주는 다이어그램: 항공편 알림은 Flighty로, 일정 관리는 TripIt으로, 서류 보관은 Travel Document Vault로, 일정 공유는 공유 폴더로 이동한다](https://traveldocumentvault.com/blog/tripcase-alternative/tripcase-timeline-alternatives-ko.jpg) 대체 서비스를 한눈에 보는 지도. 네 가지 역할을 네 개의 도구가 각각 잘해냅니다.
 
-| 작업 | TripCase의 기능 | 현재 최고의 대체 서비스 | 비용 |
+| 작업 | TripCase의 기능 | 고려할 만한 대안 | 비용 |
 |---|---|---|---|
-| 비행 알림 | 실시간 지연, 게이트 변경 | Flighty | 무료 티어; 유료 구독(가격 변동) |
-| 이메일을 일정으로 변환 | 확인서를 보내면 일정이 자동 생성 | TripIt 또는 Tripsy | TripIt은 무료 티어 제공; Pro는 유료 |
-| 여행 일정 | 여행당 시간 순서 보기 | TripIt | 위의 서비스에 포함 |
-| 여행 서류 저장 | Document Vault: 여권, 비자, 탑승권 | Travel Document Vault | 일회성 구매, 구독 없음 |
-| 여행 공유 | 팔로워가 실시간 일정 보기 | TripIt 공유(요금제 확인 필요) 또는 공유 폴더 | 요금제에 따라 다름 |
+| 비행 알림 | 실시간 지연, 게이트 변경 | [Flighty (iPhone)](https://apps.apple.com/us/app/flighty-live-flight-tracker/id1358823008) | 실시간 항공편 추적은 무료입니다. 푸시 알림은 Flighty Pro 기능입니다. |
+| 이메일을 일정으로 변환 | 확인서를 보내면 일정이 자동 생성 | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) 또는 [Tripsy (iPhone)](https://apps.apple.com/us/app/tripsy-travel-planner/id1429967544) | [TripIt Free / Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) |
+| 여행 일정 | 여행당 시간 순서 보기 | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) | 위의 서비스에 포함 |
+| 여행 서류 저장 | Document Vault: 여권, 비자, 탑승권 | Travel Document Vault | 무료로 시작할 수 있습니다. 평생 Pro는 한 번만 결제하면 됩니다. |
+| 여행 공유 | 팔로워가 실시간 일정 보기 | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) 공유(요금제 확인 필요) 또는 공유 폴더 | 요금제에 따라 다름 |
 
 비행 알림과 이메일을 일정으로 변환하는 것은 편의 기능입니다. 정말 유용하지만 여행 기간 동안만 중요하므로 클라우드에 있어야 합니다. 하지만 서류 저장은 다릅니다. 액세스 권한을 잃으면 일정을 다시 잡을 수 없는 것을 잃게 됩니다.
 
@@ -78,7 +78,11 @@ TripCase는 사라졌고 그 기능은 이제 다른 앱에 흩어져 있습니�
 
 오늘 간단한 감사로 시작하세요. 여권의 각 스캔, 비자 PDF, 자녀 신분증이 현재 어디에 있으며, 그 서비스가 몇 달 정도의 공지로 사라진다면 어떻게 될까요. [여행 서류 체크리스트](https://traveldocumentvault.com/ko/blog/travel-document-checklist/)는 시작하기에 좋은 실용적인 출발점입니다.
 
-**이 글에 의존하기 전에:** 이 글은 블로그이며 공식 자료가 아닙니다. 규정과 세부 사항은 바뀌고, 여러분의 상황은 다를 수 있습니다. 저희는 게시하는 내용을 확인하지만 그래도 틀리거나 오래된 정보일 수 있습니다. 여기 적힌 내용이 계획에 중요하다면, 움직이기 전에 담당 기관에 확인하시기 바랍니다.
+TripIt Pro는 실시간 항공편 알림과 여권 갱신 알림을 제공합니다. [TripIt Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-)
+
+[여행 서류 관리 앱 비교하기](https://traveldocumentvault.com/ko/compare/)
+
+**이 글에 의존하기 전에:** 이 글은 블로그이며 공식 자료가 아닙니다. 규정과 세부 사항은 바뀌고, 여러분의 상황은 다를 수 있습니다. 제가 게시하는 내용을 확인하지만, 정보가 틀리거나 시간이 지나 달라질 수 있습니다. 여기 적힌 내용이 계획에 중요하다면, 움직이기 전에 담당 기관에 확인하시기 바랍니다.
 
 ## 자주 묻는 질문
 

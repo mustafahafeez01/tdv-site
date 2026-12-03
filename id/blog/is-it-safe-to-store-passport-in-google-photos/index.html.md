@@ -43,7 +43,7 @@ Risikonya sebenarnya bukan soal Google melakukan sesuatu yang jahat; risikonya j
 
 **Akun diretas**
 
-Seseorang berhasil masuk ke akun Google Anda — lewat phishing, kata sandi yang dipakai ulang dari kebocoran data lain, atau sekadar kata sandi yang lemah — dan mereka mendapatkan akses ke segalanya: setiap foto, setiap dokumen, semua yang ada di Google Drive. Ini adalah ancaman paling realistis di dunia nyata bagi kebanyakan orang, dan itulah tepatnya mengapa keamanan foto paspor lebih penting dari yang disadari kebanyakan orang. Kami akan menganggap kata sandi apa pun yang dipakai di lebih dari satu situs sebagai sudah bocor.
+Seseorang berhasil masuk ke akun Google Anda — lewat phishing, kata sandi yang dipakai ulang dari kebocoran data lain, atau sekadar kata sandi yang lemah — dan mereka mendapatkan akses ke segalanya: setiap foto, setiap dokumen, semua yang ada di Google Drive. Ini adalah ancaman paling realistis di dunia nyata bagi kebanyakan orang, dan itulah tepatnya mengapa keamanan foto paspor lebih penting dari yang disadari kebanyakan orang. Saya akan menganggap kata sandi apa pun yang dipakai di lebih dari satu situs sebagai sudah bocor.
 
 **Akses bersama**
 
@@ -117,7 +117,11 @@ Untuk lebih banyak tips menjaga dokumen perjalanan Anda tetap teratur dan aman, 
 
 Buka pengaturan keamanan akun Google Anda hari ini, aktifkan autentikasi dua faktor jika belum aktif, dan ganti kata sandi apa pun yang pernah Anda pakai di tempat lain. Itulah satu perubahan yang paling mungkin menjaga pindaian ini, dan semua hal lain di akun Anda, tetap jauh dari tangan orang lain.
 
-**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Kami memeriksa apa yang kami terbitkan, dan tetap bisa keliru atau ketinggalan zaman. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
+Folder Terkunci Google Foto di Android menyembunyikan item dari tampilan foto utama. Periksa setelan pencadangan folder itu sebelum mengandalkan salinannya jika ponsel hilang. [Google Photos](https://support.google.com/photos/answer/10694388?hl=en)
+
+[Bandingkan aplikasi dokumen perjalanan](https://traveldocumentvault.com/id/compare/)
+
+**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Saya memeriksa apa yang saya terbitkan, tetapi tetap bisa keliru atau informasinya bisa kedaluwarsa. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
 
 ## Pertanyaan yang Sering Diajukan
 

@@ -52,13 +52,13 @@ TripCase menggabungkan beberapa tugas berbeda dalam satu aplikasi gratis. Tidak 
 
 ![Diagram empat tugas TripCase setelah penghentian operasinya pada 1 April 2025: pemberitahuan penerbangan ke Flighty, itinerary ke TripIt, dokumen ke Travel Document Vault, berbagi perjalanan ke folder bersama](https://traveldocumentvault.com/blog/tripcase-alternative/tripcase-timeline-alternatives-id.jpg) Peta penggantinya sekilas: empat tugas, empat alat, masing-masing mengerjakan satu hal dengan baik.
 
-| Tugas | Yang dilakukan TripCase | Pengganti terbaik saat ini | Biaya |
+| Tugas | Yang dilakukan TripCase | Pilihan yang bisa dipertimbangkan | Biaya |
 |---|---|---|---|
-| Notifikasi penerbangan | Keterlambatan dan perubahan gerbang secara real-time | Flighty | Paket gratis; langganan berbayar tersedia |
-| Parsing email konfirmasi menjadi itinerary | Teruskan konfirmasi, itinerary tersusun otomatis | TripIt atau Tripsy | TripIt punya paket gratis; cek situsnya untuk harga Pro terkini |
-| Garis waktu perjalanan | Satu tampilan kronologis per perjalanan | TripIt | Termasuk dalam paket di atas |
-| Penyimpanan dokumen perjalanan | Document Vault: paspor, visa, boarding pass | Travel Document Vault | Pembelian sekali bayar, tanpa langganan |
-| Berbagi perjalanan | Pengikut bisa melihat itinerary Anda secara langsung | Fitur berbagi TripIt (cek paket yang mana), atau folder bersama | Bervariasi menurut paket |
+| Notifikasi penerbangan | Keterlambatan dan perubahan gerbang secara real-time | [Flighty (iPhone)](https://apps.apple.com/us/app/flighty-live-flight-tracker/id1358823008) | Pelacakan penerbangan langsung gratis. Notifikasi push tersedia di Flighty Pro. |
+| Parsing email konfirmasi menjadi itinerary | Teruskan konfirmasi, itinerary tersusun otomatis | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) atau [Tripsy (iPhone)](https://apps.apple.com/us/app/tripsy-travel-planner/id1429967544) | [TripIt Free / Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) |
+| Garis waktu perjalanan | Satu tampilan kronologis per perjalanan | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) | Termasuk dalam paket di atas |
+| Penyimpanan dokumen perjalanan | Document Vault: paspor, visa, boarding pass | Travel Document Vault | Gratis untuk memulai. Pro seumur hidup dibeli sekali. |
+| Berbagi perjalanan | Pengikut bisa melihat itinerary Anda secara langsung | Fitur berbagi [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) (cek paket yang mana), atau folder bersama | Bervariasi menurut paket |
 
 Notifikasi penerbangan dan parsing itinerary adalah kemudahan, yang sungguh berguna, dan sebaiknya berada di cloud karena hanya penting selama perjalanan berlangsung. Penyimpanan dokumen berbeda: itulah satu-satunya tugas di mana kehilangan akses benar-benar merugikan Anda dengan sesuatu yang tidak bisa dijadwalkan ulang.
 
@@ -78,7 +78,11 @@ TripCase sudah tiada, dan fitur-fiturnya kini tersebar di berbagai aplikasi lain
 
 Mulailah dengan pemeriksaan sederhana hari ini: di mana setiap hasil pindaian paspor Anda, setiap PDF visa, setiap ID anak Anda tersimpan sekarang, dan apa yang terjadi jika layanan tersebut lenyap dengan pemberitahuan beberapa bulan? [Daftar periksa dokumen perjalanan](https://traveldocumentvault.com/id/blog/travel-document-checklist/) kami adalah tempat praktis untuk memulai.
 
-**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Kami memeriksa apa yang kami terbitkan, dan tetap bisa keliru atau ketinggalan zaman. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
+TripIt Pro mencakup pemberitahuan penerbangan secara langsung dan pengingat perpanjangan paspor. [TripIt Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-)
+
+[Bandingkan aplikasi dokumen perjalanan](https://traveldocumentvault.com/id/compare/)
+
+**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Saya memeriksa apa yang saya terbitkan, tetapi tetap bisa keliru atau informasinya bisa kedaluwarsa. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
 
 ## Pertanyaan yang Sering Diajukan
 

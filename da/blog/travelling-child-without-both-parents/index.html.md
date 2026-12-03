@@ -28,7 +28,7 @@ At opfylde det ene krav binder ikke det andet.
 
 ## At Rejse med Kun Én Forælder: Start med Samtykkebrevet
 
-Hvis du er den eneste forælder, der rejser, og den anden forælder er i live, har det godt og bare ikke er med på denne tur, er det dokument, de fleste grænser forventer, et samtykkebrev, og vi gennemgår præcis, hvad det skal sige, hvornår det skal notarbekræftes, og de fejl, der får breve afvist, i vores fulde guide til [samtykkebrev til børns rejser](https://traveldocumentvault.com/da/blog/child-travel-consent-letter/).
+Hvis du er den eneste forælder, der rejser, og den anden forælder er i live, har det godt og bare ikke er med på denne tur, er det dokument, de fleste grænser forventer, et samtykkebrev, og jeg gennemgår præcis, hvad det skal sige, hvornår det skal notarbekræftes, og de fejl, der får breve afvist, i vores fulde guide til [samtykkebrev til børns rejser](https://traveldocumentvault.com/da/blog/child-travel-consent-letter/).
 
 To ting ligger uden for det brev og er værd at medbringe alligevel. Pak barnets fødselsattest, for et samtykkebrev navngiver et barn og en forælder, og fødselsattesten er det, der knytter jer sammen i første omgang. Nogle lande forventer også, at brevet afspejler [alle, der har forældremyndighed](https://www.gov.uk/permission-take-child-abroad), ikke kun forælderen, der står på passet, hvilket kan omfatte en stedforælder eller værge afhængigt af din families juridiske situation. Om det gælder for dig, er bedst at tjekke med destinationens indvandringsmyndighed frem for at antage det, for det varierer fra land til land og fra sag til sag.
 
@@ -58,9 +58,9 @@ Dit barns fulde fødselsattest, den der navngiver dig som forælder, viser jeres
 
 ## Bedsteforældre, slægtninge og værger: hvem skal underskrive samtykkebrevet
 
-Når en bedsteforælder, tante, onkel eller familieven rejser med et barn, og ingen af forældrene er med på turen, anbefaler de canadiske myndigheder samtykke fra alle, der har ret til at træffe beslutninger for barnet og ikke rejser med. Formatet er det samme [samtykkebrev](https://traveldocumentvault.com/da/blog/child-travel-consent-letter/), som vi gennemgår fuldt ud andetsteds, men hvem der bør underskrive, afhænger som regel af, hvem der har forældreansvar eller ret til at træffe beslutninger for barnet. Brevet bør indeholde kontaktoplysninger for hver af dem.
+Når en bedsteforælder, tante, onkel eller familieven rejser med et barn, og ingen af forældrene er med på turen, anbefaler de canadiske myndigheder samtykke fra alle, der har ret til at træffe beslutninger for barnet og ikke rejser med. Formatet er det samme [samtykkebrev](https://traveldocumentvault.com/da/blog/child-travel-consent-letter/), som jeg gennemgår fuldt ud andetsteds, men hvem der bør underskrive, afhænger som regel af, hvem der har forældreansvar eller ret til at træffe beslutninger for barnet. Brevet bør indeholde kontaktoplysninger for hver af dem.
 
-Den ledsagende voksne bør også medbringe barnets fødselsattest og være klar til at forklare forholdet i almindelige ord, hvis der spørges, for «familieven» har en tendens til at give anledning til flere spørgsmål end «bedsteforælder», selv når begge medbringer identiske papirer. Vi ville også have flyselskabets papirer klar til indtjekning.
+Den ledsagende voksne bør også medbringe barnets fødselsattest og være klar til at forklare forholdet i almindelige ord, hvis der spørges, for «familieven» har en tendens til at give anledning til flere spørgsmål end «bedsteforælder», selv når begge medbringer identiske papirer. Jeg ville også have flyselskabets papirer klar til indtjekning.
 
 ## Hvis Der Alligevel Kommer Spørgsmål
 
@@ -80,9 +80,9 @@ Hver situation ovenfor kræver sit eget lille bundt papirer, og det er let at mi
 | Andet efternavn end dit barns | Barnets fulde fødselsattest, vielses- eller skilsmisseattest hvis relevant |
 | Bedsteforælder, slægtning eller værge rejser med, ingen af forældrene til stede | Samtykkebrev underskrevet af alle, der ikke rejser med og har forældreansvar eller ret til at træffe beslutninger for barnet, barnets fødselsattest, eventuelle relevante retsafgørelser |
 
-Vores bredere [tjekliste til rejsedokumenter](https://traveldocumentvault.com/da/blog/travel-document-checklist/) gennemgår, hvad du skal pakke ud over denne specifikke situation, og vores guide til [at organisere familiens rejsedokumenter](https://traveldocumentvault.com/da/blog/how-to-organise-family-travel-documents/) gennemgår, hvordan du holder hvert familiemedlems papirer i orden mellem rejser, ikke kun den, du pakker til lige nu. Uanset hvilket bundt der gælder for din familie, så saml det i dag: sæt hvert dokument i tabellen ovenfor sammen med dit barns fødselsattest, og læg hele sættet ét sted, før din næste rejse bliver booket.
+Vores bredere [tjekliste til rejsedokumenter](https://traveldocumentvault.com/da/blog/travel-document-checklist/) gennemgår, hvad du skal pakke ud over denne specifikke situation, og min guide til [at organisere familiens rejsedokumenter](https://traveldocumentvault.com/da/blog/how-to-organise-family-travel-documents/) gennemgår, hvordan du holder hvert familiemedlems papirer i orden mellem rejser, ikke kun den, du pakker til lige nu. Uanset hvilket bundt der gælder for din familie, så saml det i dag: sæt hvert dokument i tabellen ovenfor sammen med dit barns fødselsattest, og læg hele sættet ét sted, før din næste rejse bliver booket.
 
-**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Vi kontrollerer det, vi udgiver, og vi kan stadig tage fejl eller være forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du handler.
+**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Jeg tjekker det, jeg udgiver, men oplysninger kan stadig være forkerte eller forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du handler.
 
 Officielle kilder
 
@@ -101,7 +101,7 @@ Hvis den anden forælder er død, og du alene har retten til at træffe beslutni
 
 ### Kan mit barn rejse til udlandet med bedsteforældre eller en anden slægtning?
 
-Ja, hvis de relevante regler er opfyldt. De canadiske myndigheder anbefaler samtykke fra alle, der har ret til at træffe beslutninger for barnet og ikke rejser med. Den ledsagende voksne bør også medbringe kontaktoplysninger på hver af dem og en kopi af barnets fødselsattest. Vi ville også have flyselskabets papirer klar.
+Ja, hvis de relevante regler er opfyldt. De canadiske myndigheder anbefaler samtykke fra alle, der har ret til at træffe beslutninger for barnet og ikke rejser med. Den ledsagende voksne bør også medbringe kontaktoplysninger på hver af dem og en kopi af barnets fødselsattest. Jeg ville også have flyselskabets papirer klar.
 
 ### Kan et andet efternavn end mit barns give problemer i lufthavnen?
 

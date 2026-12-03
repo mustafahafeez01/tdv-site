@@ -60,7 +60,7 @@ De volledige geboorteakte van je kind, die jou als ouder noemt, toont jullie ver
 
 Wanneer een grootouder, tante, oom of gezinsvriend met een kind reist en geen van beide ouders mee is, raden de Canadese richtlijnen toestemming aan van iedereen die beslissingsbevoegd is en niet meereist. Het formaat is dezelfde [toestemmingsbrief](https://traveldocumentvault.com/nl/blog/child-travel-consent-letter/) die we elders volledig behandelen, maar wie ondertekent, hangt doorgaans af van wie ouderlijk gezag of beslissingsbevoegdheid heeft, met contactgegevens van elk van hen.
 
-De begeleidende volwassene moet ook de geboorteakte van het kind meenemen en klaarstaan om de relatie in gewone taal uit te leggen als daarnaar wordt gevraagd, want «gezinsvriend» roept meestal meer vragen op dan «grootouder», zelfs als beiden identieke papieren bij zich hebben. Wij zouden ook de papieren voor de luchtvaartmaatschappij klaarleggen voor het inchecken.
+De begeleidende volwassene moet ook de geboorteakte van het kind meenemen en klaarstaan om de relatie in gewone taal uit te leggen als daarnaar wordt gevraagd, want «gezinsvriend» roept meestal meer vragen op dan «grootouder», zelfs als beiden identieke papieren bij zich hebben. Ik zou ook de papieren voor de luchtvaartmaatschappij klaarleggen voor het inchecken.
 
 ## Als Er Toch Vragen Komen
 
@@ -80,9 +80,9 @@ Elke situatie hierboven vraagt om zijn eigen kleine bundel papieren, en het is m
 | Andere achternaam dan je kind | Volledige geboorteakte van het kind, huwelijks- of echtscheidingsakte indien van toepassing |
 | Grootouder, familielid of voogd reist mee, geen van beide ouders aanwezig | Toestemmingsbrief ondertekend door iedereen die ouderlijk gezag of beslissingsbevoegdheid heeft en niet meereist, geboorteakte van het kind, eventuele relevante rechterlijke beschikking |
 
-Onze bredere [checklist reisdocumenten](https://traveldocumentvault.com/nl/blog/travel-document-checklist/) behandelt wat je verder moet meenemen naast deze specifieke situatie, en onze gids over [de reisdocumenten van je gezin organiseren](https://traveldocumentvault.com/nl/blog/how-to-organise-family-travel-documents/) laat zien hoe je de papieren van elk gezinslid tussen reizen door op orde houdt, niet alleen die waarvoor je nu aan het inpakken bent. Welke bundel ook op jouw gezin van toepassing is, stel hem vandaag samen: leg bij elk document uit de tabel hierboven de geboorteakte van je kind en bewaar de hele set op één plek voordat je volgende reis wordt geboekt.
+Onze bredere [checklist reisdocumenten](https://traveldocumentvault.com/nl/blog/travel-document-checklist/) behandelt wat je verder moet meenemen naast deze specifieke situatie, en mijn gids over [de reisdocumenten van je gezin organiseren](https://traveldocumentvault.com/nl/blog/how-to-organise-family-travel-documents/) laat zien hoe je de papieren van elk gezinslid tussen reizen door op orde houdt, niet alleen die waarvoor je nu aan het inpakken bent. Welke bundel ook op jouw gezin van toepassing is, stel hem vandaag samen: leg bij elk document uit de tabel hierboven de geboorteakte van je kind en bewaar de hele set op één plek voordat je volgende reis wordt geboekt.
 
-**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. We controleren wat we publiceren, en we kunnen er alsnog naast zitten of verouderd zijn. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
+**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. Ik controleer wat ik publiceer, maar ik kan ernaast zitten of informatie kan verouderd raken. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
 
 Officiële bronnen
 
@@ -101,7 +101,7 @@ Als de andere ouder is overleden en alleen jij beslissingsbevoegd bent, raden de
 
 ### Kan mijn kind naar het buitenland reizen met grootouders of een ander familielid?
 
-Ja, als je aan de geldende regels voldoet. De Canadese richtlijnen raden toestemming aan van iedereen die beslissingsbevoegd is en niet meereist. De begeleidende volwassene moet ook hun contactgegevens en een kopie van de geboorteakte van het kind meenemen. Wij zouden ook de papieren voor de luchtvaartmaatschappij klaarleggen.
+Ja, als je aan de geldende regels voldoet. De Canadese richtlijnen raden toestemming aan van iedereen die beslissingsbevoegd is en niet meereist. De begeleidende volwassene moet ook hun contactgegevens en een kopie van de geboorteakte van het kind meenemen. Ik zou ook de papieren voor de luchtvaartmaatschappij klaarleggen.
 
 ### Kan een andere achternaam dan die van mijn kind problemen veroorzaken op de luchthaven?
 

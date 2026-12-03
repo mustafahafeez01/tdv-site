@@ -16,7 +16,7 @@ Source: https://traveldocumentvault.com/it/blog/travel-insurance-documents/
 
 ![genitore e figlio stanco seduti in una tranquilla sala d'attesa della clinica di notte, il genitore legge serenamente la polizza assicurativa sullo schermo luminoso del telefono](https://traveldocumentvault.com/blog/travel-insurance-documents/cover.jpg)
 
-Noi salveremmo i documenti dell’assicurazione di viaggio offline e prepareremmo una copia cartacea prima di partire, tenendo insieme il numero di polizza, il certificato di copertura e il numero di assistenza di emergenza. Qui vediamo cosa salvare, come provare l’accesso offline e come leggere le istruzioni per il rimborso, senza dimenticare gli orari del servizio di assistenza.
+Noi salveremmo i documenti dell’assicurazione di viaggio offline e preparerei una copia cartacea prima di partire, tenendo insieme il numero di polizza, il certificato di copertura e il numero di assistenza di emergenza. Qui vediamo cosa salvare, come provare l’accesso offline e come leggere le istruzioni per il rimborso, senza dimenticare gli orari del servizio di assistenza.
 
 ## Cosa succede davvero quando ti serve l'assicurazione
 
@@ -144,7 +144,7 @@ Ecco cosa fare prima del tuo volo:
 
 Prima di fare le valigie, prova a ritrovare ogni copia. Disattiva ancora una volta WiFi e dati mobili, poi apri i file salvati per assicurarti che siano disponibili offline.
 
-**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controlliamo quello che pubblichiamo, e possiamo comunque sbagliare o essere superati. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
+**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controllo quello che pubblico, ma posso sbagliare o avere informazioni non aggiornate. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
 
 Fonti ufficiali
 

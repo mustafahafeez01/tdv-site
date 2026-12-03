@@ -98,7 +98,7 @@ Os oficiais de fronteira podem ainda solicitar qualquer um destes documentos ap�
 
 A tarefa prática para hoje é pegar no passaporte e confirmá-lo com a regra de validade explicada acima; todos os candidatos precisam disto resolvido antes de tudo o resto desta lista.
 
-**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verificamos o que publicamos e ainda assim podemos estar errados ou desatualizados. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
+**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verifico o que publico, mas posso enganar-me ou a informação pode ficar desatualizada. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
 
 Fontes oficiais
 

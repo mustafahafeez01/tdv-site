@@ -28,7 +28,7 @@ Satisfaire l'un ne lie pas l'autre.
 
 ## Un seul parent voyage : commencez par la lettre de consentement
 
-Si vous êtes le seul parent à voyager et que l'autre parent est vivant, en bonne santé et simplement absent de ce voyage, le document que la plupart des frontières attendent est une lettre de consentement. Nous détaillons exactement ce qu'elle doit contenir, quand elle doit être notariée, et les erreurs qui font rejeter ces lettres dans notre guide complet sur la [lettre de consentement pour voyage d'enfant](https://traveldocumentvault.com/fr/blog/child-travel-consent-letter/).
+Si vous êtes le seul parent à voyager et que l'autre parent est vivant, en bonne santé et simplement absent de ce voyage, le document que la plupart des frontières attendent est une lettre de consentement. Nous détaillons exactement ce qu'elle doit contenir, quand elle doit être notariée, et les erreurs qui font rejeter ces lettres dans mon guide complet sur la [lettre de consentement pour voyage d'enfant](https://traveldocumentvault.com/fr/blog/child-travel-consent-letter/).
 
 Deux éléments s'ajoutent à cette lettre et méritent d'être emportés avec elle. Munissez-vous de l'acte de naissance de votre enfant, car une lettre de consentement nomme un enfant et un parent, et l'acte de naissance est ce qui vous relie l'un à l'autre en premier lieu. Certains pays attendent aussi que la lettre reflète [toutes les personnes détenant l'autorité parentale](https://www.gov.uk/permission-take-child-abroad), pas seulement le parent nommé sur le passeport, ce qui peut inclure un beau-parent ou un tuteur selon la situation légale de votre famille. Il vaut mieux vérifier si cela s'applique à vous auprès de l'autorité d'immigration de votre destination plutôt que de le supposer, car cela varie selon le pays et les circonstances.
 
@@ -36,7 +36,7 @@ Deux éléments s'ajoutent à cette lettre et méritent d'être emportés avec e
 
 La garde exclusive ne supprime pas automatiquement le besoin de consentement. Les autorités canadiennes recommandent une lettre de consentement chaque fois que c'est possible ou sans danger, même lorsqu'une ordonnance parentale permet à un parent de décider seul des voyages. Si l'ordonnance laisse à l'autre parent un droit de visite ou de contact, une lettre de sa part reste utile à emporter.
 
-Voyagez avec l'ordonnance, ou une copie certifiée de celle-ci. Elle ne sert à rien dans un classeur resté à la maison. Les agents qui posent des questions cherchent généralement une réponse simple à une seule question : cet adulte a-t-il l'autorité légale de prendre cette décision pour cet enfant. Si votre situation de garde a changé récemment, nous emporterions la dernière ordonnance.
+Voyagez avec l'ordonnance, ou une copie certifiée de celle-ci. Elle ne sert à rien dans un classeur resté à la maison. Les agents qui posent des questions cherchent généralement une réponse simple à une seule question : cet adulte a-t-il l'autorité légale de prendre cette décision pour cet enfant. Si votre situation de garde a changé récemment, j’emporterais la dernière ordonnance.
 
 ## Quand l'autre parent est décédé : emportez l'acte de décès
 
@@ -60,7 +60,7 @@ L'acte de naissance intégral de votre enfant, celui qui vous nomme comme parent
 
 Lorsqu'un grand-parent, une tante, un oncle ou un ami de la famille voyage avec un enfant sans qu'aucun des deux parents ne soit du voyage, les autorités canadiennes recommandent le consentement de chaque personne qui ne voyage pas avec l'enfant et qui assume la responsabilité des décisions le concernant. Le format est le même que la [lettre de consentement](https://traveldocumentvault.com/fr/blog/child-travel-consent-letter/) détaillée ailleurs sur ce site, mais les signatures dépendent généralement des personnes qui détiennent l'autorité parentale ou la responsabilité des décisions concernant l'enfant, avec les coordonnées de chacune.
 
-L'adulte accompagnateur doit également emporter l'acte de naissance de l'enfant et être prêt à expliquer clairement le lien qui les unit si on le lui demande, car « ami de la famille » a tendance à susciter plus de questions que « grand-parent », même lorsque les deux disposent de documents identiques. Nous préparerions aussi les documents demandés par la compagnie aérienne pour l'enregistrement.
+L'adulte accompagnateur doit également emporter l'acte de naissance de l'enfant et être prêt à expliquer clairement le lien qui les unit si on le lui demande, car « ami de la famille » a tendance à susciter plus de questions que « grand-parent », même lorsque les deux disposent de documents identiques. Je préparerais aussi les documents demandés par la compagnie aérienne pour l'enregistrement.
 
 ## Si des questions sont posées malgré tout
 
@@ -70,7 +70,7 @@ Si un numéro de téléphone figure sur une lettre de consentement ou une ordonn
 
 ## Un dossier par situation
 
-Chaque situation évoquée ci-dessus nécessite son propre petit dossier de documents, et il est facile de perdre le fil de celui qui correspond à quel voyage une fois que la situation familiale a changé plus d'une fois. Utilisez ce tableau comme point de départ, et non comme substitut à la vérification des exigences propres à votre destination, ce qu'il vaut mieux faire à chaque fois plutôt que de supposer que le voyage de l'année dernière s'applique encore. Et si vous hésitez un jour sur le dossier qui convient, nous emporterions le document en plus plutôt que de le laisser à la maison.
+Chaque situation évoquée ci-dessus nécessite son propre petit dossier de documents, et il est facile de perdre le fil de celui qui correspond à quel voyage une fois que la situation familiale a changé plus d'une fois. Utilisez ce tableau comme point de départ, et non comme substitut à la vérification des exigences propres à votre destination, ce qu'il vaut mieux faire à chaque fois plutôt que de supposer que le voyage de l'année dernière s'applique encore. Et si vous hésitez un jour sur le dossier qui convient, j’emporterais le document en plus plutôt que de le laisser à la maison.
 
 | Situation | Documents à emporter |
 |---|---|
@@ -80,9 +80,9 @@ Chaque situation évoquée ci-dessus nécessite son propre petit dossier de docu
 | Nom de famille différent de celui de l'enfant | Acte de naissance intégral de l'enfant, certificat de mariage ou de divorce le cas échéant |
 | Grand-parent, proche ou tuteur voyage, aucun des deux parents n'est présent | Lettre de consentement signée par chaque personne qui ne voyage pas avec l'enfant et qui détient l'autorité parentale ou la responsabilité des décisions le concernant, acte de naissance de l'enfant, toute décision de justice pertinente |
 
-Notre [liste de contrôle des documents de voyage](https://traveldocumentvault.com/fr/blog/travel-document-checklist/) couvre ce qu'il faut emporter au-delà de cette situation précise, et notre guide pour [organiser les documents de voyage de la famille](https://traveldocumentvault.com/fr/blog/how-to-organise-family-travel-documents/) explique comment garder les documents de chaque membre de la famille en ordre entre les voyages, pas seulement celui que vous préparez maintenant. Quel que soit le dossier qui correspond à votre famille, constituez-le dès aujourd'hui : associez chaque document du tableau ci-dessus à l'acte de naissance de votre enfant, et rangez l'ensemble au même endroit avant même de réserver votre prochain voyage.
+Notre [liste de contrôle des documents de voyage](https://traveldocumentvault.com/fr/blog/travel-document-checklist/) couvre ce qu'il faut emporter au-delà de cette situation précise, et mon guide pour [organiser les documents de voyage de la famille](https://traveldocumentvault.com/fr/blog/how-to-organise-family-travel-documents/) explique comment garder les documents de chaque membre de la famille en ordre entre les voyages, pas seulement celui que vous préparez maintenant. Quel que soit le dossier qui correspond à votre famille, constituez-le dès aujourd'hui : associez chaque document du tableau ci-dessus à l'acte de naissance de votre enfant, et rangez l'ensemble au même endroit avant même de réserver votre prochain voyage.
 
-**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Nous vérifions ce que nous publions, et nous pouvons quand même nous tromper ou être dépassés. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
+**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Je vérifie ce que je publie, avec un risque d’erreur ou d’information périmée. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
 
 Sources officielles
 
@@ -101,7 +101,7 @@ Si l'autre parent est décédé et que vous assumez seul la responsabilité des 
 
 ### Mon enfant peut-il voyager à l'étranger avec ses grands-parents ou un autre proche ?
 
-Oui, sous réserve des règles applicables. Les autorités canadiennes recommandent le consentement de chaque personne qui ne voyage pas avec l'enfant et qui assume la responsabilité des décisions le concernant. L'adulte accompagnateur doit également emporter les coordonnées de chacune et une copie de l'acte de naissance de l'enfant. Nous préparerions aussi les documents demandés par la compagnie aérienne.
+Oui, sous réserve des règles applicables. Les autorités canadiennes recommandent le consentement de chaque personne qui ne voyage pas avec l'enfant et qui assume la responsabilité des décisions le concernant. L'adulte accompagnateur doit également emporter les coordonnées de chacune et une copie de l'acte de naissance de l'enfant. Je préparerais aussi les documents demandés par la compagnie aérienne.
 
 ### Un nom de famille différent de celui de mon enfant posera-t-il problème à l'aéroport ?
 

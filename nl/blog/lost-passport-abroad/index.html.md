@@ -36,7 +36,7 @@ Kijk overal na voordat je het ergste aanneemt – jaszakken, elk vak van je tas,
 
 ## Stap 2: Doe meteen aangifte bij de politie
 
-Ga naar het dichtstbijzijnde politiebureau en meld het paspoort als verloren of gestolen. Je verzekeraar zal er meestal om vragen voor een claim, en sommige ambassades vragen er ook om, al doet niet elke dat: [de Canadese overheid](https://travel.gc.ca/assistance/if-things-go-wrong/stolen-belongings) zegt bijvoorbeeld dat het niet nodig is om een paspoort te vervangen. Wij zouden het binnen het uur doen als het kan, zolang de details je nog vers in het geheugen liggen.
+Ga naar het dichtstbijzijnde politiebureau en meld het paspoort als verloren of gestolen. Je verzekeraar zal er meestal om vragen voor een claim, en sommige ambassades vragen er ook om, al doet niet elke dat: [de Canadese overheid](https://travel.gc.ca/assistance/if-things-go-wrong/stolen-belongings) zegt bijvoorbeeld dat het niet nodig is om een paspoort te vervangen. Ik zou het binnen het uur doen als het kan, zolang de details je nog vers in het geheugen liggen.
 
 Vraag om een schriftelijke kopie met een zaaknummer, en vraag om een Engelse vertaling als die beschikbaar is. Maak er een foto van en bewaar meerdere kopieën op een veilige plek.
 
@@ -68,7 +68,7 @@ Wat je meestal nodig hebt (bevestig dit met je ambassade voordat je langsgaat):
 
 Meld het verlies zo snel mogelijk bij je reisverzekeraar. Sommige polissen dekken de kosten voor een vervangend paspoort en soms extra verblijfskosten als je vertraging oploopt. Controleer je polis. Bewaar alle bonnetjes voor een claim, samen met het zaaknummer van het proces-verbaal, waar verzekeraars vaak om vragen.
 
-Je kunt die melding sneller doen als het polisnummer en het 24-uurs alarmnummer al bij de hand zijn in plaats van weggestopt in een inbox die je niet kunt bereiken. Onze gids over [welke reisverzekeringsdocumenten je moet bewaren voordat je vertrekt](https://traveldocumentvault.com/nl/blog/travel-insurance-documents/) laat zien wat je offline moet bewaren.
+Je kunt die melding sneller doen als het polisnummer en het 24-uurs alarmnummer al bij de hand zijn in plaats van weggestopt in een inbox die je niet kunt bereiken. Mijn gids over [welke reisverzekeringsdocumenten je moet bewaren voordat je vertrekt](https://traveldocumentvault.com/nl/blog/travel-insurance-documents/) laat zien wat je offline moet bewaren.
 
 ## Stap 6: Controleer je visumsituatie
 
@@ -82,7 +82,7 @@ Als je in Thailand een paspoort verliest met een geldig meermalig visum voor een
 
 Zodra je je noodpaspoort hebt, bevestig indien nodig de uitreisvereisten bij de lokale immigratiedienst, en boek of bevestig daarna je reis naar huis. Ben je terug, vraag dan een volledig vervangend paspoort aan bij je officiële paspoortinstantie, en scan het samen met de rest van je reisdocumenten in een versleutelde back-up op de dag dat het binnenkomt.
 
-**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. We controleren wat we publiceren, en we kunnen er alsnog naast zitten of verouderd zijn. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
+**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. Ik controleer wat ik publiceer, maar ik kan ernaast zitten of informatie kan verouderd raken. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
 
 Officiële bronnen
 

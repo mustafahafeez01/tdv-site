@@ -52,7 +52,7 @@ Say your licence has 14 months left and you're issued a three-year permit. The p
 
 The date printed on the front doesn't outrank the licence sitting behind it.
 
-Renewing the licence afterwards doesn't rescue the permit either. The permit's validity is linked to the licence it was issued against, so a fresh licence generally means a fresh permit. If your licence is due for renewal before the trip, we'd renew it first and apply for the permit after, so the permit is tied to the new licence.
+Renewing the licence afterwards doesn't rescue the permit either. The permit's validity is linked to the licence it was issued against, so a fresh licence generally means a fresh permit. If your licence is due for renewal before the trip, I'd renew it first and apply for the permit after, so the permit is tied to the new licence.
 
 ## Your Permit Is the Date Nobody Watches
 
@@ -62,13 +62,13 @@ Adult passports commonly run 10 years, while licence validity varies widely by c
 
 Nothing tells you when the shortest of those runs out. Your licensing authority writes to you about the licence, and the passport reminder, if you set one, sits in your calendar, but the permit usually has nobody watching it at all, because it was bought for one holiday and then filed in a drawer.
 
-The passport is usually the date people do track, and there's a reason for that: the rules attached to it are stricter and better known. If you want the detail on that clock specifically, our guide to [how long a passport stays valid for travel](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/) covers the months-of-validity requirements that catch people out at check-in. The licence and the permit rarely get the same attention, which is why they're the ones that lapse.
+The passport is usually the date people do track, and there's a reason for that: the rules attached to it are stricter and better known. If you want the detail on that clock specifically, my guide to [how long a passport stays valid for travel](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/) covers the months-of-validity requirements that catch people out at check-in. The licence and the permit rarely get the same attention, which is why they're the ones that lapse.
 
 That's the practical argument for keeping all three dates in one place. Travel Document Vault, on the [App Store](https://apps.apple.com/app/apple-store/id6757014877?pt=128401792&ct=blog&mt=8) and [Google Play](https://play.google.com/store/apps/details?id=com.mustafahafeez.traveldocumentvault&referrer=utm_source%3Dtraveldocumentvault.com%26utm_medium%3Dweb%26utm_campaign%3Dblog%26utm_content%3Dblog), stores the documents on your device and tracks each saved expiry date separately. You can check the permit’s expiry alongside your licence and passport.
 
 ## Check Your Licence Date Before Your Permit Date
 
-We'd check these in this order, and the licence date before anything printed on the permit.
+I'd check these in this order, and the licence date before anything printed on the permit.
 
 **Whether you need a permit at all.** [Some countries accept a domestic licence on its own](https://www.gov.uk/driving-abroad), and the country you're driving in sets the requirement, not the one that issued your licence.
 
@@ -108,7 +108,7 @@ Keep your own passport and visa dates on your phone, with reminders before they 
 
 ![Get it on Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
 
-**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. We check what we publish, and we can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
+**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. I check what I publish, and I can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
 
 Official sources
 

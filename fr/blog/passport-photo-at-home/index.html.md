@@ -123,7 +123,7 @@ Si votre autorité accepte les photos à domicile, assurez-vous que vous avez ce
 
 Si votre autorité accepte les photos à domicile et que vous disposez d'une bonne lumière de fenêtre, nous vous conseillons d'essayer de prendre la vôtre chez vous. Si vous n'êtes pas sûr de votre installation, ou si vous êtes pressé par une échéance, demandez à un prestataire photo quels sont ses délais et s'il suit les règles de votre autorité pour les photos.
 
-**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Nous vérifions ce que nous publions, et nous pouvons quand même nous tromper ou être dépassés. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
+**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Je vérifie ce que je publie, avec un risque d’erreur ou d’information périmée. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
 
 Sources officielles
 

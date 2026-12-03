@@ -77,7 +77,7 @@ Selbst gut vorbereitete Familien machen Fehler, die zu Ablehnungen an der Grenze
 2. **Vage Reisedaten.** Formulierungen wie "Sommer 2026" sind zu breit. Verwenden Sie genaue Abreise- und Rückflugdaten.
 3. **Nicht vom abwesenden Elternteil unterzeichnet.** Ein Brief, der nur vom reisenden Elternteil unterzeichnet ist, ist nutzlos. Beide Elternteile (oder rechtliche Vormunde) müssen unterzeichnen, wenn beide die rechtliche Sorge haben.
 4. **Fehlende notarielle Beglaubigung, wenn erforderlich.** Wird ein Schreiben mit bezeugter Unterschrift verlangt, kann eines ohne diese Bestätigung abgelehnt werden.
-5. **Veraltete Unterschrift.** Wir würden einen kürzlich unterschriebenen Brief mitnehmen.
+5. **Veraltete Unterschrift.** Ich würde einen kürzlich unterschriebenen Brief mitnehmen.
 6. **Falsche Reisepass-Nummer oder Name des Kindes.** Selbst kleine Unstimmigkeiten lösen rote Flaggen aus und verursachen Verzögerungen.
 7. **Unvollständige Zieldestination-Liste.** Wenn der Brief "Europa" sagt, aber nicht einzelne Länder benennt, kann er abgelehnt werden.
 8. **Keine ausdrückliche Genehmigungserklärung.** Der Brief muss deutlich angeben, dass der abwesende Elternteil dieser Reise zustimmt.
@@ -124,7 +124,7 @@ Gehen Sie in den Tagen vor der Abreise diese Checkliste durch:
 
 Gehen Sie diese Liste zu Hause durch und nicht erst am Check-in-Schalter, denn eine geänderte Passnummer ist das Detail, das Familien am häufigsten übersehen.
 
-**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Wir prüfen, was wir veröffentlichen, und können trotzdem falsch liegen oder veraltet sein. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
+**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Ich prüfe, was ich veröffentliche. Trotzdem können sich Fehler einschleichen oder Angaben veralten. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
 
 Offizielle Quellen
 
@@ -149,7 +149,7 @@ Grenzbeamte können die Einreise verweigern oder das Kind daran hindern, zu reis
 
 ### Wie lange ist ein Reisezustimmungsbrief gültig?
 
-Es gibt keine einheitliche Gültigkeitsdauer. Kanada nennt in seinen Hinweisen keine. Wir würden einen kürzlich unterschriebenen Brief mitnehmen, möglichst aus den letzten Monaten, und die Regeln des Ziellands prüfen. Wird der Reisepass des Kindes erneuert, lassen Sie einen neuen Brief ausstellen, denn der alte enthält noch die alte Passnummer.
+Es gibt keine einheitliche Gültigkeitsdauer. Kanada nennt in seinen Hinweisen keine. Ich würde einen kürzlich unterschriebenen Brief mitnehmen, möglichst aus den letzten Monaten, und die Regeln des Ziellands prüfen. Wird der Reisepass des Kindes erneuert, lassen Sie einen neuen Brief ausstellen, denn der alte enthält noch die alte Passnummer.
 
 ### Kann man einen Reisezustimmungsbrief digital speichern?
 

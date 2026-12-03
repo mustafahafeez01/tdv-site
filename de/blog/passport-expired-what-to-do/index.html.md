@@ -108,7 +108,7 @@ Die Grundursache ist normalerweise die gleiche: keine Erinnerung eingerichtet. S
 
 Tun Sie das für jeden Reisepass in Ihrem Haushalt separat. Kinderreisepässe verfallen schneller – oft 5 Jahre statt 10 für Erwachsene – und sind die, die am häufigsten verpasst werden. **Holen Sie heute jeden Reisepass hervor und prüfen Sie das Ablaufdatum, nicht nur die Fotoseite.**
 
-**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Wir prüfen, was wir veröffentlichen, und können trotzdem falsch liegen oder veraltet sein. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
+**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Ich prüfe, was ich veröffentliche. Trotzdem können sich Fehler einschleichen oder Angaben veralten. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
 
 Offizielle Quellen
 

@@ -41,7 +41,7 @@ The photo makes it even more useful to someone who shouldn't have it.
 
 The risks aren't really about Google doing something sinister; they're more mundane than that, which is exactly what makes them more likely.
 
-**Account compromise:** someone gets into your Google account, whether via phishing, a reused password from another breach, or just a weak password, and they have access to everything: every photo, every document, everything in Google Drive. This is the most likely real-world threat for most people, and it's exactly why passport photo security matters more than most people realise. We'd treat any password reused across more than one site as already compromised.
+**Account compromise:** someone gets into your Google account, whether via phishing, a reused password from another breach, or just a weak password, and they have access to everything: every photo, every document, everything in Google Drive. This is the most likely real-world threat for most people, and it's exactly why passport photo security matters more than most people realise. I'd treat any password reused across more than one site as already compromised.
 
 **Shared access:** Google accounts get shared more than you'd think: between partners, on family devices, with kids who know the PIN. Your passport scan sits in Google Photos, accessible from any signed-in device, so it's not a theoretical edge case. It happens all the time.
 
@@ -56,6 +56,10 @@ What this means in practice
 Say your Google account password was reused on a site that suffered a breach two years ago. You've forgotten about it. An automated tool tries that password against Google, and it works. In the next few minutes, everything in your Google Photos is accessible: holiday snapshots, screenshots, and your passport scan.
 
 The attacker now has your full legal name, date of birth, nationality, passport number, and your photo. That's enough to open a credit account in your name or run a targeted phishing attack that's hard to spot because it uses your real details. The account breach is the realistic threat, not Google itself.
+
+On Android, [Google Photos Locked Folder](https://support.google.com/photos/answer/10694388?hl=en) uses your device screen lock and keeps items out of the normal photo grid. Check its separate backup setting before relying on it for a copy you’d need after losing your phone.
+
+[Compare travel document apps for storing passport and visa copies](https://traveldocumentvault.com/compare/).
 
 ## What Is the Safest Way to Store a Passport Photo? Google Photos vs iCloud vs Dedicated Vault
 
@@ -111,7 +115,7 @@ Keep your own passport and visa dates on your phone, with reminders before they 
 
 ![Get it on Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
 
-**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. We check what we publish, and we can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
+**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. I check what I publish, and I can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
 
 ## Frequently Asked Questions
 

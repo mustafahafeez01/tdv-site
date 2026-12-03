@@ -70,7 +70,7 @@ Immagina una famiglia in cui un genitore attraversa spesso in auto il confine ca
 
 Verifica le indicazioni e le tariffe aggiornate del Dipartimento di Stato prima di presentare domanda. In particolare, non dare per scontato che la richiesta per un minore segua la procedura di rinnovo per adulti: consulta le istruzioni previste per l'età e la situazione del minore.
 
-Se il documento di un minore va sostituito, la nostra guida alle [domande di passaporto statunitense per minori di 16 anni](/it/blog/us-child-passport-renewal-under-16/) spiega questa procedura separata. Quando un solo genitore viaggia con minori, la [guida alla lettera di consenso per il viaggio dei minori](/it/blog/child-travel-consent-letter/) è un altro elemento utile nella preparazione.
+Se il documento di un minore va sostituito, la mia guida alle [domande di passaporto statunitense per minori di 16 anni](/it/blog/us-child-passport-renewal-under-16/) spiega questa procedura separata. Quando un solo genitore viaggia con minori, la [guida alla lettera di consenso per il viaggio dei minori](/it/blog/child-travel-consent-letter/) è un altro elemento utile nella preparazione.
 
 ## Prepara una lista dei documenti per ciascun viaggiatore
 

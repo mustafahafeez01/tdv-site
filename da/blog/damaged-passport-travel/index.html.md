@@ -46,7 +46,7 @@ Der er nogle ting, du bør bekræfte, før du går derhen. [Hastetjenester og ek
 
 Et beskadiget pas betyder som regel også, at du skal ansøge personligt fremfor med posten. I nogle lande er det kontor, der håndterer hastesager, et helt andet sted end det, der bare modtager ansøgninger, og dukker du op det forkerte sted, koster det dig en dag, du sandsynligvis ikke har.
 
-Start processen, i det øjeblik du opdager skaden. **Vi ville ikke vente så meget som en dag med at ringe.** At booke fly og håbe på, at fornyelsen når at blive klar, er et væddemål, der ofte tabes – især om sommeren, hvor pasmyndighederne er overbelastede.
+Start processen, i det øjeblik du opdager skaden. **Jeg ville ikke vente så meget som en dag med at ringe.** At booke fly og håbe på, at fornyelsen når at blive klar, er et væddemål, der ofte tabes – især om sommeren, hvor pasmyndighederne er overbelastede.
 
 ## Ved gaten holder ærlighed dine muligheder åbne
 
@@ -89,7 +89,7 @@ Scan dit pas i dag, før du får brug for det.
 
 Når du har fået dit nye pas, kan du [holde styr på udløbsdatoen sammen med udløbsdatoerne for familiens øvrige pas](https://traveldocumentvault.com/da/blog/family-passport-management/).
 
-**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Vi kontrollerer det, vi udgiver, og vi kan stadig tage fejl eller være forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
+**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Jeg tjekker det, jeg udgiver, men oplysninger kan stadig være forkerte eller forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
 
 Officielle kilder
 

@@ -10,7 +10,7 @@ Source: https://traveldocumentvault.com/it/blog/us-child-passport-renewal-under-
 
 - Il passaporto USA di un minore rilasciato prima dei 16 anni **non può essere rinnovato**: devi fare domanda per uno nuovo.
 - Il processo è **lo stesso della prima domanda di passaporto**: di persona, con entrambi i genitori coinvolti.
-- Il passaporto di un minore è **valido cinque anni**, quindi inizieremmo la domanda successiva circa nove mesi prima della scadenza.
+- Il passaporto di un minore è **valido cinque anni**, quindi inizierei la domanda successiva circa nove mesi prima della scadenza.
 - Entrambi i genitori devono partecipare, a meno che uno non fornisca **un consenso scritto autenticato** o ci sia prova di autorità esclusiva.
 - A 16 o 17 anni, l'adolescente fa domanda di persona e può firmare la propria domanda, ma un genitore potrebbe comunque dover fornire il consenso.
 - Un passaporto rilasciato a 16 anni o più è valido dieci anni e in genere può essere rinnovato come quello di un adulto.
@@ -27,7 +27,7 @@ Un passaporto rilasciato a un minore di 16 anni è valido cinque anni dalla data
 
 ![Diagramma che confronta i passaporti USA per età. Sotto i 16 anni: valido cinque anni, non può essere rinnovato, nuova domanda di persona con entrambi i genitori. A 16 o 17 anni: valido dieci anni; un passaporto rilasciato prima dei 16 significa fare nuova domanda, e un genitore firma una dichiarazione o è presente. Se l'ultimo passaporto è stato rilasciato a 16 anni o più, il rinnovo può essere possibile](https://traveldocumentvault.com/blog/us-child-passport-renewal-under-16/child-passport-route-it.jpg) Sedici è il limite: prima di allora, ogni nuovo passaporto riparte da zero.
 
-Il momento del sedicesimo compleanno conta più di quanto la maggior parte dei genitori si aspetti. Un passaporto rilasciato a 15 anni resta un passaporto da minore: cinque anni, senza rinnovo alla scadenza. Uno rilasciato pochi mesi dopo, passato il compleanno, è valido dieci anni e in genere può essere rinnovato come quello di un adulto. Una breve attesa può trasformare un passaporto di cinque anni in uno di dieci, quindi se non c'è un viaggio in programma, controlleremmo il compleanno prima di prenotare un appuntamento per un quindicenne.
+Il momento del sedicesimo compleanno conta più di quanto la maggior parte dei genitori si aspetti. Un passaporto rilasciato a 15 anni resta un passaporto da minore: cinque anni, senza rinnovo alla scadenza. Uno rilasciato pochi mesi dopo, passato il compleanno, è valido dieci anni e in genere può essere rinnovato come quello di un adulto. Una breve attesa può trasformare un passaporto di cinque anni in uno di dieci, quindi se non c'è un viaggio in programma, controllerei il compleanno prima di prenotare un appuntamento per un quindicenne.
 
 ## Perché il rinnovo per posta e online non si applica
 
@@ -63,11 +63,11 @@ Il passaporto rilasciato a 16 o 17 anni è valido dieci anni. Quando scade, il g
 
 ## Pianificare la domanda successiva
 
-I documenti di supporto seguono lo stesso processo della prima domanda di passaporto per un figlio, quindi la nostra guida su [come fare domanda per il primo passaporto di un figlio](https://traveldocumentvault.com/it/blog/child-first-passport-application/) è il punto di riferimento per l'elenco completo e le regole di consenso. Le tariffe dipendono dall'età del figlio, e il Dipartimento di Stato pubblica gli importi attuali e i tempi di elaborazione, che cambiano, quindi controlla entrambi prima di prenotare.
+I documenti di supporto seguono lo stesso processo della prima domanda di passaporto per un figlio, quindi la mia guida su [come fare domanda per il primo passaporto di un figlio](https://traveldocumentvault.com/it/blog/child-first-passport-application/) è il punto di riferimento per l'elenco completo e le regole di consenso. Le tariffe dipendono dall'età del figlio, e il Dipartimento di Stato pubblica gli importi attuali e i tempi di elaborazione, che cambiano, quindi controlla entrambi prima di prenotare.
 
-Con più di un figlio le scadenze si sfalsano. Passaporti rilasciati a un paio d'anni di distanza ti obbligano a coinvolgere entrambi i genitori in momenti separati, a meno che tu non pianifichi per tempo. Quando la scadenza del passaporto di un figlio si avvicina, controlleremmo anche quelle degli altri, così un secondo appuntamento congiunto non arriva mai come una sorpresa.
+Con più di un figlio le scadenze si sfalsano. Passaporti rilasciati a un paio d'anni di distanza ti obbligano a coinvolgere entrambi i genitori in momenti separati, a meno che tu non pianifichi per tempo. Quando la scadenza del passaporto di un figlio si avvicina, controllerei anche quelle degli altri, così un secondo appuntamento congiunto non arriva mai come una sorpresa.
 
-La differenza la fa iniziare presto. Inizieremmo circa nove mesi prima della scadenza del passaporto di un figlio: abbastanza tempo per trovare un appuntamento che vada bene a entrambi i genitori, far firmare qualsiasi dichiarazione autenticata, e avere ancora tempo se qualcosa va rifatto. La nostra guida su [quando rinnovare un passaporto prima della scadenza](https://traveldocumentvault.com/it/blog/renew-passport-before-expiry/) approfondisce i tempi.
+La differenza la fa iniziare presto. Inizierei circa nove mesi prima della scadenza del passaporto di un figlio: abbastanza tempo per trovare un appuntamento che vada bene a entrambi i genitori, far firmare qualsiasi dichiarazione autenticata, e avere ancora tempo se qualcosa va rifatto. La mia guida su [quando rinnovare un passaporto prima della scadenza](https://traveldocumentvault.com/it/blog/renew-passport-before-expiry/) approfondisce i tempi.
 
 Fonti ufficiali
 

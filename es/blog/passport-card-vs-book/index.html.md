@@ -32,7 +32,7 @@ Esta comparativa se refiere a ciudadanos estadounidenses que usan documentos de 
 
 Lee la fila correspondiente a tu viaje de ida y luego la de tu regreso. Un documento que sirve en una frontera terrestre no es necesariamente suficiente en un aeropuerto. Si un vuelo forma parte del plan, anota si permanece dentro de Estados Unidos o si cruza una frontera internacional.
 
-Para una familia que elige un solo formato para viajes variados, empezaríamos por libretas de pasaporte. Puede que tengas otras opciones de documentos para un viaje por carretera o un crucero, según la ruta. Así tendrás menos decisiones sobre documentos que reconsiderar cuando unas próximas vacaciones impliquen volar.
+Para una familia que elige un solo formato para viajes variados, empezaría por libretas de pasaporte. Puede que tengas otras opciones de documentos para un viaje por carretera o un crucero, según la ruta. Así tendrás menos decisiones sobre documentos que reconsiderar cuando unas próximas vacaciones impliquen volar.
 
 ## ¿Viajas por carretera a Canadá? Revisa ambas fronteras
 
@@ -52,7 +52,7 @@ Para un crucero elegible, la normativa permite determinados comprobantes de ciud
 
 Eso responde a la pregunta sobre la frontera de Estados Unidos, pero no resuelve todo el crucero. Tu barco y los países de su itinerario pueden tener sus propios requisitos. La [guía del Departamento de Estado sobre cruceros](https://travel.state.gov/en/international-travel/planning/safety-tips/cruise-ships.html) indica que una compañía de cruceros puede exigir una libreta de pasaporte incluso cuando las autoridades fronterizas no lo hacen.
 
-El Departamento de Estado también recomienda llevar una libreta por si necesitas volar a casa de forma inesperada. Seguiríamos ese consejo para un crucero familiar al extranjero y comprobaríamos los requisitos del viaje reservado, en vez de guiarnos por lo que funcionó en la travesía de un conocido.
+El Departamento de Estado también recomienda llevar una libreta por si necesitas volar a casa de forma inesperada. Seguiríamos ese consejo para un crucero familiar al extranjero y comprobaría los requisitos del viaje reservado, en vez de guiarnos por lo que funcionó en la travesía de un conocido.
 
 ## ¿Vuelas dentro de EE. UU.? Cualquiera puede servir como identificación
 
@@ -70,7 +70,7 @@ Piensa en un hogar donde uno de los padres cruza regularmente por carretera la f
 
 Consulta las instrucciones de solicitud y las tarifas vigentes del Departamento de Estado antes de iniciar el trámite. En particular, no des por hecho que la solicitud de un menor sigue el proceso de renovación de un adulto; usa la guía correspondiente a la edad y circunstancias de ese menor.
 
-Si hay que reemplazar el documento de un menor, nuestra guía sobre [solicitudes de pasaporte estadounidense para menores de 16 años](/es/blog/us-child-passport-renewal-under-16/) explica ese trámite aparte. Cuando uno de los padres viaja con sus hijos, la [guía sobre la carta de autorización de viaje para menores](/es/blog/child-travel-consent-letter/) es otra parte útil de la preparación.
+Si hay que reemplazar el documento de un menor, mi guía sobre [solicitudes de pasaporte estadounidense para menores de 16 años](/es/blog/us-child-passport-renewal-under-16/) explica ese trámite aparte. Cuando uno de los padres viaja con sus hijos, la [guía sobre la carta de autorización de viaje para menores](/es/blog/child-travel-consent-letter/) es otra parte útil de la preparación.
 
 ## Prepara una lista de documentos para cada viajero
 

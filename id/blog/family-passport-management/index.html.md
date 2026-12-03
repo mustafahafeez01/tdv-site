@@ -94,7 +94,7 @@ Simpan semuanya di satu lokasi yang mudah diakses. Kepanikan mengaduk-aduk ponse
 
 Kalau Anda belum menyiapkannya, mulailah hari ini: pindai halaman foto setiap paspor di rumah, termasuk yang masa berlakunya masih bertahun-tahun, dan simpan salinannya di satu tempat terenkripsi sebelum Anda memesan perjalanan berikutnya.
 
-**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Kami memeriksa apa yang kami terbitkan, dan tetap bisa keliru atau ketinggalan zaman. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
+**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Saya memeriksa apa yang saya terbitkan, tetapi tetap bisa keliru atau informasinya bisa kedaluwarsa. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
 
 Sumber resmi
 

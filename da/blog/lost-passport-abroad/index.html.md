@@ -36,7 +36,7 @@ Tjek overalt, før du antager det værste – jakkelommer, alle rum i tasken, ho
 
 ## Trin 2: Indgiv en politianmeldelse med det samme
 
-Gå til den nærmeste politistation, og anmeld passet som tabt eller stjålet. Dit forsikringsselskab vil som regel bede om den til en erstatningssag, og nogle ambassader spørger om den, men ikke alle: [den canadiske regering](https://travel.gc.ca/assistance/if-things-go-wrong/stolen-belongings) oplyser for eksempel, at den ikke kræves til pasudskiftning. Vi ville gøre det inden for en time, hvis det er muligt, mens detaljerne stadig står klart for dig.
+Gå til den nærmeste politistation, og anmeld passet som tabt eller stjålet. Dit forsikringsselskab vil som regel bede om den til en erstatningssag, og nogle ambassader spørger om den, men ikke alle: [den canadiske regering](https://travel.gc.ca/assistance/if-things-go-wrong/stolen-belongings) oplyser for eksempel, at den ikke kræves til pasudskiftning. Jeg ville gøre det inden for en time, hvis det er muligt, mens detaljerne stadig står klart for dig.
 
 Bed om en skriftlig kopi med et sagsnummer, og spørg om en engelsk oversættelse, hvis der er en tilgængelig. Tag et billede af den, og opbevar flere kopier et sikkert sted.
 
@@ -68,7 +68,7 @@ Hvad du normalt skal bruge (bekræft med din ambassade, før du møder op):
 
 Anmeld tabet til dit rejseforsikringsselskab så hurtigt som muligt. Nogle policer dækker udgifterne til et nyt pas og nogle gange ekstra overnatning, hvis du bliver forsinket. Tjek din egen. Gem alle kvitteringer til forsikringssagen sammen med sagsnummeret fra politianmeldelsen, som forsikringsselskaber ofte beder om.
 
-Du kan ringe hurtigere, hvis policenummeret og døgnalarmnummeret allerede ligger fremme frem for begravet i en indbakke, du ikke kan tilgå. Vores guide om [hvilke rejseforsikringsdokumenter du bør gemme, før du rejser](https://traveldocumentvault.com/da/blog/travel-insurance-documents/) viser, hvad du bør gemme offline.
+Du kan ringe hurtigere, hvis policenummeret og døgnalarmnummeret allerede ligger fremme frem for begravet i en indbakke, du ikke kan tilgå. Min guide om [hvilke rejseforsikringsdokumenter du bør gemme, før du rejser](https://traveldocumentvault.com/da/blog/travel-insurance-documents/) viser, hvad du bør gemme offline.
 
 ## Trin 6: Tjek din visumsituation
 
@@ -82,7 +82,7 @@ Hvis du mister et pas i Thailand, der indeholder et gyldigt flergangsvisum til e
 
 Når du har dit nødpas, skal du bekræfte udrejsekravene hos de lokale myndigheder, hvis det er nødvendigt, og derefter ombooke eller bekræfte din rejse hjem. Når du er hjemme igen, så ansøg om et fuldt erstatningspas hos din officielle pasmyndighed, og scan det sammen med resten af dine rejsedokumenter ind i en krypteret backup samme dag, som det kommer.
 
-**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Vi kontrollerer det, vi udgiver, og vi kan stadig tage fejl eller være forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
+**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Jeg tjekker det, jeg udgiver, men oplysninger kan stadig være forkerte eller forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
 
 Officielle kilder
 

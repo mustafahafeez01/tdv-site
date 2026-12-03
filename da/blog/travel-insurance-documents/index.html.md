@@ -16,7 +16,7 @@ Source: https://traveldocumentvault.com/da/blog/travel-insurance-documents/
 
 ![en forælder læser deres forsikringspolice på en lysende telefonskærm, mens de sidder stille på en klinik, med et træt barn ved siden af](https://traveldocumentvault.com/blog/travel-insurance-documents/cover.jpg)
 
-Vi ville gemme rejseforsikringsdokumenterne offline og pakke en papirkopi før afrejsen, med policenummer, dokumentation for dækning og nummeret til akut assistance samlet. Her gennemgår vi, hvad du bør gemme, hvordan du afprøver adgang uden internet, og hvad du skal læse om skadesanmeldelser, herunder alarmcentralens åbningstider.
+Jeg ville gemme rejseforsikringsdokumenterne offline og pakke en papirkopi før afrejsen, med policenummer, dokumentation for dækning og nummeret til akut assistance samlet. Her gennemgår vi, hvad du bør gemme, hvordan du afprøver adgang uden internet, og hvad du skal læse om skadesanmeldelser, herunder alarmcentralens åbningstider.
 
 ## Hvad der reelt sker, når du har brug for din forsikring
 
@@ -60,9 +60,9 @@ Gem dine dokumenter tre steder, så du har flere kopier at falde tilbage på.
 
 ### Offline på din telefon
 
-Download PDF'en direkte til din telefon, så hele policen er gemt lokalt. Gem skærmbilleder af vigtige oplysninger, herunder policenummeret og nummeret til akut assistance. Vi ville afprøve begge dele, før vi pakkede: Slå WiFi og mobildata fra, og åbn hele dokumentet og skærmbillederne i de apps, du vil bruge.
+Download PDF'en direkte til din telefon, så hele policen er gemt lokalt. Gem skærmbilleder af vigtige oplysninger, herunder policenummeret og nummeret til akut assistance. Jeg ville afprøve begge dele, før vi pakkede: Slå WiFi og mobildata fra, og åbn hele dokumentet og skærmbillederne i de apps, du vil bruge.
 
-Vi ville kalde mappen »Forsikring – denne rejse« og øve os i at finde den før afrejsen.
+Jeg ville kalde mappen »Forsikring – denne rejse« og øve os i at finde den før afrejsen.
 
 ### Sky med offline-adgang
 
@@ -144,7 +144,7 @@ Her er hvad du skal gøre før din flyvning:
 
 Prøv at finde hver kopi, før du pakker. Slå WiFi og mobildata fra endnu en gang, og åbn de gemte filer for at sikre dig, at de er tilgængelige offline.
 
-**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Vi kontrollerer det, vi udgiver, og vi kan stadig tage fejl eller være forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
+**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Jeg tjekker det, jeg udgiver, men oplysninger kan stadig være forkerte eller forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
 
 Officielle kilder
 

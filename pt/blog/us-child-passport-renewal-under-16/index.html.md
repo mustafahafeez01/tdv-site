@@ -10,7 +10,7 @@ Source: https://traveldocumentvault.com/pt/blog/us-child-passport-renewal-under-
 
 - Um passaporte dos EUA emitido a uma criança antes dos 16 anos **não pode ser renovado** - pede-se um novo em vez disso.
 - O processo é **igual ao do primeiro pedido de passaporte**: em pessoa, com ambos os pais a participar.
-- O passaporte de uma criança é **válido por cinco anos**, por isso começaríamos o próximo pedido cerca de nove meses antes de expirar.
+- O passaporte de uma criança é **válido por cinco anos**, por isso começaria o próximo pedido cerca de nove meses antes de expirar.
 - Ambos os pais têm de participar, a menos que um dê **consentimento escrito com reconhecimento notarial** ou haja prova de autoridade exclusiva.
 - Aos 16 ou 17 anos, o adolescente pede em pessoa e pode assinar o próprio pedido, mas um progenitor pode ainda ter de dar consentimento.
 - Um passaporte emitido aos 16 anos ou mais é válido por dez anos e pode geralmente ser renovado como o de um adulto.
@@ -27,7 +27,7 @@ Um passaporte emitido a uma criança com menos de 16 anos é válido por cinco a
 
 ![Diagrama que compara passaportes dos EUA por idade. Menor de 16: válido por cinco anos, não pode ser renovado, pede-se de novo em pessoa com ambos os pais. Aos 16 ou 17: válido por dez anos; um passaporte emitido antes dos 16 significa pedir de novo, e um progenitor assina uma declaração ou comparece. Se o último passaporte foi emitido aos 16 anos ou mais, a renovação pode ser possível](https://traveldocumentvault.com/blog/us-child-passport-renewal-under-16/child-passport-route-pt.jpg) Os dezasseis anos são a linha: antes disso, cada passaporte novo começa do zero.
 
-A altura em relação ao 16.º aniversário importa mais do que a maioria dos pais espera. Um passaporte emitido aos 15 anos continua a ser um passaporte de criança: cinco anos, sem renovação quando expira. Um emitido alguns meses depois, já depois do aniversário, é válido por dez anos e pode geralmente ser renovado como o de um adulto. Uma pequena espera pode transformar um passaporte de cinco anos num de dez, por isso, se não houver nenhuma viagem prevista, verificaríamos a data de aniversário antes de fazer a marcação para um jovem de 15 anos.
+A altura em relação ao 16.º aniversário importa mais do que a maioria dos pais espera. Um passaporte emitido aos 15 anos continua a ser um passaporte de criança: cinco anos, sem renovação quando expira. Um emitido alguns meses depois, já depois do aniversário, é válido por dez anos e pode geralmente ser renovado como o de um adulto. Uma pequena espera pode transformar um passaporte de cinco anos num de dez, por isso, se não houver nenhuma viagem prevista, verificaria a data de aniversário antes de fazer a marcação para um jovem de 15 anos.
 
 ## Porque não se aplicam a renovação por correio e online
 
@@ -63,11 +63,11 @@ O passaporte emitido aos 16 ou 17 anos é válido por dez anos. Quando expira, o
 
 ## Planear o próximo pedido
 
-Os documentos de apoio seguem o mesmo processo do primeiro passaporte de uma criança, por isso o nosso guia sobre [pedir o primeiro passaporte do seu filho](https://traveldocumentvault.com/pt/blog/child-first-passport-application/) é o sítio certo para consultar a lista completa e as regras de consentimento. As taxas dependem da idade da criança, e o Departamento de Estado publica os valores atuais e os tempos de processamento, que mudam, por isso verifique ambos antes de marcar.
+Os documentos de apoio seguem o mesmo processo do primeiro passaporte de uma criança, por isso o meu guia sobre [pedir o primeiro passaporte do seu filho](https://traveldocumentvault.com/pt/blog/child-first-passport-application/) é o sítio certo para consultar a lista completa e as regras de consentimento. As taxas dependem da idade da criança, e o Departamento de Estado publica os valores atuais e os tempos de processamento, que mudam, por isso verifique ambos antes de marcar.
 
-Com mais do que um filho, as datas vão-se afastando. Passaportes emitidos com alguns anos de diferença exigem cada um ambos os pais envolvidos, em momentos separados, a menos que planeie com antecedência. Quando o passaporte de um filho está para expirar, verificaríamos também os dos outros, para que uma segunda marcação conjunta nunca surja como surpresa.
+Com mais do que um filho, as datas vão-se afastando. Passaportes emitidos com alguns anos de diferença exigem cada um ambos os pais envolvidos, em momentos separados, a menos que planeie com antecedência. Quando o passaporte de um filho está para expirar, verificaria também os dos outros, para que uma segunda marcação conjunta nunca surja como surpresa.
 
-O que faz a diferença é começar com antecedência. Começaríamos cerca de nove meses antes de o passaporte de uma criança expirar: tempo suficiente para encontrar uma marcação a que ambos os pais consigam ir, obter qualquer declaração com reconhecimento notarial assinada, e ainda ter tempo se algo precisar de ser refeito. O nosso guia sobre [quando renovar um passaporte antes de expirar](https://traveldocumentvault.com/pt/blog/renew-passport-before-expiry/) detalha melhor os prazos.
+O que faz a diferença é começar com antecedência. Começaria cerca de nove meses antes de o passaporte de uma criança expirar: tempo suficiente para encontrar uma marcação a que ambos os pais consigam ir, obter qualquer declaração com reconhecimento notarial assinada, e ainda ter tempo se algo precisar de ser refeito. O meu guia sobre [quando renovar um passaporte antes de expirar](https://traveldocumentvault.com/pt/blog/renew-passport-before-expiry/) detalha melhor os prazos.
 
 Fontes oficiais
 

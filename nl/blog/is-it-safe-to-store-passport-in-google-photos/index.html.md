@@ -117,7 +117,11 @@ Voor meer tips om je reisdocumenten georganiseerd en veilig te houden, bekijk on
 
 Open vandaag nog de beveiligingsinstellingen van je Google-account, zet tweestapsverificatie aan als dat nog niet zo is, en vervang elk wachtwoord dat je ook ergens anders gebruikt. Die ene aanpassing houdt deze scan, en de rest van je account, het meest waarschijnlijk uit handen van een ander.
 
-**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. We controleren wat we publiceren, en we kunnen er alsnog naast zitten of verouderd zijn. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
+De vergrendelde map van Google Foto’s op Android houdt items uit het foto-overzicht. Controleer de back-upinstelling van die map voordat je rekent op een kopie als je je telefoon kwijtraakt. [Google Photos](https://support.google.com/photos/answer/10694388?hl=en)
+
+[Vergelijk apps voor reisdocumenten](https://traveldocumentvault.com/nl/compare/)
+
+**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. Ik controleer wat ik publiceer, maar ik kan ernaast zitten of informatie kan verouderd raken. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
 
 ## Veelgestelde vragen
 

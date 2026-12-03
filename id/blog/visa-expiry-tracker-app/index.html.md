@@ -75,9 +75,9 @@ Dengan semua kompleksitas ini, aplikasi pelacak kedaluwarsa visa yang baik perlu
 4. **Untuk perjalanan Schengen, catat log tanggal masuk dan keluar.** Gunakan kalkulator resmi Komisi Eropa untuk memverifikasi hari tersisa Anda sebelum perjalanan mana pun yang mengikuti perjalanan Schengen terbaru.
 5. **Atur pengingat jauh sebelum batas waktu maksimal lama tinggal Anda.** Ini memberi Anda waktu untuk mengatur kepulangan tanpa terburu-buru, terutama jika pilihan transportasi di tujuan Anda terbatas.
 
-Periksa tanggal kedaluwarsa paspor Anda terhadap tanggal visa hari ini: visa yang masih berlaku pun tidak akan meloloskan Anda jika paspor kedaluwarsa terlalu dekat dengan keberangkatan yang direncanakan, dan itulah ketidaksesuaian yang dibahas panduan kami tentang [aturan paspor 6 bulan](https://traveldocumentvault.com/id/blog/passport-expiry-6-month-rule/).
+Periksa tanggal kedaluwarsa paspor Anda terhadap tanggal visa hari ini: visa yang masih berlaku pun tidak akan meloloskan Anda jika paspor kedaluwarsa terlalu dekat dengan keberangkatan yang direncanakan, dan itulah ketidaksesuaian yang dibahas panduan saya tentang [aturan paspor 6 bulan](https://traveldocumentvault.com/id/blog/passport-expiry-6-month-rule/).
 
-**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Kami memeriksa apa yang kami terbitkan, dan tetap bisa keliru atau ketinggalan zaman. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
+**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Saya memeriksa apa yang saya terbitkan, tetapi tetap bisa keliru atau informasinya bisa kedaluwarsa. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
 
 Sumber resmi
 
@@ -106,7 +106,7 @@ Aplikasi terbaik bisa. Akses luring paling penting di perbatasan dan di area den
 
 ### Berapa lama sebelumnya saya harus mendapat pengingat sebelum visa saya kedaluwarsa?
 
-Tergantung jenis visanya. Untuk visa jangka panjang yang memerlukan perpanjangan, kami akan mengatur pengingat di 90 hari sebelumnya, tidak lebih dekat. Untuk visa turis dengan batas maksimal lama tinggal yang tetap, berikan diri Anda cukup waktu sebelum tanggal keberangkatan terakhir yang diizinkan untuk mengatur kepulangan tanpa terburu-buru. Carilah aplikasi yang memungkinkan Anda mengatur waktu kustom per dokumen.
+Tergantung jenis visanya. Untuk visa jangka panjang yang memerlukan perpanjangan, saya akan mengatur pengingat di 90 hari sebelumnya, tidak lebih dekat. Untuk visa turis dengan batas maksimal lama tinggal yang tetap, berikan diri Anda cukup waktu sebelum tanggal keberangkatan terakhir yang diizinkan untuk mengatur kepulangan tanpa terburu-buru. Carilah aplikasi yang memungkinkan Anda mengatur waktu kustom per dokumen.
 
 ## Artikel Terkait
 

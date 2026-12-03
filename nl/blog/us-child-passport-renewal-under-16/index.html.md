@@ -10,7 +10,7 @@ Source: https://traveldocumentvault.com/nl/blog/us-child-passport-renewal-under-
 
 - Een Amerikaans kinderpaspoort dat vóór de 16e is afgegeven, **kan niet worden verlengd** - je vraagt in plaats daarvan een nieuw paspoort aan.
 - Het proces is **hetzelfde als de eerste paspoortaanvraag**: persoonlijk, met beide ouders erbij.
-- Een kinderpaspoort is **vijf jaar geldig**, dus wij zouden ongeveer negen maanden voor het verloopt met de volgende aanvraag beginnen.
+- Een kinderpaspoort is **vijf jaar geldig**, dus ik zou ongeveer negen maanden voor het verloopt met de volgende aanvraag beginnen.
 - Beide ouders moeten deelnemen, tenzij een van hen **notarieel verklaarde schriftelijke toestemming** geeft of er bewijs van exclusief gezag is.
 - Op 16 of 17 vraagt een tiener persoonlijk aan en kan die de eigen aanvraag tekenen, maar een ouder moet mogelijk nog toestemming geven.
 - Een paspoort afgegeven op 16-jarige leeftijd of ouder is tien jaar geldig en kan meestal worden verlengd zoals dat van een volwassene.
@@ -39,7 +39,7 @@ Iedereen anders, inclusief elk kind onder de 16, vraagt persoonlijk aan bij een 
 
 Een kind onder de 16 moet persoonlijk aanwezig zijn bij een paspoortaanvraag, tenzij een hoge paspoortfunctionaris (senior passport authorizing officer) het kind specifiek vrijstelt. Federale regels vereisen ook dat beide ouders, of elke wettelijke voogd, de aanvraag namens het kind ondertekenen, "of het nu de eerste aanvraag of een verlenging is". Elke ouder toont ook bewijs dat die de ouder of voogd van het kind is.
 
-Kunnen jullie niet samen bij dezelfde afspraak zijn, dan kan de ouder die niet kan komen een schriftelijke toestemmingsverklaring voor het paspoort ondertekenen, voor een notaris. De andere ouder neemt die verklaring mee naar de afspraak met het kind. Wij zouden de notariële verklaring vroeg laten regelen, want dat is het onderdeel dat het meest waarschijnlijk vertraging geeft.
+Kunnen jullie niet samen bij dezelfde afspraak zijn, dan kan de ouder die niet kan komen een schriftelijke toestemmingsverklaring voor het paspoort ondertekenen, voor een notaris. De andere ouder neemt die verklaring mee naar de afspraak met het kind. Ik zou de notariële verklaring vroeg laten regelen, want dat is het onderdeel dat het meest waarschijnlijk vertraging geeft.
 
 ## Wat telt als bewijs van exclusief gezag
 
@@ -51,7 +51,7 @@ Is jullie gezagsregeling onduidelijk, neem dan contact op met het State Departme
 
 ## Bijzondere gezinsomstandigheden kunnen één ouder laten aanvragen
 
-De regels staan toe dat een paspoort wordt afgegeven wanneer maar één ouder de aanvraag ondertekent, in gevallen van dringende of bijzondere gezinsomstandigheden. De aanvragende ouder dient een schriftelijke verklaring in die de situatie uitlegt, en een hoge paspoortfunctionaris beslist. Er is geen checklist die goedkeuring garandeert, dus wij zouden hier geen reis op plannen zonder eerst met het State Department te spreken.
+De regels staan toe dat een paspoort wordt afgegeven wanneer maar één ouder de aanvraag ondertekent, in gevallen van dringende of bijzondere gezinsomstandigheden. De aanvragende ouder dient een schriftelijke verklaring in die de situatie uitlegt, en een hoge paspoortfunctionaris beslist. Er is geen checklist die goedkeuring garandeert, dus ik zou hier geen reis op plannen zonder eerst met het State Department te spreken.
 
 ## Op 16 of 17: een nieuwe aanvraag, maar de tiener kan tekenen
 
@@ -63,11 +63,11 @@ Het paspoort afgegeven op 16 of 17 is tien jaar geldig. Loopt het af, dan kan de
 
 ## De volgende aanvraag plannen
 
-De benodigde documenten volgen hetzelfde proces als een eerste kinderpaspoort, dus onze gids over [het aanvragen van het eerste paspoort van een kind](https://traveldocumentvault.com/nl/blog/child-first-passport-application/) is de plek om de volledige lijst en de toestemmingsregels te checken. De kosten zijn afhankelijk van de leeftijd van het kind, en het State Department publiceert de actuele bedragen en verwerkingstijden, die veranderen, dus check beide voordat je boekt.
+De benodigde documenten volgen hetzelfde proces als een eerste kinderpaspoort, dus mijn gids over [het aanvragen van het eerste paspoort van een kind](https://traveldocumentvault.com/nl/blog/child-first-passport-application/) is de plek om de volledige lijst en de toestemmingsregels te checken. De kosten zijn afhankelijk van de leeftijd van het kind, en het State Department publiceert de actuele bedragen en verwerkingstijden, die veranderen, dus check beide voordat je boekt.
 
 Met meer dan één kind lopen de data uit elkaar. Paspoorten die een paar jaar na elkaar zijn afgegeven, vragen elk om beide ouders, op afzonderlijke momenten, tenzij je hier rekening mee houdt. Komt het paspoort van één kind in de buurt van zijn vervaldatum, dan zouden wij ook die van de anderen checken, zodat een tweede gezamenlijke afspraak nooit als verrassing komt.
 
-Vroeg beginnen maakt het verschil. Wij zouden ongeveer negen maanden voor de vervaldatum van het paspoort van een kind beginnen: genoeg tijd om een afspraak te vinden die voor beide ouders werkt, een notariële verklaring te laten ondertekenen, en nog tijd te hebben als iets opnieuw moet. Onze gids over [wanneer je een paspoort verlengt voordat het verloopt](https://traveldocumentvault.com/nl/blog/renew-passport-before-expiry/) gaat dieper in op de timing.
+Vroeg beginnen maakt het verschil. Ik zou ongeveer negen maanden voor de vervaldatum van het paspoort van een kind beginnen: genoeg tijd om een afspraak te vinden die voor beide ouders werkt, een notariële verklaring te laten ondertekenen, en nog tijd te hebben als iets opnieuw moet. Mijn gids over [wanneer je een paspoort verlengt voordat het verloopt](https://traveldocumentvault.com/nl/blog/renew-passport-before-expiry/) gaat dieper in op de timing.
 
 Officiële bronnen
 

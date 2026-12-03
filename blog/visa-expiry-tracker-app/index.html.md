@@ -77,7 +77,7 @@ With all that complexity in mind, a good visa expiry tracker app needs to handle
 4. **For Schengen travel, keep a log of entry and exit dates.** Use the European Commission's official calculator to verify your remaining days before any trip that follows recent Schengen travel.
 5. **Set a reminder well before your maximum stay deadline.** This gives you time to arrange a departure without rushing, especially if transport options in your destination are limited.
 
-Check your passport's expiry against your visa dates today: even a valid visa will not get you through if your passport expires too soon after your planned departure, which is exactly the mismatch our guide to the [6-month passport rule](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/) walks through.
+Check your passport's expiry against your visa dates today: even a valid visa will not get you through if your passport expires too soon after your planned departure, which is exactly the mismatch my guide to the [6-month passport rule](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/) walks through.
 
 Keep your own passport and visa dates on your phone, with reminders before they expire.
 
@@ -85,7 +85,7 @@ Keep your own passport and visa dates on your phone, with reminders before they 
 
 ![Get it on Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
 
-**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. We check what we publish, and we can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
+**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. I check what I publish, and I can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
 
 Official sources
 
@@ -114,7 +114,7 @@ The best ones do. Offline access matters at borders and in areas with unreliable
 
 ### How far in advance should I get a reminder before my visa expires?
 
-It depends on the visa type. For long-stay visas needing renewal, we'd set the reminder at 90 days, not closer. For tourist visas with fixed maximum stay durations, give yourself enough notice before your latest permitted exit date to arrange departure without rushing. Look for apps that let you set custom timings per document.
+It depends on the visa type. For long-stay visas needing renewal, I'd set the reminder at 90 days, not closer. For tourist visas with fixed maximum stay durations, give yourself enough notice before your latest permitted exit date to arrange departure without rushing. Look for apps that let you set custom timings per document.
 
 ## Related Articles
 

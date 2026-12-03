@@ -60,7 +60,7 @@ Os passaportes de adultos costumam ter uma validade de 10 anos, enquanto a valid
 
 Nada o avisa quando o mais curto desses prazos termina. A entidade que emitiu a sua carta de condução escreve-lhe sobre essa carta, e o lembrete do passaporte, se o configurar, fica no seu calendário, mas a carta internacional normalmente não tem ninguém a vigiá-la, porque foi comprada para umas férias e depois arquivada numa gaveta.
 
-O passaporte é normalmente a data que as pessoas seguem, e há uma razão para isso: as regras que lhe estão associadas são mais rígidas e mais conhecidas. Se quiser o detalhe sobre esse prazo em particular, o nosso guia sobre [quanto tempo um passaporte é válido para viajar](https://traveldocumentvault.com/pt/blog/how-long-is-passport-valid-for-travel/) aborda os requisitos de meses de validade que apanham as pessoas desprevenidas no check-in. A carta de condução e a carta internacional raramente recebem a mesma atenção, e é por isso que são as que caducam sem se dar por isso.
+O passaporte é normalmente a data que as pessoas seguem, e há uma razão para isso: as regras que lhe estão associadas são mais rígidas e mais conhecidas. Se quiser o detalhe sobre esse prazo em particular, o meu guia sobre [quanto tempo um passaporte é válido para viajar](https://traveldocumentvault.com/pt/blog/how-long-is-passport-valid-for-travel/) aborda os requisitos de meses de validade que apanham as pessoas desprevenidas no check-in. A carta de condução e a carta internacional raramente recebem a mesma atenção, e é por isso que são as que caducam sem se dar por isso.
 
 Esse é o argumento prático para manter as três datas num único sítio. O Travel Document Vault, disponível na [App Store](https://apps.apple.com/app/apple-store/id6757014877?pt=128401792&ct=blog&mt=8) e no [Google Play](https://play.google.com/store/apps/details?id=com.mustafahafeez.traveldocumentvault&referrer=utm_source%3Dtraveldocumentvault.com%26utm_medium%3Dweb%26utm_campaign%3Dblog%26utm_content%3Dblog), guarda os documentos no seu dispositivo e acompanha cada data de validade guardada separadamente. Pode verificar a validade da carta internacional junto da carta de condução e do passaporte.
 
@@ -100,7 +100,7 @@ Descubra qual é a entidade que emite estas cartas no país que emitiu a sua car
 
 Hoje mesmo, pegue na sua carta de condução e na carta internacional, se tiver uma, e ponha as duas datas de validade lado a lado. Numa carta de Viena, a que chegar primeiro é a data em que ela realmente termina.
 
-**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verificamos o que publicamos e ainda assim podemos estar errados ou desatualizados. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
+**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verifico o que publico, mas posso enganar-me ou a informação pode ficar desatualizada. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
 
 Fontes oficiais
 

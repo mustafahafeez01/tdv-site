@@ -26,7 +26,7 @@ Panduan ini membahas keseluruhan sistemnya; untuk satu bagian secara lebih menda
 
 Tergantung ke mana Anda pergi, tapi untuk kebanyakan perjalanan keluarga internasional, daftarnya lebih panjang dari yang orang perkirakan. Berikut daftar periksa inti dokumen perjalanan untuk keluarga, dimulai dari dokumen identitas yang dibutuhkan semua orang:
 
-- Paspor untuk setiap anggota keluarga (cocokkan masa berlaku dengan aturan masuk negara tujuan jauh sebelum memesan; kami menyarankan mulai tiga bulan sebelumnya)
+- Paspor untuk setiap anggota keluarga (cocokkan masa berlaku dengan aturan masuk negara tujuan jauh sebelum memesan; saya menyarankan mulai tiga bulan sebelumnya)
 - Visa, jika disyaratkan negara tujuan
 - Kartu identitas nasional jika diterima menggantikan paspor (perjalanan Schengen untuk warga negara UE)
 
@@ -97,7 +97,7 @@ Ini pola kegagalan yang menjebak keluarga: Anda memperpanjang paspor sendiri, me
 - **Spreadsheet:** Berfungsi baik jika Anda benar-benar memeliharanya. Satu baris per dokumen per orang, tanggal kedaluwarsa, dan rumus yang menyorot apa pun yang kedaluwarsa dalam 12 bulan.
 - **Aplikasi khusus:** Travel Document Vault menjadwalkan pengingat paspor mulai delapan bulan sebelum kedaluwarsa, dengan peringatan yang semakin sering menjelang tanggalnya. Pindai paspor lalu konfirmasi atau masukkan tanggal kedaluwarsanya; Anda memilih apakah akan mengaktifkan pengingat.
 
-Ketiga pendekatan ini akan berhasil, tetapi kami akan memilih yang mengirim pengingat secara otomatis, karena spreadsheet hanya berguna jika Anda ingat membukanya. Yang paling penting adalah memilih salah satu yang sesuai dengan cara Anda sudah beroperasi dan benar-benar mempertahankannya.
+Ketiga pendekatan ini akan berhasil, tetapi saya akan memilih yang mengirim pengingat secara otomatis, karena spreadsheet hanya berguna jika Anda ingat membukanya. Yang paling penting adalah memilih salah satu yang sesuai dengan cara Anda sudah beroperasi dan benar-benar mempertahankannya.
 
 ## Daftar Periksa Dokumen Sebelum Perjalanan untuk Keluarga
 
@@ -126,7 +126,7 @@ Jalankan daftar periksa ini saat memesan, bukan malam sebelum berangkat. Itulah 
 
 Jika Anda belum melakukannya, tentukan satu tempat untuk menyimpan semua paspor, dan pasang pengingat kedaluwarsa hari ini untuk dokumen yang paling dekat masa berlakunya.
 
-**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Kami memeriksa apa yang kami terbitkan, dan tetap bisa keliru atau ketinggalan zaman. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
+**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Saya memeriksa apa yang saya terbitkan, tetapi tetap bisa keliru atau informasinya bisa kedaluwarsa. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
 
 Sumber resmi
 
@@ -142,7 +142,7 @@ Dokumen inti untuk perjalanan keluarga internasional adalah paspor, visa (jika d
 
 ### Apakah aman menyimpan salinan digital dokumen perjalanan?
 
-Salinan digital berguna sebagai cadangan tetapi tidak bisa menggantikan dokumen asli saat pemeriksaan imigrasi. Seberapa aman itu sepenuhnya bergantung pada di mana Anda menyimpannya, aplikasi terenkripsi di perangkat jauh lebih aman dibandingkan galeri foto umum atau penyimpanan cloud tanpa enkripsi. Panduan kami tentang [cara teraman menyimpan paspor secara digital](https://traveldocumentvault.com/id/blog/safest-way-to-store-passport-digitally/) membandingkan opsi-opsi utama.
+Salinan digital berguna sebagai cadangan tetapi tidak bisa menggantikan dokumen asli saat pemeriksaan imigrasi. Seberapa aman itu sepenuhnya bergantung pada di mana Anda menyimpannya, aplikasi terenkripsi di perangkat jauh lebih aman dibandingkan galeri foto umum atau penyimpanan cloud tanpa enkripsi. Panduan saya tentang [cara teraman menyimpan paspor secara digital](https://traveldocumentvault.com/id/blog/safest-way-to-store-passport-digitally/) membandingkan opsi-opsi utama.
 
 ### Apa cara terbaik untuk mengatur paspor bagi sebuah keluarga?
 

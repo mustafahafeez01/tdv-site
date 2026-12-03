@@ -75,9 +75,9 @@ Med al denne kompleksitet in mente skal en god app til visumovervågning kunne m
 4. **Ved Schengen-rejser, før en logbog over ind- og udrejsedatoer.** Brug EU-Kommissionens officielle beregner til at bekræfte dine resterende dage før enhver rejse, der følger efter nylig Schengen-rejse.
 5. **Sæt en påmindelse i god tid før din maksimale opholdsfrist.** Det giver dig tid til at arrangere en afrejse uden stress, især hvis transportmulighederne på din destination er begrænsede.
 
-Tjek i dag dit pas' udløbsdato mod dine visumdatoer: selv et gyldigt visum får dig ikke igennem, hvis passet udløber for tæt på din planlagte afrejse, og det er netop det misforhold, vores guide til [6-måneders-reglen for pas](https://traveldocumentvault.com/da/blog/passport-expiry-6-month-rule/) gennemgår.
+Tjek i dag dit pas' udløbsdato mod dine visumdatoer: selv et gyldigt visum får dig ikke igennem, hvis passet udløber for tæt på din planlagte afrejse, og det er netop det misforhold, min guide til [6-måneders-reglen for pas](https://traveldocumentvault.com/da/blog/passport-expiry-6-month-rule/) gennemgår.
 
-**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Vi kontrollerer det, vi udgiver, og vi kan stadig tage fejl eller være forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
+**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Jeg tjekker det, jeg udgiver, men oplysninger kan stadig være forkerte eller forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
 
 Officielle kilder
 

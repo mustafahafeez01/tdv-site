@@ -26,7 +26,7 @@ This guide covers the whole system; for more on one specific piece, like passpor
 
 It depends on where you're going, but for most international family travel the list is longer than people expect. Here's the core travel document checklist, starting with the identity documents everyone needs:
 
-- Passports for every family member (check validity against the destination's entry rules well before you book; we'd start three months out)
+- Passports for every family member (check validity against the destination's entry rules well before you book; I'd start three months out)
 - Visas, if required by the destination country
 - National ID cards if they are accepted in place of passports (Schengen travel for EU citizens)
 
@@ -97,7 +97,7 @@ Here's the failure pattern that catches families out. You renew your own passpor
 - **Spreadsheet:** Works well if you'll actually maintain it. One row per document per person, the expiry date, and a formula that highlights anything expiring within 12 months.
 - **Dedicated app:** Travel Document Vault schedules passport reminders from eight months before expiry, with alerts at closer intervals. Scan a passport and confirm or enter its expiry date; you choose whether to switch reminders on.
 
-Any of these three approaches will work, but we'd default to whichever one sends the reminder automatically, since a spreadsheet only helps if you remember to open it. What matters most is picking one that fits how you already operate and actually sticking with it.
+Any of these three approaches will work, but I'd default to whichever one sends the reminder automatically, since a spreadsheet only helps if you remember to open it. What matters most is picking one that fits how you already operate and actually sticking with it.
 
 ## Pre-Trip Document Checklist for Families
 
@@ -132,7 +132,7 @@ Keep your own passport and visa dates on your phone, with reminders before they 
 
 ![Get it on Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
 
-**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. We check what we publish, and we can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
+**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. I check what I publish, and I can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
 
 Official sources
 
@@ -148,7 +148,7 @@ The core documents for international family travel are passports, visas (if requ
 
 ### Is it safe to keep digital copies of travel documents?
 
-Digital copies are useful backups but won't substitute for originals at immigration. How safe they are depends entirely on where you store them - encrypted, on-device apps are far more secure than a general photo library or unencrypted cloud storage. Our guide to [the safest way to store a passport digitally](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/) compares the main options.
+Digital copies are useful backups but won't substitute for originals at immigration. How safe they are depends entirely on where you store them - encrypted, on-device apps are far more secure than a general photo library or unencrypted cloud storage. My guide to [the safest way to store a passport digitally](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/) compares the main options.
 
 ### What is the best way to organise passports for a family?
 

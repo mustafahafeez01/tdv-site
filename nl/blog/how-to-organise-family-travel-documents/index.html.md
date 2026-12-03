@@ -26,7 +26,7 @@ Deze gids behandelt het hele systeem; voor meer over één onderdeel, zoals de t
 
 Het hangt af van waar je heen gaat, maar voor de meeste internationale gezinsreizen is de lijst langer dan mensen verwachten. Hier is de basischecklist voor gezinnen, te beginnen met de identiteitsdocumenten die iedereen nodig heeft:
 
-- Paspoorten voor elk gezinslid (controleer ruim voordat je boekt of ze aan de inreisregels voldoen; wij zouden drie maanden van tevoren beginnen)
+- Paspoorten voor elk gezinslid (controleer ruim voordat je boekt of ze aan de inreisregels voldoen; ik zou drie maanden van tevoren beginnen)
 - Visa, indien vereist door het land van bestemming
 - Nationale identiteitskaarten indien deze worden geaccepteerd in plaats van paspoorten (Schengenreizen voor EU-burgers)
 
@@ -97,7 +97,7 @@ Dit is het patroon dat gezinnen te pakken krijgt: je vernieuwt je eigen paspoort
 - **Spreadsheet:** Werkt prima als je het daadwerkelijk bijhoudt. Eén rij per document per persoon, de vervaldatum, en een formule die alles markeert wat binnen 12 maanden verloopt.
 - **Speciale app:** Travel Document Vault plant paspoortherinneringen vanaf acht maanden voor de vervaldatum, met meldingen op kortere intervallen. Scan een paspoort en bevestig de vervaldatum of voer die zelf in; je kiest zelf of je herinneringen inschakelt.
 
-Alle drie de methoden werken, maar wij zouden de methode kiezen die de herinnering automatisch stuurt, want een spreadsheet helpt alleen als je eraan denkt hem te openen. Waar het het meest op aankomt, is er een kiezen die past bij hoe je al werkt en er ook echt aan vasthouden.
+Alle drie de methoden werken, maar ik zou de methode kiezen die de herinnering automatisch stuurt, want een spreadsheet helpt alleen als je eraan denkt hem te openen. Waar het het meest op aankomt, is er een kiezen die past bij hoe je al werkt en er ook echt aan vasthouden.
 
 ## Checklist voor gezinnen voor vertrek
 
@@ -126,7 +126,7 @@ Doorloop deze checklist bij het boeken – niet de avond voor vertrek. Dat geeft
 
 Als je dat nog niet hebt gedaan, kies dan de ene plek waar de paspoorten komen te liggen, en zet vandaag nog een vervalherinnering voor het document dat het eerst afloopt.
 
-**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. We controleren wat we publiceren, en we kunnen er alsnog naast zitten of verouderd zijn. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
+**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. Ik controleer wat ik publiceer, maar ik kan ernaast zitten of informatie kan verouderd raken. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
 
 Officiële bronnen
 
@@ -142,7 +142,7 @@ De basisdocumenten voor internationale gezinsreizen zijn paspoorten, visa (indie
 
 ### Is het veilig om digitale kopieën van reisdocumenten te bewaren?
 
-Digitale kopieën zijn handig als back-up, maar vervangen de originelen niet bij de grens. Hoe veilig het is, hangt volledig af van waar je ze bewaart – versleutelde apps op je toestel zijn veel veiliger dan een gewone fotobibliotheek of onversleutelde cloudopslag. Onze gids over [de veiligste manier om een paspoort digitaal te bewaren](https://traveldocumentvault.com/nl/blog/safest-way-to-store-passport-digitally/) vergelijkt de belangrijkste opties.
+Digitale kopieën zijn handig als back-up, maar vervangen de originelen niet bij de grens. Hoe veilig het is, hangt volledig af van waar je ze bewaart – versleutelde apps op je toestel zijn veel veiliger dan een gewone fotobibliotheek of onversleutelde cloudopslag. Mijn gids over [de veiligste manier om een paspoort digitaal te bewaren](https://traveldocumentvault.com/nl/blog/safest-way-to-store-passport-digitally/) vergelijkt de belangrijkste opties.
 
 ### Wat is de beste manier om paspoorten van een gezin te organiseren?
 

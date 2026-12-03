@@ -100,7 +100,7 @@ Your saved documents and reminders work in the free version. Pro adds unlimited 
 
 The free version gives you one profile, five documents, automatic date detection, reminders, and a PIN lock. Pro unlocks unlimited profiles and documents with a single payment. Pay once, all v1.x updates included, forever. That's it.
 
-[About our version policy →](https://traveldocumentvault.com/pricing-policy/#version-policy)
+[About my version policy →](https://traveldocumentvault.com/pricing-policy/#version-policy)
 
 ## Why this exists
 

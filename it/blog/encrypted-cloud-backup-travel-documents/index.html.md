@@ -106,7 +106,7 @@ Un'ultima nota sulle aspettative. Il backup è un livello di sicurezza, non una 
 
 Niente di tutto questo è drammatico, ed è proprio questo il punto. Le famiglie che gestiscono bene un telefono rubato all'estero non sono quasi mai quelle che hanno reagito in modo brillante. Sono quelle che hanno passato venti minuti banali al tavolo della cucina due settimane prima. Se non l'hai ancora fatto, attiva il backup oggi stesso e annota dove si trova il codice di recupero.
 
-**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controlliamo quello che pubblichiamo, e possiamo comunque sbagliare o essere superati. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
+**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controllo quello che pubblico, ma posso sbagliare o avere informazioni non aggiornate. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
 
 Fonti ufficiali
 

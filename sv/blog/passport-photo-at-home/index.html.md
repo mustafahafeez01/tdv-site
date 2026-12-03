@@ -80,7 +80,7 @@ Problem med belysningen kan leda till avslag. Skuggor i ansiktet, ojämn belysni
 
 Fönsterljus är ditt bästa val. Stå vinkelrätt mot fönstret för jämn belysning över ansiktet och för att undvika hårda skuggor under ögonen eller längs ena sidan. Mulna dagar fungerar särskilt bra eftersom molnen sprider ljuset jämnt utan direktsolens hårdhet. Undvik att fotografera mitt på dagen i starkt solljus, vilket tenderar att skapa missklädsamma skuggor och får dig att kisa.
 
-Använd aldrig mobilens blixt. Blixt tenderar att skapa hårda skuggor, göra hudtonen blek och orsakar ofta röda ögon. Är rummet mörkt, flytta dig närmare fönstret eller välj en annan tid på dagen. Vi skulle ta om fotot i bra ljus innan vi skickar in det.
+Använd aldrig mobilens blixt. Blixt tenderar att skapa hårda skuggor, göra hudtonen blek och orsakar ofta röda ögon. Är rummet mörkt, flytta dig närmare fönstret eller välj en annan tid på dagen. Jag skulle ta om fotot i bra ljus innan vi skickar in det.
 
 Använd ett stativ eller stötta mobilen mot ett stabilt föremål så att du har båda händerna fria för att positionera ansiktet rätt. Det säkerställer också att kameran är i våg och fokuserad på ansiktet. Måste du hålla mobilen själv, be någon annan ta bilden för att undvika kameraskakning och sned bildram.
 
@@ -94,7 +94,7 @@ De flesta moderna mobilkameror har tillräcklig upplösning för ett passfoto. I
 
 - **Skuggor i ansiktet:** Orsakas av sidobelysning eller hårda ljuskällor. Stå vinkelrätt mot ett fönster för jämn belysning, och kontrollera att öron och kindben är jämnt belysta.
 - **Fel fotomått:** Fotot matchar inte ditt lands specifikation (kraven varierar mellan länder). För brittiska digitala foton tagna med egen kamera eller mobil uppmanar GOV.UK sökande att inte beskära dem.
-- **Leende eller ovanligt uttryck:** GOV.UK kräver i regel ett neutralt uttryck, med undantag för barn under 6 år. Vi skulle öva på en lugn blick rakt fram i en spegel i förväg – sikta på allvarlig, inte sträng.
+- **Leende eller ovanligt uttryck:** GOV.UK kräver i regel ett neutralt uttryck, med undantag för barn under 6 år. Jag skulle öva på en lugn blick rakt fram i en spegel i förväg – sikta på allvarlig, inte sträng.
 - **Glasögon med reflexer:** Reflexer i glasen döljer ögonen. Ta antingen av glasögonen eller justera vinkeln för att eliminera reflexen. Vissa myndigheter, bland dem Storbritanniens, ber dig att inte bära glasögon om det inte är nödvändigt, så kontrollera din myndighets aktuella regler först.
 - **Suddig eller ofokuserad bild:** Rörelse- eller fokusproblem under fotograferingen. Använd ett stativ eller ett stabilt föremål för att stötta mobilen, tryck på skärmen för att fokusera på ansiktet, och undvik all rörelse under bilden.
 - **Fel bakgrund:** Den vanligaste orsaken är en färgad bakgrund, ett mönster eller en ojämn vit yta, så byt till en enfärgad, ljus affischkartong eller lakan i den nyans din myndighet begär – se till att ingen synlig textur eller skugga finns.
@@ -106,7 +106,7 @@ GOV.UK uppmanar sökande att inte beskära digitala foton tagna med egen kamera 
 
 ### Beskärningsverktyg
 
-Vi skulle följa myndighetens instruktioner om format innan vi använder ett beskärningsverktyg. GOV.UK uppmanar sökande att inte beskära digitala foton tagna med egen kamera eller mobil.
+Jag skulle följa myndighetens instruktioner om format innan vi använder ett beskärningsverktyg. GOV.UK uppmanar sökande att inte beskära digitala foton tagna med egen kamera eller mobil.
 
 ### Utskrift jämfört med digital inlämning
 
@@ -126,7 +126,7 @@ Om din myndighet tillåter foto hemma, se till att du har följande på plats:
 
 Om din myndighet tillåter foton tagna hemma och du har hyfsat fönsterljus skulle vi prova att ta fotot hemma. Känner du dig osäker på din uppsättning, eller har du bråttom mot en deadline, skulle vi fråga en fotoleverantör hur lång tid det tar och om de följer din myndighets fotoregler.
 
-**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Vi kontrollerar det vi publicerar, och vi kan ändå ha fel eller vara inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
+**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Jag kontrollerar det jag publicerar, men uppgifter kan ändå vara fel eller inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
 
 Officiella källor
 

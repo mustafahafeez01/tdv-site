@@ -89,7 +89,7 @@ Si eres un usuario de iPhone, habilitar **Advanced Data Protection en iCloud** v
 
 Si deseas una copia digital del pasaporte a mano cuando estés viajando —como copia de seguridad si tu pasaporte físico se pierde o se roba— hay opciones que te dan seguridad real sin mucha inconveniencia.
 
-Primero conviene separar dos cosas: guardar una copia para tu propia referencia y esperar que alguien la acepte como identificación. No son lo mismo, y nuestra guía sobre [dónde se acepta una copia digital del pasaporte](https://traveldocumentvault.com/es/blog/digital-passport-copy-valid/) explica dónde está el límite.
+Primero conviene separar dos cosas: guardar una copia para tu propia referencia y esperar que alguien la acepte como identificación. No son lo mismo, y mi guía sobre [dónde se acepta una copia digital del pasaporte](https://traveldocumentvault.com/es/blog/digital-passport-copy-valid/) explica dónde está el límite.
 
 **Gestores de contraseñas cifrados**
 
@@ -117,7 +117,11 @@ Para una mirada más amplia a mantener tus documentos de viaje organizados y seg
 
 Abre hoy mismo los ajustes de seguridad de tu cuenta de Google, activa la autenticación de dos factores si aún no lo está y cambia cualquier contraseña que hayas usado en otro sitio. Es el cambio que más probabilidades tiene de mantener este escaneo, y todo lo demás de tu cuenta, fuera de manos ajenas.
 
-**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Revisamos lo que publicamos, y aun así podemos equivocarnos o quedarnos desactualizados. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
+La Carpeta privada de Google Fotos en Android oculta los elementos de la cuadrícula principal. Comprueba su ajuste de copia de seguridad antes de contar con ella si pierdes el teléfono. [Google Photos](https://support.google.com/photos/answer/10694388?hl=en)
+
+[Compara las aplicaciones para documentos de viaje](https://traveldocumentvault.com/es/compare/)
+
+**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Compruebo lo que publico, pero puedo equivocarme o la información puede quedarse desactualizada. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
 
 ## Preguntas frecuentes
 

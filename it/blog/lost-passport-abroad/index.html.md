@@ -68,7 +68,7 @@ Quello che probabilmente ti serve (conferma con l'ambasciata prima di andarci):
 
 Segnala la perdita alla tua assicurazione di viaggio il prima possibile. Alcune polizze coprono i costi di sostituzione del passaporto e talvolta l’alloggio aggiuntivo in caso di ritardo. Controlla la tua. Tieni ogni ricevuta per la richiesta di rimborso e il numero della denuncia alla polizia, che gli assicuratori spesso richiedono.
 
-Puoi fare questa chiamata più in fretta se hai già a portata di mano il numero della polizza e la linea di emergenza attiva 24 ore su 24, invece di doverli cercare in una casella di posta a cui non riesci ad accedere. La nostra guida su [quali documenti assicurativi di viaggio conservare prima di partire](https://traveldocumentvault.com/it/blog/travel-insurance-documents/) elenca cosa tenere offline.
+Puoi fare questa chiamata più in fretta se hai già a portata di mano il numero della polizza e la linea di emergenza attiva 24 ore su 24, invece di doverli cercare in una casella di posta a cui non riesci ad accedere. La mia guida su [quali documenti assicurativi di viaggio conservare prima di partire](https://traveldocumentvault.com/it/blog/travel-insurance-documents/) elenca cosa tenere offline.
 
 ## Passo 6: Controlla la situazione del visto
 
@@ -82,7 +82,7 @@ Se perdi in Tailandia un passaporto con un visto a ingressi multipli valido per 
 
 Quando hai il documento di viaggio d'emergenza, se serve conferma i requisiti di uscita con l'immigrazione locale, poi riprenota o conferma il viaggio di ritorno. Una volta a casa, richiedi un passaporto sostitutivo completo all'autorità ufficiale competente e scansionalo, insieme agli altri documenti di viaggio, in un backup crittografato lo stesso giorno in cui lo ricevi.
 
-**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controlliamo quello che pubblichiamo, e possiamo comunque sbagliare o essere superati. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
+**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controllo quello che pubblico, ma posso sbagliare o avere informazioni non aggiornate. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
 
 Fonti ufficiali
 

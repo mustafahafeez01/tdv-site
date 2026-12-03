@@ -117,7 +117,11 @@ Para uma vista mais ampla sobre manter os seus documentos de viagem organizados 
 
 Abra hoje as definições de segurança da sua conta do Google, ative a autenticação de dois fatores se ainda não estiver ativa e troque qualquer palavra-passe que tenha usado noutro sítio. É a alteração com mais probabilidade de manter esta digitalização, e tudo o resto na sua conta, longe de mãos alheias.
 
-**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verificamos o que publicamos e ainda assim podemos estar errados ou desatualizados. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
+A Pasta privada do Google Fotos no Android oculta os itens da grelha principal. Confirme a definição de cópia de segurança dessa pasta antes de contar com uma cópia se perder o telemóvel. [Google Photos](https://support.google.com/photos/answer/10694388?hl=en)
+
+[Compare aplicações para documentos de viagem](https://traveldocumentvault.com/pt/compare/)
+
+**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verifico o que publico, mas posso enganar-me ou a informação pode ficar desatualizada. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
 
 ## Perguntas Frequentes
 

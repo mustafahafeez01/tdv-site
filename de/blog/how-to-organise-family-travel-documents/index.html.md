@@ -26,7 +26,7 @@ Diese Anleitung deckt das ganze System ab; wer zu einem einzelnen Thema mehr wis
 
 Es hängt davon ab, wohin Sie reisen, aber für die meisten internationalen Familienreisen ist die Liste länger als die meisten Menschen erwarten. Hier ist die wichtigste Checkliste für Familienreisedokumente, beginnend mit den Identitätsdokumenten, die jede Person braucht:
 
-- Reisepässe für jedes Familienmitglied (Gültigkeit rechtzeitig vor der Buchung mit den Einreiseregeln des Ziellands abgleichen; wir würden drei Monate vorher beginnen)
+- Reisepässe für jedes Familienmitglied (Gültigkeit rechtzeitig vor der Buchung mit den Einreiseregeln des Ziellands abgleichen; ich würde drei Monate vorher beginnen)
 - Visa, falls vom Zielland erforderlich
 - Nationale Ausweiskarten, falls sie als Ersatz für Reisepässe akzeptiert werden (Schengen-Reisen für EU-Bürger)
 
@@ -97,7 +97,7 @@ Hier ist das Fehlermuster, das Familien überrascht: Sie erneuern Ihren eigenen 
 - **Tabellenkalkulation:** Funktioniert gut, wenn Sie sie tatsächlich aktualisieren werden. Eine Zeile pro Dokument pro Person, das Ablaufdatum und eine Formel, die alles hervorhebt, das in 12 Monaten abläuft.
 - **Spezielle App:** Travel Document Vault plant Pass-Erinnerungen ab acht Monaten vor Ablauf, mit weiteren Benachrichtigungen in kürzeren Abständen. Scannen Sie einen Reisepass und bestätigen Sie sein Ablaufdatum oder geben Sie es ein; Sie entscheiden, ob Sie Erinnerungen einschalten.
 
-Jeder dieser drei Ansätze funktioniert, aber wir würden uns standardmäßig für den entscheiden, der die Erinnerung automatisch schickt, denn eine Tabellenkalkulation hilft nur, wenn Sie daran denken, sie zu öffnen. Am wichtigsten ist, einen auszuwählen, der zu Ihrer bereits bestehenden Arbeitsweise passt, und ihn tatsächlich durchzuhalten.
+Jeder dieser drei Ansätze funktioniert, aber ich würde uns standardmäßig für den entscheiden, der die Erinnerung automatisch schickt, denn eine Tabellenkalkulation hilft nur, wenn Sie daran denken, sie zu öffnen. Am wichtigsten ist, einen auszuwählen, der zu Ihrer bereits bestehenden Arbeitsweise passt, und ihn tatsächlich durchzuhalten.
 
 ## Checkliste vor der Reise für Familien
 
@@ -126,7 +126,7 @@ Führen Sie diese Checkliste durch, wenn Sie buchen – nicht die Nacht, bevor S
 
 Falls noch nicht geschehen: Bestimmen Sie den einen Ort, an dem die Reisepässe künftig liegen, und stellen Sie heute eine Ablauferinnerung für das Dokument ein, das am ehesten ausläuft.
 
-**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Wir prüfen, was wir veröffentlichen, und können trotzdem falsch liegen oder veraltet sein. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
+**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Ich prüfe, was ich veröffentliche. Trotzdem können sich Fehler einschleichen oder Angaben veralten. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
 
 Offizielle Quellen
 

@@ -26,7 +26,7 @@ La [page de GOV.UK sur la modification des informations du passeport](https://ww
 
 La même page de GOV.UK indique qu'il vous faudra un nouveau passeport pour voyager à l'étranger ou prouver votre identité dès que vous changez de nom. La raison tient en une règle simple : le nom figurant sur votre passeport doit correspondre à celui que vous utilisez pour réserver votre voyage. Beaucoup de gens continuent à voyager sous leur ancien nom pendant des mois après le mariage, et c'est très bien, tant que les billets disent la même chose que le passeport.
 
-Quand les deux ne concordent pas, le problème apparaît à l'enregistrement plutôt qu'à la frontière. Nous avons détaillé dans un autre guide [ce qui se passe quand le nom du billet et celui du passeport ne correspondent pas](https://traveldocumentvault.com/fr/blog/passport-expired-what-to-do/).
+Quand les deux ne concordent pas, le problème apparaît à l'enregistrement plutôt qu'à la frontière. J’ai détaillé dans un autre guide [ce qui se passe quand le nom du billet et celui du passeport ne correspondent pas](https://traveldocumentvault.com/fr/blog/passport-expired-what-to-do/).
 
 ## Après la cérémonie, votre certificat fait le travail
 
@@ -38,7 +38,7 @@ Le nouveau passeport est un document différent à plus d'un titre. Il n'aura pa
 
 Les visas demandent un examen plus attentif. GOV.UK avertit que les visas non expirés de votre ancien passeport peuvent devenir invalides si vous changez de nom, et vous invite à vous renseigner auprès de l'ambassade ou du consulat qui les a délivrés. Pour un renouvellement classique, [la page sur le renouvellement](https://www.gov.uk/renew-adult-passport/renew) indique que vous pouvez envoyer l'ancien passeport avec le visa collé dedans, le récupérer, puis utiliser le visa en emportant les deux passeports. Savoir si cela fonctionne encore après un changement de nom, c'est au pays émetteur d'en décider : posez-lui la question d'abord.
 
-Les [normes de service](https://www.gov.uk/government/organisations/hm-passport-office/about-our-services) de HMPO indiquent que l'on reçoit généralement son passeport sous 3 semaines, et plus longtemps s'il faut des informations complémentaires ou un entretien. Nous expliquons ce qui peut encore ralentir une demande dans [combien de temps prend un renouvellement de passeport](https://traveldocumentvault.com/fr/blog/how-long-does-passport-renewal-take/). Le conseil de GOV.UK est de ne pas réserver de voyage avant d'avoir le nouveau passeport en main.
+Les [normes de service](https://www.gov.uk/government/organisations/hm-passport-office/about-our-services) de HMPO indiquent que l'on reçoit généralement son passeport sous 3 semaines, et plus longtemps s'il faut des informations complémentaires ou un entretien. J’explique ce qui peut encore ralentir une demande dans [combien de temps prend un renouvellement de passeport](https://traveldocumentvault.com/fr/blog/how-long-does-passport-renewal-take/). Le conseil de GOV.UK est de ne pas réserver de voyage avant d'avoir le nouveau passeport en main.
 
 ## Avant la cérémonie, vous obtenez un passeport postdaté
 
@@ -50,7 +50,7 @@ Ce que vous recevez est postdaté. GOV.UK est direct : vous ne pouvez pas utilis
 
 Les visas posent un second écueil. GOV.UK indique que certains pays ne délivrent pas de visa pour un passeport postdaté, et vous invite à vous renseigner auprès de l'ambassade ou du consulat du pays concerné. Si votre lune de miel exige un visa à obtenir à l'avance, posez cette question avant de faire la demande, pas après l'arrivée du passeport.
 
-## Pour une lune de miel juste après le mariage, nous garderions votre nom actuel
+## Pour une lune de miel juste après le mariage, je garderais votre nom actuel
 
 Notre avis : si la lune de miel suit le mariage à quelques semaines près, réservez-la au nom de votre passeport actuel, voyagez avec ce passeport, et faites la demande du nouveau nom une fois rentrés. Se marier n'invalide pas votre passeport actuel, et une réservation à votre nom actuel lui correspond.
 
@@ -58,7 +58,7 @@ Dans cet ordre, vous n'êtes jamais sans passeport utilisable à l'approche du m
 
 Faire la demande tôt reste judicieux pour certains couples. Si le voyage est dans plusieurs mois, qu'il ne nécessite aucun visa à l'avance et que vous voulez voyager sous votre nouveau nom, la voie du passeport postdaté vous y mène. Réservez simplement une fois le passeport en main.
 
-Si votre nom de famille sera différent de celui de vos enfants après le mariage, c'est courant aux frontières et généralement facile à expliquer. Notre guide sur [voyager avec un enfant sans ses deux parents](https://traveldocumentvault.com/fr/blog/travelling-child-without-both-parents/) détaille ce qu'il faut emporter.
+Si votre nom de famille sera différent de celui de vos enfants après le mariage, c'est courant aux frontières et généralement facile à expliquer. Mon guide sur [voyager avec un enfant sans ses deux parents](https://traveldocumentvault.com/fr/blog/travelling-child-without-both-parents/) détaille ce qu'il faut emporter.
 
 Sources officielles
 

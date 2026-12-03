@@ -16,7 +16,7 @@ Source: https://traveldocumentvault.com/de/blog/travel-insurance-documents/
 
 ![Elternteil und verschlafenes Kind sitzen in einem stillen Wartezimmer der Klinik, das Elternteil liest ruhig die Versicherungspolice auf dem leuchtenden Bildschirm des Telefons](https://traveldocumentvault.com/blog/travel-insurance-documents/cover.jpg)
 
-Wir würden vor der Abreise die Reiseversicherungsunterlagen offline speichern und eine Papierkopie einpacken. Halten Sie Versicherungsnummer, Versicherungsnachweis und die Nummer der Notfallassistenz zusammen bereit. Hier geht es darum, was Sie speichern sollten, wie Sie den Offline-Zugriff testen und die Hinweise zur Schadenmeldung lesen – einschließlich der Erreichbarkeitszeiten der Notfallassistenz.
+Ich würde vor der Abreise die Reiseversicherungsunterlagen offline speichern und eine Papierkopie einpacken. Halten Sie Versicherungsnummer, Versicherungsnachweis und die Nummer der Notfallassistenz zusammen bereit. Hier geht es darum, was Sie speichern sollten, wie Sie den Offline-Zugriff testen und die Hinweise zur Schadenmeldung lesen – einschließlich der Erreichbarkeitszeiten der Notfallassistenz.
 
 ## Was tatsächlich passiert, wenn Sie Ihre Versicherung brauchen
 
@@ -60,9 +60,9 @@ Speichern Sie Ihre Dokumente stattdessen an drei Stellen zur Sicherheit.
 
 ### Offline auf Ihrem Telefon
 
-Laden Sie die PDF direkt auf Ihr Telefon herunter, damit die vollständigen Versicherungsbedingungen dort gespeichert sind. Machen Sie Screenshots der wichtigsten Angaben, einschließlich Versicherungsnummer und Nummer der Notfallassistenz. Wir würden vor dem Packen WLAN und mobile Daten ausschalten und das vollständige Dokument sowie die Screenshots in den dafür gewählten Apps öffnen.
+Laden Sie die PDF direkt auf Ihr Telefon herunter, damit die vollständigen Versicherungsbedingungen dort gespeichert sind. Machen Sie Screenshots der wichtigsten Angaben, einschließlich Versicherungsnummer und Nummer der Notfallassistenz. Ich würde vor dem Packen WLAN und mobile Daten ausschalten und das vollständige Dokument sowie die Screenshots in den dafür gewählten Apps öffnen.
 
-Wir würden den Ordner „Versicherung – diese Reise“ nennen und vor der Abreise ausprobieren, ob wir ihn schnell finden.
+Ich würde den Ordner „Versicherung – diese Reise“ nennen und vor der Abreise ausprobieren, ob wir ihn schnell finden.
 
 ### Cloud mit Offline-Zugriff
 
@@ -144,7 +144,7 @@ Dies ist, was Sie vor Ihrem Flug tun sollten:
 
 Versuchen Sie vor dem Packen, jede Kopie zu finden. Schalten Sie noch einmal WLAN und mobile Daten aus und öffnen Sie die gespeicherten Dateien, um sicherzugehen, dass sie offline verfügbar sind.
 
-**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Wir prüfen, was wir veröffentlichen, und können trotzdem falsch liegen oder veraltet sein. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
+**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Ich prüfe, was ich veröffentliche. Trotzdem können sich Fehler einschleichen oder Angaben veralten. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
 
 Offizielle Quellen
 

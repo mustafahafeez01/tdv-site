@@ -123,7 +123,7 @@ Si tu autoridad permite fotos en casa, asegúrate de tener lo siguiente:
 
 Si tu autoridad permite fotos en casa y tienes buena luz de ventana, probaríamos a hacerla en casa. Si no confías en tu montaje, o vas con el plazo justo, preguntaríamos a un proveedor de fotos por los plazos de entrega y si sigue las reglas de tu autoridad para las fotos.
 
-**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Revisamos lo que publicamos, y aun así podemos equivocarnos o quedarnos desactualizados. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
+**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Compruebo lo que publico, pero puedo equivocarme o la información puede quedarse desactualizada. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
 
 Fuentes oficiales
 

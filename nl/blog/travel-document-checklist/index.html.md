@@ -42,7 +42,7 @@ Boek je reisverzekering wanneer je je vluchten boekt, niet een week voor vertrek
 
 Op dit moment heb je nog tijd om dingen op te lossen. Verwerkingstijden veranderen, en de paspoortinstantie van jouw land publiceert haar eigen actuele cijfer. Controleer altijd de officiële website voor actuele tijden voordat je aanvraagt.
 
-Wij zouden elk paspoort dat binnen 12 maanden verloopt nu verlengen. Paspoorten van kinderen verlopen sneller ([Britse kinderpaspoorten gelden 5 jaar](https://www.gov.uk/get-a-child-passport), tegenover 10 voor volwassenen, en verscheidene andere landen werken net zo), en ouders missen dit vaak. Voor aanvragers in Nieuw-Zeeland, controleer de New Zealand Passport Office voor actuele verwerkingstijden.
+Ik zou elk paspoort dat binnen 12 maanden verloopt nu verlengen. Paspoorten van kinderen verlopen sneller ([Britse kinderpaspoorten gelden 5 jaar](https://www.gov.uk/get-a-child-passport), tegenover 10 voor volwassenen, en verscheidene andere landen werken net zo), en ouders missen dit vaak. Voor aanvragers in Nieuw-Zeeland, controleer de New Zealand Passport Office voor actuele verwerkingstijden.
 
 Dien visumaanvragen in die voorbereidingstijd nodig hebben, en controleer bij de uitgevende instantie hoe lang het momenteel duurt. Bereid ondersteunende documenten voor: bankafschriften, bevestigingen van accommodatie, bewijs van doorreis. Boek indien nodig van tevoren een afspraak voor biometrie.
 
@@ -111,7 +111,7 @@ Verschillende reizen vragen om verschillende sets documenten, zoals de tabel hie
 
 Staat een reis al geboekt, dan is het enige dat je vandaag echt moet doen: pak elk betrokken paspoort erbij en controleer de vervaldatum tegen de eis van de bestemming, niet alleen tegen je reisdata.
 
-**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. We controleren wat we publiceren, en we kunnen er alsnog naast zitten of verouderd zijn. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
+**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. Ik controleer wat ik publiceer, maar ik kan ernaast zitten of informatie kan verouderd raken. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
 
 Officiële bronnen
 

@@ -47,7 +47,7 @@ A [CBP recomenda pedir ao reservar a viagem](https://www.cbp.gov/newsroom/nation
 
 A CBP enumera quatro situações em que precisa de uma nova autorização de viagem:
 
-- **Um passaporte novo.** A CBP diz que um passaporte novo, ou qualquer alteração aos dados do seu passaporte, significa pedir de novo. O nosso artigo sobre [renovar o passaporte antes de expirar](https://traveldocumentvault.com/pt/blog/renew-passport-before-expiry/) explica o que mais muda com um novo número de passaporte.
+- **Um passaporte novo.** A CBP diz que um passaporte novo, ou qualquer alteração aos dados do seu passaporte, significa pedir de novo. O meu artigo sobre [renovar o passaporte antes de expirar](https://traveldocumentvault.com/pt/blog/renew-passport-before-expiry/) explica o que mais muda com um novo número de passaporte.
 - **Uma mudança de nome.**
 - **Uma mudança de país de nacionalidade.**
 - **Uma resposta alterada** a qualquer uma das perguntas de elegibilidade de sim ou não do pedido.
@@ -78,7 +78,7 @@ Alguns [sites de terceiros](https://www.cbp.gov/newsroom/national-media-release/
 
 A regulamentação dos EUA não exige que mostre uma página da ESTA impressa para viajar. A CBP continua a recomendar imprimir uma cópia para os seus arquivos, e nós iríamos mais além e guardaríamos também a aprovação num sítio acessível no telemóvel. Contém o número do pedido e a data de validade, as duas coisas de que vai precisar se alguma vez precisar de verificar um estado ou planear a próxima viagem.
 
-## O que verificaríamos no dia em que reserva uma viagem aos Estados Unidos
+## O que verificaria no dia em que reserva uma viagem aos Estados Unidos
 
 Quatro verificações demoram alguns minutos:
 
@@ -91,7 +91,7 @@ Quatro verificações demoram alguns minutos:
 
 [A aprovação significa que é elegível para viajar](https://www.cbp.gov/travel/international-visitors/esta) ao abrigo do programa de isenção de visto, não que vai ser admitido, já que essa decisão cabe aos agentes da CBP na sua chegada.
 
-**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verificamos o que publicamos e ainda assim podemos estar errados ou desatualizados. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
+**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verifico o que publico, mas posso enganar-me ou a informação pode ficar desatualizada. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
 
 Fontes oficiais
 

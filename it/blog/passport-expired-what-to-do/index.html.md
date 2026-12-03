@@ -66,7 +66,7 @@ Gli Stati Uniti hanno requisiti propri per rinnovare un passaporto scaduto, comp
 
 [Il governo del Canada](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/renew-adult-passport.html) consente il rinnovo se il tuo ultimo passaporto era un passaporto per adulti, rilasciato quando avevi almeno 16 anni. Deve inoltre essere stato rilasciato entro 15 anni dalla data della richiesta e avere una validità di 5 o 10 anni. Puoi [rinnovare online](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/renew-adult-passport/submit-form-fees/renew-online.html) se il passaporto scade nei prossimi sei mesi o è già scaduto, a condizione che il tuo indirizzo di residenza e quello postale siano in Canada. I passaporti per bambini non possono essere rinnovati, quindi un bambino necessita di una nuova richiesta.
 
-Se il tuo passaporto è scaduto anni fa, guarda prima la data di rilascio, perché il limite di 15 anni negli Stati Uniti e in Canada si conta dal rilascio, non dalla scadenza. Poi controlla i tempi di attesa attuali prima di prenotare: la nostra guida su [quanto tempo richiede il rinnovo del passaporto](https://traveldocumentvault.com/it/blog/how-long-does-passport-renewal-take/) li spiega paese per paese.
+Se il tuo passaporto è scaduto anni fa, guarda prima la data di rilascio, perché il limite di 15 anni negli Stati Uniti e in Canada si conta dal rilascio, non dalla scadenza. Poi controlla i tempi di attesa attuali prima di prenotare: la mia guida su [quanto tempo richiede il rinnovo del passaporto](https://traveldocumentvault.com/it/blog/how-long-does-passport-renewal-take/) li spiega paese per paese.
 
 ## Altri problemi di passaporto che respingono i viaggiatori
 
@@ -108,7 +108,7 @@ La causa di fondo è quasi sempre la stessa: nessun avviso. Imposta un avviso di
 
 Fallo per ogni passaporto, uno per uno. I passaporti dei bambini scadono prima (spesso dopo 5 anni, contro i 10 degli adulti) e sono quelli che si dimenticano più spesso. **Oggi stesso tira fuori ogni passaporto e controlla la data di scadenza, non solo la pagina della foto.**
 
-**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controlliamo quello che pubblichiamo, e possiamo comunque sbagliare o essere superati. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
+**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controllo quello che pubblico, ma posso sbagliare o avere informazioni non aggiornate. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
 
 Fonti ufficiali
 

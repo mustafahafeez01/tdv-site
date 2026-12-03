@@ -10,7 +10,7 @@ Source: https://traveldocumentvault.com/sv/blog/us-child-passport-renewal-under-
 
 - Ett amerikanskt barnpass utfärdat före 16 år **kan inte förnyas** - du ansöker om ett nytt istället.
 - Processen är **samma som den första passansökan**: personligen, där båda föräldrarna deltar.
-- Ett barnpass är **giltigt i fem år**, så vi skulle påbörja nästa ansökan omkring nio månader innan det går ut.
+- Ett barnpass är **giltigt i fem år**, så jag skulle påbörja nästa ansökan omkring nio månader innan det går ut.
 - Båda föräldrarna måste delta, om inte en ger **skriftligt samtycke med bevittnad underskrift** eller det finns bevis på ensam vårdnad.
 - Vid 16 eller 17 år ansöker tonåringen personligen och kan skriva under sin egen ansökan, men en förälder kan fortfarande behöva ge sitt samtycke.
 - Ett pass utfärdat vid 16 år eller äldre är giltigt i tio år och kan oftast förnyas som en vuxens.
@@ -39,7 +39,7 @@ Alla andra, inklusive alla barn under 16 år, ansöker personligen inför en pas
 
 Ett barn under 16 år måste infinna sig personligen när ett pass ansöks om, om inte en senior passansvarig tjänsteman (senior passport authorizing officer) specifikt undantar barnet. Federala bestämmelser kräver också att båda föräldrarna, eller varje vårdnadshavare, undertecknar ansökan på barnets vägnar, "oavsett om det gäller en första passansökan eller en förnyelse". Varje förälder visar också bevis på att de är barnets förälder eller vårdnadshavare.
 
-Om ni inte båda kan komma till samma möte kan den förälder som inte kan närvara underteckna en skriftlig samtyckesförklaring för passet, inför en notarius publicus. Den andra föräldern tar med den förklaringen till mötet med barnet. Vi skulle ordna den bevittnade förklaringen i god tid, eftersom det är den del som oftast riskerar att försena processen.
+Om ni inte båda kan komma till samma möte kan den förälder som inte kan närvara underteckna en skriftlig samtyckesförklaring för passet, inför en notarius publicus. Den andra föräldern tar med den förklaringen till mötet med barnet. Jag skulle ordna den bevittnade förklaringen i god tid, eftersom det är den del som oftast riskerar att försena processen.
 
 ## Vad som räknas som bevis på ensam vårdnad
 
@@ -51,7 +51,7 @@ Om er vårdnadsordning är oklar, kontakta State Department innan mötet. Det ä
 
 ## Särskilda familjeförhållanden kan tillåta att bara en förälder ansöker
 
-Bestämmelserna tillåter att ett pass utfärdas när bara en förälder undertecknar ansökan, i fall av akuta eller särskilda familjeförhållanden. Den ansökande föräldern lämnar in en skriftlig förklaring som beskriver situationen, och en senior passansvarig tjänsteman beslutar. Det finns ingen checklista som garanterar godkännande, så vi skulle inte planera en resa kring denna väg utan att först tala med State Department.
+Bestämmelserna tillåter att ett pass utfärdas när bara en förälder undertecknar ansökan, i fall av akuta eller särskilda familjeförhållanden. Den ansökande föräldern lämnar in en skriftlig förklaring som beskriver situationen, och en senior passansvarig tjänsteman beslutar. Det finns ingen checklista som garanterar godkännande, så jag skulle inte planera en resa kring denna väg utan att först tala med State Department.
 
 ## Vid 16 eller 17 år: en ny ansökan, men tonåringen kan skriva under
 
@@ -67,7 +67,7 @@ Underlagen följer samma process som ett barns första pass, så vårt inlägg o
 
 Med fler än ett barn glider datumen isär. Pass som utfärdas med några års mellanrum kräver båda föräldrarna varje gång, vid separata tillfällen, om man inte planerar för det. När ett barns pass närmar sig förnyelse skulle vi kontrollera de andras också, så att en andra gemensam tid aldrig kommer som en överraskning.
 
-Det som gör skillnaden är att börja tidigt. Vi skulle börja omkring nio månader innan ett barns pass går ut: tillräckligt med tid för att hitta en tid båda föräldrarna kan komma till, få en eventuell bevittnad förklaring undertecknad, och fortfarande ha tid om något behöver göras om. Vårt inlägg om [när man ska förnya ett pass innan det går ut](https://traveldocumentvault.com/sv/blog/renew-passport-before-expiry/) går igenom tidsplaneringen mer i detalj.
+Det som gör skillnaden är att börja tidigt. Jag skulle börja omkring nio månader innan ett barns pass går ut: tillräckligt med tid för att hitta en tid båda föräldrarna kan komma till, få en eventuell bevittnad förklaring undertecknad, och fortfarande ha tid om något behöver göras om. Vårt inlägg om [när man ska förnya ett pass innan det går ut](https://traveldocumentvault.com/sv/blog/renew-passport-before-expiry/) går igenom tidsplaneringen mer i detalj.
 
 Officiella källor
 

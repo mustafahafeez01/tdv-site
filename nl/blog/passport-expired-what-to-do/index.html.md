@@ -66,7 +66,7 @@ De VS heeft eigen voorwaarden voor het verlengen van een verlopen paspoort, waar
 
 De [Canadese overheid](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/renew-adult-passport.html) laat je verlengen als je laatste paspoort een volwassenenpaspoort was, afgegeven toen je minstens 16 jaar was. Het moet ook binnen 15 jaar vóór je aanvraagdatum zijn afgegeven en 5 of 10 jaar geldig zijn. Je kunt [online verlengen](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/renew-adult-passport/submit-form-fees/renew-online.html) als je paspoort binnen zes maanden verloopt of al verlopen is, mits je woon- en postadres in Canada liggen. Kinderpaspoorten kunnen niet worden verlengd, dus een kind heeft een nieuwe aanvraag nodig.
 
-Is je paspoort al jaren verlopen, kijk dan eerst naar de afgiftedatum, want de grens van 15 jaar in de VS en Canada wordt geteld vanaf de afgifte, niet vanaf het verlopen. Controleer daarna de actuele doorlooptijden voordat je boekt, wat onze gids over [hoe lang een paspoortverlenging duurt](https://traveldocumentvault.com/nl/blog/how-long-does-passport-renewal-take/) land voor land behandelt.
+Is je paspoort al jaren verlopen, kijk dan eerst naar de afgiftedatum, want de grens van 15 jaar in de VS en Canada wordt geteld vanaf de afgifte, niet vanaf het verlopen. Controleer daarna de actuele doorlooptijden voordat je boekt, wat mijn gids over [hoe lang een paspoortverlenging duurt](https://traveldocumentvault.com/nl/blog/how-long-does-passport-renewal-take/) land voor land behandelt.
 
 ## Andere paspoortproblemen die reizigers geweigerd doen worden
 
@@ -108,7 +108,7 @@ De hoofdoorzaak is meestal hetzelfde: geen herinnering ingesteld. Stel een verva
 
 Doe dit voor elk paspoort in je huishouden apart. Paspoorten van kinderen verlopen sneller – vaak 5 jaar tegenover 10 voor volwassenen – en worden het vaakst over het hoofd gezien. **Haal vandaag nog elk paspoort tevoorschijn en controleer de vervaldatum, niet alleen de fotopagina.**
 
-**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. We controleren wat we publiceren, en we kunnen er alsnog naast zitten of verouderd zijn. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
+**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. Ik controleer wat ik publiceer, maar ik kan ernaast zitten of informatie kan verouderd raken. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
 
 Officiële bronnen
 

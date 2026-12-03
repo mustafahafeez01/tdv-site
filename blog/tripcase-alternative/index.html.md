@@ -24,7 +24,7 @@ More than a year on, no single app has taken its place. The honest answer is tha
 
 TripCase was a free travel companion from Sabre Corporation, a major airline and travel-agency booking technology company. Because of that connection, trips often appeared in the app automatically. For years, business travellers and families relied on it to pull flights, hotels, and car rentals into one chronological view. It wasn't fancy, but it worked.
 
-When the shutdown came, users had until 30 June 2025 to export their history. Some users reported the export process as confusing or incomplete. Sabre said it would remove remaining data after the download window, so anything you did not export is unlikely to be recoverable.
+[TripIt’s migration page dates the TripCase shutdown to 1 April 2025](https://www.tripit.com/web/tripcase). According to the shutdown notice sent to travellers, users had until 30 June 2025 to export their history. Some users reported the export process as confusing or incomplete. Sabre said it would remove remaining data after the download window, so anything you did not export is unlikely to be recoverable.
 
 ## What TripCase Users Actually Lost
 
@@ -32,7 +32,7 @@ TripCase didn't invent much, but it perfected a handful of workflows, and its di
 
 Its core was **email-to-itinerary parsing** - forward any airline, hotel or car rental confirmation and the app assembled it into a chronological trip with dates and booking references. Zero manual entry meant a full itinerary in seconds, which is exactly why people stayed for a decade.
 
-**Real-time flight alerts** arrived alongside: delays and gate changes, often before the airline's own notification. TripIt now charges for its Pro tier to get the equivalent.
+**Real-time flight alerts** arrived alongside: delays and gate changes, often before the airline's own notification. [TripIt Pro includes real-time flight alerts](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-).
 
 Those flights, hotels, and ground transport all lived in **the trip timeline** - one scrollable stack per trip. Simple, but if you've juggled a multi-city week from a dozen confirmation emails, you understand why it mattered. In forum threads on FlyerTalk and elsewhere, some ex-users mention the **Document Vault** among the features they miss - that single secure home for boarding passes, visas, passports, and confirmations. Finally, **trip sharing** let family members or colleagues follow along without forwarded emails.
 
@@ -48,19 +48,21 @@ Travel documents carry different weight than lost playlists. A passport scan, a 
 
 ## An Honest Replacement Map
 
-TripCase bundled several different jobs into one free app. No current app does all of them well, so the honest move is to split the jobs and pick the best tool for each:
+TripCase bundled several different jobs into one free app. I’d choose a replacement by the job you need it to do:
 
-| The job | What TripCase did | Best replacement now | Cost |
+| The job | What TripCase did | Option to consider | Cost |
 |---|---|---|---|
-| Flight alerts | Real-time delays and gate changes | Flighty | Free tier; paid subscription available |
-| Email-to-itinerary parsing | Forward a confirmation, the trip builds itself | TripIt or Tripsy | TripIt has a free tier; check its site for current Pro pricing |
-| Trip timeline | One chronological view per trip | TripIt | Included with the above |
-| Travel document storage | The Document Vault: passports, visas, boarding passes | Travel Document Vault | One-time purchase, no subscription |
-| Trip sharing | Followers saw your live itinerary | TripIt sharing (check which plan), or a shared folder | Varies by plan |
+| Flight alerts | Real-time delays and gate changes | [Flighty (iPhone)](https://apps.apple.com/us/app/flighty-live-flight-tracker/id1358823008) | Free live tracking. Push alerts are a Flighty Pro feature. |
+| Email-to-itinerary parsing | Forward a confirmation, the trip builds itself | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) or [Tripsy (iPhone)](https://apps.apple.com/us/app/tripsy-travel-planner/id1429967544) | [TripIt Free / Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) |
+| Trip timeline | One chronological view per trip | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) | Included with the above |
+| Travel document storage | The Document Vault: passports, visas, boarding passes | Travel Document Vault | Free to start. Lifetime Pro is a one-time purchase. |
+| Trip sharing | Followers saw your live itinerary | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) sharing (check which plan), or a shared folder | Varies by plan |
 
 ![Hand-drawn map of TripCase's four jobs after its 1 April 2025 shutdown: flight alerts to Flighty, itinerary to TripIt, documents to Travel Document Vault, trip sharing to a shared folder](https://traveldocumentvault.com/blog/tripcase-alternative/tripcase-timeline-alternatives.jpg) The replacement map at a glance: four jobs, four tools, each doing one thing well.
 
 Flight alerts and itinerary parsing are conveniences. They're genuinely useful, and they belong in the cloud because they only matter whilst a trip is live. Document storage, though, is different: it's the one task where losing access actually costs you something you can't reschedule.
+
+[Compare travel document apps for keeping passport and visa copies](https://traveldocumentvault.com/compare/).
 
 ## Why Offline Matters for Travel Documents
 
@@ -84,7 +86,7 @@ Keep your own passport and visa dates on your phone, with reminders before they 
 
 ![Get it on Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
 
-**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. We check what we publish, and we can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
+**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. I check what I publish, and I can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
 
 ## Frequently Asked Questions
 

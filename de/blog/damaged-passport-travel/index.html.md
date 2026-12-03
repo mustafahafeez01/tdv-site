@@ -46,7 +46,7 @@ Ein paar Dinge sollten Sie vorher klären. [Eil- und Schnellservices](https://ww
 
 Ein beschädigter Pass bedeutet in der Regel auch, dass Sie persönlich vorstellig werden müssen statt postalisch zu beantragen. In manchen Ländern ist die Stelle für dringende Fälle eine ganz andere als die für reguläre Anträge, und am falschen Schalter zu erscheinen kostet Sie einen Tag, den Sie sich vermutlich nicht leisten können.
 
-Starten Sie den Prozess in dem Moment, in dem Sie den Schaden entdecken. **Wir würden dafür keinen Tag warten.** Flüge zu buchen und zu hoffen, dass die Erneuerung rechtzeitig fertig wird, ist ein Glücksspiel, das ständig schiefgeht, besonders im Sommer, wenn die Passämter überlastet sind.
+Starten Sie den Prozess in dem Moment, in dem Sie den Schaden entdecken. **Ich würde dafür keinen Tag warten.** Flüge zu buchen und zu hoffen, dass die Erneuerung rechtzeitig fertig wird, ist ein Glücksspiel, das ständig schiefgeht, besonders im Sommer, wenn die Passämter überlastet sind.
 
 Läuft bereits eine Erneuerung und Sie fragen sich, ob der alte Pass in der Zwischenzeit noch gilt: Das klären wir unter [reisen während der Passerneuerung](https://traveldocumentvault.com/de/blog/travel-while-passport-renewal-pending/). Ist der Pass neben dem Schaden auch noch abgelaufen, lesen Sie [Urlaub mit abgelaufenem Pass buchen](https://traveldocumentvault.com/de/blog/travel-expired-passport-uk/).
 
@@ -91,7 +91,7 @@ Scannen Sie Ihren Pass heute, bevor Sie ihn brauchen.
 
 Sobald Sie Ihren neuen Reisepass erhalten, können Sie [sein Ablaufdatum zusammen mit denen der übrigen Reisepässe Ihrer Familie im Blick behalten](https://traveldocumentvault.com/de/blog/family-passport-management/).
 
-**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Wir prüfen, was wir veröffentlichen, und können trotzdem falsch liegen oder veraltet sein. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
+**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Ich prüfe, was ich veröffentliche. Trotzdem können sich Fehler einschleichen oder Angaben veralten. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
 
 Offizielle Quellen
 

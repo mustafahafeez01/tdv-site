@@ -66,7 +66,7 @@ Estados Unidos tiene sus propios requisitos para renovar un pasaporte caducado, 
 
 El [gobierno de Canadá](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/renew-adult-passport.html) te permite renovar si tu último pasaporte era un pasaporte de adulto emitido cuando tenías al menos 16 años. Además, debe haberse emitido dentro de los 15 años anteriores a tu solicitud y tener una validez de 5 o 10 años. Puedes [renovar en línea](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/renew-adult-passport/submit-form-fees/renew-online.html) si tu pasaporte caduca en los próximos seis meses o ya ha caducado, siempre que tu domicilio y dirección postal estén en Canadá. Los pasaportes infantiles no se pueden renovar, así que un niño necesita una solicitud nueva.
 
-Si tu pasaporte caducó hace años, mira primero la fecha de emisión, porque el límite de 15 años en Estados Unidos y Canadá se cuenta desde la emisión, no desde la caducidad. Después comprueba los plazos actuales antes de reservar, algo que nuestra guía sobre [cuánto tarda la renovación del pasaporte](https://traveldocumentvault.com/es/blog/how-long-does-passport-renewal-take/) detalla país por país.
+Si tu pasaporte caducó hace años, mira primero la fecha de emisión, porque el límite de 15 años en Estados Unidos y Canadá se cuenta desde la emisión, no desde la caducidad. Después comprueba los plazos actuales antes de reservar, algo que mi guía sobre [cuánto tarda la renovación del pasaporte](https://traveldocumentvault.com/es/blog/how-long-does-passport-renewal-take/) detalla país por país.
 
 ## Otros Problemas de Pasaporte Que Hacen Que los Viajeros Sean Rechazados
 
@@ -108,7 +108,7 @@ La causa raíz es generalmente la misma: sin recordatorio establecido. Establece
 
 Haz esto para cada pasaporte en tu hogar por separado. Los pasaportes de niños caducan más rápido —a menudo 5 años frente a 10 para los adultos— y son los que más a menudo se pierden. **Saca hoy todos los pasaportes y comprueba la fecha de caducidad, no solo la página de la foto.**
 
-**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Revisamos lo que publicamos, y aun así podemos equivocarnos o quedarnos desactualizados. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
+**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Compruebo lo que publico, pero puedo equivocarme o la información puede quedarse desactualizada. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
 
 Fuentes oficiales
 

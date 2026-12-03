@@ -66,7 +66,7 @@ Si tienes dos nacionalidades, piensa con cuál vas a reservar realmente. Si una 
 
 ## Un pasaporte renovado debe añadirse antes de viajar con él
 
-Si has renovado tu pasaporte, el nuevo tiene que añadirse a tu cuenta antes de volar con él, y GOV.UK dice que puedes actualizar tú mismo el número de pasaporte y la fecha de caducidad en tu cuenta. Con un pasaporte biométrico también puedes actualizar tú mismo tu nombre y nacionalidad; cualquier otro cambio requiere que UK Visas and Immigration lo haga por ti. Si la renovación todavía está por llegar, nuestra guía sobre [cómo renovar el pasaporte antes de que caduque](https://traveldocumentvault.com/es/blog/renew-passport-before-expiry/) explica cuándo empezar, y el nuevo pasaporte se añade directamente a tu cuenta en cuanto llega.
+Si has renovado tu pasaporte, el nuevo tiene que añadirse a tu cuenta antes de volar con él, y GOV.UK dice que puedes actualizar tú mismo el número de pasaporte y la fecha de caducidad en tu cuenta. Con un pasaporte biométrico también puedes actualizar tú mismo tu nombre y nacionalidad; cualquier otro cambio requiere que UK Visas and Immigration lo haga por ti. Si la renovación todavía está por llegar, mi guía sobre [cómo renovar el pasaporte antes de que caduque](https://traveldocumentvault.com/es/blog/renew-passport-before-expiry/) explica cuándo empezar, y el nuevo pasaporte se añade directamente a tu cuenta en cuanto llega.
 
 Fuentes oficiales
 

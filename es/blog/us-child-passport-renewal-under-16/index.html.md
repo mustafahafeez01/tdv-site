@@ -10,7 +10,7 @@ Source: https://traveldocumentvault.com/es/blog/us-child-passport-renewal-under-
 
 - El pasaporte de un menor estadounidense emitido antes de los 16 años **no se puede renovar**: hay que solicitar uno nuevo.
 - El proceso es **igual que la primera solicitud de pasaporte**: en persona, con ambos progenitores presentes.
-- El pasaporte de un menor es **válido durante cinco años**, así que empezaríamos la siguiente solicitud unos nueve meses antes de que caduque.
+- El pasaporte de un menor es **válido durante cinco años**, así que empezaría la siguiente solicitud unos nueve meses antes de que caduque.
 - Deben participar ambos progenitores, salvo que uno presente un **consentimiento escrito notariado** o haya prueba de autoridad exclusiva.
 - A los 16 o 17 años, el adolescente solicita el pasaporte en persona y puede firmar su propia solicitud, aunque un progenitor puede seguir teniendo que dar su consentimiento.
 - Un pasaporte emitido a los 16 años o más es válido durante diez años y por lo general puede renovarse como el de un adulto.
@@ -27,7 +27,7 @@ Un pasaporte emitido a un menor de 16 años es válido durante cinco años desde
 
 ![Diagrama que compara los pasaportes de EE. UU. según la edad. Menos de 16 años: válido cinco años, no se puede renovar, nueva solicitud en persona con ambos progenitores. A los 16 o 17 años: válido diez años; un pasaporte emitido antes de los 16 significa volver a solicitarlo, y un progenitor firma una declaración o asiste. Si el último pasaporte se emitió a los 16 años o más, puede ser posible renovar](https://traveldocumentvault.com/blog/us-child-passport-renewal-under-16/child-passport-route-es.jpg) Los 16 años son el límite: antes de esa edad, cada pasaporte nuevo empieza de cero.
 
-El momento exacto de los 16 años importa más de lo que la mayoría de progenitores espera. Un pasaporte emitido a los 15 años sigue siendo un pasaporte de menor: cinco años, y sin renovación cuando caduca. Uno emitido unos meses después, tras el cumpleaños, es válido diez años y por lo general puede renovarse como el de un adulto. Una breve espera puede convertir un pasaporte de cinco años en uno de diez, así que, si no hay un viaje previsto, comprobaríamos la fecha de cumpleaños antes de reservar cita para alguien de 15 años.
+El momento exacto de los 16 años importa más de lo que la mayoría de progenitores espera. Un pasaporte emitido a los 15 años sigue siendo un pasaporte de menor: cinco años, y sin renovación cuando caduca. Uno emitido unos meses después, tras el cumpleaños, es válido diez años y por lo general puede renovarse como el de un adulto. Una breve espera puede convertir un pasaporte de cinco años en uno de diez, así que, si no hay un viaje previsto, comprobaría la fecha de cumpleaños antes de reservar cita para alguien de 15 años.
 
 ## Por qué no se aplica la renovación por correo o en línea
 
@@ -63,11 +63,11 @@ El pasaporte emitido a los 16 o 17 años es válido durante diez años. Cuando c
 
 ## Planificar la siguiente solicitud
 
-Los documentos necesarios siguen el mismo proceso que la primera solicitud de pasaporte de un menor, así que nuestra guía sobre [solicitar el primer pasaporte de un hijo](https://traveldocumentvault.com/es/blog/child-first-passport-application/) es el lugar donde comprobar la lista completa y las normas de consentimiento. Las tarifas dependen de la edad del menor, y el Departamento de Estado publica los importes y plazos de tramitación actuales, que cambian, así que comprueba ambos antes de reservar cita.
+Los documentos necesarios siguen el mismo proceso que la primera solicitud de pasaporte de un menor, así que mi guía sobre [solicitar el primer pasaporte de un hijo](https://traveldocumentvault.com/es/blog/child-first-passport-application/) es el lugar donde comprobar la lista completa y las normas de consentimiento. Las tarifas dependen de la edad del menor, y el Departamento de Estado publica los importes y plazos de tramitación actuales, que cambian, así que comprueba ambos antes de reservar cita.
 
-Con más de un hijo, las fechas se van separando. Pasaportes emitidos con unos años de diferencia requieren cada uno la participación de ambos progenitores, en momentos distintos, a menos que se planifique. Cuando llega la fecha de un hijo, comprobaríamos también la de los demás, para que una segunda cita conjunta nunca llegue de sorpresa.
+Con más de un hijo, las fechas se van separando. Pasaportes emitidos con unos años de diferencia requieren cada uno la participación de ambos progenitores, en momentos distintos, a menos que se planifique. Cuando llega la fecha de un hijo, comprobaría también la de los demás, para que una segunda cita conjunta nunca llegue de sorpresa.
 
-Lo que marca la diferencia es empezar con tiempo. Empezaríamos unos nueve meses antes de que caduque el pasaporte de un hijo: suficiente para encontrar una cita a la que puedan ir ambos progenitores, conseguir firmar cualquier declaración notariada, y todavía tener margen si hay que repetir algo. Nuestra guía sobre [cuándo renovar un pasaporte antes de que caduque](https://traveldocumentvault.com/es/blog/renew-passport-before-expiry/) explica ese calendario con más detalle.
+Lo que marca la diferencia es empezar con tiempo. Empezaría unos nueve meses antes de que caduque el pasaporte de un hijo: suficiente para encontrar una cita a la que puedan ir ambos progenitores, conseguir firmar cualquier declaración notariada, y todavía tener margen si hay que repetir algo. Mi guía sobre [cuándo renovar un pasaporte antes de que caduque](https://traveldocumentvault.com/es/blog/renew-passport-before-expiry/) explica ese calendario con más detalle.
 
 Fuentes oficiales
 

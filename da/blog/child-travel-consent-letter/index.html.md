@@ -77,7 +77,7 @@ Selv velforberedte familier laver fejl, der fører til afvisning ved grænsen. D
 2. **Vage rejsedatoer.** Vendinger som "sommeren 2026" er for brede. Brug præcise afrejse- og hjemkomstdatoer.
 3. **Ikke underskrevet af den fraværende forælder.** Et brev underskrevet kun af den rejsende forælder er værdiløst. Begge forældre (eller værger) skal underskrive, hvis begge har forældremyndighed.
 4. **Manglende notarbekræftelse, når det kræves.** Hvor der kræves et bevidnet brev, kan et brev uden vidnebekræftelse blive afvist.
-5. **Forældet underskrift.** Vi ville medbringe et nyligt underskrevet brev.
+5. **Forældet underskrift.** Jeg ville medbringe et nyligt underskrevet brev.
 6. **Forkert pasnummer eller barnets navn.** Selv små uoverensstemmelser vækker mistanke og skaber forsinkelser.
 7. **Ufuldstændig destinationsliste.** Hvis brevet siger "Europa", men ikke nævner specifikke lande, kan det blive afvist.
 8. **Ingen udtrykkelig tilladelseserklæring.** Brevet skal tydeligt angive, at den fraværende forælder samtykker til netop denne rejse.
@@ -123,7 +123,7 @@ I dagene før afrejse, gennemgå denne tjekliste:
 
 Gå listen igennem, før du forlader huset, ikke ved check-in-skranken, for et ændret pasnummer er den detalje, familier oftest overser.
 
-**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Vi kontrollerer det, vi udgiver, og vi kan stadig tage fejl eller være forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
+**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Jeg tjekker det, jeg udgiver, men oplysninger kan stadig være forkerte eller forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
 
 Officielle kilder
 
@@ -148,7 +148,7 @@ Grænsevagter kan nægte indrejse eller forhindre barnet i at rejse. Almindelige
 
 ### Hvor længe er et samtykkebrev til børns rejser gyldigt?
 
-Der er ingen fælles gyldighedsperiode. Canadas vejledning angiver ingen. Vi ville medbringe et nyligt underskrevet brev, helst fra de seneste par måneder, og tjekke destinationens regler. Hvis barnets pas fornyes, skal du få et nyt brev, fordi det gamle viser det gamle pasnummer.
+Der er ingen fælles gyldighedsperiode. Canadas vejledning angiver ingen. Jeg ville medbringe et nyligt underskrevet brev, helst fra de seneste par måneder, og tjekke destinationens regler. Hvis barnets pas fornyes, skal du få et nyt brev, fordi det gamle viser det gamle pasnummer.
 
 ### Kan man opbevare et samtykkebrev til børns rejser digitalt?
 

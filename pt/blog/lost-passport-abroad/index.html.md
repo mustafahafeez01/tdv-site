@@ -68,7 +68,7 @@ O que normalmente vai precisar (confirme com a sua embaixada antes de visitar):
 
 Reporte a perda à sua seguradora de viagem o mais rapidamente possível. Algumas apólices cobrem os custos de substituição do passaporte e, por vezes, alojamento extra se ficar atrasado. Confirme a sua. Guarde todos os recibos para o pedido de reembolso, juntamente com o número do relatório da polícia, que as seguradoras pedem frequentemente.
 
-Pode fazer essa chamada mais cedo se o número da apólice e a linha de emergência 24 horas já estiverem à mão, em vez de perdidos numa caixa de correio a que não consegue aceder. O nosso guia sobre [que documentos de seguro de viagem guardar antes de partir](https://traveldocumentvault.com/pt/blog/travel-insurance-documents/) indica o que guardar offline.
+Pode fazer essa chamada mais cedo se o número da apólice e a linha de emergência 24 horas já estiverem à mão, em vez de perdidos numa caixa de correio a que não consegue aceder. O meu guia sobre [que documentos de seguro de viagem guardar antes de partir](https://traveldocumentvault.com/pt/blog/travel-insurance-documents/) indica o que guardar offline.
 
 ## Passo 6: Verifique a Sua Situação de Visto
 
@@ -82,7 +82,7 @@ Se perder um passaporte na Tailândia que contenha um visto multi-entrada válid
 
 Quando tiver o seu documento de viagem de emergência, confirme requisitos de saída com imigração local se necessário, depois remaque ou confirme a sua viagem para casa. Quando estiver de volta, solicite um passaporte de substituição completo através da sua autoridade de passaportes oficial e digitalize-o, juntamente com os restantes documentos de viagem, para uma cópia de segurança encriptada no mesmo dia em que o receber.
 
-**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verificamos o que publicamos e ainda assim podemos estar errados ou desatualizados. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
+**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verifico o que publico, mas posso enganar-me ou a informação pode ficar desatualizada. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
 
 Fontes oficiais
 

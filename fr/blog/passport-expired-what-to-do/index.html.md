@@ -66,7 +66,7 @@ Les États-Unis ont leurs propres conditions pour renouveler un passeport expir�
 
 [Le gouvernement du Canada](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/renew-adult-passport.html) vous permet de renouveler si votre dernier passeport était un passeport adulte délivré alors que vous aviez au moins 16 ans. Il doit aussi avoir été délivré dans les 15 ans précédant votre demande et avoir une validité de 5 ou 10 ans. Vous pouvez [renouveler en ligne](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/renew-adult-passport/submit-form-fees/renew-online.html) si votre passeport expire dans les six prochains mois ou est déjà expiré, à condition que votre adresse de résidence et de correspondance soit au Canada. Les passeports d'enfants ne peuvent pas être renouvelés ; un enfant a besoin d'une nouvelle demande.
 
-Si votre passeport a expiré il y a des années, regardez d'abord la date de délivrance, car la limite de 15 ans aux États-Unis et au Canada se compte à partir de la délivrance, pas de l'expiration. Vérifiez ensuite les délais actuels avant de réserver, ce que notre guide sur [la durée du renouvellement de passeport](https://traveldocumentvault.com/fr/blog/how-long-does-passport-renewal-take/) détaille pays par pays.
+Si votre passeport a expiré il y a des années, regardez d'abord la date de délivrance, car la limite de 15 ans aux États-Unis et au Canada se compte à partir de la délivrance, pas de l'expiration. Vérifiez ensuite les délais actuels avant de réserver, ce que mon guide sur [la durée du renouvellement de passeport](https://traveldocumentvault.com/fr/blog/how-long-does-passport-renewal-take/) détaille pays par pays.
 
 ## Autres Problèmes de Passeport Qui Causent le Refus à l'Aéroport
 
@@ -108,7 +108,7 @@ La cause première est généralement la même : aucun rappel en place. Réglez 
 
 Faites cela pour chaque passeport de votre ménage séparément. Les passeports des enfants expirent plus rapidement (souvent 5 ans contre 10 pour les adultes) et ce sont ceux qui sont le plus souvent oubliés. **Sortez chaque passeport dès aujourd'hui et vérifiez la date d'expiration, pas seulement la page de la photo.**
 
-**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Nous vérifions ce que nous publions, et nous pouvons quand même nous tromper ou être dépassés. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
+**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Je vérifie ce que je publie, avec un risque d’erreur ou d’information périmée. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
 
 Sources officielles
 

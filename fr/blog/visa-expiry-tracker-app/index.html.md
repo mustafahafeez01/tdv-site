@@ -75,9 +75,9 @@ Compte tenu de la complexité ci-dessus, une bonne application de suivi des visa
 4. **Pour les voyages Schengen, tenez un registre des dates d'entrée et de sortie.** Utilisez le calculateur officiel de la Commission européenne pour vérifier vos jours restants avant de voyager après d'autres voyages à Schengen.
 5. **Définissez un rappel au moins 2 semaines avant votre date limite de séjour maximal.** Cela vous donne le temps d'organiser votre départ sans vous précipiter, surtout si les options de transport dans votre destination sont limitées.
 
-Comparez dès aujourd'hui la date d'expiration de votre passeport à celles de votre visa : même un visa valide ne vous fera pas passer si votre passeport expire trop tôt après votre départ prévu, exactement le décalage que décrit notre guide sur la [règle des 6 mois du passeport](https://traveldocumentvault.com/fr/blog/passport-expiry-6-month-rule/).
+Comparez dès aujourd'hui la date d'expiration de votre passeport à celles de votre visa : même un visa valide ne vous fera pas passer si votre passeport expire trop tôt après votre départ prévu, exactement le décalage que décrit mon guide sur la [règle des 6 mois du passeport](https://traveldocumentvault.com/fr/blog/passport-expiry-6-month-rule/).
 
-**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Nous vérifions ce que nous publions, et nous pouvons quand même nous tromper ou être dépassés. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
+**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Je vérifie ce que je publie, avec un risque d’erreur ou d’information périmée. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
 
 Sources officielles
 

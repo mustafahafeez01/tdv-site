@@ -77,7 +77,7 @@ Anche le famiglie più attente sbagliano, e a volte vengono respinte alla fronti
 2. **Date di viaggio vaghe.** Frasi come "estate 2026" sono troppo ampie. Usa date di partenza e ritorno esatte.
 3. **Non firmato dal genitore assente.** Una lettera firmata solo dal genitore che viaggia è inutile. Se entrambi hanno la custodia legale, devono firmare entrambi i genitori (o tutori legali).
 4. **Autenticazione mancante quando serve.** Se è richiesta una firma autenticata, una lettera senza autenticazione potrebbe essere rifiutata.
-5. **Firma scaduta.** Noi porteremmo una lettera firmata da poco.
+5. **Firma scaduta.** Noi porterei una lettera firmata da poco.
 6. **Numero di passaporto o nome del minore sbagliato.** Anche un piccolo errore di corrispondenza insospettisce e causa ritardi.
 7. **Elenco delle destinazioni incompleto.** Se la lettera dice "Europa" ma non indica i paesi, può essere rifiutata.
 8. **Nessuna dichiarazione esplicita di permesso.** La lettera deve dire chiaramente che il genitore assente autorizza questo viaggio.
@@ -124,7 +124,7 @@ Nei giorni prima di partire, ripassa questa lista:
 
 Ripassa questa lista prima di uscire di casa, non al banco del check-in: un numero di passaporto cambiato è il dettaglio che le famiglie dimenticano più spesso.
 
-**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controlliamo quello che pubblichiamo, e possiamo comunque sbagliare o essere superati. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
+**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controllo quello che pubblico, ma posso sbagliare o avere informazioni non aggiornate. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
 
 Fonti ufficiali
 
@@ -149,7 +149,7 @@ Gli ufficiali di frontiera potrebbero negare l'ingresso o non far viaggiare il m
 
 ### Quanto a lungo è valida una lettera di consenso per il viaggio di un minore?
 
-Non esiste un periodo di validità unico. Le indicazioni canadesi non ne fissano uno. Noi porteremmo una lettera firmata da poco, idealmente negli ultimi mesi, controllando le regole della destinazione. Se il passaporto del minore viene rinnovato, prepara una lettera nuova, perché quella vecchia riporta il vecchio numero.
+Non esiste un periodo di validità unico. Le indicazioni canadesi non ne fissano uno. Noi porterei una lettera firmata da poco, idealmente negli ultimi mesi, controllando le regole della destinazione. Se il passaporto del minore viene rinnovato, prepara una lettera nuova, perché quella vecchia riporta il vecchio numero.
 
 ### Puoi conservare una lettera di consenso per il viaggio di un minore digitalmente?
 

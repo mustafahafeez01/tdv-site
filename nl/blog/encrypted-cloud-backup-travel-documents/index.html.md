@@ -106,7 +106,7 @@ Nog een laatste kanttekening over verwachtingen. Een back-up is een extra veilig
 
 Niets hiervan is spannend, en dat is eigenlijk het hele idee. Gezinnen die goed omgaan met een gestolen telefoon in het buitenland, zijn bijna nooit degenen die briljant reageerden. Het zijn de gezinnen die twee weken eerder twintig onopvallende minuten aan de keukentafel hebben doorgebracht. Heb je dat nog niet gedaan, zet dan vandaag je back-up op en schrijf op waar de herstelcode ligt.
 
-**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. We controleren wat we publiceren, en we kunnen er alsnog naast zitten of verouderd zijn. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
+**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. Ik controleer wat ik publiceer, maar ik kan ernaast zitten of informatie kan verouderd raken. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
 
 Officiële bronnen
 

@@ -26,7 +26,7 @@ Kesalahan terbesar yang dilakukan pelancong adalah memperlakukan momen pemesanan
 
 **Periksa dokumen perjalanan Anda sebelum membayar**
 
-Sebelum mengonfirmasi pemesanan apa pun, periksa setiap paspor yang akan digunakan berdasarkan tiga kriteria: masa berlaku (apakah memenuhi persyaratan destinasi, [banyak negara menginginkan sisa masa berlaku enam bulan pada hari kedatangan Anda](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements), dan sebagian menghitung dari tanggal keberangkatan, jadi periksa destinasi Anda, seperti dijelaskan dalam [panduan kami tentang aturan paspor 6 bulan](https://traveldocumentvault.com/id/blog/passport-expiry-6-month-rule/)), kecocokan nama (nama di paspor harus persis sama dengan nama pemesanan), dan halaman kosong (beberapa negara mensyaratkan [minimal dua halaman visa kosong](https://www.gov.uk/foreign-travel-advice/indonesia/entry-requirements) untuk stempel kedatangan).
+Sebelum mengonfirmasi pemesanan apa pun, periksa setiap paspor yang akan digunakan berdasarkan tiga kriteria: masa berlaku (apakah memenuhi persyaratan destinasi, [banyak negara menginginkan sisa masa berlaku enam bulan pada hari kedatangan Anda](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements), dan sebagian menghitung dari tanggal keberangkatan, jadi periksa destinasi Anda, seperti dijelaskan dalam [panduan saya tentang aturan paspor 6 bulan](https://traveldocumentvault.com/id/blog/passport-expiry-6-month-rule/)), kecocokan nama (nama di paspor harus persis sama dengan nama pemesanan), dan halaman kosong (beberapa negara mensyaratkan [minimal dua halaman visa kosong](https://www.gov.uk/foreign-travel-advice/indonesia/entry-requirements) untuk stempel kedatangan).
 
 **Periksa persyaratan visa Anda**
 
@@ -42,7 +42,7 @@ Pesan asuransi perjalanan saat Anda memesan penerbangan, bukan seminggu sebelum 
 
 Pada titik ini Anda masih punya waktu untuk memperbaiki keadaan. Waktu pemrosesan berubah-ubah, dan otoritas paspor negara Anda mempublikasikan angka terkininya sendiri. Selalu periksa situs resmi untuk waktu terkini sebelum mengajukan permohonan.
 
-Kami akan memperpanjang paspor mana pun yang kedaluwarsa dalam 12 bulan sekarang. Paspor anak kedaluwarsa lebih cepat ([paspor anak Inggris berlaku 5 tahun](https://www.gov.uk/get-a-child-passport), dibandingkan 10 tahun untuk dewasa, dan beberapa negara lain sama), dan orang tua sering melewatkan jendela waktu ini. Bagi pemohon di Selandia Baru, periksa New Zealand Passport Office untuk waktu pemrosesan terkini.
+Saya akan memperpanjang paspor mana pun yang kedaluwarsa dalam 12 bulan sekarang. Paspor anak kedaluwarsa lebih cepat ([paspor anak Inggris berlaku 5 tahun](https://www.gov.uk/get-a-child-passport), dibandingkan 10 tahun untuk dewasa, dan beberapa negara lain sama), dan orang tua sering melewatkan jendela waktu ini. Bagi pemohon di Selandia Baru, periksa New Zealand Passport Office untuk waktu pemrosesan terkini.
 
 Ajukan permohonan visa apa pun yang memerlukan waktu tunggu, dan periksa ke otoritas penerbit berapa lama waktu yang dibutuhkan saat ini. Siapkan dokumen pendukung: rekening koran, konfirmasi akomodasi, bukti perjalanan lanjutan. Pesan janji temu biometrik lebih awal jika visa mensyaratkannya.
 
@@ -111,7 +111,7 @@ Perjalanan yang berbeda memerlukan kumpulan dokumen yang berbeda pula, seperti y
 
 Jika perjalanan sudah dipesan, satu hal yang layak dilakukan hari ini adalah mengeluarkan setiap paspor yang terlibat dan memeriksa tanggal kedaluwarsanya terhadap persyaratan negara tujuan, bukan hanya terhadap tanggal perjalanan Anda.
 
-**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Kami memeriksa apa yang kami terbitkan, dan tetap bisa keliru atau ketinggalan zaman. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
+**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Saya memeriksa apa yang saya terbitkan, tetapi tetap bisa keliru atau informasinya bisa kedaluwarsa. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
 
 Sumber resmi
 

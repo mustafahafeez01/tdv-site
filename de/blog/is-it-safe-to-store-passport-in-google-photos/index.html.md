@@ -43,7 +43,7 @@ Die Risiken drehen sich nicht wirklich darum, dass Google etwas Böses tut. Sie 
 
 **Kontokompromittierung**
 
-Jemand gelangt in Ihr Google-Konto – über Phishing, ein wiederverwendetes Passwort aus einer anderen Datenpanne oder einfach ein schwaches Passwort – und hat Zugriff auf alles: jedes Foto, jedes Dokument, alles in Google Drive. Das ist die wahrscheinlichste Bedrohung in der realen Welt für die meisten Menschen, und deshalb ist die Sicherheit des Reisepass-Fotos wichtiger als die meisten Menschen erkennen. Wir würden jedes Passwort, das auf mehr als einer Website verwendet wird, ohnehin als bereits kompromittiert behandeln.
+Jemand gelangt in Ihr Google-Konto – über Phishing, ein wiederverwendetes Passwort aus einer anderen Datenpanne oder einfach ein schwaches Passwort – und hat Zugriff auf alles: jedes Foto, jedes Dokument, alles in Google Drive. Das ist die wahrscheinlichste Bedrohung in der realen Welt für die meisten Menschen, und deshalb ist die Sicherheit des Reisepass-Fotos wichtiger als die meisten Menschen erkennen. Ich würde jedes Passwort, das auf mehr als einer Website verwendet wird, ohnehin als bereits kompromittiert behandeln.
 
 **Geteilter Zugriff**
 
@@ -117,7 +117,11 @@ Für einen umfassenderen Blick auf die Verwaltung und Sicherung Ihrer Reisedokum
 
 Öffnen Sie noch heute die Sicherheitseinstellungen Ihres Google-Kontos, schalten Sie die Zwei-Faktor-Authentifizierung ein, falls sie noch nicht aktiv ist, und tauschen Sie jedes Passwort aus, das Sie anderswo ebenfalls verwenden. Diese eine Änderung hält diesen Scan und alles andere in Ihrem Konto am ehesten aus fremden Händen.
 
-**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Wir prüfen, was wir veröffentlichen, und können trotzdem falsch liegen oder veraltet sein. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
+Der gesperrte Ordner von Google Fotos unter Android blendet Inhalte aus der Fotoübersicht aus. Prüfen Sie seine Sicherungseinstellung, bevor Sie sich bei Verlust des Telefons auf eine Kopie verlassen. [Google Photos](https://support.google.com/photos/answer/10694388?hl=en)
+
+[Apps für Reisedokumente vergleichen](https://traveldocumentvault.com/de/compare/)
+
+**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Ich prüfe, was ich veröffentliche. Trotzdem können sich Fehler einschleichen oder Angaben veralten. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
 
 ## Häufig gestellte Fragen
 

@@ -26,7 +26,7 @@ Questa guida copre tutto il sistema. Se vuoi approfondire un aspetto, come i tem
 
 Dipende da dove vai, ma per la maggior parte dei viaggi internazionali in famiglia l'elenco è più lungo di quanto ci si aspetti. Ecco la lista base, a partire dai documenti di identità che servono a tutti:
 
-- Passaporti per ogni membro della famiglia (verifica la validità rispetto alle regole d’ingresso della destinazione molto prima di prenotare; noi inizieremmo tre mesi prima)
+- Passaporti per ogni membro della famiglia (verifica la validità rispetto alle regole d’ingresso della destinazione molto prima di prenotare; noi inizierei tre mesi prima)
 - Visti, se richiesti dal paese di destinazione
 - Carte d'identità nazionali se accettate al posto dei passaporti (viaggi Schengen per cittadini dell'UE)
 
@@ -97,7 +97,7 @@ Ecco come ci si fa cogliere impreparati in famiglia: rinnovi il tuo passaporto, 
 - **Foglio di calcolo:** Funziona bene, se lo aggiorni davvero. Una riga per ogni documento di ogni persona, la data di scadenza e una formula che evidenzia tutto ciò che scade entro 12 mesi.
 - **App dedicata:** Travel Document Vault programma promemoria per i passaporti a partire da otto mesi prima della scadenza, con avvisi a intervalli più ravvicinati. Scansiona un passaporto e conferma o inserisci la data di scadenza; scegli tu se attivare i promemoria.
 
-Tutti e tre vanno bene, ma noi sceglieremmo quello che manda il promemoria in automatico, perché un foglio di calcolo serve solo se ti ricordi di aprirlo. Quello che conta è sceglierne uno adatto a te e usarlo davvero.
+Tutti e tre vanno bene, ma noi sceglierei quello che manda il promemoria in automatico, perché un foglio di calcolo serve solo se ti ricordi di aprirlo. Quello che conta è sceglierne uno adatto a te e usarlo davvero.
 
 ## Elenco di controllo dei documenti pre-viaggio per le famiglie
 
@@ -126,7 +126,7 @@ Ripassa questa lista quando prenoti, non la notte prima di partire. Così hai te
 
 Se non l'hai ancora fatto, scegli dove tenere i passaporti e imposta oggi un promemoria per il documento che scade per primo.
 
-**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controlliamo quello che pubblichiamo, e possiamo comunque sbagliare o essere superati. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
+**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controllo quello che pubblico, ma posso sbagliare o avere informazioni non aggiornate. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
 
 Fonti ufficiali
 

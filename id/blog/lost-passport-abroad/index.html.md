@@ -36,7 +36,7 @@ Periksa semua tempat sebelum menyimpulkan yang terburuk — kantong jaket, setia
 
 ## Langkah 2: Buat Laporan Polisi Segera
 
-Pergi ke kantor polisi terdekat dan laporkan paspor sebagai hilang atau dicuri. Perusahaan asuransi Anda biasanya akan meminta laporan ini untuk klaim, dan sebagian kedutaan juga memintanya, meski tidak semua: [Pemerintah Kanada](https://travel.gc.ca/assistance/if-things-go-wrong/stolen-belongings), misalnya, menyatakan laporan ini tidak diperlukan untuk penggantian paspor. Kami akan membuatnya dalam satu jam jika memungkinkan, selagi detailnya masih segar dalam ingatan Anda.
+Pergi ke kantor polisi terdekat dan laporkan paspor sebagai hilang atau dicuri. Perusahaan asuransi Anda biasanya akan meminta laporan ini untuk klaim, dan sebagian kedutaan juga memintanya, meski tidak semua: [Pemerintah Kanada](https://travel.gc.ca/assistance/if-things-go-wrong/stolen-belongings), misalnya, menyatakan laporan ini tidak diperlukan untuk penggantian paspor. Saya akan membuatnya dalam satu jam jika memungkinkan, selagi detailnya masih segar dalam ingatan Anda.
 
 Minta salinan tertulis dengan nomor kasus, dan minta terjemahan bahasa Inggris jika tersedia. Foto laporan tersebut dan simpan beberapa salinan di tempat yang aman.
 
@@ -68,7 +68,7 @@ Yang biasanya Anda perlukan (konfirmasikan dengan kedutaan Anda sebelum datang):
 
 Laporkan kehilangan tersebut kepada perusahaan asuransi perjalanan Anda sesegera mungkin. Sebagian polis menanggung biaya penggantian paspor dan terkadang akomodasi tambahan jika Anda tertunda. Periksa polis Anda. Simpan semua kuitansi untuk klaim, bersama nomor laporan polisi yang sering diminta perusahaan asuransi.
 
-Anda bisa menelepon lebih cepat jika nomor polis dan hotline 24 jam sudah tersedia, bukan terkubur di dalam kotak masuk email yang tidak bisa Anda akses. Panduan kami tentang [dokumen asuransi perjalanan mana saja yang perlu disimpan sebelum berangkat](https://traveldocumentvault.com/id/blog/travel-insurance-documents/) mencantumkan apa yang perlu disimpan secara luring.
+Anda bisa menelepon lebih cepat jika nomor polis dan hotline 24 jam sudah tersedia, bukan terkubur di dalam kotak masuk email yang tidak bisa Anda akses. Panduan saya tentang [dokumen asuransi perjalanan mana saja yang perlu disimpan sebelum berangkat](https://traveldocumentvault.com/id/blog/travel-insurance-documents/) mencantumkan apa yang perlu disimpan secara luring.
 
 ## Langkah 6: Periksa Status Visa Anda
 
@@ -82,7 +82,7 @@ Jika Anda kehilangan paspor di Thailand yang berisi visa multi-entry yang masih 
 
 Setelah Anda mendapatkan dokumen perjalanan darurat, konfirmasikan persyaratan keluar dengan imigrasi setempat jika diperlukan, lalu pesan ulang atau konfirmasikan perjalanan pulang Anda. Setelah Anda kembali, ajukan penggantian paspor penuh melalui otoritas paspor resmi Anda, lalu pindai paspor itu bersama dokumen perjalanan Anda yang lain ke dalam cadangan terenkripsi pada hari yang sama paspor itu tiba.
 
-**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Kami memeriksa apa yang kami terbitkan, dan tetap bisa keliru atau ketinggalan zaman. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
+**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Saya memeriksa apa yang saya terbitkan, tetapi tetap bisa keliru atau informasinya bisa kedaluwarsa. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
 
 Sumber resmi
 

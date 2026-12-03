@@ -58,7 +58,7 @@ De flesta förseningar beror inte på att systemet generellt är långsamt. De b
 
 ## Planera bakåt från din resa, inte från en främlings tidslinje
 
-Räkna bakåt från ditt resedatum, inte framåt från i dag. Bestäm det datum då du behöver ha det nya passet i handen för att känna dig trygg, och ansök sedan så tidigt före det som rimligen går, för ju större marginal desto mindre kan någon av förseningsfaktorerna ovan faktiskt skada dig. Där du har valet, ansök innan du bokar: om ditt pass redan är under den giltighetsgräns som många destinationer kräver, betyder det att förnya först att du bokar flyg mot ett pass du vet är giltigt, i stället för att hoppas att förnyelsen hinner i tid för att matcha en biljett du redan betalat för. Vi skulle hellre ansöka i samma stund som en resa hamnar i kalendern än vänta tills den återstående giltighetstiden börjar se knapp ut.
+Räkna bakåt från ditt resedatum, inte framåt från i dag. Bestäm det datum då du behöver ha det nya passet i handen för att känna dig trygg, och ansök sedan så tidigt före det som rimligen går, för ju större marginal desto mindre kan någon av förseningsfaktorerna ovan faktiskt skada dig. Där du har valet, ansök innan du bokar: om ditt pass redan är under den giltighetsgräns som många destinationer kräver, betyder det att förnya först att du bokar flyg mot ett pass du vet är giltigt, i stället för att hoppas att förnyelsen hinner i tid för att matcha en biljett du redan betalat för. Jag skulle hellre ansöka i samma stund som en resa hamnar i kalendern än vänta tills den återstående giltighetstiden börjar se knapp ut.
 
 Var försiktig med att låna någon annans tidslinje också. En vän som förnyade snabbt förra våren ansökte förmodligen med en okomplicerad vuxenförnyelse, under en lugn månad, utan någon intervjuflagg på vägen – tre variabler som inte automatiskt gäller ditt fall. Din situation, din årstid och ditt lands aktuella eftersläpning är de enda faktorer som är värda att agera på.
 
@@ -80,7 +80,7 @@ Du har bokat resa snart och ditt pass håller på att gå ut. Bli inte panikslag
 
 Ta fram ditt eget pass i dag och kontrollera hur många månader det faktiskt har kvar i förhållande till din nästa resa. Ser marginalen knapp ut, ta det som ditt tecken på att starta förnyelsen nu i stället för närmare avresan.
 
-**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Vi kontrollerar det vi publicerar, och vi kan ändå ha fel eller vara inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
+**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Jag kontrollerar det jag publicerar, men uppgifter kan ändå vara fel eller inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
 
 Officiella källor
 

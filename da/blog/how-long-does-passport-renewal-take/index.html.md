@@ -58,7 +58,7 @@ De fleste forsinkelser skyldes ikke, at systemet generelt er langsomt. De skylde
 
 ## Regn baglæns fra din rejse, ikke fra en fremmeds tidslinje
 
-Regn baglæns fra din rejsedato, ikke fremad fra i dag. Bestem den dato, hvor du skal have det nye pas i hånden for at føle dig tryg, og ansøg derefter så tidligt før det, som du rimeligt kan, for jo større buffer, jo mindre kan nogen af forsinkelsesfaktorerne ovenfor reelt skade dig. Vi ville hellere ansøge i samme øjeblik, en rejse lander i kalenderen, end vente, til den resterende gyldighed begynder at se knap ud. Hvor du har valget, så ansøg, før du booker: hvis dit pas allerede er under den gyldighedsgrænse, mange destinationer kræver, betyder det at forny først, at du booker fly mod et pas, du ved er gyldigt, i stedet for at håbe, at fornyelsen når frem i tide til at matche en billet, du allerede har betalt for.
+Regn baglæns fra din rejsedato, ikke fremad fra i dag. Bestem den dato, hvor du skal have det nye pas i hånden for at føle dig tryg, og ansøg derefter så tidligt før det, som du rimeligt kan, for jo større buffer, jo mindre kan nogen af forsinkelsesfaktorerne ovenfor reelt skade dig. Jeg ville hellere ansøge i samme øjeblik, en rejse lander i kalenderen, end vente, til den resterende gyldighed begynder at se knap ud. Hvor du har valget, så ansøg, før du booker: hvis dit pas allerede er under den gyldighedsgrænse, mange destinationer kræver, betyder det at forny først, at du booker fly mod et pas, du ved er gyldigt, i stedet for at håbe, at fornyelsen når frem i tide til at matche en billet, du allerede har betalt for.
 
 Vær forsigtig med at låne andres tidslinje. En ven, der fornyede hurtigt sidste forår, ansøgte formentlig med en ligetil voksenfornyelse, i en rolig måned, uden nogen samtaleflag undervejs – tre variabler, der ikke automatisk gælder for din sag. Din situation, din årstid og dit lands aktuelle pukkel er de eneste faktorer, det er værd at handle på.
 
@@ -80,7 +80,7 @@ Du har booket rejse snart, og dit pas er ved at udløbe. Gå ikke i panik, men h
 
 Tag dit eget pas frem i dag, og tjek, hvor mange måneder det reelt har tilbage i forhold til din næste rejse. Ser det knapt ud, så tag det som tegn på at starte fornyelsen nu frem for tættere på afrejse.
 
-**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Vi kontrollerer det, vi udgiver, og vi kan stadig tage fejl eller være forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
+**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Jeg tjekker det, jeg udgiver, men oplysninger kan stadig være forkerte eller forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
 
 Officielle kilder
 

@@ -43,7 +43,7 @@ Riskerna handlar egentligen inte om att Google gör något illasinnat; de är me
 
 **Kontokompromettering**
 
-Någon tar sig in i ditt Google-konto – via nätfiske, ett återanvänt lösenord från ett annat intrång, eller helt enkelt ett svagt lösenord – och de har tillgång till allt: varje foto, varje handling, allt i Google Drive. Det här är det mest realistiska verkliga hotet för de flesta, och det är precis därför säkerheten kring passfoton spelar större roll än de flesta inser. Vi skulle betrakta alla lösenord som återanvänds på mer än en webbplats som redan komprometterade.
+Någon tar sig in i ditt Google-konto – via nätfiske, ett återanvänt lösenord från ett annat intrång, eller helt enkelt ett svagt lösenord – och de har tillgång till allt: varje foto, varje handling, allt i Google Drive. Det här är det mest realistiska verkliga hotet för de flesta, och det är precis därför säkerheten kring passfoton spelar större roll än de flesta inser. Jag skulle betrakta alla lösenord som återanvänds på mer än en webbplats som redan komprometterade.
 
 **Delad åtkomst**
 
@@ -117,7 +117,11 @@ För fler tips om att hålla dina resehandlingar organiserade och säkra, kolla 
 
 Öppna ditt Google-kontos säkerhetsinställningar redan i dag, slå på tvåfaktorsautentisering om den inte redan är på och byt ut alla lösenord du har använt någon annanstans. Det är den enskilda ändring som mest sannolikt håller den här skanningen, och allt annat i ditt konto, borta från andras händer.
 
-**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Vi kontrollerar det vi publicerar, och vi kan ändå ha fel eller vara inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
+Den låsta mappen i Google Foto på Android döljer objekt från det vanliga fotorutnätet. Kontrollera mappens inställning för säkerhetskopiering innan du räknar med en kopia om du tappar telefonen. [Google Photos](https://support.google.com/photos/answer/10694388?hl=en)
+
+[Jämför appar för resehandlingar](https://traveldocumentvault.com/sv/compare/)
+
+**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Jag kontrollerar det jag publicerar, men uppgifter kan ändå vara fel eller inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
 
 ## Vanliga frågor
 

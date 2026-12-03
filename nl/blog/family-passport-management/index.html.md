@@ -94,7 +94,7 @@ Bewaar al dit op één toegankelijke plaats. Het paniek van rommelen in je telef
 
 Heb je dit nog niet ingesteld, begin dan vandaag: scan de fotopagina van elk paspoort in huis, ook die met nog jaren geldigheid, en zet de kopieën op één versleutelde plek voordat je de volgende reis boekt.
 
-**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. We controleren wat we publiceren, en we kunnen er alsnog naast zitten of verouderd zijn. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
+**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. Ik controleer wat ik publiceer, maar ik kan ernaast zitten of informatie kan verouderd raken. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
 
 Officiële bronnen
 

@@ -66,7 +66,7 @@ Se tiver duas nacionalidades, pense em qual passaporte vai realmente usar para r
 
 ## Um passaporte renovado tem de ser adicionado antes de viajar com ele
 
-Se renovou o seu passaporte, o novo tem de ser adicionado à sua conta antes de voar com ele, e o GOV.UK diz que pode atualizar o número do passaporte e a data de validade na sua conta por si mesmo. Com um passaporte biométrico também pode atualizar o seu nome e nacionalidade por si mesmo; qualquer outra alteração precisa de ser feita pelo UK Visas and Immigration. Se a renovação ainda estiver para vir, o nosso guia sobre [renovar o passaporte antes de expirar](https://traveldocumentvault.com/pt/blog/renew-passport-before-expiry/) explica quando começar, e o passaporte novo vai diretamente para a sua conta assim que chegar.
+Se renovou o seu passaporte, o novo tem de ser adicionado à sua conta antes de voar com ele, e o GOV.UK diz que pode atualizar o número do passaporte e a data de validade na sua conta por si mesmo. Com um passaporte biométrico também pode atualizar o seu nome e nacionalidade por si mesmo; qualquer outra alteração precisa de ser feita pelo UK Visas and Immigration. Se a renovação ainda estiver para vir, o meu guia sobre [renovar o passaporte antes de expirar](https://traveldocumentvault.com/pt/blog/renew-passport-before-expiry/) explica quando começar, e o passaporte novo vai diretamente para a sua conta assim que chegar.
 
 Fontes oficiais
 

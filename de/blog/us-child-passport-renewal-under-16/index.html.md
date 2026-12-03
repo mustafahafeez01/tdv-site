@@ -39,7 +39,7 @@ Alle anderen, einschließlich jedes Kindes unter 16 Jahren, beantragen persönli
 
 Ein Kind unter 16 Jahren muss bei der Passbeantragung persönlich erscheinen, außer ein senior passport authorizing officer (leitender bevollmächtigter Beamter) befreit es ausdrücklich davon. Die Bundesvorschriften verlangen außerdem, dass beide Eltern oder jeder gesetzliche Vertreter den Antrag im Namen des Kindes unterschreiben, „egal ob es sich um die erste Beantragung oder eine erneute Beantragung handelt“. Jeder Elternteil weist zudem nach, dass er Elternteil oder Erziehungsberechtigter des Kindes ist.
 
-Können Sie nicht beide zum selben Termin, kann der abwesende Elternteil eine schriftliche Zustimmungserklärung vor einem Notar (notary public) unterschreiben. Der andere Elternteil bringt diese Erklärung zum Termin mit dem Kind mit. Wir würden die notariell beglaubigte Erklärung frühzeitig erledigen lassen, da sie am ehesten alles verzögert.
+Können Sie nicht beide zum selben Termin, kann der abwesende Elternteil eine schriftliche Zustimmungserklärung vor einem Notar (notary public) unterschreiben. Der andere Elternteil bringt diese Erklärung zum Termin mit dem Kind mit. Ich würde die notariell beglaubigte Erklärung frühzeitig erledigen lassen, da sie am ehesten alles verzögert.
 
 ## Was als Nachweis der alleinigen Befugnis gilt
 
@@ -67,7 +67,7 @@ Die erforderlichen Unterlagen folgen demselben Ablauf wie bei der ersten Kinderp
 
 Mit mehreren Kindern laufen die Termine auseinander. Pässe, die einige Jahre auseinander ausgestellt wurden, erfordern jeweils beide Eltern, zu getrennten Zeiten, sofern Sie nicht vorausplanen. Wenn der Pass eines Kindes abläuft, würden wir auch die der anderen prüfen, damit ein zweiter gemeinsamer Termin nie überraschend ansteht.
 
-Entscheidend ist der frühe Start. Wir würden etwa neun Monate vor Ablauf des Kinderreisepasses beginnen: genug Zeit, um einen Termin zu finden, den beide Eltern wahrnehmen können, eine mögliche notariell beglaubigte Erklärung unterschreiben zu lassen, und noch Zeit zu haben, falls etwas wiederholt werden muss. Unser Beitrag dazu, [wann man einen Reisepass vor Ablauf erneuert](https://traveldocumentvault.com/de/blog/renew-passport-before-expiry/), geht genauer auf diesen Zeitplan ein.
+Entscheidend ist der frühe Start. Ich würde etwa neun Monate vor Ablauf des Kinderreisepasses beginnen: genug Zeit, um einen Termin zu finden, den beide Eltern wahrnehmen können, eine mögliche notariell beglaubigte Erklärung unterschreiben zu lassen, und noch Zeit zu haben, falls etwas wiederholt werden muss. Unser Beitrag dazu, [wann man einen Reisepass vor Ablauf erneuert](https://traveldocumentvault.com/de/blog/renew-passport-before-expiry/), geht genauer auf diesen Zeitplan ein.
 
 Offizielle Quellen
 

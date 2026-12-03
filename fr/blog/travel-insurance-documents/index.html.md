@@ -62,7 +62,7 @@ Pour disposer de solutions de secours, conservez vos documents à trois endroits
 
 Téléchargez le PDF directement sur votre téléphone pour y conserver l'intégralité du contrat. Faites aussi des captures d'écran des informations essentielles, notamment le numéro de police et le numéro d'assistance d'urgence. Nous testerions les deux avant de faire les bagages : coupez le WiFi et les données mobiles, puis ouvrez le document complet et les captures dans les applications choisies.
 
-Nous choisirions un nom comme « Assurance - ce voyage » pour ce dossier, puis nous nous entraînerions à le retrouver avant le départ.
+Je choisirais un nom comme « Assurance - ce voyage » pour ce dossier, puis nous nous entraînerions à le retrouver avant le départ.
 
 ### Cloud avec accès hors ligne
 
@@ -144,7 +144,7 @@ Voici ce qu'il faut faire avant votre vol :
 
 Avant de faire vos bagages, essayez de retrouver chaque copie. Coupez à nouveau le WiFi et les données mobiles, puis ouvrez les fichiers enregistrés pour vous assurer qu'ils sont disponibles hors ligne.
 
-**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Nous vérifions ce que nous publions, et nous pouvons quand même nous tromper ou être dépassés. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
+**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Je vérifie ce que je publie, avec un risque d’erreur ou d’information périmée. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
 
 Sources officielles
 

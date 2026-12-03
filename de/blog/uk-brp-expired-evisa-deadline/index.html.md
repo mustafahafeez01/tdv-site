@@ -30,7 +30,7 @@ GOV.UK formuliert das vorsichtig. Sie können Ihren abgelaufenen BRP womöglich 
 
 Viele hören das Dezember-Datum und denken, damit sei alles gesagt. Das aufgedruckte Datum ist es, das Familien überrascht. Nehmen Sie das Ablaufdatum auf Ihrer Karte und addieren Sie 24 Monate: Liegt das vor dem 31. Dezember 2026, ist das Ihre tatsächliche Frist, und sie kann näher liegen, als Sie denken.
 
-Wir würden diese Woche das Konto jedes Familienmitglieds einrichten, beginnend mit der Person, deren Karte das älteste aufgedruckte Ablaufdatum trägt, denn die läuft wahrscheinlich als Erste aus. Bevor Sie sich hinsetzen, sammeln Sie für jede Person drei Dinge: ihre Karte (oder einen gültigen Reisepass und eine Referenznummer), eine Telefonnummer und eine E-Mail-Adresse für das Konto, sowie den Pass, mit dem sie als Nächstes reist. Bei einem Kind können Telefonnummer und E-Mail Ihre eigenen sein. Mit diesen Angaben zur Hand können Sie die Familie Konto für Konto durchgehen.
+Ich würde diese Woche das Konto jedes Familienmitglieds einrichten, beginnend mit der Person, deren Karte das älteste aufgedruckte Ablaufdatum trägt, denn die läuft wahrscheinlich als Erste aus. Bevor Sie sich hinsetzen, sammeln Sie für jede Person drei Dinge: ihre Karte (oder einen gültigen Reisepass und eine Referenznummer), eine Telefonnummer und eine E-Mail-Adresse für das Konto, sowie den Pass, mit dem sie als Nächstes reist. Bei einem Kind können Telefonnummer und E-Mail Ihre eigenen sein. Mit diesen Angaben zur Hand können Sie die Familie Konto für Konto durchgehen.
 
 ## Ein abgelaufener BRP ist nur für drei Dinge brauchbar
 
@@ -54,13 +54,13 @@ Es fühlt sich seltsam an, eine Karte zu melden, die nicht mehr funktioniert, ab
 
 GOV.UK sagt, Angehörige brauchen ihr eigenes UKVI-Konto, um an ihr eVisa zu kommen, das Konto eines Elternteils deckt also nicht die ganze Familie ab. Das Konto jedes Kindes wird einzeln eingerichtet. Ein Elternteil kann das Konto eines Kindes jedoch mit der eigenen Telefonnummer und E-Mail-Adresse einrichten und verwalten, sodass alles in einer Hand bleibt.
 
-Wenn Ihr Kind 18 wird, sollten die Kontodaten auf sein eigenes Telefon und seine eigene E-Mail-Adresse umgestellt werden. Das ist eine kleine Aufgabe, die leicht vergessen wird. Wir würden sie neben dem Ablaufdatum des Passes notieren, wo Sie sie wiedersehen.
+Wenn Ihr Kind 18 wird, sollten die Kontodaten auf sein eigenes Telefon und seine eigene E-Mail-Adresse umgestellt werden. Das ist eine kleine Aufgabe, die leicht vergessen wird. Ich würde sie neben dem Ablaufdatum des Passes notieren, wo Sie sie wiedersehen.
 
 ## Zum Reisen muss der Pass, mit dem Sie fliegen, in Ihrem UKVI-Konto stehen
 
 [GOV.UK](https://www.gov.uk/evisa/travel-with-evisa) ist hier unmissverständlich: Sie müssen mit einem gültigen Reisepass oder Reisedokument reisen, das Sie zu Ihrem UKVI-Konto hinzugefügt haben. Ihr eVisa wird geprüft, wenn Sie das Vereinigte Königreich verlassen und einreisen, durch einen Grenzbeamten oder an den eGates, und beim Check-in bei Ihrem Beförderer für die Rückkehr ins Vereinigte Königreich. Diese Prüfungen rufen Ihr eVisa über den Pass in Ihrem Konto ab. Stimmen die Angaben in Ihrem Konto nicht exakt mit den Passagierdaten überein, die Sie dem Beförderer gegeben haben, lässt dieser Sie möglicherweise nicht reisen, und Sie könnten auch an der Grenze des Vereinigten Königreichs aufgehalten werden.
 
-Melden Sie sich vor einer Reise an, bestätigen Sie, dass der Pass im Konto der ist, mit dem Sie reisen werden, und holen Sie sich einen Freigabecode. Ein Code gilt 90 Tage und kann mehrfach genutzt werden, und eine Fluggesellschaft oder ein Grenzbeamter kann danach fragen. Wir würden ihn vor der Buchung holen, nicht in der Schlange am Flughafen.
+Melden Sie sich vor einer Reise an, bestätigen Sie, dass der Pass im Konto der ist, mit dem Sie reisen werden, und holen Sie sich einen Freigabecode. Ein Code gilt 90 Tage und kann mehrfach genutzt werden, und eine Fluggesellschaft oder ein Grenzbeamter kann danach fragen. Ich würde ihn vor der Buchung holen, nicht in der Schlange am Flughafen.
 
 Wenn Sie zwei Staatsangehörigkeiten haben, überlegen Sie, mit welchem Pass Sie tatsächlich buchen werden. Ist einer davon britisch oder irisch, sagt GOV.UK, dass Sie gar kein eVisa brauchen und stattdessen mit diesem Pass reisen können. Ein UKVI-Konto kann mehr als einen Pass enthalten, aber der auf Ihrer Buchung muss darin stehen. Vielreisende, die je nach Reise zwischen Pässen wechseln, sollten beide hinzufügen und das Konto dann vor jeder Buchung statt nur einmal im Jahr prüfen.
 

@@ -58,7 +58,7 @@ Med den ordningen står du aldrig utan användbart pass inför bröllopet, och d
 
 Att ansöka tidigt kan ändå vara rätt för vissa par. Om resan ligger månader bort, inte kräver visum i förväg och du vill ha det nya namnet på den, tar den efterdaterade vägen dig dit. Boka bara när passet ligger i din hand.
 
-Om ditt efternamn kommer att skilja sig från dina barns efter bröllopet är det vanligt vid gränskontroller och oftast lätt att förklara. Vår guide om att [resa med barn utan båda föräldrarna](https://traveldocumentvault.com/sv/blog/travelling-child-without-both-parents/) tar upp vad du bör ha med dig.
+Om ditt efternamn kommer att skilja sig från dina barns efter bröllopet är det vanligt vid gränskontroller och oftast lätt att förklara. Min guide om att [resa med barn utan båda föräldrarna](https://traveldocumentvault.com/sv/blog/travelling-child-without-both-parents/) tar upp vad du bör ha med dig.
 
 Officiella källor
 

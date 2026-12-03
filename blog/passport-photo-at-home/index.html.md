@@ -46,7 +46,7 @@ Digital submissions swap millimetres for pixels, and every authority publishes i
 
 Size matters: your photo can be rejected if it doesn't match your country's requirements. Every country sets its own, some in inches and some in millimetres, and they get revised from time to time.
 
-We deliberately don't reprint those numbers here. A figure copied into a blog post is a figure that can quietly go out of date, and this post is not the authority on it. Check your own passport office directly.
+I deliberately don't reprint those numbers here. A figure copied into a blog post is a figure that can quietly go out of date, and this post is not the authority on it. Check your own passport office directly.
 
 | Country | Where to check the current requirements |
 |---|---|
@@ -77,7 +77,7 @@ Lighting problems can lead to rejection. Shadows across your face, uneven illumi
 
 Window light is your best bet. Position yourself perpendicular to the window for even illumination across your face and to avoid harsh shadows under the eyes or along one side. Overcast days work particularly well because clouds diffuse the light evenly without the harshness of direct sun. Avoid shooting at midday in full sunlight, which tends to create unflattering shadows and makes you squint.
 
-Never use your phone's camera flash. Flash tends to create harsh shadows, washes out skin tone, and often causes red-eye. If your room is dark, move closer to the window or choose a different time of day. We'd retake the photo in good light before submitting it.
+Never use your phone's camera flash. Flash tends to create harsh shadows, washes out skin tone, and often causes red-eye. If your room is dark, move closer to the window or choose a different time of day. I'd retake the photo in good light before submitting it.
 
 Use a tripod or prop your phone against a stable object so you have both hands free to position your face correctly. This also ensures the camera is level and focused on your face. If you must hold the phone, have someone else take the photo to avoid camera shake and uneven framing.
 
@@ -89,7 +89,7 @@ Most modern smartphone cameras have plenty of resolution for a passport photo. B
 
 - **Shadows on the face:** side lighting or a harsh light source is usually the cause, so position yourself perpendicular to a window for even illumination and check that your ears and cheekbones are lit evenly.
 - **Incorrect photo dimensions:** Photo does not match your country's specifications (requirements vary by country). For UK own-device digital photos, GOV.UK tells applicants not to crop them.
-- **Smiling or unusual expression:** GOV.UK generally requires a neutral expression, with an exception for children under 6. We'd practise a calm, straight-ahead look in a mirror beforehand: aim for serious, not stern.
+- **Smiling or unusual expression:** GOV.UK generally requires a neutral expression, with an exception for children under 6. I'd practise a calm, straight-ahead look in a mirror beforehand: aim for serious, not stern.
 - **Glasses with glare:** Glare on lenses obscures your eyes. Either remove your glasses or adjust the angle to eliminate reflection. Some authorities, including the UK's, ask you not to wear glasses unless you have to, so check your authority's current rules first.
 - **Blurry or out-of-focus image:** Motion or focus issues during capture. Use a tripod or stable object to prop your phone, tap the screen to focus on your face, and avoid any movement during the shot.
 - **Wrong background:** the usual culprit is a coloured background, a pattern, or an uneven white, so switch to a plain, light poster board or bedsheet in the shade your authority asks for with no visible texture or shadow.
@@ -103,7 +103,7 @@ GOV.UK tells applicants not to crop own-device digital photos; UK printed photos
 
 ### Cropping Tools
 
-We'd follow the authority's format instructions before using a cropping tool. GOV.UK tells applicants not to crop own-device digital photos.
+I'd follow the authority's format instructions before using a cropping tool. GOV.UK tells applicants not to crop own-device digital photos.
 
 ### Printing vs. Digital Submission
 
@@ -121,7 +121,7 @@ If your authority allows a home photo, ensure you have the following in place:
 - Your authority's instructions on cropping
 - Plan for printing or digital submission based on your country's requirements
 
-If your authority allows home photos and you've got decent window light, we'd try taking yours at home. If you're not confident in your setup, or you're racing a deadline, we'd ask a photo provider about turnaround and whether they follow your authority's photo rules.
+If your authority allows home photos and you've got decent window light, I'd try taking yours at home. If you're not confident in your setup, or you're racing a deadline, I'd ask a photo provider about turnaround and whether they follow your authority's photo rules.
 
 Keep your own passport and visa dates on your phone, with reminders before they expire.
 
@@ -129,7 +129,7 @@ Keep your own passport and visa dates on your phone, with reminders before they 
 
 ![Get it on Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
 
-**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. We check what we publish, and we can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
+**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. I check what I publish, and I can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
 
 Official sources
 

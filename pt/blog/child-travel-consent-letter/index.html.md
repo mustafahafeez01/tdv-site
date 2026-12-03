@@ -77,7 +77,7 @@ Mesmo as famílias bem preparadas cometem erros que levam à rejeição na front
 2. **Datas de viagem vagas.** Frases como "verão de 2026" são muito genéricas. Use datas exactas de partida e retorno.
 3. **Não assinada pelo progenitor ausente.** Uma carta assinada apenas pelo progenitor viajante é inútil. Ambos os progenitores (ou tutores legais) devem assinar se ambos têm custódia legal.
 4. **Falta de autenticação quando necessária.** Quando se pede uma carta com assinatura reconhecida, uma carta sem esse reconhecimento pode ser recusada.
-5. **Assinatura desatualizada.** Levaríamos uma carta assinada recentemente.
+5. **Assinatura desatualizada.** Levaria uma carta assinada recentemente.
 6. **Número de passaporte errado ou nome da criança.** Até pequenas discrepâncias levantam bandeiras e causam atrasos.
 7. **Lista de destinos incompleta.** Se a carta diz "Europa" mas não nomeia países específicos, pode ser rejeitada.
 8. **Sem declaração de permissão explícita.** A carta deve claramente afirmar que o progenitor ausente consente nesta viagem.
@@ -124,7 +124,7 @@ Nos dias antes da partida, passe por esta lista de verificação:
 
 Passe por esta lista antes de sair de casa e não ao balcão do check-in, porque um número de passaporte alterado é o pormenor que as famílias mais vezes deixam escapar.
 
-**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verificamos o que publicamos e ainda assim podemos estar errados ou desatualizados. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
+**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verifico o que publico, mas posso enganar-me ou a informação pode ficar desatualizada. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
 
 Fontes oficiais
 
@@ -149,7 +149,7 @@ Os agentes fronteiriços podem recusar entrada ou impedir a criança de viajar. 
 
 ### Quanto tempo é válida uma carta de consentimento de viagem para crianças?
 
-Não há um prazo de validade único. As orientações do Canadá não indicam nenhum. Levaríamos uma carta assinada recentemente, de preferência nos últimos meses, e confirmaríamos as regras do destino. Se o passaporte da criança for renovado, obtenha uma nova carta, porque a antiga terá o número do passaporte anterior.
+Não há um prazo de validade único. As orientações do Canadá não indicam nenhum. Levaria uma carta assinada recentemente, de preferência nos últimos meses, e confirmaria as regras do destino. Se o passaporte da criança for renovado, obtenha uma nova carta, porque a antiga terá o número do passaporte anterior.
 
 ### Pode guardar uma carta de consentimento de viagem para crianças digitalmente?
 

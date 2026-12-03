@@ -50,7 +50,7 @@ Masa berlaku tiga tahun itu memiliki syarat yang mudah terlewat. [Izin Wina keda
 
 Misalnya SIM Anda masih berlaku 14 bulan lagi dan Anda diterbitkan izin tiga tahun. Izin itu hanya berguna selama 14 bulan. Tanggal yang tercetak di bagian depan tidak mengalahkan SIM yang menjadi dasarnya.
 
-Memperpanjang SIM setelahnya juga tidak menyelamatkan izin tersebut. Izin itu tetap terikat pada SIM yang menjadi dasar penerbitannya, sehingga SIM baru umumnya berarti izin baru. Kalau SIM Anda akan jatuh tempo untuk diperpanjang sebelum perjalanan, kami akan memperpanjang SIM dulu dan mengajukan izin sesudahnya, supaya izin itu terikat pada SIM yang baru.
+Memperpanjang SIM setelahnya juga tidak menyelamatkan izin tersebut. Izin itu tetap terikat pada SIM yang menjadi dasar penerbitannya, sehingga SIM baru umumnya berarti izin baru. Kalau SIM Anda akan jatuh tempo untuk diperpanjang sebelum perjalanan, saya akan memperpanjang SIM dulu dan mengajukan izin sesudahnya, supaya izin itu terikat pada SIM yang baru.
 
 ## Izin Mengemudi Internasional adalah Tanggal yang Tidak Dipantau Siapa Pun
 
@@ -60,13 +60,13 @@ Paspor untuk orang dewasa umumnya berlaku 10 tahun, sementara masa berlaku SIM s
 
 Tidak ada yang memberi tahu Anda kapan yang paling pendek dari ketiganya habis masa berlakunya. Instansi penerbit SIM Anda akan mengirimkan surat pemberitahuan, dan pengingat paspor, jika Anda mengaturnya, ada di kalender Anda, tetapi izin mengemudi internasional biasanya tidak dipantau oleh siapa pun, karena dibeli untuk satu kali liburan lalu disimpan begitu saja di laci.
 
-Paspor biasanya menjadi tanggal yang paling sering dipantau orang, dan ada alasannya: aturan yang melekat padanya lebih ketat dan lebih dikenal. Jika Anda ingin detail khusus soal jam yang satu ini, panduan kami tentang [berapa lama paspor tetap berlaku untuk perjalanan](https://traveldocumentvault.com/id/blog/how-long-is-passport-valid-for-travel/) membahas persyaratan masa berlaku dalam hitungan bulan yang sering menjebak orang saat check-in. SIM dan izin mengemudi internasional jarang mendapat perhatian yang sama, itulah sebabnya keduanya yang paling sering kedaluwarsa tanpa disadari.
+Paspor biasanya menjadi tanggal yang paling sering dipantau orang, dan ada alasannya: aturan yang melekat padanya lebih ketat dan lebih dikenal. Jika Anda ingin detail khusus soal jam yang satu ini, panduan saya tentang [berapa lama paspor tetap berlaku untuk perjalanan](https://traveldocumentvault.com/id/blog/how-long-is-passport-valid-for-travel/) membahas persyaratan masa berlaku dalam hitungan bulan yang sering menjebak orang saat check-in. SIM dan izin mengemudi internasional jarang mendapat perhatian yang sama, itulah sebabnya keduanya yang paling sering kedaluwarsa tanpa disadari.
 
 Itulah alasan praktis untuk menyimpan ketiga tanggal ini di satu tempat. Travel Document Vault, tersedia di [App Store](https://apps.apple.com/app/apple-store/id6757014877?pt=128401792&ct=blog&mt=8) dan [Google Play](https://play.google.com/store/apps/details?id=com.mustafahafeez.traveldocumentvault&referrer=utm_source%3Dtraveldocumentvault.com%26utm_medium%3Dweb%26utm_campaign%3Dblog%26utm_content%3Dblog), menyimpan dokumen Anda di perangkat sendiri dan melacak setiap tanggal kedaluwarsa yang tersimpan secara terpisah. Anda bisa memeriksa tanggal kedaluwarsa izin mengemudi internasional bersama SIM dan paspor Anda.
 
 ## Periksa Tanggal SIM Anda Sebelum Tanggal Izin
 
-Kami akan memeriksa hal-hal ini dengan urutan berikut, dan tanggal SIM lebih dulu sebelum apa pun yang tercetak di izin.
+Saya akan memeriksa hal-hal ini dengan urutan berikut, dan tanggal SIM lebih dulu sebelum apa pun yang tercetak di izin.
 
 **Apakah Anda benar-benar memerlukan izin ini.** [Beberapa negara menerima SIM nasional saja](https://www.gov.uk/driving-abroad), dan negara tempat Anda mengemudilah yang menentukan persyaratannya, bukan negara yang menerbitkan SIM Anda.
 
@@ -94,13 +94,13 @@ Cari Izin Mengemudi Internasional dan Anda akan menemukan situs yang menjual ses
 
 SIM semacam itu tidak ada. Izin yang diterbitkan berdasarkan konvensi 1926, 1949, dan 1968 melalui jalur yang ditetapkan negara Anda adalah dokumen yang diatur oleh konvensi tersebut. Tiga tahun pada izin Wina adalah masa berlaku terlama yang diizinkan Konvensi 1968, sehingga apa pun yang mengiklankan 10 atau 20 tahun menggambarkan sesuatu di luar ketentuannya.
 
-Jika Anda sedang menyusun daftar persiapan perjalanan yang lebih luas, bukan hanya urusan mengemudi, [daftar periksa dokumen perjalanan internasional](https://traveldocumentvault.com/id/blog/travel-document-checklist/) kami membahas apa saja yang perlu disiapkan sebelum terbang, dan [dokumen perjalanan yang sering dilupakan orang](https://traveldocumentvault.com/id/blog/what-documents-to-carry-when-travelling-internationally/) membahas tempat terbaik menyimpan masing-masing dokumen saat Anda dalam perjalanan.
+Jika Anda sedang menyusun daftar persiapan perjalanan yang lebih luas, bukan hanya urusan mengemudi, [daftar periksa dokumen perjalanan internasional](https://traveldocumentvault.com/id/blog/travel-document-checklist/) saya membahas apa saja yang perlu disiapkan sebelum terbang, dan [dokumen perjalanan yang sering dilupakan orang](https://traveldocumentvault.com/id/blog/what-documents-to-carry-when-travelling-internationally/) membahas tempat terbaik menyimpan masing-masing dokumen saat Anda dalam perjalanan.
 
 Cari tahu instansi mana yang menerbitkan izin di negara yang menerbitkan SIM Anda, dan urus langsung ke instansi tersebut. Jika sebuah situs tidak mau memberi tahu konvensi mana yang menjadi dasar dokumennya, itu sudah menjawab pertanyaannya.
 
 Hari ini, ambil SIM dan izin Anda, kalau sudah punya, lalu letakkan kedua tanggal kedaluwarsanya berdampingan. Pada izin Wina, mana pun yang jatuh lebih dulu adalah tanggal berakhirnya yang sebenarnya.
 
-**Sebelum Anda mengandalkan ini:** ini blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Kami memeriksa apa yang kami terbitkan, dan tetap bisa keliru atau ketinggalan zaman. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
+**Sebelum Anda mengandalkan ini:** ini blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Saya memeriksa apa yang saya terbitkan, tetapi tetap bisa keliru atau informasinya bisa kedaluwarsa. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
 
 Sumber resmi
 

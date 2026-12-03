@@ -10,7 +10,7 @@ Source: https://traveldocumentvault.com/blog/us-child-passport-renewal-under-16/
 
 - A US child's passport issued before age 16 **cannot be renewed** - you apply for a new one instead.
 - The process is **the same as the first passport application**: in person, with both parents taking part.
-- A child's passport is **valid for five years**, so we'd start the next application about nine months before it expires.
+- A child's passport is **valid for five years**, so I'd start the next application about nine months before it expires.
 - Both parents must take part unless one gives **notarised written consent** or there's proof of sole authority.
 - At age 16 or 17, a teen applies in person and can sign their own application, but a parent may still need to provide consent.
 - A passport issued at 16 or older is valid for ten years and can generally be renewed like an adult's.
@@ -27,7 +27,7 @@ A passport issued to a child under 16 is valid for five years from the date of i
 
 ![Diagram comparing US passports by age. Under 16: valid for five years, cannot be renewed, apply again in person with both parents. At 16 or 17: valid for ten years; a passport issued before 16 means applying again, and a parent signs a statement or attends. If the last passport was issued at 16 or over, renewal may be possible](https://traveldocumentvault.com/blog/us-child-passport-renewal-under-16/child-passport-route.jpg) Sixteen is the line: before it, every new passport starts from scratch.
 
-The timing around the 16th birthday matters more than most parents expect. A passport issued at 15 is still a child's passport: five years, and no renewal when it runs out. One issued a few months later, after the birthday, is valid for ten years and can generally be renewed like an adult's. A short wait can turn a five-year passport into a ten-year one, so if there's no trip coming up, we'd check the birthday before booking an appointment for a 15-year-old.
+The timing around the 16th birthday matters more than most parents expect. A passport issued at 15 is still a child's passport: five years, and no renewal when it runs out. One issued a few months later, after the birthday, is valid for ten years and can generally be renewed like an adult's. A short wait can turn a five-year passport into a ten-year one, so if there's no trip coming up, I'd check the birthday before booking an appointment for a 15-year-old.
 
 ## Why Mail and Online Renewal Don't Apply
 
@@ -39,7 +39,7 @@ Everyone else, including every child under 16, applies in person before a passpo
 
 A child under 16 has to appear in person when a passport is applied for, unless a senior passport authorizing officer specifically excuses them. Federal regulations also require both parents, or each legal guardian, to execute the application on the child's behalf, "whether applying for a passport for the first time or for a renewal". Each parent also shows evidence that they are the child's parent or guardian.
 
-If you can't both make the same appointment, the parent who can't attend can sign a written statement consenting to the passport, in front of a notary public. The other parent brings that statement to the appointment with the child. We'd get the notarised statement done early, since it's the piece most likely to hold things up.
+If you can't both make the same appointment, the parent who can't attend can sign a written statement consenting to the passport, in front of a notary public. The other parent brings that statement to the appointment with the child. I'd get the notarised statement done early, since it's the piece most likely to hold things up.
 
 ## What Counts as Proof of Sole Authority
 
@@ -51,7 +51,7 @@ If your custody arrangement is unclear, contact the State Department before the 
 
 ## Special Family Circumstances May Allow One Parent to Apply
 
-The regulations allow a passport to be issued when only one parent executes the application, in cases of exigent or special family circumstances. The applying parent submits a written statement explaining the situation, and a senior passport authorizing officer decides. There's no checklist that guarantees approval, so we wouldn't plan a trip around this route without speaking to the State Department first.
+The regulations allow a passport to be issued when only one parent executes the application, in cases of exigent or special family circumstances. The applying parent submits a written statement explaining the situation, and a senior passport authorizing officer decides. There's no checklist that guarantees approval, so I wouldn't plan a trip around this route without speaking to the State Department first.
 
 ## At Age 16 or 17: A New Application, But the Teen Can Sign
 
@@ -63,11 +63,11 @@ The passport issued at 16 or 17 is valid for ten years. When it runs out, the yo
 
 ## Planning the Next Application
 
-The supporting documents follow the same process as a first child passport, so our guide to [applying for a child's first passport](https://traveldocumentvault.com/blog/child-first-passport-application/) is the place to check the full list and the consent rules. Fees depend on the child's age, and the State Department publishes the current amounts and processing times, which change, so check both before you book.
+The supporting documents follow the same process as a first child passport, so my guide to [applying for a child's first passport](https://traveldocumentvault.com/blog/child-first-passport-application/) is the place to check the full list and the consent rules. Fees depend on the child's age, and the State Department publishes the current amounts and processing times, which change, so check both before you book.
 
-With more than one child, the dates drift apart. Passports issued a couple of years apart each need both parents involved, at separate times, unless you plan for it. When one child's passport comes due, we'd check the others too, so a second joint appointment never arrives as a surprise.
+With more than one child, the dates drift apart. Passports issued a couple of years apart each need both parents involved, at separate times, unless you plan for it. When one child's passport comes due, I'd check the others too, so a second joint appointment never arrives as a surprise.
 
-What makes the difference is starting early. We'd begin about nine months before a child's passport expires: long enough to find an appointment both parents can make, get any notarised statement signed, and still have time if something needs redoing. Our guide on [when to renew a passport before it expires](https://traveldocumentvault.com/blog/renew-passport-before-expiry/) walks through the timing in more detail.
+What makes the difference is starting early. I'd begin about nine months before a child's passport expires: long enough to find an appointment both parents can make, get any notarised statement signed, and still have time if something needs redoing. My guide on [when to renew a passport before it expires](https://traveldocumentvault.com/blog/renew-passport-before-expiry/) walks through the timing in more detail.
 
 Keep your own passport and visa dates on your phone, with reminders before they expire.
 

@@ -10,7 +10,7 @@ Source: https://traveldocumentvault.com/da/blog/us-child-passport-renewal-under-
 
 - Et amerikansk barnepas udstedt før 16 år **kan ikke fornys** - du søger i stedet om et nyt.
 - Processen er **den samme som den første pasansøgning**: personligt, hvor begge forældre deltager.
-- Et barnepas er **gyldigt i fem år**, så vi ville starte den næste ansøgning omkring ni måneder, før det udløber.
+- Et barnepas er **gyldigt i fem år**, så jeg ville starte den næste ansøgning omkring ni måneder, før det udløber.
 - Begge forældre skal deltage, medmindre en giver **skriftligt samtykke med notarpåtegning**, eller der er bevis for eneforældremyndighed.
 - Ved 16 eller 17 år søger teenageren personligt og kan underskrive sin egen ansøgning, men en forælder kan stadig skulle give samtykke.
 - Et pas udstedt ved 16 år eller ældre er gyldigt i ti år og kan generelt fornys som en voksens.
@@ -39,7 +39,7 @@ Alle andre, inklusive alle børn under 16 år, søger personligt hos en passagen
 
 Et barn under 16 år skal møde personligt op, når der søges om et pas, medmindre en senior pasbemyndiget embedsmand (senior passport authorizing officer) specifikt undtager barnet. Føderale regler kræver også, at begge forældre, eller hver juridisk værge, underskriver ansøgningen på barnets vegne, "uanset om det er en første pasansøgning eller en fornyelse". Hver forælder skal også vise bevis på, at de er barnets forælder eller værge.
 
-Hvis I ikke begge kan nå samme tid, kan den forælder, der ikke kan deltage, underskrive en skriftlig samtykkeerklæring til passet, foran en notar (notary public). Den anden forælder medbringer erklæringen til mødet med barnet. Vi ville få den notarpåtegnede erklæring på plads tidligt, da det er den del, der oftest risikerer at forsinke processen.
+Hvis I ikke begge kan nå samme tid, kan den forælder, der ikke kan deltage, underskrive en skriftlig samtykkeerklæring til passet, foran en notar (notary public). Den anden forælder medbringer erklæringen til mødet med barnet. Jeg ville få den notarpåtegnede erklæring på plads tidligt, da det er den del, der oftest risikerer at forsinke processen.
 
 ## Hvad der gælder som bevis på eneforældremyndighed
 
@@ -51,7 +51,7 @@ Hvis jeres forældremyndighedsaftale er uklar, kontakt State Department før mø
 
 ## Særlige familieforhold kan give tilladelse til, at kun en forælder søger
 
-Reglerne tillader, at et pas udstedes, når kun en forælder underskriver ansøgningen, i tilfælde af akutte eller særlige familieforhold. Den ansøgende forælder indsender en skriftlig erklæring, der forklarer situationen, og en senior pasbemyndiget embedsmand beslutter. Der er ingen checkliste, der garanterer godkendelse, så vi ville ikke planlægge en rejse omkring denne vej uden først at tale med State Department.
+Reglerne tillader, at et pas udstedes, når kun en forælder underskriver ansøgningen, i tilfælde af akutte eller særlige familieforhold. Den ansøgende forælder indsender en skriftlig erklæring, der forklarer situationen, og en senior pasbemyndiget embedsmand beslutter. Der er ingen checkliste, der garanterer godkendelse, så jeg ville ikke planlægge en rejse omkring denne vej uden først at tale med State Department.
 
 ## Ved 16 eller 17 år: en ny ansøgning, men teenageren kan skrive under
 
@@ -63,11 +63,11 @@ Passet udstedt ved 16 eller 17 år er gyldigt i ti år. Når det udløber, kan d
 
 ## Planlægning af den næste ansøgning
 
-De underliggende dokumenter følger samme proces som et barns første pas, så vores guide om [at søge om barnets første pas](https://traveldocumentvault.com/da/blog/child-first-passport-application/) er stedet at tjekke hele listen og samtykkereglerne. Gebyrerne afhænger af barnets alder, og State Department offentliggør de aktuelle beløb og behandlingstider, som ændrer sig, så tjek begge dele, før du booker.
+De underliggende dokumenter følger samme proces som et barns første pas, så min guide om [at søge om barnets første pas](https://traveldocumentvault.com/da/blog/child-first-passport-application/) er stedet at tjekke hele listen og samtykkereglerne. Gebyrerne afhænger af barnets alder, og State Department offentliggør de aktuelle beløb og behandlingstider, som ændrer sig, så tjek begge dele, før du booker.
 
 Med mere end et barn glider datoerne fra hinanden. Pas udstedt et par år fra hinanden kræver begge forældre hver gang, på separate tidspunkter, medmindre man planlægger for det. Når et barns pas nærmer sig udløb, ville vi tjekke de andres også, så en ekstra fælles aftale aldrig kommer som en overraskelse.
 
-Det, der gør forskellen, er at starte tidligt. Vi ville begynde omkring ni måneder, før et barns pas udløber: nok tid til at finde en tid begge forældre kan nå, få en eventuel notarpåtegnet erklæring underskrevet, og stadig have tid, hvis noget skal gøres om. Vores guide om [hvornår man skal forny et pas, før det udløber](https://traveldocumentvault.com/da/blog/renew-passport-before-expiry/) gennemgår tidsplanen mere detaljeret.
+Det, der gør forskellen, er at starte tidligt. Jeg ville begynde omkring ni måneder, før et barns pas udløber: nok tid til at finde en tid begge forældre kan nå, få en eventuel notarpåtegnet erklæring underskrevet, og stadig have tid, hvis noget skal gøres om. Min guide om [hvornår man skal forny et pas, før det udløber](https://traveldocumentvault.com/da/blog/renew-passport-before-expiry/) gennemgår tidsplanen mere detaljeret.
 
 Officielle kilder
 

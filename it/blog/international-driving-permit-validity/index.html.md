@@ -50,7 +50,7 @@ Quei tre anni hanno una condizione facile da trascurare. Un permesso di Vienna [
 
 Immagina che alla tua patente restino 14 mesi e che ti rilascino un permesso di tre anni. Il permesso ti serve per 14 mesi. La data stampata sulla copertina non vale più della patente su cui si basa.
 
-Rinnovare la patente dopo non salva il permesso. Resta legato alla patente per cui è stato rilasciato, quindi con una patente nuova in genere serve anche un permesso nuovo. Se devi rinnovare la patente prima del viaggio, noi la rinnoveremmo per prima e chiederemmo il permesso dopo, così risulta legato alla patente nuova.
+Rinnovare la patente dopo non salva il permesso. Resta legato alla patente per cui è stato rilasciato, quindi con una patente nuova in genere serve anche un permesso nuovo. Se devi rinnovare la patente prima del viaggio, noi la rinnoverei per prima e chiederemmo il permesso dopo, così risulta legato alla patente nuova.
 
 ## Il permesso è la data che nessuno controlla
 
@@ -60,13 +60,13 @@ I passaporti per adulti durano comunemente 10 anni, mentre la validità della pa
 
 Nessuno ti avvisa quando scade il più breve dei tre. L'ente che rilascia la patente ti scrive per quella, e il promemoria del passaporto, se lo hai impostato, resta nel calendario. Del permesso di solito non si accorge nessuno: l'hai comprato per una vacanza e poi è finito in un cassetto.
 
-La scadenza del passaporto è di solito l'unica che si controlla davvero, e c'è un motivo: le regole che lo riguardano sono più severe e più conosciute. Per i dettagli su quella scadenza, la nostra guida su [per quanto tempo è valido un passaporto per viaggiare](https://traveldocumentvault.com/it/blog/how-long-is-passport-valid-for-travel/) spiega i requisiti sui mesi di validità che sorprendono molti al check-in. Patente e permesso ricevono raramente la stessa attenzione, ed è per questo che sono loro a scadere senza che nessuno se ne accorga.
+La scadenza del passaporto è di solito l'unica che si controlla davvero, e c'è un motivo: le regole che lo riguardano sono più severe e più conosciute. Per i dettagli su quella scadenza, la mia guida su [per quanto tempo è valido un passaporto per viaggiare](https://traveldocumentvault.com/it/blog/how-long-is-passport-valid-for-travel/) spiega i requisiti sui mesi di validità che sorprendono molti al check-in. Patente e permesso ricevono raramente la stessa attenzione, ed è per questo che sono loro a scadere senza che nessuno se ne accorga.
 
 È il motivo pratico per tenere tutte e tre le date nello stesso posto. Travel Document Vault, disponibile su [App Store](https://apps.apple.com/app/apple-store/id6757014877?pt=128401792&ct=blog&mt=8) e [Google Play](https://play.google.com/store/apps/details?id=com.mustafahafeez.traveldocumentvault&referrer=utm_source%3Dtraveldocumentvault.com%26utm_medium%3Dweb%26utm_campaign%3Dblog%26utm_content%3Dblog), conserva i documenti sul tuo dispositivo e tiene traccia di ogni data di scadenza salvata, una per una. Così controlli la scadenza del permesso insieme a quelle di patente e passaporto.
 
 ## Controlla la data della patente prima di quella del permesso
 
-Noi controlleremmo queste cose in quest'ordine, con la data della patente prima di qualsiasi cosa stampata sul permesso.
+Noi controllerei queste cose in quest'ordine, con la data della patente prima di qualsiasi cosa stampata sul permesso.
 
 **Se ti serve davvero un permesso.** [Alcuni paesi accettano la patente nazionale da sola](https://www.gov.uk/driving-abroad), ed è il paese in cui guidi a stabilire il requisito, non quello che ha rilasciato la tua patente.
 
@@ -100,7 +100,7 @@ Scopri quale ente rilascia i permessi nel paese che ha emesso la tua patente e r
 
 Oggi stesso prendi la patente e il permesso, se ne hai uno, e metti una accanto all'altra le due date di scadenza. Con un permesso di Vienna, la prima che arriva è quella in cui il permesso finisce davvero.
 
-**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controlliamo quello che pubblichiamo, e possiamo comunque sbagliare o essere superati. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
+**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controllo quello che pubblico, ma posso sbagliare o avere informazioni non aggiornate. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
 
 Fonti ufficiali
 

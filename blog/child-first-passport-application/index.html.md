@@ -24,7 +24,7 @@ What makes a first-time application different is that you are proving the child'
 
 These two things are often confused, and they matter for different reasons. **Consent to apply** means both parents agree the child should have a passport. **Consent to travel** means both parents agree the child should travel on a specific trip, which you may need to prove at the border if you are travelling without the other parent.
 
-This article covers the application consent. The distinction matters because you might need one without the other. A child can have a valid passport that both parents agreed to issue, but that does not automatically mean both parents have consented to every trip. See our guide to [child travel consent letters](https://traveldocumentvault.com/blog/child-travel-consent-letter/) and [travelling without both parents](https://traveldocumentvault.com/blog/travelling-child-without-both-parents/) for the travel side of the equation.
+This article covers the application consent. The distinction matters because you might need one without the other. A child can have a valid passport that both parents agreed to issue, but that does not automatically mean both parents have consented to every trip. See my guide to [child travel consent letters](https://traveldocumentvault.com/blog/child-travel-consent-letter/) and [travelling without both parents](https://traveldocumentvault.com/blog/travelling-child-without-both-parents/) for the travel side of the equation.
 
 ## By Default, Everyone With Parental Responsibility Must Agree
 
@@ -68,7 +68,7 @@ This is where many first-time applications fail. A baby or small child cannot fo
 - Toys or objects in the background (remove them first).
 - The plain background not clearly visible behind the child's head (step back or adjust the angle).
 
-If the baby falls asleep or cries during attempts, stop and try again another time. Your passport office has seen every variation of this. We'd always choose a calm retry over forcing a blurry photo through. The office would rather see a clear picture of an alert baby than a rushed one of a distressed child.
+If the baby falls asleep or cries during attempts, stop and try again another time. Your passport office has seen every variation of this. I'd always choose a calm retry over forcing a blurry photo through. The office would rather see a clear picture of an alert baby than a rushed one of a distressed child.
 
 ## Signing Alone Usually Takes Legal Proof
 
@@ -90,7 +90,7 @@ Once the passport is issued and delivered to you, spend five minutes checking it
 
 **Look at the parent names where they appear.** Some countries print the names of the parents or guardians on the inside of a child's passport. If these names are misspelled or wrong, contact the office to have them corrected.
 
-**Then check the expiry date.** This is critical for children because [child passports often expire sooner than adult passports](https://traveldocumentvault.com/blog/family-passport-management/). When you book travel, you need to know exactly when this document stops being valid. Write it down and set a reminder the day the passport arrives, not whenever a trip happens to come up; that's the one habit we'd always recommend to parents. A child's passport expiring unnoticed is an easy way to lose a trip.
+**Then check the expiry date.** This is critical for children because [child passports often expire sooner than adult passports](https://traveldocumentvault.com/blog/family-passport-management/). When you book travel, you need to know exactly when this document stops being valid. Write it down and set a reminder the day the passport arrives, not whenever a trip happens to come up; that's the one habit I'd always recommend to parents. A child's passport expiring unnoticed is an easy way to lose a trip.
 
 If anything is wrong, contact your passport office as soon as you spot it. Whether a correction is free depends on who made the error, and it gets harder to sort out the longer you leave it. Once everything checks out, put the passport straight into your documents folder with a note of the expiry date, so renewal doesn't catch you by surprise.
 

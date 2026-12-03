@@ -24,7 +24,7 @@ Una prima domanda è diversa perché devi dimostrare l'identità del bambino da 
 
 Spesso le due cose si confondono, ma contano per motivi diversi. **Il consenso per fare domanda** significa che entrambi i genitori sono d'accordo che il bambino abbia un passaporto. **Il consenso per viaggiare** significa che entrambi i genitori sono d'accordo su un viaggio preciso, e alla frontiera potresti doverlo dimostrare se viaggi senza l'altro genitore.
 
-Qui parliamo del consenso per la domanda. La differenza conta perché può servirti l'uno senza l'altro. Un bambino può avere un passaporto valido, che entrambi i genitori hanno accettato di far rilasciare, senza che entrambi abbiano acconsentito a ogni viaggio. Per l'altro lato della questione, leggi la nostra guida sulle [lettere di consenso al viaggio dei minori](https://traveldocumentvault.com/it/blog/child-travel-consent-letter/) e su [come viaggiare senza entrambi i genitori](https://traveldocumentvault.com/it/blog/travelling-child-without-both-parents/) .
+Qui parliamo del consenso per la domanda. La differenza conta perché può servirti l'uno senza l'altro. Un bambino può avere un passaporto valido, che entrambi i genitori hanno accettato di far rilasciare, senza che entrambi abbiano acconsentito a ogni viaggio. Per l'altro lato della questione, leggi la mia guida sulle [lettere di consenso al viaggio dei minori](https://traveldocumentvault.com/it/blog/child-travel-consent-letter/) e su [come viaggiare senza entrambi i genitori](https://traveldocumentvault.com/it/blog/travelling-child-without-both-parents/) .
 
 ## Di norma devono essere d'accordo tutti i titolari di responsabilità genitoriale
 
@@ -68,7 +68,7 @@ Per il primo passaporto di un bambino, gli uffici passaporti vogliono tre cose: 
 - Giocattoli o oggetti sullo sfondo (rimuovili prima).
 - Lo sfondo semplice non si vede bene dietro la testa del bambino (fai un passo indietro o cambia angolazione).
 
-Se il bambino si addormenta o piange mentre provi, fermati e riprova più tardi. Il tuo ufficio passaporti ha visto di tutto. Noi sceglieremmo sempre di riprovare con calma, invece di forzare una foto sfocata: l'ufficio preferisce una foto nitida di un bambino sveglio a una scattata in fretta a un bambino in difficoltà.
+Se il bambino si addormenta o piange mentre provi, fermati e riprova più tardi. Il tuo ufficio passaporti ha visto di tutto. Noi sceglierei sempre di riprovare con calma, invece di forzare una foto sfocata: l'ufficio preferisce una foto nitida di un bambino sveglio a una scattata in fretta a un bambino in difficoltà.
 
 ## Firmare da soli di solito richiede una prova legale
 

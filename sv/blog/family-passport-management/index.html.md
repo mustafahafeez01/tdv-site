@@ -94,7 +94,7 @@ Behåll alla dessa på ett tillgängligt ställe. Panikken av att rota genom din
 
 Har du inte ställt in det här ännu, börja i dag: skanna fotosidan på varje pass i hemmet, även de som har många år kvar, och samla kopiorna på ett krypterat ställe innan du bokar nästa resa.
 
-**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Vi kontrollerar det vi publicerar, och vi kan ändå ha fel eller vara inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
+**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Jag kontrollerar det jag publicerar, men uppgifter kan ändå vara fel eller inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
 
 Officiella källor
 

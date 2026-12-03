@@ -46,9 +46,9 @@ A few things to confirm before you go. [Urgent and fast-track services](https://
 
 A damaged passport also tends to mean applying in person rather than by post. In some countries the office that handles urgent cases is a different place entirely from the one that simply accepts applications, and turning up at the wrong counter costs you a day you probably don't have.
 
-Start the process the moment you discover the damage. We wouldn't wait even a day to make that call. Booking flights and hoping the renewal lands in time is a gamble that fails constantly, especially in summer when passport offices are overwhelmed.
+Start the process the moment you discover the damage. I wouldn't wait even a day to make that call. Booking flights and hoping the renewal lands in time is a gamble that fails constantly, especially in summer when passport offices are overwhelmed.
 
-If a renewal is already under way and you're wondering whether the old passport still works, we cover [whether you can travel on your old passport while renewing](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/). And if the passport has run out as well as taken a knock, see [whether you can book a holiday with an expired passport](https://traveldocumentvault.com/blog/travel-expired-passport-uk/).
+If a renewal is already under way and you're wondering whether the old passport still works, I cover [whether you can travel on your old passport while renewing](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/). And if the passport has run out as well as taken a knock, see [whether you can book a holiday with an expired passport](https://traveldocumentvault.com/blog/travel-expired-passport-uk/).
 
 ## At the Gate, Honesty Keeps Your Options Open
 
@@ -93,7 +93,7 @@ Keep your own passport and visa dates on your phone, with reminders before they 
 
 ![Get it on Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
 
-**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. We check what we publish, and we can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
+**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. I check what I publish, and I can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
 
 Official sources
 

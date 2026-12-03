@@ -55,7 +55,7 @@ Behandl derfor koden som det ene, du skal have styr på:
 
 Det afhænger fuldstændigt af, hvad der når skyen, og det er et spørgsmål om appen snarere end om skyen selv.
 
-Et foto af dit pas i et almindeligt fotobibliotek eller en synkroniseret mappe ankommer læseligt. Det ligger i en konto beskyttet af en adgangskode, du måske har genbrugt. Afhængigt af tjenesten kan det blive indekseret eller vist som et miniaturebillede, og alle, der kommer ind i den konto, ser en ren kopi af identitetssiden. Vi har gennemgået, hvordan den eksponering reelt ser ud, i vores artikel om [at opbevare et pas i Google Fotos](https://traveldocumentvault.com/da/blog/is-it-safe-to-store-passport-in-google-photos/). Det er en reel risiko, og det er den opsætning, de fleste familier kører med, uden nogensinde at have valgt den aktivt.
+Et foto af dit pas i et almindeligt fotobibliotek eller en synkroniseret mappe ankommer læseligt. Det ligger i en konto beskyttet af en adgangskode, du måske har genbrugt. Afhængigt af tjenesten kan det blive indekseret eller vist som et miniaturebillede, og alle, der kommer ind i den konto, ser en ren kopi af identitetssiden. Vi har gennemgået, hvordan den eksponering reelt ser ud, i min artikel om [at opbevare et pas i Google Fotos](https://traveldocumentvault.com/da/blog/is-it-safe-to-store-passport-in-google-photos/). Det er en reel risiko, og det er den opsætning, de fleste familier kører med, uden nogensinde at have valgt den aktivt.
 
 Et arkiv, der er krypteret på enheden før upload, ankommer som krypteret tekst. Nogen, der bryder ind i cloud-kontoen, finder en fil, de ikke kan åbne. Beskyttelsen følger filen i stedet for at afhænge af den konto, den lander i.
 
@@ -106,7 +106,7 @@ En sidste bemærkning om forventninger. Backup er et sikkerhedslag, og det garan
 
 Intet af det her er dramatisk, og det er lidt pointen. De familier, der klarer sig godt, når telefonen bliver stjålet i udlandet, er næsten aldrig dem, der reagerede genialt. Det er dem, der brugte tyve helt almindelige minutter ved køkkenbordet fjorten dage forinden. Har du ikke gjort det endnu, så sæt din backup op i dag, og skriv ned, hvor gendannelseskoden ligger.
 
-**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Vi kontrollerer det, vi udgiver, og vi kan stadig tage fejl eller være forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
+**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Jeg tjekker det, jeg udgiver, men oplysninger kan stadig være forkerte eller forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
 
 Officielle kilder
 

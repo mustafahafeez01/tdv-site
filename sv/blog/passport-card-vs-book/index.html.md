@@ -52,7 +52,7 @@ För en kryssning som uppfyller villkoren tillåter bestämmelsen specificerade 
 
 Det besvarar frågan om den amerikanska gränsen, men det klargör inte alla krav för kryssningen. Fartyget och länderna på resrutten kan ha egna krav. I [utrikesdepartementets kryssningsvägledning](https://travel.state.gov/en/international-travel/planning/safety-tips/cruise-ships.html) anges att ett kryssningsrederi kan kräva en passbok även när gränsmyndigheterna inte gör det.
 
-USA:s utrikesdepartement rekommenderar också att man tar med en passbok ifall man behöver flyga hem oväntat. Vi skulle följa det rådet inför en familjekryssning utomlands och kontrollera kraven mot den faktiska bokningen i stället för att utgå från vad som fungerade på en väns kryssning.
+USA:s utrikesdepartement rekommenderar också att man tar med en passbok ifall man behöver flyga hem oväntat. Jag skulle följa det rådet inför en familjekryssning utomlands och kontrollera kraven mot den faktiska bokningen i stället för att utgå från vad som fungerade på en väns kryssning.
 
 ## Flyger du inom USA? Båda fungerar som legitimation
 
@@ -70,7 +70,7 @@ Tänk på ett hushåll där en förälder regelbundet kör bil över den kanaden
 
 Kontrollera USA:s utrikesdepartements aktuella ansökningsvägledning och avgifter innan du ansöker. Anta särskilt inte att ett barns ansökan följer förnyelseprocessen för vuxna; använd vägledningen för barnets ålder och situation.
 
-Om ett barns handling behöver ersättas förklarar vår guide om [amerikanska passansökningar för barn under 16 år](/sv/blog/us-child-passport-renewal-under-16/) den separata processen. När en förälder reser med barn är vår [guide om resemedgivande för barn](/sv/blog/child-travel-consent-letter/) en annan användbar del av förberedelserna.
+Om ett barns handling behöver ersättas förklarar min guide om [amerikanska passansökningar för barn under 16 år](/sv/blog/us-child-passport-renewal-under-16/) den separata processen. När en förälder reser med barn är vår [guide om resemedgivande för barn](/sv/blog/child-travel-consent-letter/) en annan användbar del av förberedelserna.
 
 ## Gör en dokumentlista för varje resenär
 

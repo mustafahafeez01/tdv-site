@@ -71,7 +71,7 @@ Utilisez la fiche ci-dessous comme aide pour vos propres notes. Elle consigne le
 
 Ajoutez une ligne pour un autre enfant ou une autre correspondance plutôt que de tasser les informations dans la marge. Laissez les questions sans réponse bien visibles et notez qui a vérifié chaque ligne pour qu’un autre adulte puisse reprendre la préparation sans tout recommencer.
 
-Conservez le choix des passeports avec les autres papiers de la famille. Si un seul parent voyage, notre [guide de l’autorisation de voyage pour un enfant](https://traveldocumentvault.com/fr/blog/child-travel-consent-letter/) vous aide à examiner cette question distincte. Pour organiser l’ensemble des documents, consultez notre guide de [gestion des passeports familiaux](https://traveldocumentvault.com/fr/blog/family-passport-management/).
+Conservez le choix des passeports avec les autres papiers de la famille. Si un seul parent voyage, notre [guide de l’autorisation de voyage pour un enfant](https://traveldocumentvault.com/fr/blog/child-travel-consent-letter/) vous aide à examiner cette question distincte. Pour organiser l’ensemble des documents, consultez mon guide de [gestion des passeports familiaux](https://traveldocumentvault.com/fr/blog/family-passport-management/).
 
 ## Un exemple Royaume-Uni–États-Unis montre pourquoi séparer l’aller du retour
 

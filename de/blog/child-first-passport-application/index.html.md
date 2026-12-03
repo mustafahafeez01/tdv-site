@@ -24,7 +24,7 @@ Was einen Erstantrag besonders macht: Sie müssen die Identität des Kindes von 
 
 Diese beiden Dinge werden häufig verwechselt, und sie sind aus unterschiedlichen Gründen wichtig. **Zustimmung zur Beantragung** bedeutet, dass beide Elternteile damit einverstanden sind, dass das Kind einen Reisepass erhält. **Zustimmung zur Reise** bedeutet, dass beide Elternteile mit einer bestimmten Reise einverstanden sind – was Sie an der Grenze möglicherweise nachweisen müssen, wenn Sie ohne den anderen Elternteil reisen.
 
-Dieser Artikel behandelt die Zustimmung zur Beantragung. Diese Unterscheidung ist wichtig, weil Sie das eine ohne das andere brauchen könnten. Ein Kind kann einen gültigen Reisepass besitzen, dessen Ausstellung beide Elternteile genehmigt haben, ohne dass das automatisch bedeutet, dass beide Elternteile jeder einzelnen Reise zugestimmt haben. Für die Reiseseite lesen Sie unseren Leitfaden zu [Reisevollmachten für Kinder](https://traveldocumentvault.com/de/blog/child-travel-consent-letter/) und zum [Reisen ohne beide Elternteile](https://traveldocumentvault.com/de/blog/travelling-child-without-both-parents/).
+Dieser Artikel behandelt die Zustimmung zur Beantragung. Diese Unterscheidung ist wichtig, weil Sie das eine ohne das andere brauchen könnten. Ein Kind kann einen gültigen Reisepass besitzen, dessen Ausstellung beide Elternteile genehmigt haben, ohne dass das automatisch bedeutet, dass beide Elternteile jeder einzelnen Reise zugestimmt haben. Für die Reiseseite lesen Sie meinen Leitfaden zu [Reisevollmachten für Kinder](https://traveldocumentvault.com/de/blog/child-travel-consent-letter/) und zum [Reisen ohne beide Elternteile](https://traveldocumentvault.com/de/blog/travelling-child-without-both-parents/).
 
 ## Standardmäßig müssen alle Personen mit elterlicher Sorge zustimmen
 
@@ -68,7 +68,7 @@ Genau hier scheitern viele Erstanträge. Ein Baby oder Kleinkind kann Fotoregeln
 - Spielzeug oder Gegenstände im Hintergrund (zuerst entfernen).
 - Der einfarbige Hintergrund ist hinter dem Kopf des Kindes nicht klar sichtbar (zurücktreten oder den Winkel anpassen).
 
-Schläft das Baby während der Versuche ein oder weint es, brechen Sie ab und versuchen Sie es ein anderes Mal erneut. Ihre Passbehörde hat schon jede Variante davon gesehen. Wir würden immer einen ruhigen neuen Versuch wählen, statt ein unscharfes Foto durchzudrücken. Der Behörde ist ein klares Bild eines wachen Babys lieber als ein hastig gemachtes eines verzweifelten Kindes.
+Schläft das Baby während der Versuche ein oder weint es, brechen Sie ab und versuchen Sie es ein anderes Mal erneut. Ihre Passbehörde hat schon jede Variante davon gesehen. Ich würde immer einen ruhigen neuen Versuch wählen, statt ein unscharfes Foto durchzudrücken. Der Behörde ist ein klares Bild eines wachen Babys lieber als ein hastig gemachtes eines verzweifelten Kindes.
 
 ## Allein zu unterschreiben setzt in der Regel einen rechtlichen Nachweis voraus
 

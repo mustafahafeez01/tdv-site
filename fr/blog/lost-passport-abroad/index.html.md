@@ -68,7 +68,7 @@ Ce dont vous aurez généralement besoin (confirmez avec votre ambassade avant d
 
 Signalez la perte à votre assureur voyage dès que possible. Certains contrats couvrent les frais de remplacement du passeport et parfois un hébergement supplémentaire en cas de retard. Vérifiez le vôtre. Conservez tous les reçus pour votre demande de remboursement, ainsi que le numéro du rapport de police, souvent demandé par les assureurs.
 
-Vous pourrez passer cet appel plus tôt si le numéro de police et la ligne d'assistance 24 heures sont déjà à portée de main plutôt qu'enfouis dans une boîte mail à laquelle vous ne pouvez pas accéder. Notre guide sur [les documents d'assurance voyage à sauvegarder avant de partir](https://traveldocumentvault.com/fr/blog/travel-insurance-documents/) répertorie ce qu'il faut conserver hors ligne.
+Vous pourrez passer cet appel plus tôt si le numéro de police et la ligne d'assistance 24 heures sont déjà à portée de main plutôt qu'enfouis dans une boîte mail à laquelle vous ne pouvez pas accéder. Mon guide sur [les documents d'assurance voyage à sauvegarder avant de partir](https://traveldocumentvault.com/fr/blog/travel-insurance-documents/) répertorie ce qu'il faut conserver hors ligne.
 
 ## Étape 6 — Vérifiez votre situation de visa
 
@@ -82,7 +82,7 @@ Si vous perdez un passeport en Thaïlande qui contient un visa valide à entrée
 
 Une fois que vous avez votre document de voyage d'urgence, confirmez les exigences de sortie auprès de l'immigration locale si nécessaire, puis réservez ou confirmez votre voyage vers la maison. Une fois de retour, demandez un passeport de remplacement complet par l'intermédiaire de votre autorité de passeport officielle, puis numérisez-le, avec le reste de vos documents de voyage, dans une sauvegarde chiffrée le jour même de sa réception.
 
-**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Nous vérifions ce que nous publions, et nous pouvons quand même nous tromper ou être dépassés. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
+**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Je vérifie ce que je publie, avec un risque d’erreur ou d’information périmée. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
 
 Sources officielles
 

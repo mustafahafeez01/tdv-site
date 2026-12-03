@@ -32,7 +32,7 @@ Perbandingan ini ditujukan bagi warga negara AS yang menggunakan dokumen AS. Jik
 
 Baca baris untuk perjalanan berangkat Anda, lalu baca baris untuk perjalanan pulang. Dokumen yang berlaku di perbatasan darat belum tentu cukup di bandara. Jika penerbangan termasuk dalam rencana, catat apakah penerbangan itu tetap berada di dalam wilayah AS atau melintasi perbatasan internasional.
 
-Bagi keluarga yang ingin memilih satu format untuk beragam perjalanan, kami menyarankan memulai dengan buku paspor. Anda mungkin memiliki pilihan dokumen lain untuk perjalanan darat atau pelayaran, tergantung rutenya. Dengan buku paspor, lebih sedikit keputusan dokumen yang perlu ditinjau ulang ketika liburan berikutnya melibatkan penerbangan.
+Bagi keluarga yang ingin memilih satu format untuk beragam perjalanan, saya menyarankan memulai dengan buku paspor. Anda mungkin memiliki pilihan dokumen lain untuk perjalanan darat atau pelayaran, tergantung rutenya. Dengan buku paspor, lebih sedikit keputusan dokumen yang perlu ditinjau ulang ketika liburan berikutnya melibatkan penerbangan.
 
 ## Berkendara ke Kanada? Periksa aturan kedua perbatasan
 
@@ -52,7 +52,7 @@ Untuk pelayaran yang memenuhi syarat, peraturan mengizinkan bukti kewarganegaraa
 
 Hal itu menjawab aturan perbatasan AS, tetapi belum mencakup seluruh persyaratan pelayaran. Kapal Anda dan negara-negara dalam rute perjalanan dapat memiliki persyaratan sendiri. Halaman [panduan pelayaran Departemen Luar Negeri AS](https://travel.state.gov/en/international-travel/planning/safety-tips/cruise-ships.html) menyatakan bahwa perusahaan pelayaran dapat mewajibkan buku paspor meskipun otoritas perbatasan tidak mewajibkannya.
 
-Departemen Luar Negeri AS juga menyarankan membawa buku paspor untuk berjaga-jaga jika Anda harus terbang pulang secara tak terduga. Kami menyarankan mengikuti anjuran tersebut untuk pelayaran keluarga ke luar negeri, serta memeriksa persyaratan berdasarkan pemesanan Anda sendiri, bukan pengalaman pelayaran teman.
+Departemen Luar Negeri AS juga menyarankan membawa buku paspor untuk berjaga-jaga jika Anda harus terbang pulang secara tak terduga. Saya menyarankan mengikuti anjuran tersebut untuk pelayaran keluarga ke luar negeri, serta memeriksa persyaratan berdasarkan pemesanan Anda sendiri, bukan pengalaman pelayaran teman.
 
 ## Terbang di dalam AS? Keduanya dapat menjadi identitas
 
@@ -70,7 +70,7 @@ Bayangkan sebuah keluarga di mana salah satu orang tua rutin berkendara melintas
 
 Periksa panduan pengajuan dan biaya terbaru dari Departemen Luar Negeri AS sebelum mengajukan permohonan. Khususnya, jangan menganggap pengajuan untuk anak mengikuti proses perpanjangan orang dewasa; gunakan panduan yang sesuai dengan usia dan kondisi anak tersebut.
 
-Jika dokumen anak perlu diganti, panduan kami tentang [pengajuan paspor AS untuk anak di bawah 16 tahun](/id/blog/us-child-passport-renewal-under-16/) menjelaskan proses terpisah tersebut. Jika hanya satu orang tua bepergian bersama anak, [panduan surat izin perjalanan anak](/id/blog/child-travel-consent-letter/) merupakan bagian persiapan lain yang bermanfaat.
+Jika dokumen anak perlu diganti, panduan saya tentang [pengajuan paspor AS untuk anak di bawah 16 tahun](/id/blog/us-child-passport-renewal-under-16/) menjelaskan proses terpisah tersebut. Jika hanya satu orang tua bepergian bersama anak, [panduan surat izin perjalanan anak](/id/blog/child-travel-consent-letter/) merupakan bagian persiapan lain yang bermanfaat.
 
 ## Buat daftar dokumen untuk setiap pelancong
 
@@ -90,7 +90,7 @@ Departemen Luar Negeri AS menyarankan menyiapkan salinan paspor terpisah dan fot
 
 Jika Anda menggunakan [Travel Document Vault](/id/) untuk catatan dokumen dan tanggal kedaluwarsa, simpan catatan tersebut berdampingan dengan daftar keluarga Anda. Bawa dokumen fisik yang diperlukan untuk perjalanan Anda, dengan salinan cadangan yang disimpan secara terpisah.
 
-Panduan kami mengenai [salinan digital paspor](/id/blog/digital-passport-copy-valid/) dan [pengelolaan paspor keluarga](/id/blog/family-passport-management/) membahas bagian tersebut secara lebih rinci. Untuk keputusan ini, mulailah dengan satu langkah: tuliskan setiap segmen perjalanan untuk setiap orang, lalu pilih dokumen yang mencakupnya.
+Panduan saya mengenai [salinan digital paspor](/id/blog/digital-passport-copy-valid/) dan [pengelolaan paspor keluarga](/id/blog/family-passport-management/) membahas bagian tersebut secara lebih rinci. Untuk keputusan ini, mulailah dengan satu langkah: tuliskan setiap segmen perjalanan untuk setiap orang, lalu pilih dokumen yang mencakupnya.
 
 ## Pertanyaan yang sering diajukan
 

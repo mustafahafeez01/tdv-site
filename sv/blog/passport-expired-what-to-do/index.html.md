@@ -66,7 +66,7 @@ USA har egna regler för vem som kan förnya ett utgånget pass, bland annat en 
 
 [Kanadas regering](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/renew-adult-passport.html) låter dig förnya om ditt senaste pass var ett vuxenpass som utfärdades när du var minst 16 år. Det måste också ha utfärdats inom 15 år från ansökningsdatumet och vara giltigt i 5 eller 10 år. Du kan [förnya online](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/renew-adult-passport/submit-form-fees/renew-online.html) om ditt pass går ut inom de kommande sex månaderna eller redan har gått ut, förutsatt att din hem- och postadress är i Kanada. Barnpass kan inte förnyas, så ett barn behöver en ny ansökan.
 
-Har ditt pass gått ut för flera år sedan, kolla utfärdandedatumet först, eftersom 15-årsgränsen i USA och Kanada räknas från utfärdandet, inte från utgångsdatumet. Kontrollera sedan aktuella handläggningstider innan du bokar, vilket vår guide till [hur lång tid en passförnyelse tar](https://traveldocumentvault.com/sv/blog/how-long-does-passport-renewal-take/) går igenom land för land.
+Har ditt pass gått ut för flera år sedan, kolla utfärdandedatumet först, eftersom 15-årsgränsen i USA och Kanada räknas från utfärdandet, inte från utgångsdatumet. Kontrollera sedan aktuella handläggningstider innan du bokar, vilket min guide till [hur lång tid en passförnyelse tar](https://traveldocumentvault.com/sv/blog/how-long-does-passport-renewal-take/) går igenom land för land.
 
 ## Andra passproblem som gör att resenärer nekas
 
@@ -108,7 +108,7 @@ Grundorsaken är oftast densamma: ingen påminnelse på plats. Ställ in en påm
 
 Gör det här för varje pass i ditt hushåll separat. Barns pass går ut snabbare – ofta 5 år jämfört med 10 för vuxna – och är de som oftast missas. **Plocka fram varje pass i dag och kontrollera utgångsdatumet, inte bara fotosidan.**
 
-**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Vi kontrollerar det vi publicerar, och vi kan ändå ha fel eller vara inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
+**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Jag kontrollerar det jag publicerar, men uppgifter kan ändå vara fel eller inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
 
 Officiella källor
 

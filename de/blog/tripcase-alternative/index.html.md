@@ -52,13 +52,13 @@ TripCase bündelte mehrere verschiedene Aufgaben in einer kostenlosen App. Keine
 
 ![Diagramm zu TripCases vier Aufgaben nach der Einstellung am 1. April 2025: Flugbenachrichtigungen zu Flighty, Reiseplan zu TripIt, Dokumente zu Travel Document Vault, Reise teilen über einen geteilten Ordner](https://traveldocumentvault.com/blog/tripcase-alternative/tripcase-timeline-alternatives-de.jpg) Die Ersatzübersicht auf einen Blick: vier Aufgaben, vier Tools, jedes gut in seinem Bereich.
 
-| Die Aufgabe | Was TripCase tat | Bester Ersatz jetzt | Kosten |
+| Die Aufgabe | Was TripCase tat | Mögliche Alternative | Kosten |
 |---|---|---|---|
-| Flugwarnungen | Echtzeit-Verspätungen und Torwechsel | Flighty | Kostenloser Plan; kostenpflichtiges Abonnement verfügbar |
-| E-Mail-zu-Reiseplan-Analyse | Bestätigung weiterleiten, der Reiseplan baut sich selbst | TripIt oder Tripsy | TripIt hat einen kostenlosen Plan; aktuelle Pro-Preise auf der Website prüfen |
-| Reisezeitachse | Eine chronologische Ansicht pro Reise | TripIt | Im obigen enthalten |
-| Speicherung von Reisedokumenten | Das Document Vault: Reisepässe, Visa, Bordkarten | Travel Document Vault | Einmaliger Kauf, kein Abonnement |
-| Reise-Sharing | Verfolger sahen Ihren Live-Reiseplan | TripIt-Sharing (prüfen Sie, welcher Plan) oder ein gemeinsamer Ordner | Je nach Plan unterschiedlich |
+| Flugwarnungen | Echtzeit-Verspätungen und Torwechsel | [Flighty (iPhone)](https://apps.apple.com/us/app/flighty-live-flight-tracker/id1358823008) | Kostenlose Live-Flugverfolgung. Push-Mitteilungen sind eine Funktion von Flighty Pro. |
+| E-Mail-zu-Reiseplan-Analyse | Bestätigung weiterleiten, der Reiseplan baut sich selbst | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) oder [Tripsy (iPhone)](https://apps.apple.com/us/app/tripsy-travel-planner/id1429967544) | [TripIt Free / Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) |
+| Reisezeitachse | Eine chronologische Ansicht pro Reise | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) | Im obigen enthalten |
+| Speicherung von Reisedokumenten | Das Document Vault: Reisepässe, Visa, Bordkarten | Travel Document Vault | Kostenloser Einstieg. Pro auf Lebenszeit ist ein Einmalkauf. |
+| Reise-Sharing | Verfolger sahen Ihren Live-Reiseplan | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-)-Sharing (prüfen Sie, welcher Plan) oder ein gemeinsamer Ordner | Je nach Plan unterschiedlich |
 
 Flugwarnungen und Reiseplan-Analyse sind Annehmlichkeiten – wirklich nützliche – und sie gehören in die Cloud, weil sie nur dann wichtig sind, während eine Reise aktiv ist. Dokumentspeicherung ist aber anders: Es ist die eine Aufgabe, bei der der Zugriffsverlust tatsächlich etwas kostet, das Sie nicht verschieben können.
 
@@ -78,7 +78,11 @@ TripCase ist weg und seine Funktionen sind jetzt über andere Apps verteilt. Abe
 
 Beginnen Sie noch heute mit einer einfachen Überprüfung: Wo leben derzeit alle Scans Ihres Reisepasses, jedes Visum-PDF, jeder Ausweis Ihres Kindes, und was passiert damit, wenn dieser Dienst mit wenigen Monaten Vorankündigung verschwindet? Unsere [Checkliste für Reisedokumente](https://traveldocumentvault.com/de/blog/travel-document-checklist/) ist ein praktischer Anfangspunkt.
 
-**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Wir prüfen, was wir veröffentlichen, und können trotzdem falsch liegen oder veraltet sein. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
+TripIt Pro bietet Flugmeldungen in Echtzeit und Erinnerungen an die Passerneuerung. [TripIt Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-)
+
+[Apps für Reisedokumente vergleichen](https://traveldocumentvault.com/de/compare/)
+
+**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Ich prüfe, was ich veröffentliche. Trotzdem können sich Fehler einschleichen oder Angaben veralten. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
 
 ## Häufig gestellte Fragen
 

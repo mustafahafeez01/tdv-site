@@ -28,7 +28,7 @@ Satisfying one does not bind the other.
 
 ## Flying With One Parent: Start With the Consent Letter
 
-If you are the only parent travelling and the other parent is alive, well, and simply not on this trip, the document most borders expect is a consent letter, and we cover exactly what one must say, when it needs notarising, and the mistakes that get letters rejected in our full guide to the [child travel consent letter](https://traveldocumentvault.com/blog/child-travel-consent-letter/).
+If you are the only parent travelling and the other parent is alive, well, and simply not on this trip, the document most borders expect is a consent letter, and I cover exactly what one must say, when it needs notarising, and the mistakes that get letters rejected in our full guide to the [child travel consent letter](https://traveldocumentvault.com/blog/child-travel-consent-letter/).
 
 Two things sit outside that letter and are worth carrying alongside it. Pack your child's birth certificate, since a consent letter names a child and a parent, and the birth certificate is what ties the two of you together in the first place. Some countries also expect the letter to reflect [everyone who holds parental responsibility](https://www.gov.uk/permission-take-child-abroad), not only the parent named on the passport, which can include a step-parent or a guardian depending on your family's legal situation. Whether that applies to you is worth checking with your destination's immigration authority rather than assuming, since it varies by country and by circumstance.
 
@@ -36,7 +36,7 @@ Two things sit outside that letter and are worth carrying alongside it. Pack you
 
 Sole custody does not automatically remove the need for consent. Canadian guidance recommends a consent letter whenever possible or safe, even when a parenting order lets one parent make travel decisions alone. If the order leaves the other parent with contact or access rights, a letter from them is still worth carrying.
 
-Travel with the order, or a certified copy of it, since it does no good in a filing cabinet at home. Officers who ask are usually looking for a plain answer to one question: does this adult have the legal standing to make this decision for this child? If your custody arrangement changed recently, we'd carry the latest order.
+Travel with the order, or a certified copy of it, since it does no good in a filing cabinet at home. Officers who ask are usually looking for a plain answer to one question: does this adult have the legal standing to make this decision for this child? If your custody arrangement changed recently, I'd carry the latest order.
 
 ## When the Other Parent Has Died: Carry the Death Certificate
 
@@ -46,7 +46,7 @@ Keep the certified copy with your passports rather than in a separate file at ho
 
 The practical answer stays short: keep the copy close.
 
-![Hand-drawn decision tree showing which document to carry depending on who is not travelling: a consent letter for the other parent, a custody or court order for an ex-partner with no contact, a death certificate for a parent who has died, or consent from both parents when neither is travelling, with a note to carry the child's birth certificate either way](https://traveldocumentvault.com/blog/travelling-child-without-both-parents/who-is-missing-figure.jpg) Four situations, four documents, and one birth certificate that helps in all of them. This is our read of what airlines and border officers most often ask for, not a legal checklist. Requirements vary by destination and by carrier, so check your destination's immigration authority and your airline before you travel.
+![Hand-drawn decision tree showing which document to carry depending on who is not travelling: a consent letter for the other parent, a custody or court order for an ex-partner with no contact, a death certificate for a parent who has died, or consent from both parents when neither is travelling, with a note to carry the child's birth certificate either way](https://traveldocumentvault.com/blog/travelling-child-without-both-parents/who-is-missing-figure.jpg) Four situations, four documents, and one birth certificate that helps in all of them. This is my read of what airlines and border officers most often ask for, not a legal checklist. Requirements vary by destination and by carrier, so check your destination's immigration authority and your airline before you travel.
 
 ## A Different Surname to Your Child: The Birth Certificate Shows Your Relationship
 
@@ -56,9 +56,9 @@ Your child's full birth certificate, the one that names you as the parent, shows
 
 ## Grandparents, Relatives and Guardians: Who Should Sign the Consent Letter
 
-When a grandparent, aunt, uncle, or family friend travels with a child and neither parent is on the trip, Canadian guidance recommends consent from each non-travelling person with decision-making responsibility. The format is the same [consent letter](https://traveldocumentvault.com/blog/child-travel-consent-letter/) we cover in full elsewhere, but the signatures generally depend on who has parental or decision-making responsibility, with contact details for each.
+When a grandparent, aunt, uncle, or family friend travels with a child and neither parent is on the trip, Canadian guidance recommends consent from each non-travelling person with decision-making responsibility. The format is the same [consent letter](https://traveldocumentvault.com/blog/child-travel-consent-letter/) I cover in full elsewhere, but the signatures generally depend on who has parental or decision-making responsibility, with contact details for each.
 
-The accompanying adult should also carry the child's birth certificate and be ready to explain the relationship in plain terms if asked, since "family friend" tends to invite more questions than "grandparent" even when both are carrying identical paperwork. We'd have the airline's paperwork ready for check-in too.
+The accompanying adult should also carry the child's birth certificate and be ready to explain the relationship in plain terms if asked, since "family friend" tends to invite more questions than "grandparent" even when both are carrying identical paperwork. I'd have the airline's paperwork ready for check-in too.
 
 ## If Questions Come Anyway
 
@@ -68,7 +68,7 @@ If a phone number appears on a consent letter or custody order, an officer may u
 
 ## One Bundle Per Situation
 
-Every situation above needs its own small bundle of paper, and it is easy to lose track of which document belongs with which trip once a family's circumstances have changed more than once. Use this as a starting point rather than a substitute for checking your destination's own requirements, which is worth doing every time rather than assuming last year's trip still applies, and if you are ever unsure which bundle fits, we'd carry the extra document rather than leave it behind.
+Every situation above needs its own small bundle of paper, and it is easy to lose track of which document belongs with which trip once a family's circumstances have changed more than once. Use this as a starting point rather than a substitute for checking your destination's own requirements, which is worth doing every time rather than assuming last year's trip still applies, and if you are ever unsure which bundle fits, I'd carry the extra document rather than leave it behind.
 
 | Situation | Documents to carry |
 |---|---|
@@ -78,7 +78,7 @@ Every situation above needs its own small bundle of paper, and it is easy to los
 | Different surname to your child | Child's full birth certificate, marriage or divorce certificate if applicable |
 | Grandparent, relative or guardian travelling, neither parent present | Consent letter signed by each non-travelling person with parental or decision-making responsibility, child's birth certificate, any relevant court order |
 
-Our broader [travel document checklist](https://traveldocumentvault.com/blog/travel-document-checklist/) covers what to pack beyond this specific situation, and our guide to [organising family travel documents](https://traveldocumentvault.com/blog/how-to-organise-family-travel-documents/) walks through keeping every family member's paperwork sorted between trips, not only the one you are packing for now. Whichever bundle applies to your family, pull it together today: match each document in the table above with your child's birth certificate, and put the full set in one place before your next trip gets booked.
+My broader [travel document checklist](https://traveldocumentvault.com/blog/travel-document-checklist/) covers what to pack beyond this specific situation, and my guide to [organising family travel documents](https://traveldocumentvault.com/blog/how-to-organise-family-travel-documents/) walks through keeping every family member's paperwork sorted between trips, not only the one you are packing for now. Whichever bundle applies to your family, pull it together today: match each document in the table above with your child's birth certificate, and put the full set in one place before your next trip gets booked.
 
 Keep your own passport and visa dates on your phone, with reminders before they expire.
 
@@ -86,7 +86,7 @@ Keep your own passport and visa dates on your phone, with reminders before they 
 
 ![Get it on Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
 
-**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. We check what we publish, and we can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
+**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. I check what I publish, and I can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
 
 Official sources
 
@@ -105,7 +105,7 @@ If the other parent has died and you have sole decision-making responsibility, C
 
 ### Can my child travel abroad with grandparents or another relative?
 
-Yes, subject to the relevant rules. Canadian guidance recommends consent from each non-travelling person with decision-making responsibility. The accompanying adult should also carry contact details for each and a copy of the child's birth certificate. We'd have the airline's paperwork ready too.
+Yes, subject to the relevant rules. Canadian guidance recommends consent from each non-travelling person with decision-making responsibility. The accompanying adult should also carry contact details for each and a copy of the child's birth certificate. I'd have the airline's paperwork ready too.
 
 ### Will a different surname from my child cause problems at the airport?
 

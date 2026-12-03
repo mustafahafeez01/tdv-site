@@ -44,7 +44,7 @@ Overlappet ligger i rejsemålets egne regler. [Schengengrænsekodeksen](https://
 
 ![Diagram, der sammenligner flyselskabets tjek ved check-in, som anvender rejsemålets regler og afgør, om du boarder, med grænsetjekket ved ankomst, som afgør, om du kommer ind](https://traveldocumentvault.com/blog/proof-of-onward-travel/two-checks-da.jpg) Flyselskabet tjekker, før du boarder; grænsevagten afgør det ved ankomst.
 
-Kontrollerne dækker også forskellige ting. Et flyselskab, der accepterer din videre billet, har ikke stået inde for resten af din indrejse, f.eks. passets gyldighed eller et [visum, du måske skal bruge](https://traveldocumentvault.com/da/blog/visa-vs-passport/). En grænsebetjent spørger måske slet ikke om videre rejse. Se vores guide til [hvilke dokumenter du skal have med på internationale rejser](https://traveldocumentvault.com/da/blog/what-documents-to-carry-when-travelling-internationally/) for det fulde sæt dokumenter, det er værd at have med.
+Kontrollerne dækker også forskellige ting. Et flyselskab, der accepterer din videre billet, har ikke stået inde for resten af din indrejse, f.eks. passets gyldighed eller et [visum, du måske skal bruge](https://traveldocumentvault.com/da/blog/visa-vs-passport/). En grænsebetjent spørger måske slet ikke om videre rejse. Se min guide til [hvilke dokumenter du skal have med på internationale rejser](https://traveldocumentvault.com/da/blog/what-documents-to-carry-when-travelling-internationally/) for det fulde sæt dokumenter, det er værd at have med.
 
 **Travel Document Vault** gemmer dine flybilletter og hotelreservationer på din enhed, krypteret og tilgængelige uden mobilsignal – så du kan vise bevis ved gaten, uanset hvornår du bliver spurgt. [Hent på App Store](https://apps.apple.com/app/apple-store/id6757014877?pt=128401792&ct=blog&mt=8) og [Google Play](https://play.google.com/store/apps/details?id=com.mustafahafeez.traveldocumentvault&referrer=utm_source%3Dtraveldocumentvault.com%26utm_medium%3Dweb%26utm_campaign%3Dblog).
 
@@ -54,7 +54,7 @@ En enkeltbillet er ikke i sig selv et problem. Reglerne om videre rejse er gener
 
 Er du på besøg med en åben rejseplan, er de ærlige løsninger også de enkleste. Book den videre rejse, du faktisk forventer at tage. Er dine datoer ikke fastlagt, holder en billet, hvor du kan ændre datoen, en reel plan fleksibel uden at gøre den til fiktion.
 
-Det, vi ville holde os fra, er en billet, du aldrig har tænkt dig at bruge, købt kun for at vise ved skranken. At fremlægge den for en grænsebetjent som din plan kan blive opfattet som et forkert billede af dine hensigter, hvilket ville være et langt større problem end en manglende booking.
+Det, jeg ville holde os fra, er en billet, du aldrig har tænkt dig at bruge, købt kun for at vise ved skranken. At fremlægge den for en grænsebetjent som din plan kan blive opfattet som et forkert billede af dine hensigter, hvilket ville være et langt større problem end en manglende booking.
 
 ## Hvis du bliver spurgt og ikke kan fremvise det
 

@@ -77,7 +77,7 @@ Incluso familias bien preparadas cometen errores que llevan al rechazo en la fro
 2. **Fechas de viaje vagas.** Frases como "verano de 2026" son demasiado amplias. Usa fechas exactas de salida y regreso.
 3. **No firmada por el progenitor ausente.** Una carta firmada solo por el progenitor que viaja es inútil. Ambos progenitores (o tutores legales) deben firmar si ambos tienen custodia legal.
 4. **Falta de autenticación notarial cuando sea requerida.** Si se pide una carta firmada ante testigo, pueden rechazar una que no lo esté.
-5. **Firma desactualizada.** Llevaríamos una carta firmada recientemente.
+5. **Firma desactualizada.** Llevaría una carta firmada recientemente.
 6. **Número de pasaporte o nombre del menor incorrecto.** Incluso pequeñas discrepancias levantan banderas y causan demoras.
 7. **Lista de destinos incompleta.** Si la carta dice "Europa" pero no nombra países específicos, puede ser rechazada.
 8. **Sin declaración de permiso explícito.** La carta debe indicar claramente que el progenitor ausente consiente en este viaje.
@@ -123,7 +123,7 @@ En los días antes de la salida, repasa esta lista de verificación:
 
 Repasa esta lista antes de salir de casa, no en el mostrador de facturación, porque un número de pasaporte que cambió es el detalle que más se les escapa a las familias.
 
-**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Revisamos lo que publicamos, y aun así podemos equivocarnos o quedarnos desactualizados. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
+**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Compruebo lo que publico, pero puedo equivocarme o la información puede quedarse desactualizada. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
 
 Fuentes oficiales
 
@@ -148,7 +148,7 @@ Los agentes fronterizos pueden denegar la entrada o impedir que el menor viaje. 
 
 ### ¿Cuánto tiempo es válida una carta de consentimiento de viaje de menores?
 
-No hay un único plazo de validez. La orientación de Canadá no fija ninguno. Llevaríamos una carta firmada recientemente, preferiblemente en los últimos meses, y comprobaríamos las normas del destino. Si se renueva el pasaporte del menor, prepara una carta nueva, porque la anterior tendrá el número antiguo.
+No hay un único plazo de validez. La orientación de Canadá no fija ninguno. Llevaría una carta firmada recientemente, preferiblemente en los últimos meses, y comprobaría las normas del destino. Si se renueva el pasaporte del menor, prepara una carta nueva, porque la anterior tendrá el número antiguo.
 
 ### ¿Se puede guardar una carta de consentimiento de viaje de menores de forma digital?
 

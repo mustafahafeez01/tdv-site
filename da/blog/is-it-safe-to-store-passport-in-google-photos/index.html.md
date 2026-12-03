@@ -43,7 +43,7 @@ Risiciene handler egentlig ikke om, at Google gør noget ondsindet; de er langt 
 
 **Kontokompromittering**
 
-Nogen kommer ind i din Google-konto – via phishing, et genbrugt kodeord fra et andet databrud, eller bare et svagt kodeord – og de har adgang til alt: hvert billede, hvert dokument, alt i Google Drev. Det er den mest realistiske trussel for de fleste, og det er præcis derfor, sikkerheden omkring pasbilleder betyder mere, end de fleste går og tror. Vi ville betragte ethvert kodeord, der bruges på mere end ét websted, som allerede kompromitteret.
+Nogen kommer ind i din Google-konto – via phishing, et genbrugt kodeord fra et andet databrud, eller bare et svagt kodeord – og de har adgang til alt: hvert billede, hvert dokument, alt i Google Drev. Det er den mest realistiske trussel for de fleste, og det er præcis derfor, sikkerheden omkring pasbilleder betyder mere, end de fleste går og tror. Jeg ville betragte ethvert kodeord, der bruges på mere end ét websted, som allerede kompromitteret.
 
 **Delt adgang**
 
@@ -117,7 +117,11 @@ For flere tips til at holde dine rejsedokumenter organiserede og sikre, kan du k
 
 Åbn sikkerhedsindstillingerne på din Google-konto i dag, slå totrinsgodkendelse til, hvis den ikke allerede er slået til, og skift ethvert kodeord, du har brugt andre steder. Det er den enkeltstående ændring, der med størst sandsynlighed holder denne scanning og alt andet på din konto ude af forkerte hænder.
 
-**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Vi kontrollerer det, vi udgiver, og vi kan stadig tage fejl eller være forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
+Den låste mappe i Google Fotos på Android skjuler elementer fra den normale fotooversigt. Tjek mappens indstilling for sikkerhedskopiering, før du regner med en kopi, hvis du mister telefonen. [Google Photos](https://support.google.com/photos/answer/10694388?hl=en)
+
+[Sammenlign apps til rejsedokumenter](https://traveldocumentvault.com/da/compare/)
+
+**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Jeg tjekker det, jeg udgiver, men oplysninger kan stadig være forkerte eller forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
 
 ## Ofte stillede spørgsmål
 

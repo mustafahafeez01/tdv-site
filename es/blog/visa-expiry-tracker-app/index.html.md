@@ -75,9 +75,9 @@ Dada la complejidad anterior, una buena aplicación rastreadora de visados neces
 4. **Para viajes a Schengen, mantén un registro de fechas de entrada y salida.** Usa la calculadora oficial de la Comisión Europea para verificar tus días restantes antes de cualquier viaje que siga a viajes recientes a Schengen.
 5. **Establece un recordatorio al menos 2 semanas antes de tu fecha límite de estancia máxima.** Esto te da tiempo para organizar una partida sin prisa, especialmente si las opciones de transporte en tu destino son limitadas.
 
-Comprueba hoy la fecha de vencimiento de tu pasaporte frente a las fechas de tu visado: incluso un visado válido no te hará pasar si tu pasaporte vence demasiado pronto después de tu salida planeada, que es justo el desajuste que explica nuestra guía sobre la [regla de pasaporte de 6 meses](https://traveldocumentvault.com/es/blog/passport-expiry-6-month-rule/).
+Comprueba hoy la fecha de vencimiento de tu pasaporte frente a las fechas de tu visado: incluso un visado válido no te hará pasar si tu pasaporte vence demasiado pronto después de tu salida planeada, que es justo el desajuste que explica mi guía sobre la [regla de pasaporte de 6 meses](https://traveldocumentvault.com/es/blog/passport-expiry-6-month-rule/).
 
-**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Revisamos lo que publicamos, y aun así podemos equivocarnos o quedarnos desactualizados. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
+**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Compruebo lo que publico, pero puedo equivocarme o la información puede quedarse desactualizada. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
 
 Fuentes oficiales
 

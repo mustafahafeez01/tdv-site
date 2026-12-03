@@ -36,7 +36,7 @@ Due cose non sono nella lettera, e conviene portarle insieme. Metti in valigia i
 
 La custodia esclusiva non elimina automaticamente la necessità del consenso. Le indicazioni canadesi raccomandano una lettera di consenso ogni volta che sia possibile o sicuro ottenerla, anche quando un provvedimento sulla responsabilità genitoriale consente a un genitore di decidere da solo sui viaggi. Se il provvedimento lascia all'altro genitore diritti di contatto o di visita, porta comunque anche una lettera da parte sua.
 
-Viaggia con il provvedimento, o con una sua copia autenticata. Chiuso in un cassetto a casa non serve a niente. Quando gli ufficiali fanno domande, di solito cercano una risposta semplice: questo adulto ha il diritto legale di prendere questa decisione per questo bambino? Se l'affidamento è cambiato di recente, noi porteremmo il provvedimento più aggiornato.
+Viaggia con il provvedimento, o con una sua copia autenticata. Chiuso in un cassetto a casa non serve a niente. Quando gli ufficiali fanno domande, di solito cercano una risposta semplice: questo adulto ha il diritto legale di prendere questa decisione per questo bambino? Se l'affidamento è cambiato di recente, noi porterei il provvedimento più aggiornato.
 
 ## Se l'altro genitore è deceduto: porta il certificato di morte
 
@@ -70,7 +70,7 @@ Se su una lettera di consenso o su un provvedimento di affidamento c'è un numer
 
 ## Un fascicolo per ogni situazione
 
-Ogni situazione descritta sopra richiede il suo piccolo fascicolo di documenti, ed è facile perdere il filo di quale documento serve per quale viaggio, quando la situazione di una famiglia è cambiata più di una volta. Usa questa guida come punto di partenza, non al posto della verifica dei requisiti della tua destinazione. Vale la pena farla ogni volta, senza dare per scontato che valga ancora quello che valeva l'anno scorso. Se hai dei dubbi su quale fascicolo sia quello giusto, noi porteremmo il documento in più invece di lasciarlo a casa.
+Ogni situazione descritta sopra richiede il suo piccolo fascicolo di documenti, ed è facile perdere il filo di quale documento serve per quale viaggio, quando la situazione di una famiglia è cambiata più di una volta. Usa questa guida come punto di partenza, non al posto della verifica dei requisiti della tua destinazione. Vale la pena farla ogni volta, senza dare per scontato che valga ancora quello che valeva l'anno scorso. Se hai dei dubbi su quale fascicolo sia quello giusto, noi porterei il documento in più invece di lasciarlo a casa.
 
 | Situazione | Documenti da portare |
 |---|---|
@@ -80,9 +80,9 @@ Ogni situazione descritta sopra richiede il suo piccolo fascicolo di documenti, 
 | Cognome diverso da quello di tuo figlio | Certificato di nascita completo del bambino, certificato di matrimonio o divorzio se serve |
 | Nonno, parente o tutore in viaggio, nessuno dei due genitori presente | Lettera di consenso firmata da ogni persona con responsabilità genitoriale o decisionale che non partecipa al viaggio, certificato di nascita del bambino, eventuali ordinanze del tribunale pertinenti |
 
-La nostra [checklist dei documenti di viaggio](https://traveldocumentvault.com/it/blog/travel-document-checklist/) più ampia copre cosa portare oltre a questo caso specifico, e la nostra guida su [come organizzare i documenti di viaggio della famiglia](https://traveldocumentvault.com/it/blog/how-to-organise-family-travel-documents/) spiega come tenere in ordine i documenti di ogni componente della famiglia tra un viaggio e l'altro, non solo quelli del viaggio per cui fai le valigie adesso. Qualunque fascicolo valga per la tua famiglia, mettilo insieme oggi: abbina ogni documento della tabella qui sopra al certificato di nascita di tuo figlio e tieni l'intero set in un unico posto, prima di prenotare il prossimo viaggio.
+La nostra [checklist dei documenti di viaggio](https://traveldocumentvault.com/it/blog/travel-document-checklist/) più ampia copre cosa portare oltre a questo caso specifico, e la mia guida su [come organizzare i documenti di viaggio della famiglia](https://traveldocumentvault.com/it/blog/how-to-organise-family-travel-documents/) spiega come tenere in ordine i documenti di ogni componente della famiglia tra un viaggio e l'altro, non solo quelli del viaggio per cui fai le valigie adesso. Qualunque fascicolo valga per la tua famiglia, mettilo insieme oggi: abbina ogni documento della tabella qui sopra al certificato di nascita di tuo figlio e tieni l'intero set in un unico posto, prima di prenotare il prossimo viaggio.
 
-**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controlliamo quello che pubblichiamo, e possiamo comunque sbagliare o essere superati. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
+**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controllo quello che pubblico, ma posso sbagliare o avere informazioni non aggiornate. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
 
 Fonti ufficiali
 

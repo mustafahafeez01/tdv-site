@@ -94,7 +94,7 @@ Behalten Sie alle diese an einem zugänglichen Ort auf. Die Panik, in Ihrem Tele
 
 Falls Sie das noch nicht eingerichtet haben, fangen Sie heute an: Scannen Sie die Fotoseite jedes Reisepasses im Haushalt, auch die mit noch vielen Jahren Gültigkeit, und legen Sie die Kopien an einem verschlüsselten Ort ab, bevor Sie die nächste Reise buchen.
 
-**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Wir prüfen, was wir veröffentlichen, und können trotzdem falsch liegen oder veraltet sein. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
+**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Ich prüfe, was ich veröffentliche. Trotzdem können sich Fehler einschleichen oder Angaben veralten. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
 
 Offizielle Quellen
 

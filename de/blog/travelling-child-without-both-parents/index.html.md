@@ -58,7 +58,7 @@ Die vollständige Geburtsurkunde Ihres Kindes, die Sie als Elternteil nennt, bel
 
 Wenn ein Großelternteil, eine Tante, ein Onkel oder ein Familienfreund mit einem Kind reist und keiner der beiden Elternteile mit von der Partie ist, empfehlen die kanadischen Hinweise die Zustimmung jeder nicht mitreisenden Person, die für das Kind entscheidungsbefugt ist. Das Format entspricht dem gleichen [Einverständnisschreiben](https://traveldocumentvault.com/de/blog/child-travel-consent-letter/), das wir an anderer Stelle ausführlich behandeln, die nötigen Unterschriften richten sich jedoch in der Regel danach, wer sorgeberechtigt oder entscheidungsbefugt ist, jeweils mit den zugehörigen Kontaktdaten.
 
-Der begleitende Erwachsene sollte außerdem die Geburtsurkunde des Kindes mitführen und bereit sein, die Beziehung auf Nachfrage klar zu erklären, denn „Familienfreund“ ruft tendenziell mehr Nachfragen hervor als „Großelternteil“, selbst wenn beide identische Unterlagen mit sich führen. Wir würden auch die Unterlagen für die Fluggesellschaft beim Check-in bereithalten.
+Der begleitende Erwachsene sollte außerdem die Geburtsurkunde des Kindes mitführen und bereit sein, die Beziehung auf Nachfrage klar zu erklären, denn „Familienfreund“ ruft tendenziell mehr Nachfragen hervor als „Großelternteil“, selbst wenn beide identische Unterlagen mit sich führen. Ich würde auch die Unterlagen für die Fluggesellschaft beim Check-in bereithalten.
 
 ## Wenn dennoch Fragen kommen
 
@@ -80,7 +80,7 @@ Jede der oben genannten Situationen braucht ihr eigenes kleines Bündel an Unter
 
 Unsere umfassendere [Checkliste für Reisedokumente](https://traveldocumentvault.com/de/blog/travel-document-checklist/) deckt ab, was über diese konkrete Situation hinaus einzupacken ist, und unser Leitfaden zum [Organisieren von Familienreisedokumenten](https://traveldocumentvault.com/de/blog/how-to-organise-family-travel-documents/) zeigt, wie Sie die Unterlagen jedes Familienmitglieds zwischen den Reisen geordnet halten, nicht nur die für die aktuell bevorstehende. Welches Bündel auch auf Ihre Familie zutrifft: Stellen Sie es heute zusammen, ordnen Sie jedes Dokument in der Tabelle oben der Geburtsurkunde Ihres Kindes zu und legen Sie den ganzen Satz an einem Ort ab, bevor Ihre nächste Reise gebucht wird.
 
-**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Wir prüfen, was wir veröffentlichen, und können trotzdem falsch liegen oder veraltet sein. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
+**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Ich prüfe, was ich veröffentliche. Trotzdem können sich Fehler einschleichen oder Angaben veralten. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
 
 Offizielle Quellen
 
@@ -99,7 +99,7 @@ Wenn der andere Elternteil verstorben ist und Sie allein entscheidungsbefugt sin
 
 ### Darf mein Kind mit Großeltern oder anderen Verwandten ins Ausland reisen?
 
-Ja, unter Beachtung der jeweiligen Regeln. Die kanadischen Hinweise empfehlen die Zustimmung jeder nicht mitreisenden Person, die für das Kind entscheidungsbefugt ist. Der begleitende Erwachsene sollte außerdem deren Kontaktdaten und eine Kopie der Geburtsurkunde des Kindes mitführen. Wir würden auch die Unterlagen für die Fluggesellschaft bereithalten.
+Ja, unter Beachtung der jeweiligen Regeln. Die kanadischen Hinweise empfehlen die Zustimmung jeder nicht mitreisenden Person, die für das Kind entscheidungsbefugt ist. Der begleitende Erwachsene sollte außerdem deren Kontaktdaten und eine Kopie der Geburtsurkunde des Kindes mitführen. Ich würde auch die Unterlagen für die Fluggesellschaft bereithalten.
 
 ### Verursacht ein anderer Nachname als der meines Kindes Probleme am Flughafen?
 

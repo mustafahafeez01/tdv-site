@@ -28,7 +28,7 @@ Memenuhi syarat yang satu tidak mengikat yang lain.
 
 ## Bepergian dengan Satu Orang Tua: Mulai dari Surat Izin
 
-Jika Anda satu-satunya orang tua yang bepergian dan orang tua lainnya hidup, sehat, dan hanya kebetulan tidak ikut dalam perjalanan ini, dokumen yang biasanya diharapkan sebagian besar negara adalah surat izin, dan kami membahas secara lengkap apa saja yang harus tertulis di dalamnya, kapan surat itu perlu dinotariskan, serta kesalahan-kesalahan yang membuat surat izin ditolak, dalam panduan lengkap kami tentang [surat izin perjalanan anak](https://traveldocumentvault.com/id/blog/child-travel-consent-letter/).
+Jika Anda satu-satunya orang tua yang bepergian dan orang tua lainnya hidup, sehat, dan hanya kebetulan tidak ikut dalam perjalanan ini, dokumen yang biasanya diharapkan sebagian besar negara adalah surat izin, dan saya membahas secara lengkap apa saja yang harus tertulis di dalamnya, kapan surat itu perlu dinotariskan, serta kesalahan-kesalahan yang membuat surat izin ditolak, dalam panduan lengkap kami tentang [surat izin perjalanan anak](https://traveldocumentvault.com/id/blog/child-travel-consent-letter/).
 
 Ada dua hal lagi di luar surat itu yang layak dibawa bersamanya. Bawa akta kelahiran anak Anda, karena surat izin mencantumkan nama anak dan orang tua, dan akta kelahiranlah yang sejak awal menjadi bukti hubungan antara keduanya. Beberapa negara juga mengharapkan surat izin mencerminkan [semua orang yang memegang tanggung jawab orang tua](https://www.gov.uk/permission-take-child-abroad), bukan hanya orang tua yang tercantum di paspor, yang bisa mencakup orang tua tiri atau wali tergantung situasi hukum keluarga Anda. Apakah ini berlaku untuk Anda sebaiknya dipastikan langsung ke otoritas imigrasi negara tujuan, bukan diasumsikan sendiri, karena ini berbeda-beda menurut negara dan keadaan.
 
@@ -70,7 +70,7 @@ Jika ada nomor telepon tercantum di surat izin atau putusan hak asuh, petugas da
 
 ## Satu Bundel Dokumen untuk Setiap Situasi
 
-Setiap situasi di atas membutuhkan bundel dokumennya sendiri yang kecil, dan mudah sekali kehilangan jejak dokumen mana yang cocok untuk perjalanan yang mana, begitu keadaan keluarga berubah lebih dari sekali. Gunakan ini sebagai titik awal, bukan pengganti untuk memeriksa persyaratan negara tujuan Anda sendiri, yang layak dilakukan setiap kali, bukan berasumsi bahwa perjalanan tahun lalu masih berlaku. Dan kalau Anda ragu bundel mana yang cocok, kami akan membawa dokumen tambahan daripada meninggalkannya.
+Setiap situasi di atas membutuhkan bundel dokumennya sendiri yang kecil, dan mudah sekali kehilangan jejak dokumen mana yang cocok untuk perjalanan yang mana, begitu keadaan keluarga berubah lebih dari sekali. Gunakan ini sebagai titik awal, bukan pengganti untuk memeriksa persyaratan negara tujuan Anda sendiri, yang layak dilakukan setiap kali, bukan berasumsi bahwa perjalanan tahun lalu masih berlaku. Dan kalau Anda ragu bundel mana yang cocok, saya akan membawa dokumen tambahan daripada meninggalkannya.
 
 | Situasi | Dokumen yang harus dibawa |
 |---|---|
@@ -80,9 +80,9 @@ Setiap situasi di atas membutuhkan bundel dokumennya sendiri yang kecil, dan mud
 | Nama keluarga berbeda dari anak Anda | Akta kelahiran lengkap anak, akta nikah atau cerai jika berlaku |
 | Kakek-nenek, kerabat, atau wali bepergian, tanpa kedua orang tua | Surat izin yang ditandatangani setiap orang yang memiliki tanggung jawab orang tua atau pengambilan keputusan dan tidak ikut bepergian, akta kelahiran anak, putusan pengadilan yang relevan |
 
-[Daftar periksa dokumen perjalanan](https://traveldocumentvault.com/id/blog/travel-document-checklist/) kami yang lebih lengkap membahas apa saja yang perlu dibawa di luar situasi khusus ini, dan panduan kami tentang [mengatur dokumen perjalanan keluarga](https://traveldocumentvault.com/id/blog/how-to-organise-family-travel-documents/) menjelaskan cara menjaga dokumen setiap anggota keluarga tetap rapi di antara perjalanan, bukan hanya untuk perjalanan yang sedang Anda siapkan sekarang. Apa pun bundel yang berlaku untuk keluarga Anda, kumpulkan hari ini: cocokkan setiap dokumen dalam tabel di atas dengan akta kelahiran anak Anda, dan simpan seluruh set itu di satu tempat sebelum perjalanan berikutnya dipesan.
+[Daftar periksa dokumen perjalanan](https://traveldocumentvault.com/id/blog/travel-document-checklist/) kami yang lebih lengkap membahas apa saja yang perlu dibawa di luar situasi khusus ini, dan panduan saya tentang [mengatur dokumen perjalanan keluarga](https://traveldocumentvault.com/id/blog/how-to-organise-family-travel-documents/) menjelaskan cara menjaga dokumen setiap anggota keluarga tetap rapi di antara perjalanan, bukan hanya untuk perjalanan yang sedang Anda siapkan sekarang. Apa pun bundel yang berlaku untuk keluarga Anda, kumpulkan hari ini: cocokkan setiap dokumen dalam tabel di atas dengan akta kelahiran anak Anda, dan simpan seluruh set itu di satu tempat sebelum perjalanan berikutnya dipesan.
 
-**Sebelum Anda mengandalkan ini:** ini blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Kami memeriksa apa yang kami terbitkan, dan tetap bisa keliru atau ketinggalan zaman. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
+**Sebelum Anda mengandalkan ini:** ini blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Saya memeriksa apa yang saya terbitkan, tetapi tetap bisa keliru atau informasinya bisa kedaluwarsa. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
 
 Sumber resmi
 

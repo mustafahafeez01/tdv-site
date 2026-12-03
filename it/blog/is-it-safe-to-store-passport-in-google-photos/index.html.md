@@ -89,7 +89,7 @@ Se hai un iPhone, vale la pena attivare **Advanced Data Protection in iCloud**. 
 
 Se vuoi una copia digitale del passaporto a portata di mano quando viaggi, come backup nel caso quello fisico si perda o ti venga rubato, ci sono opzioni davvero sicure e senza troppi inconvenienti.
 
-Prima di tutto distingui due cose: tenere una copia per uso personale e aspettarti che qualcuno la accetti come documento d'identità. Non sono la stessa cosa, e la nostra guida su [dove viene accettata una copia digitale del passaporto](https://traveldocumentvault.com/it/blog/digital-passport-copy-valid/) spiega dove sta il confine.
+Prima di tutto distingui due cose: tenere una copia per uso personale e aspettarti che qualcuno la accetti come documento d'identità. Non sono la stessa cosa, e la mia guida su [dove viene accettata una copia digitale del passaporto](https://traveldocumentvault.com/it/blog/digital-passport-copy-valid/) spiega dove sta il confine.
 
 **Gestori di password crittografati**
 
@@ -117,7 +117,11 @@ Per una panoramica più ampia su come tenere i documenti di viaggio in ordine e 
 
 Apri oggi le impostazioni di sicurezza del tuo account Google, attiva l'autenticazione a due fattori se non lo è già e cambia ogni password che hai usato anche altrove. È la modifica che ha più probabilità di tenere questa scansione, e tutto il resto del tuo account, lontano da mani sbagliate.
 
-**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controlliamo quello che pubblichiamo, e possiamo comunque sbagliare o essere superati. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
+La Cartella protetta di Google Foto su Android nasconde gli elementi dalla griglia principale. Controlla le impostazioni di backup della cartella prima di affidarti a una copia nel caso in cui perdessi il telefono. [Google Photos](https://support.google.com/photos/answer/10694388?hl=en)
+
+[Confronta le app per documenti di viaggio](https://traveldocumentvault.com/it/compare/)
+
+**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controllo quello che pubblico, ma posso sbagliare o avere informazioni non aggiornate. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
 
 ## Domande Frequenti
 

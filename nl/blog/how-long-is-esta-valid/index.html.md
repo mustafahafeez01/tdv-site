@@ -25,7 +25,7 @@ De regel komt van [US Customs and Border Protection (CBP)](https://www.cbp.gov/t
 
 ![Diagram van wanneer een ESTA stopt met werken: het verloopt na 2 jaar of wanneer je paspoort verloopt, wat het eerst gebeurt. Iedereen heeft zijn eigen ESTA nodig, ook baby's en kinderen, elk op zijn eigen paspoort. Een nieuw paspoort, nieuwe naam of nieuwe nationaliteit betekent opnieuw aanvragen](https://traveldocumentvault.com/blog/how-long-is-esta-valid/esta-clock-nl.jpg) Eén klok per reiziger, en die overleeft het paspoort nooit.
 
-CBP stuurt ook een e-mail naar het adres in je aanvraag wanneer je ESTA binnen de komende 30 dagen verloopt. Wij zouden niet alleen op die mail vertrouwen: hij kan in spam of een oude inbox belanden, dus noteer de datum ergens waar je hem ziet wanneer je boekt.
+CBP stuurt ook een e-mail naar het adres in je aanvraag wanneer je ESTA binnen de komende 30 dagen verloopt. Ik zou niet alleen op die mail vertrouwen: hij kan in spam of een oude inbox belanden, dus noteer de datum ergens waar je hem ziet wanneer je boekt.
 
 Binnen die twee jaar dekt één ESTA zoveel reizen als je wilt. Elk bezoek onder het [Visa Waiver Program](https://www.cbp.gov/travel/international-visitors/visa-waiver-program) is nog steeds beperkt tot maximaal 90 dagen, en CBP is duidelijk dat een goedkeuring van twee jaar geen verblijf van twee jaar betekent.
 
@@ -47,7 +47,7 @@ Er is geen verlenging. CBP zegt dat bestaande goedkeuringen niet verlengd kunnen
 
 CBP noemt vier situaties waarin je een nieuwe reistoestemming nodig hebt:
 
-- **Een nieuw paspoort.** CBP zegt dat een nieuw paspoort, of elke wijziging in je paspoortgegevens, betekent dat je opnieuw moet aanvragen. Onze gids over [een paspoort verlengen voordat het verloopt](https://traveldocumentvault.com/nl/blog/renew-passport-before-expiry/) behandelt wat er verder verandert met een nieuw paspoortnummer.
+- **Een nieuw paspoort.** CBP zegt dat een nieuw paspoort, of elke wijziging in je paspoortgegevens, betekent dat je opnieuw moet aanvragen. Mijn gids over [een paspoort verlengen voordat het verloopt](https://traveldocumentvault.com/nl/blog/renew-passport-before-expiry/) behandelt wat er verder verandert met een nieuw paspoortnummer.
 - **Een naamswijziging.**
 - **Een wijziging van nationaliteit.**
 - **Een gewijzigd antwoord** op een van de ja/nee-geschiktheidsvragen in de aanvraag.
@@ -76,9 +76,9 @@ Dat is ook waar je een status checkt. Kies "Check ESTA Status" (ESTA-status cont
 
 ## Bewaar een kopie van de goedkeuring, ook als niemand erom vraagt
 
-Amerikaanse regelgeving verplicht je niet om een uitgeprinte ESTA-pagina te laten zien om te reizen. CBP adviseert nog steeds een kopie uit te printen voor je eigen administratie, en wij zouden nog een stap verder gaan en de goedkeuring ook ergens bewaren waar je op je telefoon bij kunt. Daar staan het aanvraagnummer en de vervaldatum op, de twee dingen die je nodig hebt als je ooit een status wilt checken of de volgende reis wilt plannen.
+Amerikaanse regelgeving verplicht je niet om een uitgeprinte ESTA-pagina te laten zien om te reizen. CBP adviseert nog steeds een kopie uit te printen voor je eigen administratie, en ik zou nog een stap verder gaan en de goedkeuring ook ergens bewaren waar je op je telefoon bij kunt. Daar staan het aanvraagnummer en de vervaldatum op, de twee dingen die je nodig hebt als je ooit een status wilt checken of de volgende reis wilt plannen.
 
-## Wat wij zouden checken op de dag dat je een reis naar de VS boekt
+## Wat ik zou checken op de dag dat je een reis naar de VS boekt
 
 Vier controles duren een paar minuten:
 
@@ -91,7 +91,7 @@ Vier controles duren een paar minuten:
 
 [Goedkeuring betekent dat je in aanmerking komt om te reizen](https://www.cbp.gov/travel/international-visitors/esta) onder het Visa Waiver Program, niet dat je wordt toegelaten, want CBP-functionarissen nemen die beslissing bij aankomst.
 
-**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. We controleren wat we publiceren, en we kunnen er alsnog naast zitten of verouderd zijn. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
+**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. Ik controleer wat ik publiceer, maar ik kan ernaast zitten of informatie kan verouderd raken. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
 
 Officiële bronnen
 

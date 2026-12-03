@@ -123,7 +123,7 @@ Jika otoritas Anda mengizinkan foto di rumah, pastikan Anda telah menyiapkan hal
 
 Kalau otoritas Anda mengizinkan foto di rumah dan Anda punya cahaya jendela yang cukup baik, kami sarankan mencoba mengambil foto sendiri. Kalau Anda kurang yakin dengan pengaturannya, atau sedang dikejar tenggat, tanyakan waktu pengerjaan kepada penyedia layanan foto dan apakah mereka mengikuti aturan foto otoritas Anda.
 
-**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Kami memeriksa apa yang kami terbitkan, dan tetap bisa keliru atau ketinggalan zaman. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
+**Sebelum Anda mengandalkan ini:** ini adalah blog, bukan sumber resmi. Aturan dan detailnya berubah, dan situasi Anda bisa berbeda. Saya memeriksa apa yang saya terbitkan, tetapi tetap bisa keliru atau informasinya bisa kedaluwarsa. Kalau ada hal di sini yang penting bagi rencana Anda, pastikan dulu ke instansi yang menanganinya sebelum bertindak.
 
 Sumber resmi
 

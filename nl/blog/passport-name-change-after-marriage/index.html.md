@@ -58,7 +58,7 @@ Zo zit je in de aanloop naar de bruiloft nooit zonder bruikbaar paspoort, en sla
 
 Vroeg aanvragen is voor sommige stellen nog steeds zinvol. Is de reis nog maanden weg, heeft die geen visum vooraf nodig en wil je de nieuwe naam erop, dan brengt de vooruitgedateerde route je er. Boek dan pas als het paspoort in je hand ligt.
 
-Als je achternaam na de bruiloft anders is dan die van je kinderen, komt dat aan de grens vaak voor en is het meestal makkelijk uit te leggen. In onze gids over [reizen met een kind zonder beide ouders](https://traveldocumentvault.com/nl/blog/travelling-child-without-both-parents/) lees je wat je moet meenemen.
+Als je achternaam na de bruiloft anders is dan die van je kinderen, komt dat aan de grens vaak voor en is het meestal makkelijk uit te leggen. In mijn gids over [reizen met een kind zonder beide ouders](https://traveldocumentvault.com/nl/blog/travelling-child-without-both-parents/) lees je wat je moet meenemen.
 
 Officiële bronnen
 

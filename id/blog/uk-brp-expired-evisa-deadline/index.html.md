@@ -30,7 +30,7 @@ Kata-kata GOV.UK dipilih dengan cermat. Anda mungkin bisa memakai BRP yang kedal
 
 Banyak orang mendengar tanggal Desember itu dan berhenti berpikir di situ saja. Tanggal yang tercetak di kartu justru yang sering membuat keluarga kecolongan. Ambil tanggal kedaluwarsa di kartu Anda dan tambahkan 24 bulan: jika hasilnya jatuh sebelum 31 Desember 2026, itulah batas waktu Anda yang sesungguhnya, dan mungkin lebih dekat dari yang Anda kira.
 
-Kami akan menyiapkan akun setiap anggota keluarga minggu ini, mulai dari yang memegang kartu dengan tanggal kedaluwarsa tercetak paling tua, karena itu yang kemungkinan besar habis lebih dulu. Sebelum mulai, siapkan tiga hal untuk setiap orang: kartunya (atau paspor yang masih berlaku beserta nomor referensi), nomor telepon dan alamat email untuk akun tersebut, serta paspor yang akan mereka gunakan untuk bepergian selanjutnya. Untuk anak, nomor telepon dan email bisa menggunakan milik Anda. Dengan semua itu di tangan, Anda bisa menyelesaikan akun keluarga satu per satu.
+Saya akan menyiapkan akun setiap anggota keluarga minggu ini, mulai dari yang memegang kartu dengan tanggal kedaluwarsa tercetak paling tua, karena itu yang kemungkinan besar habis lebih dulu. Sebelum mulai, siapkan tiga hal untuk setiap orang: kartunya (atau paspor yang masih berlaku beserta nomor referensi), nomor telepon dan alamat email untuk akun tersebut, serta paspor yang akan mereka gunakan untuk bepergian selanjutnya. Untuk anak, nomor telepon dan email bisa menggunakan milik Anda. Dengan semua itu di tangan, Anda bisa menyelesaikan akun keluarga satu per satu.
 
 ## BRP yang Kedaluwarsa Hanya Berguna untuk Tiga Hal
 
@@ -54,7 +54,7 @@ Terasa aneh melaporkan kartu yang sudah tidak berfungsi, tetapi GOV.UK menyataka
 
 GOV.UK menyatakan setiap tanggungan memerlukan akun UKVI sendiri untuk mengakses eVisa mereka, sehingga akun orang tua tidak mencakup seluruh keluarga. Akun setiap anak dibuat secara terpisah. Namun, orang tua bisa membuat dan mengelola akun anak menggunakan nomor telepon dan alamat email mereka sendiri, sehingga semuanya tetap dalam satu kendali.
 
-Saat anak Anda genap 18 tahun, detail akun sebaiknya dipindahkan ke nomor telepon dan email mereka sendiri. Ini tugas kecil yang mudah terlupakan. Kami akan mencatatnya di sebelah tanggal kedaluwarsa paspor mereka, tempat yang pasti akan Anda lihat lagi.
+Saat anak Anda genap 18 tahun, detail akun sebaiknya dipindahkan ke nomor telepon dan email mereka sendiri. Ini tugas kecil yang mudah terlupakan. Saya akan mencatatnya di sebelah tanggal kedaluwarsa paspor mereka, tempat yang pasti akan Anda lihat lagi.
 
 ## Untuk Bepergian, Paspor yang Anda Gunakan Harus Tercantum di Akun UKVI Anda
 
@@ -66,7 +66,7 @@ Jika Anda memiliki dua kewarganegaraan, pikirkan paspor mana yang akan Anda guna
 
 ## Paspor yang Baru Diperpanjang Harus Ditambahkan Sebelum Anda Bepergian dengannya
 
-Jika Anda sudah memperpanjang paspor, paspor baru itu harus ditambahkan ke akun Anda sebelum Anda terbang dengannya, dan GOV.UK menyatakan Anda bisa memperbarui nomor paspor dan tanggal kedaluwarsa di akun Anda sendiri. Dengan paspor biometrik, Anda juga bisa memperbarui nama dan kewarganegaraan sendiri; perubahan lainnya harus dilakukan oleh UK Visas and Immigration. Jika Anda belum memperpanjang paspor, panduan kami tentang [memperpanjang paspor sebelum kedaluwarsa](https://traveldocumentvault.com/id/blog/renew-passport-before-expiry/) membahas kapan harus memulainya, dan paspor baru langsung ditambahkan ke akun Anda begitu sudah di tangan.
+Jika Anda sudah memperpanjang paspor, paspor baru itu harus ditambahkan ke akun Anda sebelum Anda terbang dengannya, dan GOV.UK menyatakan Anda bisa memperbarui nomor paspor dan tanggal kedaluwarsa di akun Anda sendiri. Dengan paspor biometrik, Anda juga bisa memperbarui nama dan kewarganegaraan sendiri; perubahan lainnya harus dilakukan oleh UK Visas and Immigration. Jika Anda belum memperpanjang paspor, panduan saya tentang [memperpanjang paspor sebelum kedaluwarsa](https://traveldocumentvault.com/id/blog/renew-passport-before-expiry/) membahas kapan harus memulainya, dan paspor baru langsung ditambahkan ke akun Anda begitu sudah di tangan.
 
 Sumber resmi
 

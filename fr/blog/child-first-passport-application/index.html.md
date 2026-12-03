@@ -24,7 +24,7 @@ Ce qui distingue une première demande, c'est que vous devez prouver l'identité
 
 Ces deux notions sont souvent confondues, et elles comptent pour des raisons différentes. **Le consentement à la demande** signifie que les deux parents sont d'accord pour que l'enfant ait un passeport. **Le consentement à voyager** signifie que les deux parents sont d'accord pour que l'enfant effectue un voyage précis — ce que vous devrez peut-être prouver à la frontière si vous voyagez sans l'autre parent.
 
-Cet article traite du consentement à la demande. Cette distinction compte, car vous pouvez avoir besoin de l'un sans l'autre. Un enfant peut avoir un passeport valide que les deux parents ont accepté de faire délivrer, sans que cela signifie automatiquement que les deux parents ont donné leur accord pour chaque voyage. Consultez notre guide sur les [lettres d'autorisation de voyage pour enfant](https://traveldocumentvault.com/fr/blog/child-travel-consent-letter/) et sur [voyager sans les deux parents](https://traveldocumentvault.com/fr/blog/travelling-child-without-both-parents/) pour l'aspect voyage de la question.
+Cet article traite du consentement à la demande. Cette distinction compte, car vous pouvez avoir besoin de l'un sans l'autre. Un enfant peut avoir un passeport valide que les deux parents ont accepté de faire délivrer, sans que cela signifie automatiquement que les deux parents ont donné leur accord pour chaque voyage. Consultez mon guide sur les [lettres d'autorisation de voyage pour enfant](https://traveldocumentvault.com/fr/blog/child-travel-consent-letter/) et sur [voyager sans les deux parents](https://traveldocumentvault.com/fr/blog/travelling-child-without-both-parents/) pour l'aspect voyage de la question.
 
 ## Par défaut, tous les titulaires de l'autorité parentale doivent donner leur accord
 
@@ -68,7 +68,7 @@ C'est souvent là que les premières demandes échouent. Un bébé ou un jeune e
 - Des jouets ou objets dans l'arrière-plan (à enlever d'abord).
 - Le fond uni qui n'est pas clairement visible derrière la tête de l'enfant (reculez ou ajustez l'angle).
 
-Si le bébé s'endort ou pleure pendant les essais, arrêtez et réessayez une autre fois. Votre bureau des passeports a déjà tout vu en la matière. Nous choisirions toujours de réessayer au calme plutôt que de forcer le passage d'une photo floue. Le bureau préfère voir une image nette d'un bébé éveillé plutôt qu'une photo bâclée d'un enfant en détresse.
+Si le bébé s'endort ou pleure pendant les essais, arrêtez et réessayez une autre fois. Votre bureau des passeports a déjà tout vu en la matière. Je choisirais toujours de réessayer au calme plutôt que de forcer le passage d'une photo floue. Le bureau préfère voir une image nette d'un bébé éveillé plutôt qu'une photo bâclée d'un enfant en détresse.
 
 ## Signer seul(e) exige généralement une preuve juridique
 
@@ -90,7 +90,7 @@ Une fois le passeport délivré et reçu, prenez cinq minutes pour le vérifier 
 
 **Vérifiez les noms des parents lorsqu'ils figurent sur le document.** Certains pays impriment les noms des parents ou tuteurs à l'intérieur du passeport d'un enfant. Si ces noms comportent une faute ou une erreur, contactez le bureau pour faire corriger le document.
 
-**Vérifiez la date d'expiration.** C'est essentiel pour les enfants, car les [passeports d'enfants expirent souvent plus tôt que ceux des adultes](https://traveldocumentvault.com/fr/blog/family-passport-management/). Au moment de réserver un voyage, vous devez savoir précisément quand ce document cesse d'être valide. Notez-la et programmez un rappel dès le jour où le passeport arrive, pas seulement quand un voyage se présente : c'est la seule habitude que nous recommanderions toujours aux parents. L'expiration inaperçue d'un passeport d'enfant peut compromettre un voyage.
+**Vérifiez la date d'expiration.** C'est essentiel pour les enfants, car les [passeports d'enfants expirent souvent plus tôt que ceux des adultes](https://traveldocumentvault.com/fr/blog/family-passport-management/). Au moment de réserver un voyage, vous devez savoir précisément quand ce document cesse d'être valide. Notez-la et programmez un rappel dès le jour où le passeport arrive, pas seulement quand un voyage se présente : c'est la seule habitude que je recommanderais toujours aux parents. L'expiration inaperçue d'un passeport d'enfant peut compromettre un voyage.
 
 Si quelque chose est incorrect, contactez votre bureau des passeports dès que vous le remarquez. La gratuité d'une correction dépend de l'origine de l'erreur, et plus vous tardez, plus la démarche se complique. Une fois que tout est en ordre, rangez le passeport directement dans votre dossier de documents avec une note de la date d'expiration, pour que le renouvellement ne vous prenne pas au dépourvu.
 

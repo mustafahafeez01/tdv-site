@@ -17,7 +17,7 @@ Source: https://traveldocumentvault.com/it/blog/how-long-is-esta-valid/
 
 ![Un genitore e due bambini visti di spalle a casa mentre guardano fuori da una finestra, con in mano un passaporto statunitense e documenti di viaggio, un bambino che indica avanti, dettaglio dorato sul dorso del passaporto](https://traveldocumentvault.com/blog/how-long-is-esta-valid/cover.jpg)
 
-Un ESTA dura generalmente due anni dal giorno dell'approvazione, oppure fino alla scadenza del passaporto a cui è collegato, a seconda di cosa avviene prima. Se ne hai già uno, l'aumento della tariffa del 16 ottobre 2026 non lo riguarda, e pagherai il nuovo importo solo alla prossima domanda. Oggi controlleremmo la data di scadenza di ogni ESTA della famiglia, perché la scadenza di ciascuno corre per conto suo.
+Un ESTA dura generalmente due anni dal giorno dell'approvazione, oppure fino alla scadenza del passaporto a cui è collegato, a seconda di cosa avviene prima. Se ne hai già uno, l'aumento della tariffa del 16 ottobre 2026 non lo riguarda, e pagherai il nuovo importo solo alla prossima domanda. Oggi controllerei la data di scadenza di ogni ESTA della famiglia, perché la scadenza di ciascuno corre per conto suo.
 
 ## Il tuo ESTA scade dopo due anni o quando scade il passaporto
 
@@ -47,7 +47,7 @@ Non esiste la proroga. La CBP afferma che le autorizzazioni esistenti non posson
 
 La CBP elenca quattro situazioni in cui serve una nuova autorizzazione di viaggio:
 
-- **Un nuovo passaporto.** La CBP afferma che un nuovo passaporto, o qualsiasi modifica ai dati del passaporto, comporta una nuova domanda. Il nostro articolo su come [rinnovare il passaporto prima della scadenza](https://traveldocumentvault.com/it/blog/renew-passport-before-expiry/) spiega cos'altro cambia con un nuovo numero di passaporto.
+- **Un nuovo passaporto.** La CBP afferma che un nuovo passaporto, o qualsiasi modifica ai dati del passaporto, comporta una nuova domanda. Il mio articolo su come [rinnovare il passaporto prima della scadenza](https://traveldocumentvault.com/it/blog/renew-passport-before-expiry/) spiega cos'altro cambia con un nuovo numero di passaporto.
 - **Un cambio di nome.**
 - **Un cambio di paese di cittadinanza.**
 - **Una risposta diversa** a una delle domande di idoneità sì/no della domanda.
@@ -78,7 +78,7 @@ Alcuni [siti di terze parti](https://www.cbp.gov/newsroom/national-media-release
 
 Le normative statunitensi non richiedono di mostrare una pagina ESTA stampata per viaggiare. La CBP consiglia comunque di stamparne una copia per i tuoi archivi, e noi andremmo un passo oltre, conservando l'approvazione anche in un posto accessibile dal telefono. Contiene il numero della domanda e la data di scadenza, le due cose che ti serviranno se dovrai controllare uno stato o pianificare il prossimo viaggio.
 
-## Cosa controlleremmo il giorno in cui prenoti un viaggio negli Stati Uniti
+## Cosa controllerei il giorno in cui prenoti un viaggio negli Stati Uniti
 
 Quattro controlli richiedono pochi minuti:
 
@@ -91,7 +91,7 @@ Quattro controlli richiedono pochi minuti:
 
 [L'approvazione significa che hai i requisiti per viaggiare](https://www.cbp.gov/travel/international-visitors/esta) nell'ambito del programma di esenzione dal visto, non che verrai ammesso, perché quella decisione spetta agli agenti della CBP al tuo arrivo.
 
-**Prima di fare affidamento su questo:** è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione potrebbe essere diversa. Controlliamo quello che pubblichiamo, ma possiamo comunque sbagliare o non essere aggiornati. Se qualcosa qui è importante per i tuoi piani, confermalo con l'autorità competente prima di agire.
+**Prima di fare affidamento su questo:** è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione potrebbe essere diversa. Controllo quello che pubblico, ma posso sbagliare o avere informazioni non aggiornate. Se qualcosa qui è importante per i tuoi piani, confermalo con l'autorità competente prima di agire.
 
 Fonti ufficiali
 

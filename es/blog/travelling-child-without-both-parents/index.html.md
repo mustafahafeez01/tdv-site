@@ -28,7 +28,7 @@ Satisfacer a uno no vincula al otro.
 
 ## Viaja Un Solo Progenitor: Empieza por la Carta de Consentimiento
 
-Si eres el único progenitor que viaja y el otro está vivo, bien de salud y simplemente no participa en este viaje, el documento que la mayoría de las fronteras espera es una carta de consentimiento, y explicamos exactamente qué debe decir, cuándo hay que notarizarla y los errores que hacen que se rechacen estas cartas en nuestra guía completa sobre la [carta de consentimiento para viaje de menores](https://traveldocumentvault.com/es/blog/child-travel-consent-letter/).
+Si eres el único progenitor que viaja y el otro está vivo, bien de salud y simplemente no participa en este viaje, el documento que la mayoría de las fronteras espera es una carta de consentimiento, y explicamos exactamente qué debe decir, cuándo hay que notarizarla y los errores que hacen que se rechacen estas cartas en mi guía completa sobre la [carta de consentimiento para viaje de menores](https://traveldocumentvault.com/es/blog/child-travel-consent-letter/).
 
 Hay dos cosas más, aparte de esa carta, que merece la pena llevar junto a ella. Lleva el certificado de nacimiento de tu hijo, ya que una carta de consentimiento nombra a un niño y a un progenitor, y el certificado de nacimiento es lo que os vincula a ambos, en primer lugar. Algunos países también esperan que la carta refleje [a todas las personas que tienen la responsabilidad parental](https://www.gov.uk/permission-take-child-abroad), no solo al progenitor que figura en el pasaporte, lo que puede incluir a un padrastro o madrastra o a un tutor, según la situación legal de tu familia. Conviene comprobar si esto se aplica a ti con la autoridad de inmigración de tu destino en lugar de darlo por hecho, ya que varía según el país y las circunstancias.
 
@@ -36,7 +36,7 @@ Hay dos cosas más, aparte de esa carta, que merece la pena llevar junto a ella.
 
 La custodia exclusiva no elimina automáticamente la necesidad de consentimiento. Las autoridades canadienses recomiendan llevar una carta de consentimiento siempre que sea posible o seguro, incluso cuando una resolución sobre la responsabilidad parental permite a un solo progenitor decidir sobre los viajes. Si la orden deja al otro progenitor con derechos de visita o contacto, sigue mereciendo la pena llevar una carta suya.
 
-Viaja con la orden, o con una copia certificada de esta. De nada sirve guardada en un archivador en casa. Los agentes que preguntan suelen buscar una respuesta sencilla a una sola cuestión: si este adulto tiene la potestad legal para tomar esta decisión por este niño. Si tu situación de custodia ha cambiado recientemente, nosotros llevaríamos la resolución más reciente.
+Viaja con la orden, o con una copia certificada de esta. De nada sirve guardada en un archivador en casa. Los agentes que preguntan suelen buscar una respuesta sencilla a una sola cuestión: si este adulto tiene la potestad legal para tomar esta decisión por este niño. Si tu situación de custodia ha cambiado recientemente, nosotros llevaría la resolución más reciente.
 
 ## Cuando el otro progenitor ha fallecido: lleva el certificado de defunción
 
@@ -60,7 +60,7 @@ El certificado de nacimiento completo de tu hijo, el que te nombra como progenit
 
 Cuando un abuelo, una tía, un tío o un amigo de la familia viaja con un niño y ninguno de los dos progenitores participa en el viaje, las autoridades canadienses recomiendan el consentimiento de cada persona que no viaje con el niño y tenga la responsabilidad de tomar decisiones sobre él. El formato es el mismo de la [carta de consentimiento](https://traveldocumentvault.com/es/blog/child-travel-consent-letter/) que explicamos en detalle en otra guía, pero quién debe firmar suele depender de quién tenga la responsabilidad parental o de tomar decisiones sobre el niño. Incluye los datos de contacto de cada persona.
 
-El adulto acompañante también debe llevar el certificado de nacimiento del niño y estar preparado para explicar la relación con claridad si se lo preguntan, ya que «amigo de la familia» tiende a generar más preguntas que «abuelo», incluso cuando ambos llevan documentos idénticos. Nosotros también llevaríamos preparados los documentos que pida la aerolínea al facturar.
+El adulto acompañante también debe llevar el certificado de nacimiento del niño y estar preparado para explicar la relación con claridad si se lo preguntan, ya que «amigo de la familia» tiende a generar más preguntas que «abuelo», incluso cuando ambos llevan documentos idénticos. Nosotros también llevaría preparados los documentos que pida la aerolínea al facturar.
 
 ## Si Aun Así Surgen Preguntas
 
@@ -70,7 +70,7 @@ Si aparece un número de teléfono en una carta de consentimiento o en una orden
 
 ## Un Conjunto de Documentos por Cada Situación
 
-Cada situación anterior necesita su propio conjunto pequeño de papeles, y es fácil perder de vista qué documento corresponde a qué viaje una vez que las circunstancias de una familia han cambiado más de una vez. Usa esto como punto de partida, no como sustituto de comprobar los requisitos propios de tu destino, algo que merece la pena hacer siempre, en lugar de suponer que el viaje del año pasado sigue siendo válido, y si alguna vez dudas de qué conjunto te corresponde, nosotros llevaríamos el documento de más antes que dejarlo en casa.
+Cada situación anterior necesita su propio conjunto pequeño de papeles, y es fácil perder de vista qué documento corresponde a qué viaje una vez que las circunstancias de una familia han cambiado más de una vez. Usa esto como punto de partida, no como sustituto de comprobar los requisitos propios de tu destino, algo que merece la pena hacer siempre, en lugar de suponer que el viaje del año pasado sigue siendo válido, y si alguna vez dudas de qué conjunto te corresponde, nosotros llevaría el documento de más antes que dejarlo en casa.
 
 | Situación | Documentos que llevar |
 |---|---|
@@ -80,9 +80,9 @@ Cada situación anterior necesita su propio conjunto pequeño de papeles, y es f
 | Apellido distinto al de tu hijo | Certificado de nacimiento completo del niño, certificado de matrimonio o divorcio si procede |
 | Viaja un abuelo, familiar o tutor, ningún progenitor está presente | Carta de consentimiento firmada por cada persona que no viaje con el niño y tenga responsabilidad parental o de tomar decisiones sobre él, certificado de nacimiento del niño, cualquier resolución judicial pertinente |
 
-Nuestra [lista de verificación de documentos de viaje](https://traveldocumentvault.com/es/blog/travel-document-checklist/) cubre qué llevar más allá de esta situación concreta, y nuestra guía para [organizar los documentos de viaje de la familia](https://traveldocumentvault.com/es/blog/how-to-organise-family-travel-documents/) explica cómo mantener ordenados los papeles de cada miembro de la familia entre viaje y viaje, no solo el que estás preparando ahora. Sea cual sea el conjunto que se aplique a tu familia, reúnelo hoy: combina cada documento de la tabla de arriba con el certificado de nacimiento de tu hijo y guarda el conjunto completo en un solo lugar antes de reservar tu próximo viaje.
+Nuestra [lista de verificación de documentos de viaje](https://traveldocumentvault.com/es/blog/travel-document-checklist/) cubre qué llevar más allá de esta situación concreta, y mi guía para [organizar los documentos de viaje de la familia](https://traveldocumentvault.com/es/blog/how-to-organise-family-travel-documents/) explica cómo mantener ordenados los papeles de cada miembro de la familia entre viaje y viaje, no solo el que estás preparando ahora. Sea cual sea el conjunto que se aplique a tu familia, reúnelo hoy: combina cada documento de la tabla de arriba con el certificado de nacimiento de tu hijo y guarda el conjunto completo en un solo lugar antes de reservar tu próximo viaje.
 
-**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Revisamos lo que publicamos, y aun así podemos equivocarnos o quedarnos desactualizados. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
+**Antes de fiarte de esto:** es un blog, no una fuente oficial. Las reglas y los detalles cambian, y tu situación puede ser distinta. Compruebo lo que publico, pero puedo equivocarme o la información puede quedarse desactualizada. Si algo de esto importa para tus planes, confírmalo con la autoridad correspondiente antes de actuar.
 
 Fuentes oficiales
 
@@ -101,7 +101,7 @@ Si el otro progenitor ha fallecido y solo tú tienes la responsabilidad de tomar
 
 ### ¿Puede mi hijo viajar al extranjero con sus abuelos u otro familiar?
 
-Sí, siempre que se cumplan las normas aplicables. Las autoridades canadienses recomiendan el consentimiento de cada persona que no viaje con el niño y tenga la responsabilidad de tomar decisiones sobre él. El adulto acompañante también debe llevar los datos de contacto de cada una y una copia del certificado de nacimiento del niño. Nosotros también llevaríamos preparados los documentos que pida la aerolínea.
+Sí, siempre que se cumplan las normas aplicables. Las autoridades canadienses recomiendan el consentimiento de cada persona que no viaje con el niño y tenga la responsabilidad de tomar decisiones sobre él. El adulto acompañante también debe llevar los datos de contacto de cada una y una copia del certificado de nacimiento del niño. Nosotros también llevaría preparados los documentos que pida la aerolínea.
 
 ### ¿Un apellido distinto al de mi hijo causará problemas en el aeropuerto?
 

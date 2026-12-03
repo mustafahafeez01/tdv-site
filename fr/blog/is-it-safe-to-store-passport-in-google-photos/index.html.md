@@ -89,7 +89,7 @@ Si vous êtes un utilisateur iPhone, activer **Advanced Data Protection dans iCl
 
 Si vous souhaitez avoir une copie numérique de passeport à portée de main quand vous voyagez — comme sauvegarde si votre passeport physique est perdu ou volé — il existe des options qui vous donnent une véritable sécurité sans beaucoup d'inconvénients.
 
-Deux choses méritent d'être distinguées d'emblée : garder une copie pour votre propre usage, et s'attendre à ce qu'elle soit acceptée comme pièce d'identité. Ce n'est pas la même chose, et notre article sur [où une copie numérique de passeport est acceptée](https://traveldocumentvault.com/fr/blog/digital-passport-copy-valid/) précise où se situe la limite.
+Deux choses méritent d'être distinguées d'emblée : garder une copie pour votre propre usage, et s'attendre à ce qu'elle soit acceptée comme pièce d'identité. Ce n'est pas la même chose, et mon article sur [où une copie numérique de passeport est acceptée](https://traveldocumentvault.com/fr/blog/digital-passport-copy-valid/) précise où se situe la limite.
 
 **Gestionnaires de mots de passe chiffrés**
 
@@ -117,7 +117,11 @@ Pour une vision plus large de l'organisation et de la sécurité de vos document
 
 Ouvrez dès aujourd'hui les paramètres de sécurité de votre compte Google, activez l'authentification à deux facteurs si ce n'est pas déjà fait, et remplacez tout mot de passe que vous utilisez ailleurs. C'est le changement le plus susceptible de garder ce scan, et tout le reste de votre compte, hors de portée de quelqu'un d'autre.
 
-**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Nous vérifions ce que nous publions, et nous pouvons quand même nous tromper ou être dépassés. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
+Le dossier verrouillé de Google Photos sur Android masque les éléments dans la grille principale. Vérifiez le réglage de sauvegarde de ce dossier avant de compter sur une copie après la perte du téléphone. [Google Photos](https://support.google.com/photos/answer/10694388?hl=en)
+
+[Comparer les applications de documents de voyage](https://traveldocumentvault.com/fr/compare/)
+
+**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Je vérifie ce que je publie, avec un risque d’erreur ou d’information périmée. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
 
 ## Questions fréquemment posées
 

@@ -98,7 +98,7 @@ Les agents frontaliers peuvent toujours demander l'un de ces documents à l'arri
 
 La tâche concrète du jour : sortez votre passeport et vérifiez-le par rapport à la règle de validité vue plus haut ; chaque demandeur doit régler ce point avant tout le reste de cette liste.
 
-**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Nous vérifions ce que nous publions, et nous pouvons quand même nous tromper ou être dépassés. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
+**Avant de vous y fier :** c'est un blog, pas une source officielle. Les règles et les détails changent, et votre situation peut être différente. Je vérifie ce que je publie, avec un risque d’erreur ou d’information périmée. Si un point compte pour vos projets, confirmez-le auprès de l'autorité compétente avant d'agir.
 
 Sources officielles
 

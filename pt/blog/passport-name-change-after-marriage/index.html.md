@@ -52,13 +52,13 @@ Há ainda um segundo obstáculo com os vistos. O GOV.UK diz que alguns países n
 
 ## Para uma lua de mel logo a seguir ao casamento, manteríamos o nome atual
 
-A nossa opinião: se a lua de mel for poucas semanas depois do casamento, reserve-a com o nome do passaporte atual, viaje com esse passaporte e peça o novo nome quando estiver em casa. Casar não torna o passaporte atual inválido, e uma reserva com o nome atual coincide com ele.
+A minha opinião: se a lua de mel for poucas semanas depois do casamento, reserve-a com o nome do passaporte atual, viaje com esse passaporte e peça o novo nome quando estiver em casa. Casar não torna o passaporte atual inválido, e uma reserva com o nome atual coincide com ele.
 
 Nesta ordem, nunca fica sem um passaporte utilizável nos dias que antecedem o casamento, e evita o documento com data posterior e a questão dos vistos que ele levanta. Evita também a armadilha de que o GOV.UK avisa: uma reserva feita com um nome novo para um passaporte que ainda não existe e que não terá o mesmo número do antigo.
 
 Pedir cedo continua a fazer sentido para alguns casais. Se a viagem for daqui a meses, não precisar de visto com antecedência e quiser ver lá o nome novo, o caminho do passaporte com data posterior leva-o até lá. Só reserve quando tiver o passaporte na mão.
 
-Se o seu apelido passar a ser diferente do dos seus filhos depois do casamento, isso é comum nas fronteiras e costuma ser fácil de explicar. O nosso guia sobre [viajar com uma criança sem os dois pais](https://traveldocumentvault.com/pt/blog/travelling-child-without-both-parents/) explica o que levar.
+Se o seu apelido passar a ser diferente do dos seus filhos depois do casamento, isso é comum nas fronteiras e costuma ser fácil de explicar. O meu guia sobre [viajar com uma criança sem os dois pais](https://traveldocumentvault.com/pt/blog/travelling-child-without-both-parents/) explica o que levar.
 
 Fontes oficiais
 

@@ -106,7 +106,7 @@ Eine letzte Anmerkung zu den Erwartungen. Backup ist eine Sicherheitsebene und g
 
 Nichts davon ist dramatisch, und genau das ist der Sinn. Familien, die mit einem gestohlenen Telefon im Ausland gut zurechtkommen, sind so gut wie nie diejenigen, die brillant reagiert haben. Es sind die, die zwei Wochen zuvor zwanzig unauffällige Minuten am Küchentisch verbracht haben. Falls Sie das noch nicht erledigt haben, richten Sie Ihr Backup heute ein und notieren Sie, wo der Wiederherstellungscode liegt.
 
-**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Wir prüfen, was wir veröffentlichen, und können trotzdem falsch liegen oder veraltet sein. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
+**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Ich prüfe, was ich veröffentliche. Trotzdem können sich Fehler einschleichen oder Angaben veralten. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
 
 Offizielle Quellen
 

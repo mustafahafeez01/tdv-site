@@ -52,13 +52,13 @@ TripCase bundtede flere forskellige opgaver i én gratis app. Ingen nuværende a
 
 ![Diagram over TripCases fire opgaver efter lukningen 1. april 2025: flyadvarsler til Flighty, rejseplan til TripIt, dokumenter til Travel Document Vault, deling af rejse til en delt mappe](https://traveldocumentvault.com/blog/tripcase-alternative/tripcase-timeline-alternatives-da.jpg) Erstatningskortet i overblik: fire opgaver, fire værktøjer, der hver gør én ting godt.
 
-| Opgaven | Hvad TripCase gjorde | Bedste erstatning nu | Pris |
+| Opgaven | Hvad TripCase gjorde | Mulig erstatning | Pris |
 |---|---|---|---|
-| Flyalarmer | Forsinkelser og gateændringer i realtid | Flighty | Gratis niveau; betalt abonnement tilgængeligt |
-| Aflæsning af bookingmails til rejseplan | Videresend en bekræftelse, rejsen bygger sig selv | TripIt eller Tripsy | TripIt har et gratis niveau; tjek deres side for aktuel Pro-pris |
-| Rejsens tidslinje | Ét kronologisk overblik pr. rejse | TripIt | Inkluderet ovenfor |
-| Opbevaring af rejsedokumenter | Document Vault: pas, visa, boardingkort | Travel Document Vault | Engangskøb, intet abonnement |
-| Rejsedeling | Følgere kunne se din aktuelle rejseplan | TripIt-deling (tjek hvilket abonnement), eller en delt mappe | Varierer efter abonnement |
+| Flyalarmer | Forsinkelser og gateændringer i realtid | [Flighty (iPhone)](https://apps.apple.com/us/app/flighty-live-flight-tracker/id1358823008) | Gratis flysporing i realtid. Pushbeskeder er en del af Flighty Pro. |
+| Aflæsning af bookingmails til rejseplan | Videresend en bekræftelse, rejsen bygger sig selv | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) eller [Tripsy (iPhone)](https://apps.apple.com/us/app/tripsy-travel-planner/id1429967544) | [TripIt Free / Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) |
+| Rejsens tidslinje | Ét kronologisk overblik pr. rejse | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000243036-supported-booking-sites) | Inkluderet ovenfor |
+| Opbevaring af rejsedokumenter | Document Vault: pas, visa, boardingkort | Travel Document Vault | Gratis at komme i gang. Pro på livstid er et engangskøb. |
+| Rejsedeling | Følgere kunne se din aktuelle rejseplan | [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-)-deling (tjek hvilket abonnement), eller en delt mappe | Varierer efter abonnement |
 
 Flyalarmer og rejseplan-aflæsning er bekvemmeligheder – reelt nyttige sådan nogle – og de hører hjemme i skyen, fordi de kun betyder noget, mens en rejse er i gang. Dokumentopbevaring er derimod anderledes: det er den ene opgave, hvor tabt adgang faktisk koster dig noget, du ikke kan omlægge.
 
@@ -78,7 +78,11 @@ TripCase er væk, og dens funktioner er spredt ud over andre apps nu. Men der er
 
 Start med et enkelt tjek i dag: hvor ligger hver scanning af dit pas, hvert visum-PDF, hvert barns ID lige nu, og hvad sker der med det, hvis tjenesten forsvinder med få måneders varsel? Vores [tjekliste til rejsedokumenter](https://traveldocumentvault.com/da/blog/travel-document-checklist/) er et praktisk sted at starte.
 
-**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Vi kontrollerer det, vi udgiver, og vi kan stadig tage fejl eller være forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
+TripIt Pro giver flybeskeder i realtid og påmindelser om pasfornyelse. [TripIt Pro](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-)
+
+[Sammenlign apps til rejsedokumenter](https://traveldocumentvault.com/da/compare/)
+
+**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Jeg tjekker det, jeg udgiver, men oplysninger kan stadig være forkerte eller forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
 
 ## Ofte stillede spørgsmål
 

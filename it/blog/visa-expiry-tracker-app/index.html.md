@@ -75,9 +75,9 @@ Visto quanto sopra, una buona app per la scadenza dei visti deve fare più di un
 4. **Per Schengen, tieni un registro delle date di ingresso e di uscita.** Usa il calcolatore ufficiale della Commissione Europea per controllare i giorni che ti restano prima di ogni viaggio che segue di poco uno precedente a Schengen.
 5. **Imposta un promemoria con largo anticipo sulla data limite di soggiorno.** Ti dà il tempo di organizzare la partenza senza fretta, soprattutto se i trasporti verso la tua destinazione sono pochi.
 
-Controlla oggi la scadenza del tuo passaporto rispetto alle date del visto. Anche un visto valido non ti fa passare la frontiera se il passaporto scade troppo presto dopo la partenza prevista, ed è proprio la discordanza che spiega la nostra guida alla [regola del passaporto di 6 mesi](https://traveldocumentvault.com/it/blog/passport-expiry-6-month-rule/).
+Controlla oggi la scadenza del tuo passaporto rispetto alle date del visto. Anche un visto valido non ti fa passare la frontiera se il passaporto scade troppo presto dopo la partenza prevista, ed è proprio la discordanza che spiega la mia guida alla [regola del passaporto di 6 mesi](https://traveldocumentvault.com/it/blog/passport-expiry-6-month-rule/).
 
-**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controlliamo quello che pubblichiamo, e possiamo comunque sbagliare o essere superati. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
+**Prima di farci affidamento:** questo è un blog, non una fonte ufficiale. Le regole e i dettagli cambiano, e la tua situazione può essere diversa. Controllo quello che pubblico, ma posso sbagliare o avere informazioni non aggiornate. Se qualcosa qui conta per i tuoi programmi, confermalo con l'autorità competente prima di agire.
 
 Fonti ufficiali
 
