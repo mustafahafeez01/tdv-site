@@ -33,6 +33,22 @@ No venture capital backing, no shareholders, no ad networks - just a parent who 
 
 [Read the full story →](https://traveldocumentvault.com/blog/why-i-built-travel-document-vault/)
 
+## How Travel Document Vault works
+
+Keep a copy and its expiry date together. Before you travel, you can see what needs renewing and find the copy on your phone.
+
+### Add a document
+
+Scan it in the app, or import a photo or PDF you already have.
+
+### Confirm the expiry date
+
+Check any date the app finds, or enter it yourself. The app schedules reminders from the date you save.
+
+### Find your copy offline
+
+Open your encrypted copy without a signal. With Pro, link documents to trips and organise them by traveller.
+
 ## Sound Familiar?
 
 You're not the only one who's been here.
@@ -312,32 +328,6 @@ Reminders before you need them
 
 ![Expiry reminders showing upcoming renewal dates months in advance](https://traveldocumentvault.com/assets/images/why-us-phones/04.webp)
 
-## Three Steps. That's It.
-
-Scan. Set. Forget.
-
-1
-
-### Scan or Import
-
-Open the camera, use the guided overlay, and capture your document. Or import an existing one from your photo library.
-
-The app reads the expiry date when it can - you confirm it or type it in.
-
-2
-
-### Set the Expiry and Forget
-
-The app schedules cascading reminders automatically.
-
-Passports start eight months out. IDs, visas, insurance and other documents start three months out, with reminders through expiry day and afterwards.
-
-3
-
-### Always Ready When You Need It
-
-At immigration, filling forms, applying for visas. Your documents are organised, searchable, and always on your phone.
-
 ## Built for Travellers
 
 Store document copies and expiry dates in one place, with reminders on by default.
@@ -350,8 +340,6 @@ Store document copies and expiry dates in one place, with reminders on by defaul
 - **Budget-aware purchasers:** Avoid subscriptions. Pay a simple, one-time fee rather than renting your own data.
 
 ## Quick Answers
-
-The questions we hear most often.
 
 What happens if I lose my phone? Your documents are encrypted on your device. The local key stays in secure storage and is excluded from ordinary phone backups. A vault export includes a password-encrypted copy of that key. A regular phone backup reinstalls the app but cannot restore your documents. Pro cloud backup restores with your recovery code on a supported phone on the same platform, using the same cloud account. Or use the free vault export and import. Restoring or importing replaces the local vault. Does it work without internet? Completely. The app stores everything on your device and needs no internet connection for everyday use. Reminders and locally saved document viewing work offline. OCR processing runs on your device. Is my data really safe? Your documents are encrypted with AES-256-GCM on your device, and the key is held in your phone's secure key storage, never included in a phone backup. There is no account to create and no Travel Document Vault server that holds your documents. If you turn on optional cloud backup (Pro), your vault is encrypted on your phone before upload and goes to your own iCloud or Google Drive, sealed with a recovery code only you hold. The design means I cannot read your data, and neither can Apple or Google - you can check the privacy model yourself on the [Privacy Verification page](https://traveldocumentvault.com/privacy-verification/). PIN lock and biometric lock (Face ID/Touch ID) are both free. Is it really a one-time purchase? Yes. Pro is a one-time purchase, no subscription. Each country's price is set locally, and the store shows yours before you pay.* No recurring charges and no "your trial is ending" emails. The free tier is genuinely free - 1 profile, 5 documents, all core features including OCR and reminders.
 

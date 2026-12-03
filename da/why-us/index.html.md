@@ -33,6 +33,22 @@ Ingen venturekapital, ingen aktionærer, ingen annoncenetværk - bare en foræld
 
 [Læs hele historien →](https://traveldocumentvault.com/da/blog/why-i-built-travel-document-vault/)
 
+## Sådan fungerer Travel Document Vault
+
+Gem kopien sammen med udløbsdatoen. Før du rejser, kan du se, hvad der skal fornyes, og finde kopien på telefonen.
+
+### Tilføj et dokument
+
+Scan det i appen, eller importér et foto eller en PDF, du allerede har.
+
+### Bekræft udløbsdatoen
+
+Tjek den dato, appen finder, eller indtast den selv. Appen planlægger påmindelser ud fra den dato, du gemmer.
+
+### Find kopien offline
+
+Åbn den krypterede kopi uden signal. Med Pro kan du knytte dokumenter til rejser og organisere dem efter rejsende.
+
 ## Lyder det bekendt?
 
 Du er ikke den eneste, der har stået der.
@@ -312,32 +328,6 @@ Påmindelser, før du har brug for dem
 
 ![Udløbspåmindelser, der viser kommende fornyelsesdatoer måneder i forvejen](https://traveldocumentvault.com/assets/images/why-us-phones/04.webp)
 
-## Tre trin. Det er det hele.
-
-Scan. Indstil. Glem.
-
-1
-
-### Scan eller importer
-
-Åbn kameraet, brug guiden på skærmen, og tag et billede af dit dokument. Eller importer et eksisterende fra dit fotobibliotek.
-
-Appen aflæser udløbsdatoen, når den kan - du bekræfter den eller skriver den ind.
-
-2
-
-### Angiv udløbsdatoen, og glem det
-
-Appen planlægger automatisk påmindelser, der trapper ned.
-
-Pas starter otte måneder før. ID-kort, visa, forsikring og andre dokumenter starter tre måneder før, med påmindelser frem til udløbsdagen og bagefter.
-
-3
-
-### Altid klar, når du har brug for det
-
-I paskontrollen, når du udfylder blanketter eller søger visum. Dine dokumenter er organiseret, søgbare og altid på din telefon.
-
 ## Bygget til rejsende
 
 Gem dokumentkopier og udløbsdatoer ét sted, med påmindelser slået til som standard.
@@ -350,8 +340,6 @@ Gem dokumentkopier og udløbsdatoer ét sted, med påmindelser slået til som st
 - **Prisbevidste købere:** Undgå abonnementer. Betal én gang i stedet for at leje adgang til dine egne data.
 
 ## Hurtige svar
-
-De spørgsmål, vi oftest får.
 
 Hvad sker der, hvis jeg mister min telefon? Dine dokumenter er krypteret på din enhed. Den lokale nøgle ligger i sikker lagring og er udeladt af almindelige telefonbackups. Eksportfilen indeholder en adgangskodekrypteret kopi af den nøgle. En almindelig telefonbackup geninstallerer appen, men kan ikke gendanne dine dokumenter. Pro cloud-backup gendannes med din gendannelseskode på en understøttet telefon på samme platform med den samme cloud-konto. Eller eksportér og importér din boks gratis. Gendannelse eller import erstatter den lokale boks. Virker den uden internet? Fuldstændig. Appen gemmer alt på din enhed og kræver ingen internetforbindelse til daglig brug. Påmindelser og visning af lokalt gemte dokumenter virker offline. OCR-behandlingen kører på din enhed. Er mine data virkelig sikre? Dine dokumenter krypteres med AES-256-GCM på din enhed, og nøglen opbevares i telefonens sikre nøglelager og kommer aldrig med i en telefonbackup. Der er ingen konto at oprette og ingen Travel Document Vault-server, der opbevarer dine dokumenter. Slår du den valgfri cloud-backup til (Pro), krypteres din boks på telefonen før upload og sendes til din egen iCloud eller Google Drive, forseglet med en gendannelseskode, som kun du har. Designet betyder, at jeg ikke kan læse dine data, og det kan Apple og Google heller ikke - du kan selv tjekke privatlivsmodellen på [siden om privatlivsverifikation](https://traveldocumentvault.com/da/privacy-verification/). PIN-lås og biometrisk lås (Face ID/Touch ID) er begge gratis. Er det virkelig et engangskøb? Ja. Pro er et engangskøb, intet abonnement. Prisen fastsættes lokalt for hvert land, og butikken viser din pris, før du betaler.* Ingen løbende betaling og ingen mails om, at din prøveperiode udløber. Gratisversionen er reelt gratis - 1 profil, 5 dokumenter og alle kernefunktioner, inklusive OCR og påmindelser.
 

@@ -33,6 +33,22 @@ Nessun finanziamento da venture capital, nessun azionista, nessuna rete pubblici
 
 [Leggi la storia completa →](https://traveldocumentvault.com/it/blog/why-i-built-travel-document-vault/)
 
+## Come funziona Travel Document Vault
+
+Tieni insieme la copia e la sua data di scadenza. Prima di partire puoi vedere cosa va rinnovato e ritrovare la copia sul telefono.
+
+### Aggiungi un documento
+
+Scansionalo nell’app o importa una foto o un PDF che hai già.
+
+### Conferma la data di scadenza
+
+Controlla la data rilevata dall’app o inseriscila tu. L’app imposta i promemoria in base alla data salvata.
+
+### Ritrova la copia offline
+
+Apri la copia cifrata anche senza segnale. Con Pro, collega i documenti ai viaggi e ordinali per viaggiatore.
+
 ## Ti suona familiare?
 
 Non sei il solo a esserci passato.
@@ -312,32 +328,6 @@ Promemoria prima che ti servano
 
 ![Promemoria di scadenza con le prossime date di rinnovo, con mesi di anticipo](https://traveldocumentvault.com/assets/images/why-us-phones/04.webp)
 
-## Tre passaggi. Tutto qui.
-
-Scansiona. Imposta. Dimentica.
-
-1
-
-### Scansiona o importa
-
-Apri la fotocamera, usa la sovrimpressione guidata e acquisisci il documento. Oppure importane uno esistente dalla tua libreria foto.
-
-L’app legge la data di scadenza quando riesce: tu la confermi o la inserisci.
-
-2
-
-### Imposta la scadenza e non pensarci più
-
-L’app programma automaticamente i promemoria a cascata.
-
-Per i passaporti iniziano otto mesi prima. Per carte d’identità, visti, assicurazioni e altri documenti iniziano tre mesi prima, con promemoria fino al giorno della scadenza e anche dopo.
-
-3
-
-### Sempre pronti quando ti servono
-
-All’immigrazione, mentre compili moduli, quando richiedi un visto. I tuoi documenti sono organizzati, ricercabili e sempre sul tuo telefono.
-
 ## Pensata per chi viaggia
 
 Conserva copie dei documenti e date di scadenza in un unico posto, con i promemoria attivi per impostazione predefinita.
@@ -350,8 +340,6 @@ Conserva copie dei documenti e date di scadenza in un unico posto, con i promemo
 - **Chi vuole evitare abbonamenti:** Niente abbonamenti. Paghi una volta sola, senza complicazioni, invece di affittare i tuoi stessi dati.
 
 ## Risposte rapide
-
-Le domande che riceviamo più spesso.
 
 Cosa succede se perdo il telefono? I tuoi documenti sono crittografati sul dispositivo. La chiave locale resta nell’archivio sicuro ed è esclusa dai normali backup del telefono. L’esportazione del caveau include una copia di quella chiave protetta da password. Un normale backup del telefono reinstalla l’app ma non può ripristinare i documenti. Il backup cloud Pro si ripristina con il tuo codice di recupero su un telefono supportato della stessa piattaforma, usando lo stesso account cloud. In alternativa, usa l’esportazione del caveau e l’importazione del backup, entrambe gratuite. Il ripristino o l’importazione sostituisce il caveau locale. Funziona senza internet? Sì, del tutto. L’app conserva tutto sul tuo dispositivo e non richiede una connessione a internet nell’uso quotidiano. I promemoria e la consultazione dei documenti salvati in locale funzionano offline. L’elaborazione OCR avviene sul dispositivo. I miei dati sono davvero al sicuro? I tuoi documenti sono crittografati con AES-256-GCM sul dispositivo e la chiave è custodita nell’archivio sicuro delle chiavi del telefono, mai inclusa in un backup del telefono. Non c’è alcun account da creare né un server di Travel Document Vault che conservi i tuoi documenti. Se attivi il backup cloud facoltativo (Pro), il tuo vault viene crittografato sul telefono prima del caricamento e va sul tuo iCloud o Google Drive, sigillato con un codice di recupero che possiedi solo tu. Per come è progettata, io non posso leggere i tuoi dati, e nemmeno Apple o Google: puoi verificare tu stesso il modello di privacy nella [pagina di verifica della privacy](https://traveldocumentvault.com/it/privacy-verification/). Il blocco con PIN e il blocco biometrico (Face ID/Touch ID) sono entrambi gratuiti. È davvero un acquisto una tantum? Sì. Pro è un acquisto una tantum, senza abbonamento. Il prezzo di ogni paese viene fissato a livello locale e lo store ti mostra il tuo prezzo prima del pagamento.* Nessun addebito ricorrente, nessuna email del tipo «la tua prova sta per scadere». Il piano gratuito è davvero gratuito: 1 profilo, 5 documenti e tutte le funzioni principali, inclusi OCR e promemoria.
 

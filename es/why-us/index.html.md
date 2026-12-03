@@ -33,6 +33,22 @@ Sin capital riesgo, sin accionistas, sin redes publicitarias: solo un padre hart
 
 [Lee la historia completa →](https://traveldocumentvault.com/es/blog/why-i-built-travel-document-vault/)
 
+## Cómo funciona Travel Document Vault
+
+Guarda la copia y su fecha de caducidad juntas. Antes de viajar puedes comprobar qué toca renovar y encontrar la copia en tu móvil.
+
+### Añade un documento
+
+Escanéalo en la aplicación o importa una foto o un PDF que ya tengas.
+
+### Confirma la fecha de caducidad
+
+Revisa la fecha que detecte la aplicación o introdúcela tú. La aplicación programa los recordatorios a partir de la fecha guardada.
+
+### Encuentra la copia sin conexión
+
+Abre la copia cifrada sin cobertura. Con Pro, vincula documentos a tus viajes y organízalos por viajero.
+
 ## ¿Te suena?
 
 No eres el único al que le ha pasado.
@@ -312,32 +328,6 @@ Recordatorios antes de que los necesites
 
 ![Avisos de caducidad con las próximas fechas de renovación con meses de antelación](https://traveldocumentvault.com/assets/images/why-us-phones/04.webp)
 
-## Tres pasos. Nada más.
-
-Escanea. Configura. Olvídate.
-
-1
-
-### Escanea o importa
-
-Abre la cámara, usa la guía en pantalla y captura tu documento. O importa uno que ya tengas en tu fototeca.
-
-La app lee la fecha de caducidad cuando puede; tú la confirmas o la escribes.
-
-2
-
-### Pon la fecha de caducidad y olvídate
-
-La app programa automáticamente recordatorios escalonados.
-
-Los pasaportes empiezan ocho meses antes. Los documentos de identidad, visados, seguros y demás documentos empiezan tres meses antes, con recordatorios hasta el día de la caducidad y después.
-
-3
-
-### Siempre listos cuando los necesitas
-
-En inmigración, al rellenar formularios, al pedir un visado. Tus documentos están ordenados, se pueden buscar y siempre van en tu teléfono.
-
 ## Pensada para viajeros
 
 Guarda copias de tus documentos y sus fechas de caducidad en un solo lugar, con los recordatorios activados por defecto.
@@ -350,8 +340,6 @@ Guarda copias de tus documentos y sus fechas de caducidad en un solo lugar, con 
 - **Quienes miran bien cada gasto:** Olvídate de las suscripciones. Paga una sola vez en lugar de alquilar el acceso a tus propios datos.
 
 ## Respuestas rápidas
-
-Las preguntas que más nos hacen.
 
 ¿Qué pasa si pierdo el teléfono? Tus documentos se cifran en tu dispositivo. La clave local se queda en el almacenamiento seguro y no se incluye en las copias de seguridad normales del teléfono. La exportación de la bóveda incluye una copia de esa clave cifrada con contraseña. Una copia de seguridad normal del teléfono reinstala la app, pero no puede restaurar tus documentos. La copia en la nube de Pro se restaura con tu código de recuperación en un teléfono compatible de la misma plataforma, con la misma cuenta en la nube. También puedes exportar e importar la bóveda gratis. Al restaurar o importar se sustituye la bóveda local. ¿Funciona sin internet? Por completo. La app lo guarda todo en tu dispositivo y no necesita conexión a internet para el uso diario. Los recordatorios y la consulta de los documentos guardados en el dispositivo funcionan sin conexión. El OCR se procesa en tu dispositivo. ¿Mis datos están seguros de verdad? Tus documentos se cifran con AES-256-GCM en tu dispositivo, y la clave se guarda en el almacén seguro de claves de tu teléfono, nunca en una copia de seguridad del teléfono. No hay que crear ninguna cuenta y no existe ningún servidor de Travel Document Vault que guarde tus documentos. Si activas la copia de seguridad opcional en la nube (Pro), tu bóveda se cifra en tu teléfono antes de subirse y va a tu propio iCloud o Google Drive, sellada con un código de recuperación que solo tienes tú. Por diseño, yo no puedo leer tus datos, y Apple y Google tampoco. Puedes comprobar tú mismo el modelo de privacidad en la [página de verificación de privacidad](https://traveldocumentvault.com/es/privacy-verification/). El bloqueo con PIN y el bloqueo biométrico (Face ID/Touch ID) son gratis. ¿De verdad es una compra única? Sí. Pro es una compra única, sin suscripción. Cada país tiene su propio precio, fijado localmente, y la tienda te muestra el tuyo antes de pagar.* Sin cargos periódicos ni correos de «tu prueba está a punto de terminar». La versión gratuita es gratis de verdad: 1 perfil, 5 documentos y todas las funciones básicas, incluidos el OCR y los recordatorios.
 

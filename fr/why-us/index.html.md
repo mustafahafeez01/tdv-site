@@ -33,6 +33,22 @@ Pas de capital-risque, pas d’actionnaires, pas de régies publicitaires : just
 
 [Lire toute l’histoire →](https://traveldocumentvault.com/fr/blog/why-i-built-travel-document-vault/)
 
+## Comment fonctionne Travel Document Vault
+
+Conservez une copie et sa date d’expiration au même endroit. Avant de partir, vous pouvez voir ce qu’il faut renouveler et retrouver la copie sur votre téléphone.
+
+### Ajoutez un document
+
+Numérisez-le dans l’application ou importez une photo ou un PDF que vous avez déjà.
+
+### Confirmez la date d’expiration
+
+Vérifiez la date détectée par l’application ou saisissez-la vous-même. Les rappels sont programmés d’après la date enregistrée.
+
+### Retrouvez la copie hors connexion
+
+Ouvrez votre copie chiffrée sans connexion. Avec Pro, associez les documents à vos voyages et classez-les par voyageur.
+
 ## Cela vous dit quelque chose ?
 
 Vous n’êtes pas le seul à être passé par là.
@@ -312,32 +328,6 @@ Des rappels avant d’en avoir besoin
 
 ![Rappels d’expiration montrant les prochaines dates de renouvellement des mois à l’avance](https://traveldocumentvault.com/assets/images/why-us-phones/04.webp)
 
-## Trois étapes. C’est tout.
-
-Scannez. Réglez. Oubliez.
-
-1
-
-### Scannez ou importez
-
-Ouvrez l’appareil photo, suivez le cadre de guidage et capturez votre document. Ou importez-en un depuis votre photothèque.
-
-L’application lit la date d’expiration quand c’est possible : vous la confirmez ou la saisissez.
-
-2
-
-### Indiquez l’expiration, puis n’y pensez plus
-
-L’application programme automatiquement des rappels en cascade.
-
-Pour les passeports, les rappels commencent huit mois avant. Pour les pièces d’identité, visas, assurances et autres documents, trois mois avant, avec des rappels jusqu’au jour de l’expiration et après.
-
-3
-
-### Toujours prêts quand vous en avez besoin
-
-À l’immigration, en remplissant des formulaires, en demandant un visa. Vos documents sont organisés, faciles à retrouver et toujours sur votre téléphone.
-
 ## Pensée pour les voyageurs
 
 Réunissez copies de documents et dates d’expiration au même endroit, avec des rappels activés par défaut.
@@ -350,8 +340,6 @@ Réunissez copies de documents et dates d’expiration au même endroit, avec de
 - **Acheteurs attentifs à leur budget :** Évitez les abonnements. Payez une seule fois plutôt que de louer l’accès à vos propres données.
 
 ## Réponses rapides
-
-Les questions que l’on nous pose le plus souvent.
 
 Que se passe-t-il si je perds mon téléphone ? Vos documents sont chiffrés sur votre appareil. La clé locale reste dans le stockage sécurisé et n’est pas incluse dans les sauvegardes ordinaires du téléphone. L’exportation du coffre inclut une copie de cette clé, chiffrée par mot de passe. Une sauvegarde ordinaire du téléphone réinstalle l’application mais ne peut pas restaurer vos documents. La sauvegarde cloud Pro se restaure avec votre code de récupération, sur un téléphone compatible de la même plateforme et avec le même compte cloud. Vous pouvez aussi utiliser l’exportation et l’importation gratuites du coffre. Une restauration ou un import remplace le coffre local. Fonctionne-t-elle sans Internet ? Entièrement. L’application conserve tout sur votre appareil et n’a pas besoin de connexion Internet au quotidien. Les rappels et la consultation des documents enregistrés localement fonctionnent hors ligne. Le traitement OCR s’effectue sur votre appareil. Mes données sont-elles vraiment en sécurité ? Vos documents sont chiffrés avec AES-256-GCM sur votre appareil, et la clé est conservée dans le stockage sécurisé des clés du téléphone, jamais incluse dans une sauvegarde du téléphone. Aucun compte à créer, aucun serveur Travel Document Vault qui détient vos documents. Si vous activez la sauvegarde cloud facultative (Pro), votre coffre est chiffré sur votre téléphone avant l’envoi, puis rejoint votre propre iCloud ou Google Drive, scellé par un code de récupération que vous seul détenez. Par conception, je ne peux pas lire vos données, pas plus qu’Apple ou Google, et vous pouvez vérifier vous-même ce modèle de confidentialité sur la [page de vérification de la confidentialité](https://traveldocumentvault.com/fr/privacy-verification/). Le verrouillage par PIN et le verrouillage biométrique (Face ID/Touch ID) sont tous deux gratuits. S’agit-il vraiment d’un achat unique ? Oui. Pro s’achète une seule fois, sans abonnement. Le prix est fixé localement pour chaque pays, et la boutique vous affiche le vôtre avant l’achat.* Aucun prélèvement récurrent, aucun e-mail « votre essai se termine ». La version gratuite est vraiment gratuite : 1 profil, 5 documents et toutes les fonctionnalités essentielles, OCR et rappels compris.
 

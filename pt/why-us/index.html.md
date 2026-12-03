@@ -33,6 +33,22 @@ Sem capital de risco, sem acionistas, sem redes de publicidade - apenas um pai q
 
 [Leia a história completa →](https://traveldocumentvault.com/pt/blog/why-i-built-travel-document-vault/)
 
+## Como funciona a Travel Document Vault
+
+Guarde a cópia e a data de validade no mesmo sítio. Antes de viajar, veja o que precisa de renovar e encontre a cópia no telemóvel.
+
+### Adicione um documento
+
+Digitalize-o na aplicação ou importe uma fotografia ou um PDF que já tenha.
+
+### Confirme a data de validade
+
+Verifique a data detetada pela aplicação ou introduza-a manualmente. A aplicação agenda os lembretes a partir da data guardada.
+
+### Encontre a cópia sem ligação
+
+Abra a cópia encriptada sem rede. Com Pro, associe documentos às viagens e organize-os por viajante.
+
 ## Parece-lhe familiar?
 
 Não é o único a passar por isto.
@@ -312,32 +328,6 @@ Lembretes antes de precisar deles
 
 ![Lembretes de validade com as próximas datas de renovação com meses de antecedência](https://traveldocumentvault.com/assets/images/why-us-phones/04.webp)
 
-## Três passos. Só isso.
-
-Digitalize. Defina. Esqueça.
-
-1
-
-### Digitalize ou importe
-
-Abra a câmara, use a moldura de orientação e capte o documento. Ou importe um que já tenha na sua galeria de fotografias.
-
-A aplicação lê a data de validade quando consegue - basta confirmá-la ou introduzi-la manualmente.
-
-2
-
-### Defina a validade e esqueça
-
-A aplicação agenda automaticamente lembretes sucessivos.
-
-Nos passaportes, começam oito meses antes. Documentos de identificação, vistos, seguros e outros documentos começam três meses antes, com lembretes até ao dia da expiração e depois.
-
-3
-
-### Sempre à mão quando precisa
-
-Na imigração, ao preencher formulários, ao pedir vistos. Os seus documentos estão organizados, pesquisáveis e sempre no seu telemóvel.
-
 ## Feita para viajantes
 
 Guarde cópias dos documentos e datas de validade num só lugar, com os lembretes ativos por predefinição.
@@ -350,8 +340,6 @@ Guarde cópias dos documentos e datas de validade num só lugar, com os lembrete
 - **Quem prefere pagar uma vez:** evite subscrições. Faça um pagamento único e simples em vez de pagar uma renda pelos seus próprios dados.
 
 ## Respostas rápidas
-
-As perguntas que mais ouvimos.
 
 O que acontece se perder o telemóvel? Os seus documentos são encriptados no seu dispositivo. A chave local fica num armazenamento seguro e é excluída das cópias de segurança normais do telemóvel. A exportação do cofre inclui uma cópia dessa chave encriptada com palavra-passe. Uma cópia de segurança normal do telemóvel reinstala a aplicação, mas não restaura os seus documentos. A cópia de segurança na nuvem do Pro é restaurada com o seu código de recuperação num telemóvel suportado da mesma plataforma, com a mesma conta na nuvem. Também pode exportar e importar o cofre gratuitamente. Restaurar ou importar substitui o cofre local. Funciona sem internet? Totalmente. A aplicação guarda tudo no seu dispositivo e não precisa de ligação à internet no dia a dia. Os lembretes e a visualização de documentos guardados localmente funcionam offline. O processamento de OCR é feito no seu dispositivo. Os meus dados estão mesmo seguros? Os seus documentos são encriptados com AES-256-GCM no seu dispositivo, e a chave fica no armazenamento seguro de chaves do telemóvel, nunca incluída numa cópia de segurança do telemóvel. Não há conta para criar nem nenhum servidor do Travel Document Vault que guarde os seus documentos. Se ativar a cópia de segurança na nuvem opcional (Pro), o seu cofre é encriptado no telemóvel antes do envio e vai para o seu próprio iCloud ou Google Drive, protegido por um código de recuperação que só está na sua posse. Por conceção, não consigo ler os seus dados, nem a Apple ou a Google - pode verificar o modelo de privacidade na [página de Verificação de Privacidade](https://traveldocumentvault.com/pt/privacy-verification/). O bloqueio por PIN e o bloqueio biométrico (Face ID/Touch ID) são ambos gratuitos. É mesmo uma compra única? Sim. O Pro é uma compra única, sem subscrição. O preço é definido localmente em cada país, e a loja mostra-lhe o seu antes de pagar.* Sem cobranças recorrentes, sem e-mails a avisar que "o seu período de teste está a terminar". A versão gratuita é mesmo gratuita - 1 perfil, 5 documentos e todas as funcionalidades essenciais, incluindo OCR e lembretes.
 

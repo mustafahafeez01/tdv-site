@@ -33,6 +33,22 @@ Inget riskkapital, inga aktieägare, inga annonsnätverk – bara en förälder 
 
 [Läs hela historien →](https://traveldocumentvault.com/sv/blog/why-i-built-travel-document-vault/)
 
+## Så fungerar Travel Document Vault
+
+Spara kopian och utgångsdatumet tillsammans. Inför resan kan du se vad som behöver förnyas och hitta kopian i mobilen.
+
+### Lägg till en handling
+
+Skanna den i appen eller importera ett foto eller en PDF du redan har.
+
+### Bekräfta utgångsdatumet
+
+Kontrollera datumet appen hittar eller skriv in det själv. Appen planerar påminnelser utifrån datumet du sparar.
+
+### Hitta kopian offline
+
+Öppna din krypterade kopia utan täckning. Med Pro kan du koppla handlingar till resor och ordna dem per resenär.
+
 ## Låter det bekant?
 
 Du är inte ensam om att ha varit där.
@@ -312,32 +328,6 @@ Påminnelser innan du behöver dem
 
 ![Påminnelser om utgångsdatum som visar kommande förnyelser månader i förväg](https://traveldocumentvault.com/assets/images/why-us-phones/04.webp)
 
-## Tre steg. Det är allt.
-
-Skanna. Ange. Glöm.
-
-1
-
-### Skanna eller importera
-
-Öppna kameran, följ den guidade ramen och fotografera dokumentet. Eller importera ett befintligt från ditt bildbibliotek.
-
-Appen läser utgångsdatumet när det går – du bekräftar det eller skriver in det själv.
-
-2
-
-### Ange utgångsdatumet och glöm det
-
-Appen schemalägger påminnelser i flera steg automatiskt.
-
-Pass börjar åtta månader i förväg. ID-kort, visum, försäkringar och andra dokument börjar tre månader i förväg, med påminnelser fram till utgångsdagen och efteråt.
-
-3
-
-### Alltid redo när du behöver det
-
-I passkontrollen, när du fyller i blanketter, när du söker visum. Dina dokument är ordnade, sökbara och alltid i din telefon.
-
 ## Byggd för resenärer
 
 Samla dokumentkopior och utgångsdatum på ett ställe, med påminnelser påslagna som standard.
@@ -350,8 +340,6 @@ Samla dokumentkopior och utgångsdatum på ett ställe, med påminnelser påslag
 - **Kostnadsmedvetna köpare:** Slipp prenumerationer. Betala en enkel engångsavgift i stället för att hyra tillgång till din egen data.
 
 ## Snabba svar
-
-Frågorna vi får oftast.
 
 Vad händer om jag tappar bort telefonen? Dina dokument är krypterade på din enhet. Den lokala nyckeln ligger i säker lagring och ingår inte i vanliga telefonsäkerhetskopior. Valvexporten innehåller en lösenordskrypterad kopia av nyckeln. En vanlig telefonsäkerhetskopia installerar om appen men kan inte återställa dina dokument. Molnsäkerhetskopian i Pro återställs med din återställningskod på en telefon som stöds, på samma plattform och med samma molnkonto. Du kan också exportera och importera valvet gratis. När du återställer eller importerar ersätts det lokala valvet. Fungerar det utan internet? Helt och hållet. Appen lagrar allt på din enhet och behöver ingen internetanslutning i vardagen. Påminnelser och visning av lokalt sparade dokument fungerar offline. OCR-bearbetningen sker på din enhet. Är min data verkligen säker? Dina dokument krypteras med AES-256-GCM på din enhet, och nyckeln förvaras i telefonens säkra nyckellagring och ingår aldrig i en telefonsäkerhetskopia. Det finns inget konto att skapa och ingen Travel Document Vault-server som lagrar dina dokument. Om du slår på den valfria säkerhetskopieringen till molnet (Pro) krypteras valvet på telefonen före uppladdning och hamnar i ditt eget iCloud eller Google Drive, förseglat med en återställningskod som bara du har. Upplägget gör att jag inte kan läsa din data, och det kan inte Apple eller Google heller – du kan granska integritetsmodellen själv på [sidan om integritetsverifiering](https://traveldocumentvault.com/sv/privacy-verification/). PIN-lås och biometriskt lås (Face ID/Touch ID) är båda gratis. Är det verkligen ett engångsköp? Ja. Pro är ett engångsköp, ingen prenumeration. Priset sätts lokalt för varje land, och butiken visar ditt pris innan du betalar.* Inga återkommande avgifter, inga mejl om att ”din provperiod tar slut”. Gratisversionen är gratis på riktigt – 1 profil, 5 dokument och alla grundfunktioner, inklusive OCR och påminnelser.
 

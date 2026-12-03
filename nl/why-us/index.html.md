@@ -33,6 +33,22 @@ Geen durfkapitaal, geen aandeelhouders, geen advertentienetwerken - gewoon een o
 
 [Lees het hele verhaal →](https://traveldocumentvault.com/nl/blog/why-i-built-travel-document-vault/)
 
+## Zo werkt Travel Document Vault
+
+Bewaar de kopie en de vervaldatum bij elkaar. Vóór vertrek zie je wat vernieuwd moet worden en vind je de kopie op je telefoon.
+
+### Voeg een document toe
+
+Scan het in de app of importeer een bestaande foto of PDF.
+
+### Bevestig de vervaldatum
+
+Controleer de datum die de app herkent of voer er zelf een in. De app plant herinneringen op basis van de datum die je opslaat.
+
+### Open de kopie offline
+
+Open je versleutelde kopie zonder bereik. Met Pro koppel je documenten aan reizen en orden je ze per reiziger.
+
 ## Herkenbaar?
 
 U bent niet de enige die dit heeft meegemaakt.
@@ -312,32 +328,6 @@ Herinneringen voordat u ze nodig hebt
 
 ![Vervalherinneringen met verlengdatums maanden van tevoren](https://traveldocumentvault.com/assets/images/why-us-phones/04.webp)
 
-## Drie stappen. Meer niet.
-
-Scannen. Instellen. Vergeten.
-
-1
-
-### Scannen of importeren
-
-Open de camera, gebruik de begeleide overlay en leg uw document vast. Of importeer een bestaand document uit uw fotobibliotheek.
-
-De app leest de vervaldatum wanneer dat lukt - u bevestigt die of typt hem zelf in.
-
-2
-
-### Vervaldatum instellen en vergeten
-
-De app plant automatisch een reeks herinneringen in.
-
-Paspoorten beginnen acht maanden van tevoren. ID-kaarten, visa, verzekeringen en andere documenten beginnen drie maanden van tevoren, met herinneringen tot en met de vervaldag en daarna.
-
-3
-
-### Altijd klaar wanneer u het nodig hebt
-
-Bij de immigratie, bij het invullen van formulieren, bij een visumaanvraag. Uw documenten zijn geordend, doorzoekbaar en altijd op uw telefoon.
-
 ## Gemaakt voor reizigers
 
 Bewaar documentkopieën en vervaldatums op één plek, met herinneringen standaard aan.
@@ -350,8 +340,6 @@ Bewaar documentkopieën en vervaldatums op één plek, met herinneringen standaa
 - **Prijsbewuste kopers:** Geen abonnement. Betaal één keer een vast bedrag in plaats van uw eigen gegevens te huren.
 
 ## Snelle antwoorden
-
-De vragen die we het vaakst horen.
 
 Wat gebeurt er als ik mijn telefoon kwijtraak? Uw documenten staan versleuteld op uw apparaat. De lokale sleutel blijft in beveiligde opslag en gaat niet mee in gewone telefoonback-ups. Een kluisexport bevat een met een wachtwoord versleutelde kopie van die sleutel. Met een gewone telefoonback-up wordt de app opnieuw geïnstalleerd, maar kunt u uw documenten niet terugzetten. Een Pro-cloudback-up zet u terug met uw herstelcode op een ondersteunde telefoon met hetzelfde platform en hetzelfde cloudaccount. Of gebruik de gratis kluisexport en back-upimport. Terugzetten of importeren vervangt de lokale kluis. Werkt de app zonder internet? Volledig. De app slaat alles op uw apparaat op en heeft voor dagelijks gebruik geen internetverbinding nodig. Herinneringen en het bekijken van lokaal opgeslagen documenten werken offline. De OCR-verwerking gebeurt op uw apparaat. Zijn mijn gegevens echt veilig? Uw documenten worden op uw apparaat versleuteld met AES-256-GCM, en de sleutel staat in de beveiligde sleutelopslag van uw telefoon, nooit in een telefoonback-up. U maakt geen account aan en er is geen server van Travel Document Vault die uw documenten bewaart. Zet u de optionele cloudback-up (Pro) aan, dan wordt uw kluis vóór het uploaden op uw telefoon versleuteld en gaat hij naar uw eigen iCloud of Google Drive, verzegeld met een herstelcode die alleen u hebt. Door dit ontwerp kan ik uw gegevens niet lezen, en Apple of Google evenmin - u kunt het privacymodel zelf controleren op de [pagina Privacyverificatie](https://traveldocumentvault.com/nl/privacy-verification/). PIN-vergrendeling en biometrische vergrendeling (Face ID/Touch ID) zijn allebei gratis. Is het echt een eenmalige aankoop? Ja. Pro is een eenmalige aankoop, geen abonnement. De prijs wordt per land lokaal vastgesteld en de winkel toont uw prijs voordat u betaalt.* Geen terugkerende kosten, geen e-mails dat uw proefperiode afloopt. De gratis versie is echt gratis - 1 profiel, 5 documenten, alle kernfuncties inclusief OCR en herinneringen.
 

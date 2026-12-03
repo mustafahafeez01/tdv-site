@@ -33,6 +33,22 @@ Tanpa dukungan modal ventura, tanpa pemegang saham, tanpa jaringan iklan - hanya
 
 [Baca cerita lengkapnya →](https://traveldocumentvault.com/id/blog/why-i-built-travel-document-vault/)
 
+## Cara kerja Travel Document Vault
+
+Simpan salinan bersama tanggal kedaluwarsanya. Sebelum berangkat, Anda bisa melihat dokumen mana yang perlu diperpanjang dan menemukan salinannya di ponsel.
+
+### Tambahkan dokumen
+
+Pindai di aplikasi, atau impor foto atau PDF yang sudah ada.
+
+### Konfirmasi tanggal kedaluwarsa
+
+Periksa tanggal yang ditemukan aplikasi atau masukkan sendiri. Aplikasi menjadwalkan pengingat berdasarkan tanggal yang Anda simpan.
+
+### Buka salinan secara luring
+
+Buka salinan terenkripsi meski tanpa sinyal. Dengan Pro, tautkan dokumen ke perjalanan dan atur berdasarkan peserta.
+
 ## Pernah Mengalami Ini?
 
 Anda bukan satu-satunya yang pernah mengalaminya.
@@ -312,32 +328,6 @@ Pengingat sebelum Anda membutuhkannya
 
 ![Pengingat kedaluwarsa yang menampilkan tanggal perpanjangan berbulan-bulan sebelumnya](https://traveldocumentvault.com/assets/images/why-us-phones/04.webp)
 
-## Tiga Langkah. Itu Saja.
-
-Pindai. Atur. Lupakan.
-
-1
-
-### Pindai atau Impor
-
-Buka kamera, ikuti panduan di layar, lalu foto dokumen Anda. Atau impor dokumen yang sudah ada dari galeri foto.
-
-Aplikasi membaca tanggal kedaluwarsa jika memungkinkan - Anda tinggal mengonfirmasi atau mengetiknya.
-
-2
-
-### Atur Tanggal Kedaluwarsa, Lalu Lupakan
-
-Aplikasi menjadwalkan pengingat bertahap secara otomatis.
-
-Untuk paspor, pengingat dimulai delapan bulan sebelumnya. Kartu identitas, visa, asuransi, dan dokumen lain dimulai tiga bulan sebelumnya, dengan pengingat hingga hari kedaluwarsa dan sesudahnya.
-
-3
-
-### Selalu Siap Saat Anda Membutuhkannya
-
-Di imigrasi, saat mengisi formulir, saat mengajukan visa. Dokumen Anda tertata, mudah dicari, dan selalu ada di ponsel Anda.
-
 ## Dibuat untuk Para Pelancong
 
 Simpan salinan dokumen dan tanggal kedaluwarsa di satu tempat, dengan pengingat aktif secara default.
@@ -350,8 +340,6 @@ Simpan salinan dokumen dan tanggal kedaluwarsa di satu tempat, dengan pengingat 
 - **Yang cermat soal pengeluaran:** Hindari langganan. Bayar sekali dengan sederhana, alih-alih menyewa data Anda sendiri.
 
 ## Jawaban Singkat
-
-Pertanyaan yang paling sering kami terima.
 
 Apa yang terjadi jika ponsel saya hilang? Dokumen Anda dienkripsi di perangkat. Kunci lokal tetap di penyimpanan aman dan tidak disertakan dalam cadangan ponsel biasa. File ekspor brankas menyertakan salinan kunci itu yang dienkripsi dengan kata sandi. Cadangan ponsel biasa memasang ulang aplikasi, tetapi tidak bisa memulihkan dokumen Anda. Cadangan cloud Pro dipulihkan dengan kode pemulihan Anda di ponsel yang didukung pada platform yang sama, dengan akun cloud yang sama. Atau gunakan ekspor dan impor brankas yang gratis. Pemulihan atau impor akan menggantikan brankas lokal. Apakah bisa digunakan tanpa internet? Sepenuhnya. Aplikasi menyimpan semuanya di perangkat Anda dan tidak memerlukan koneksi internet untuk penggunaan sehari-hari. Pengingat dan tampilan dokumen yang tersimpan secara lokal berfungsi offline. Pemrosesan OCR berjalan di perangkat Anda. Apakah data saya benar-benar aman? Dokumen Anda dienkripsi dengan AES-256-GCM di perangkat, dan kuncinya disimpan di penyimpanan kunci aman ponsel Anda, tidak pernah ikut dalam cadangan ponsel. Tidak ada akun yang perlu dibuat dan tidak ada server Travel Document Vault yang menyimpan dokumen Anda. Jika Anda mengaktifkan cadangan cloud opsional (Pro), vault Anda dienkripsi di ponsel sebelum diunggah lalu dikirim ke iCloud atau Google Drive Anda sendiri, dikunci dengan kode pemulihan yang hanya Anda pegang. Dengan desain ini, saya tidak bisa membaca data Anda, begitu pula Apple atau Google - Anda bisa memeriksa model privasinya sendiri di [halaman Verifikasi Privasi](https://traveldocumentvault.com/id/privacy-verification/). Kunci PIN dan kunci biometrik (Face ID/Touch ID) sama-sama gratis. Apakah benar-benar sekali bayar? Ya. Pro adalah pembelian sekali bayar, tanpa langganan. Harga ditetapkan secara lokal untuk setiap negara, dan toko aplikasi menampilkan harga untuk Anda sebelum Anda membayar.* Tanpa biaya berulang, tanpa email "masa uji coba Anda akan berakhir". Versi gratisnya benar-benar gratis - 1 profil, 5 dokumen, semua fitur inti termasuk OCR dan pengingat.
 

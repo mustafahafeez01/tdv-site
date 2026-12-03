@@ -33,6 +33,22 @@ Kein Risikokapital, keine Aktionäre, keine Werbenetzwerke – nur ein Vater, de
 
 [Die ganze Geschichte lesen →](https://traveldocumentvault.com/de/blog/why-i-built-travel-document-vault/)
 
+## So funktioniert Travel Document Vault
+
+Bewahren Sie die Kopie zusammen mit dem Ablaufdatum auf. Vor der Reise sehen Sie, welche Dokumente erneuert werden müssen, und finden die Kopie auf Ihrem Smartphone.
+
+### Dokument hinzufügen
+
+Scannen Sie es in der App oder importieren Sie ein vorhandenes Foto oder PDF.
+
+### Ablaufdatum bestätigen
+
+Prüfen Sie das erkannte Datum oder geben Sie es selbst ein. Die App plant Erinnerungen anhand des gespeicherten Datums.
+
+### Kopie offline öffnen
+
+Öffnen Sie Ihre verschlüsselte Kopie ohne Internet. Mit Pro können Sie Dokumente mit Reisen verknüpfen und nach Reisenden organisieren.
+
 ## Kommt Ihnen das bekannt vor?
 
 Damit sind Sie nicht allein.
@@ -312,32 +328,6 @@ Erinnerungen, bevor Sie sie brauchen
 
 ![Ablauferinnerungen mit anstehenden Verlängerungsterminen Monate im Voraus](https://traveldocumentvault.com/assets/images/why-us-phones/04.webp)
 
-## Drei Schritte. Das war’s.
-
-Scannen. Einstellen. Vergessen.
-
-1
-
-### Scannen oder importieren
-
-Öffnen Sie die Kamera, nutzen Sie die Hilfslinien und nehmen Sie Ihr Dokument auf. Oder importieren Sie ein vorhandenes aus Ihrer Fotomediathek.
-
-Die App liest das Ablaufdatum aus, wenn es möglich ist – Sie bestätigen es oder tippen es ein.
-
-2
-
-### Ablaufdatum festlegen und vergessen
-
-Die App plant automatisch gestaffelte Erinnerungen.
-
-Bei Reisepässen beginnen sie acht Monate vorher. Bei Ausweisen, Visa, Versicherungen und anderen Dokumenten beginnen sie drei Monate vorher, mit Erinnerungen bis zum Ablauftag und danach.
-
-3
-
-### Immer bereit, wenn Sie es brauchen
-
-An der Passkontrolle, beim Ausfüllen von Formularen, beim Visumantrag. Ihre Dokumente sind geordnet, durchsuchbar und immer auf Ihrem Telefon.
-
 ## Für Reisende gemacht
 
 Speichern Sie Dokumentkopien und Ablaufdaten an einem Ort, mit standardmäßig aktivierten Erinnerungen.
@@ -350,8 +340,6 @@ Speichern Sie Dokumentkopien und Ablaufdaten an einem Ort, mit standardmäßig a
 - **Kostenbewusste:** Kein Abo. Sie zahlen einmal, statt Ihre eigenen Daten zu mieten.
 
 ## Kurze Antworten
-
-Die Fragen, die wir am häufigsten hören.
 
 Was passiert, wenn ich mein Telefon verliere? Ihre Dokumente sind auf Ihrem Gerät verschlüsselt. Der lokale Schlüssel liegt im sicheren Speicher und ist von normalen Telefon-Backups ausgeschlossen. Der Tresor-Export enthält eine passwortverschlüsselte Kopie dieses Schlüssels. Ein normales Telefon-Backup installiert die App neu, kann Ihre Dokumente aber nicht wiederherstellen. Das Pro-Cloud-Backup stellen Sie mit Ihrem Wiederherstellungscode auf einem unterstützten Telefon derselben Plattform und mit demselben Cloud-Konto wieder her. Oder Sie nutzen den kostenlosen Tresor-Export und -Import. Beim Wiederherstellen oder Importieren wird der lokale Tresor ersetzt. Funktioniert die App ohne Internet? Vollständig. Die App speichert alles auf Ihrem Gerät und braucht im Alltag keine Internetverbindung. Erinnerungen und die Anzeige lokal gespeicherter Dokumente funktionieren offline. Die OCR-Verarbeitung läuft auf Ihrem Gerät. Sind meine Daten wirklich sicher? Ihre Dokumente werden auf Ihrem Gerät mit AES-256-GCM verschlüsselt, und der Schlüssel liegt im sicheren Schlüsselspeicher Ihres Telefons – nie in einem Telefon-Backup. Sie legen kein Konto an, und es gibt keinen Travel-Document-Vault-Server, der Ihre Dokumente speichert. Wenn Sie das optionale Cloud-Backup (Pro) aktivieren, wird Ihr Tresor vor dem Hochladen auf Ihrem Telefon verschlüsselt und landet in Ihrer eigenen iCloud oder Ihrem Google Drive, gesichert mit einem Wiederherstellungscode, den nur Sie besitzen. Durch diese Bauweise kann ich Ihre Daten nicht lesen, Apple und Google ebenso wenig – das Datenschutzmodell können Sie selbst auf der [Seite zur Datenschutzüberprüfung](https://traveldocumentvault.com/de/privacy-verification/) nachvollziehen. PIN-Sperre und biometrische Sperre (Face ID/Touch ID) sind beide kostenlos. Ist es wirklich ein Einmalkauf? Ja. Pro ist ein Einmalkauf ohne Abo. Der Preis wird für jedes Land lokal festgelegt, und der Store zeigt Ihnen Ihren Preis, bevor Sie bezahlen.* Keine wiederkehrenden Kosten, keine E-Mails mit „Ihr Testzeitraum endet“. Die kostenlose Version ist wirklich kostenlos – 1 Profil, 5 Dokumente und alle Kernfunktionen einschließlich OCR und Erinnerungen.
 
