@@ -1,6 +1,6 @@
 # Bästa appen för pass och resehandlingar för hela familjen
 
-> Fyra pass, fyra utgångsdatum, en app. Det här bör du kontrollera innan du anförtror den dina familjeskanningar, och varför lagring på enheten spelar roll.
+> Jämför sätt att hålla ordning på passen inför resan. Se vad du ska kolla kring offlineåtkomst, påminnelser, familjeprofiler och säkerhetskopior.
 
 Source: https://traveldocumentvault.com/sv/blog/best-passport-organizer-app/
 
@@ -15,10 +15,23 @@ Source: https://traveldocumentvault.com/sv/blog/best-passport-organizer-app/
 - Appar som kräver ett konto eller molnuppladdning skapar onödig risk för känsliga identitetshandlingar.
 - Offlineåtkomst spelar störst roll just när du behöver appen som mest: vid gränsen, under resan, eller efter att ha tappat SIM-kortet.
 - En bra app för att organisera pass ska fungera utan internetuppkoppling och utan att du behöver lita på en tredje part.
+- Jämför alternativ för att hålla ordning på passen
 
 En familj på fyra som reser internationellt har ett tyst logistikproblem som de flesta inte tänker på förrän något går fel: fyra pass, kanske flera visum, försäkringshandlingar och den ständiga osäkerheten om allt fortfarande är giltigt. En app för att organisera pass ska lösa just det. Men kategorin spänner från appar som är genuint användbara till appar som hanterar din data rent ansvarslöst. Beskrivningarna i App Store gör sällan skillnaden tydlig.
 
 Den här guiden går igenom vad du ska leta efter, vad du ska undvika, och vilka funktioner som faktiskt spelar roll när du väljer en app för att organisera pass.
+
+## Så väljer du en app för passen
+
+**Jag utvecklar Travel Document Vault.** Jag byggde Travel Document Vault för att öppna kopior offline och se vilka handlingar som behöver förnyas före resan. Med Pro kan jag samla hela familjens resehandlingar.
+
+- [Apple Notes](https://support.apple.com/en-us/102537) · Spara passuppgifter i en låst anteckning på iPhone.
+- [Files by Google](https://support.google.com/files/answer/9935264?hl=en) · Skydda några filer på Android med en pinkod eller ett mönster.
+- [1Password](https://support.1password.com/link-items/) · Spara passuppgifter i samma valv som lösenorden.
+- [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) · Skapa en resplan från bokningsbekräftelser.
+- [Papperskopior](https://www.gov.uk/guidance/foreign-travel-checklist#prepare-for-the-unexpected) · Packa en utskrift med uppgifterna om din reseförsäkring ifall du tappar bort mobilen. Ta med de originalhandlingar som krävs för resan.
+
+[Jämför appar för resehandlingar](https://traveldocumentvault.com/sv/compare/)
 
 ## Vad gör en app för att organisera pass egentligen?
 

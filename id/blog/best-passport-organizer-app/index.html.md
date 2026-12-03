@@ -1,6 +1,6 @@
 # Aplikasi Paspor dan Dokumen Perjalanan Terbaik untuk Keluarga
 
-> Empat paspor, empat tanggal kedaluwarsa, satu aplikasi. Yang perlu diperiksa sebelum memercayakan hasil pindaian keluarga Anda.
+> Bandingkan cara mengelola paspor untuk perjalanan. Ketahui apa yang perlu diperiksa pada akses offline, pengingat kedaluwarsa, profil keluarga, dan cadangan.
 
 Source: https://traveldocumentvault.com/id/blog/best-passport-organizer-app/
 
@@ -15,10 +15,23 @@ Source: https://traveldocumentvault.com/id/blog/best-passport-organizer-app/
 - Aplikasi yang mengharuskan akun atau unggahan ke cloud menambah risiko yang tidak perlu untuk dokumen identitas yang sensitif.
 - Akses luring paling penting justru saat Anda membutuhkan aplikasi ini: di perbatasan, dalam perjalanan transit, atau setelah kehilangan SIM Anda.
 - Aplikasi pengatur paspor yang baik harus benar-benar berguna tanpa koneksi internet dan tanpa mengharuskan Anda mempercayai pihak ketiga.
+- Bandingkan pilihan untuk mengelola paspor
 
 Keluarga beranggotakan empat orang yang bepergian ke luar negeri punya masalah logistik yang jarang disadari sampai sesuatu terjadi: empat paspor, mungkin beberapa visa, dokumen asuransi perjalanan, dan rasa tidak yakin apakah semuanya masih berlaku. Aplikasi pengatur paspor dibuat untuk mengatasi hal ini. Namun kategori aplikasi ini sangat beragam, mulai dari yang benar-benar berguna sampai yang ceroboh terhadap data Anda. Deskripsi di App Store jarang menjelaskan dengan jelas mana yang mana.
 
 Panduan ini menjelaskan apa yang perlu diperhatikan, apa yang harus dihindari, dan fitur apa yang sungguh-sungguh penting saat memilih aplikasi pengatur paspor.
+
+## Cara memilih aplikasi untuk mengatur paspor
+
+**Saya membuat Travel Document Vault.** Saya membuat Travel Document Vault agar bisa membuka salinan secara luring dan melihat dokumen mana yang perlu diperpanjang sebelum berangkat. Dengan Pro, saya bisa menyatukan dokumen perjalanan sekeluarga.
+
+- [Apple Notes](https://support.apple.com/en-us/102537) · Menyimpan data paspor dalam catatan terkunci di iPhone.
+- [Files by Google](https://support.google.com/files/answer/9935264?hl=en) · Mengunci beberapa file di Android dengan PIN atau pola.
+- [1Password](https://support.1password.com/link-items/) · Menyimpan data paspor di brankas yang sama dengan kata sandi.
+- [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) · Menyusun rencana perjalanan dari konfirmasi pemesanan.
+- [Salinan cetak](https://www.gov.uk/guidance/foreign-travel-checklist#prepare-for-the-unexpected) · Bawa salinan cetak informasi asuransi perjalanan untuk berjaga-jaga jika ponsel hilang. Bawa juga dokumen asli yang diperlukan untuk perjalanan.
+
+[Bandingkan aplikasi dokumen perjalanan](https://traveldocumentvault.com/id/compare/)
 
 ## Apa Sebenarnya yang Dilakukan Aplikasi Pengatur Paspor?
 

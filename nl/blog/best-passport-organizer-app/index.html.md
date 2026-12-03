@@ -1,6 +1,6 @@
 # Beste app voor paspoorten en reisdocumenten van het hele gezin
 
-> Vier paspoorten, vier vervaldatums, één app. Wat je controleert voordat je hem de scans van je gezin toevertrouwt, en waarom opslag op je toestel uitmaakt.
+> Vergelijk manieren om paspoorten te beheren voor je reis. Lees waar je op let bij offline toegang, verloopmeldingen, gezinsprofielen en back-ups.
 
 Source: https://traveldocumentvault.com/nl/blog/best-passport-organizer-app/
 
@@ -15,10 +15,23 @@ Source: https://traveldocumentvault.com/nl/blog/best-passport-organizer-app/
 - Apps die een account of cloud-upload vereisen, brengen onnodig risico met zich mee voor gevoelige identiteitsdocumenten.
 - Offline toegang is het belangrijkst juist wanneer je de app nodig hebt: aan de grens, onderweg, of nadat je je simkaart bent kwijtgeraakt.
 - Een goede paspoortorganizer-app moet ook zonder internetverbinding werkelijk bruikbaar zijn, zonder dat je een derde partij hoeft te vertrouwen.
+- Vergelijk opties om paspoorten te beheren
 
 Een gezin van vier dat internationaal reist, heeft een logistiek probleem waar de meeste mensen niet bij stilstaan totdat er iets misgaat: vier paspoorten, mogelijk meerdere visa, reisverzekeringsdocumenten, en de aanhoudende onzekerheid of alles nog geldig is. Een paspoortorganizer-app zou dit moeten oplossen. Maar de categorie loopt uiteen van werkelijk nuttig tot ronduit onverantwoord met je gegevens. De beschrijvingen in de App Store maken zelden duidelijk in welke categorie een app valt.
 
 Deze gids legt uit waar je op moet letten, wat je moet vermijden, en welke functies er echt toe doen bij het kiezen van een paspoortorganizer-app.
+
+## Zo kies je een app voor je paspoorten
+
+**Ik maak Travel Document Vault.** Ik heb Travel Document Vault gemaakt om kopieën offline te openen en vóór vertrek te zien welke documenten vernieuwd moeten worden. Met Pro kan ik de reispapieren van het hele gezin bij elkaar houden.
+
+- [Apple Notes](https://support.apple.com/en-us/102537) · Paspoortgegevens bewaren in een vergrendelde notitie op de iPhone.
+- [Files by Google](https://support.google.com/files/answer/9935264?hl=en) · Een paar bestanden op Android beveiligen met een pincode of patroon.
+- [1Password](https://support.1password.com/link-items/) · Paspoortgegevens in dezelfde kluis bewaren als wachtwoorden.
+- [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) · Een reisschema maken van boekingsbevestigingen.
+- [Papieren kopieën](https://www.gov.uk/guidance/foreign-travel-checklist#prepare-for-the-unexpected) · Neem een afdruk van je reisverzekeringsgegevens mee voor het geval je je telefoon kwijtraakt. Neem de originele documenten mee die je voor je reis nodig hebt.
+
+[Vergelijk apps voor reisdocumenten](https://traveldocumentvault.com/nl/compare/)
 
 ## Wat doet een paspoortorganizer-app eigenlijk?
 

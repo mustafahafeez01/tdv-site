@@ -1,6 +1,6 @@
 # Beste App für Pässe und Reisedokumente der ganzen Familie
 
-> Vier Pässe, vier Ablaufdaten, eine App. Worauf Sie achten sollten, bevor Sie ihr die Scans Ihrer Familie anvertrauen.
+> Vergleichen Sie Lösungen für Reisepässe. Achten Sie auf Offlinezugriff, Ablauf­erinnerungen, Familienprofile und Sicherungskopien.
 
 Source: https://traveldocumentvault.com/de/blog/best-passport-organizer-app/
 
@@ -15,10 +15,23 @@ Source: https://traveldocumentvault.com/de/blog/best-passport-organizer-app/
 - Apps, die ein Konto oder Cloud-Upload erfordern, führen unnötige Risiken für sensible Identitätsdokumente ein.
 - Offline-Zugriff ist dann am wichtigsten, wenn Sie die App brauchen: an Grenzen, beim Transit oder nachdem Sie Ihre SIM verloren haben.
 - Eine gute Reisepass-Organizer-App sollte wirklich nützlich sein, ohne Internetverbindung und ohne das Vertrauen in einen Drittanbieter zu erfordern.
+- Lösungen für Reisepässe vergleichen
 
 Eine Familie von vier Personen, die international reist, hat ein stilles Logistikproblem, das die meisten Menschen nicht bemerken, bis etwas schief geht: vier Reisepässe, möglicherweise mehrere Visa, Reiseversicherungsdokumente und die nagende Unsicherheit, ob alles noch gültig ist. Eine Reisepass-Organizer-App soll dies lösen. Aber die Kategorie reicht von wirklich nützlich bis zu unverantwortlich mit Ihren Daten. Die Beschreibungen im App Store machen selten deutlich, welche welche ist.
 
 Dieser Leitfaden erklärt, worauf Sie achten sollten, was Sie vermeiden sollten und welche Funktionen beim Auswählen einer Reisepass-Organizer-App wirklich wichtig sind.
+
+## So wählen Sie eine App für Ihre Reisepässe
+
+**Ich entwickle Travel Document Vault.** Ich habe Travel Document Vault entwickelt, damit ich Kopien offline öffnen und vor der Reise sehen kann, welche Dokumente erneuert werden müssen. Mit Pro habe ich die Reisedokumente meiner Familie an einem Ort.
+
+- [Apple Notes](https://support.apple.com/en-us/102537) · Passdaten in einer gesperrten Notiz auf dem iPhone aufbewahren.
+- [Files by Google](https://support.google.com/files/answer/9935264?hl=en) · Einige Dateien auf Android per PIN oder Muster schützen.
+- [1Password](https://support.1password.com/link-items/) · Passdaten im selben Tresor wie Passwörter aufbewahren.
+- [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) · Aus Buchungsbestätigungen einen Reiseplan erstellen.
+- [Papierkopien](https://www.gov.uk/guidance/foreign-travel-checklist#prepare-for-the-unexpected) · Packen Sie für den Fall, dass Sie Ihr Handy verlieren, einen Ausdruck Ihrer Reiseversicherungsdaten ein. Nehmen Sie die Originaldokumente mit, die Sie für Ihre Reise benötigen.
+
+[Apps für Reisedokumente vergleichen](https://traveldocumentvault.com/de/compare/)
 
 ## Was macht eine Reisepass-Organizer-App eigentlich?
 

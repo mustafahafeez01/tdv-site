@@ -1,6 +1,6 @@
 # 最适合家庭的护照与旅行证件管理应用
 
-> 四本护照，四个有效期，一个应用。把全家的证件扫描件交给它之前该检查什么，以及为什么数据留在设备上更重要。从家庭档案、到期提醒和离线访问，到设备锁和隐私政策，逐项了解下载前需要核对的功能，以及证件应该如何分开整理。
+> 比较旅行时管理护照的几种方式，了解如何检查离线访问、到期提醒、家庭成员档案和备份功能。
 
 Source: https://traveldocumentvault.com/zh-Hans/blog/best-passport-organizer-app/
 
@@ -15,10 +15,23 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/best-passport-organizer-app
 - 需要帐户或云上传的应用为敏感身份文档引入了不必要的风险。
 - 离线访问在您最需要应用程序的时候最重要：在边界、在过程中或失去您的SIM卡后。
 - 好的护照整理应用应该在没有互联网连接的情况下真正有用，并且不需要信任第三方。
+- 比较护照管理方式
 
 一个四口之家的国际旅行有一个安静的物流问题，大多数人直到出了问题才会想到：四本护照、可能有多个签证、旅行保险文档以及一切是否仍然有效的挥之不去的不确定性。护照整理应用应该解决这个问题。但该类别的范围从真正有用到对您的数据完全不负责任。App Store描述很少明确表明哪个是哪个。
 
 本指南解释了选择护照整理应用程序时要寻找什么、要避免什么以及哪些功能实际上重要。
+
+## 如何选择护照管理应用
+
+**我是 Travel Document Vault 的开发者。** 我开发 Travel Document Vault，是为了能离线查看已保存的副本，并在出发前确认哪些证件需要更新。使用 Pro，我可以把全家的旅行证件集中在一起。
+
+- [Apple Notes](https://support.apple.com/en-us/102537) · 在 iPhone 的锁定备忘录里保存护照信息。
+- [Files by Google](https://support.google.com/files/answer/9935264?hl=en) · 在 Android 上用 PIN 码或解锁图案保护少量文件。
+- [1Password](https://support.1password.com/link-items/) · 将护照信息保存在存放密码的同一个保险库里。
+- [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) · 用预订确认信息编排行程。
+- [纸质副本](https://www.gov.uk/guidance/foreign-travel-checklist#prepare-for-the-unexpected) · 把旅行保险信息打印一份随身带着，以防手机丢失。出行所需的证件原件也要带上。
+
+[比较旅行证件管理应用](https://traveldocumentvault.com/zh-Hans/compare/)
 
 ## 护照整理应用究竟是做什么的？
 

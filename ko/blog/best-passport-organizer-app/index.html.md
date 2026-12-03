@@ -1,6 +1,6 @@
 # 가족 여권과 여행 서류를 함께 관리하는 앱
 
-> 여권 4개, 만료일 4개, 앱 하나. 가족의 스캔본을 맡기기 전에 확인할 점과 기기 안에 저장하는 것이 중요한 이유. 가족별 프로필, 만료 알림, 오프라인 열람과 잠금 기능을 확인하는 기준도 살펴봅니다.
+> 여행을 위한 여권 관리 방법을 비교해 보세요. 오프라인 열람, 만료 알림, 가족 프로필과 백업에서 무엇을 확인해야 하는지 알아봅니다.
 
 Source: https://traveldocumentvault.com/ko/blog/best-passport-organizer-app/
 
@@ -15,10 +15,23 @@ Source: https://traveldocumentvault.com/ko/blog/best-passport-organizer-app/
 - 계정 생성 또는 클라우드 업로드가 필요한 앱은 민감한 신원 문서에 불필요한 위험을 초래합니다.
 - 오프라인 액세스는 앱이 가장 필요한 시점에 중요합니다. 국경, 운송 중, 또는 SIM을 잃은 후입니다.
 - 좋은 여권 보관 앱은 인터넷 연결 없이 그리고 제3자 신뢰 없이 진정으로 유용해야 합니다.
+- 여권 관리 방법 비교하기
 
 국제 여행을 하는 4명의 가족은 조용한 물류 문제를 가지고 있습니다. 대부분의 사람들은 뭔가 잘못되기 전까지 생각하지 않는 문제입니다. 4개의 여권, 여러 비자, 여행 보험 문서, 그리고 모든 것이 여전히 유효한지 불안해합니다. 여권 보관 앱은 이것을 해결하기 위한 것입니다. 하지만 이 카테고리는 진정으로 유용한 것부터 데이터를 완전히 무책임하게 다루는 것까지 다양합니다. App Store 설명에서는 어느 것이 어느 것인지 명확하게 하는 경우가 거의 없습니다.
 
 이 가이드는 여권 보관 앱을 선택할 때 살펴봐야 할 사항, 피해야 할 사항, 그리고 실제로 중요한 기능을 설명합니다.
+
+## 여권 관리 앱 고르는 법
+
+**제가 Travel Document Vault를 만듭니다.** 저는 사본을 오프라인으로 열고 출발 전에 갱신할 서류를 확인할 수 있도록 Travel Document Vault를 만들었습니다. Pro를 쓰면 가족 모두의 여행 서류를 한곳에 모을 수 있습니다.
+
+- [Apple Notes](https://support.apple.com/en-us/102537) · iPhone의 잠긴 메모에 여권 정보 보관하기.
+- [Files by Google](https://support.google.com/files/answer/9935264?hl=en) · Android에서 몇 개의 파일을 PIN이나 패턴으로 잠그기.
+- [1Password](https://support.1password.com/link-items/) · 비밀번호를 보관하는 금고에 여권 정보도 넣기.
+- [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) · 예약 확인 내역을 바탕으로 여행 일정 만들기.
+- [종이 사본](https://www.gov.uk/guidance/foreign-travel-checklist#prepare-for-the-unexpected) · 휴대전화를 잃어버릴 때를 대비해 여행자 보험 정보를 인쇄해 챙기세요. 여행에 필요한 서류 원본도 지참하세요.
+
+[여행 서류 관리 앱 비교하기](https://traveldocumentvault.com/ko/compare/)
 
 ## 여권 보관 앱은 실제로 무엇을 하나요?
 

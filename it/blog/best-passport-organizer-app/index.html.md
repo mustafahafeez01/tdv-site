@@ -1,6 +1,6 @@
 # Migliore app per passaporti e documenti di viaggio in famiglia
 
-> Quattro passaporti, quattro date di scadenza, una sola app. Cosa controllare prima di affidarle le scansioni della tua famiglia.
+> Confronta i modi per organizzare i passaporti in viaggio. Scopri cosa verificare su accesso offline, promemoria di scadenza, profili familiari e backup.
 
 Source: https://traveldocumentvault.com/it/blog/best-passport-organizer-app/
 
@@ -15,10 +15,23 @@ Source: https://traveldocumentvault.com/it/blog/best-passport-organizer-app/
 - Le app che richiedono un account o il caricamento su cloud aggiungono rischi inutili per documenti d'identità delicati.
 - L'accesso offline conta proprio quando ti serve l'app: alla frontiera, in transito o dopo aver perso la SIM.
 - Una buona app deve essere utile anche senza internet e senza chiederti di fidarti di una terza parte.
+- Confronta le soluzioni per organizzare i passaporti
 
 Una famiglia di quattro persone che viaggia all'estero ha un problema silenzioso, che di solito si affronta solo quando qualcosa va storto: quattro passaporti, magari qualche visto, le assicurazioni di viaggio e il dubbio costante che sia tutto ancora valido. Un'app per organizzare i passaporti dovrebbe risolvere questo. Ma nella categoria c'è di tutto: app davvero utili e app poco responsabili con i tuoi dati. Le descrizioni dell'App Store raramente ti dicono quale sia quale.
 
 Qui ti spieghiamo cosa cercare, cosa evitare e quali funzioni contano davvero quando scegli un'app per organizzare i passaporti.
+
+## Come scegliere un’app per organizzare i passaporti
+
+**Sono il creatore di Travel Document Vault.** Ho creato Travel Document Vault per aprire le copie offline e vedere quali documenti vanno rinnovati prima di partire. Con Pro posso riunire i documenti di viaggio di tutta la mia famiglia.
+
+- [Apple Notes](https://support.apple.com/en-us/102537) · Conservare i dati del passaporto in una nota protetta su iPhone.
+- [Files by Google](https://support.google.com/files/answer/9935264?hl=en) · Proteggere alcuni file su Android con un PIN o una sequenza.
+- [1Password](https://support.1password.com/link-items/) · Tenere i dati del passaporto nello stesso archivio delle password.
+- [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) · Creare un itinerario a partire dalle conferme di prenotazione.
+- [Copie cartacee](https://www.gov.uk/guidance/foreign-travel-checklist#prepare-for-the-unexpected) · Porta con te una copia stampata dei dati dell’assicurazione di viaggio, nel caso perdessi il telefono. Tieni con te i documenti originali richiesti per il viaggio.
+
+[Confronta le app per documenti di viaggio](https://traveldocumentvault.com/it/compare/)
 
 ## Che Cosa Fa Veramente un'App di Organizzazione Passaporti?
 

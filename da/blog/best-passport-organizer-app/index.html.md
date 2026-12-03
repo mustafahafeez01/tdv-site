@@ -1,6 +1,6 @@
 # Bedste app til pas og rejsedokumenter for hele familien
 
-> Fire pas, fire udløbsdatoer, én app. Det bør du tjekke, før du betror den din families scanninger, og hvorfor lagring på enheden betyder noget.
+> Sammenlign måder at holde styr på passene inden rejsen. Se, hvad du skal tjekke om offlineadgang, udløbspåmindelser, familieprofiler og sikkerhedskopier.
 
 Source: https://traveldocumentvault.com/da/blog/best-passport-organizer-app/
 
@@ -15,10 +15,23 @@ Source: https://traveldocumentvault.com/da/blog/best-passport-organizer-app/
 - Apps, der kræver en konto eller cloud-upload, introducerer unødvendig risiko for følsomme identitetsdokumenter.
 - Offline-adgang betyder mest, netop når du har brug for appen: ved grænsen, undervejs på rejsen, eller efter du har mistet dit SIM-kort.
 - En god app til opbevaring af pas bør være reelt brugbar uden internetforbindelse og uden at kræve tillid til en tredjepart.
+- Sammenlign løsninger til dine pas
 
 En familie på fire, der rejser internationalt, har et stille logistikproblem, de fleste ikke tænker på, før noget går galt: fire pas, muligvis flere visa, rejseforsikringsdokumenter, og den nagende usikkerhed om, hvorvidt alt stadig er gyldigt. En app til opbevaring af pas skal løse netop det. Men kategorien spænder fra apps, der er reelt nyttige, til apps, der håndterer dine data direkte uansvarligt. Beskrivelserne i App Store gør det sjældent tydeligt, hvilken der er hvilken.
 
 Denne guide forklarer, hvad du skal kigge efter, hvad du skal undgå, og hvilke funktioner der reelt betyder noget, når du vælger en app til opbevaring af pas.
+
+## Sådan vælger du en app til dine pas
+
+**Jeg står bag Travel Document Vault.** Jeg lavede Travel Document Vault for at kunne åbne kopier offline og se, hvilke dokumenter der skal fornyes inden rejsen. Med Pro kan jeg samle hele familiens rejsedokumenter.
+
+- [Apple Notes](https://support.apple.com/en-us/102537) · Gem pasoplysninger i en låst note på iPhone.
+- [Files by Google](https://support.google.com/files/answer/9935264?hl=en) · Beskyt nogle få filer på Android med en pinkode eller et mønster.
+- [1Password](https://support.1password.com/link-items/) · Gem pasoplysninger i samme boks som dine adgangskoder.
+- [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) · Lav en rejseplan ud fra bookingbekræftelser.
+- [Papirkopier](https://www.gov.uk/guidance/foreign-travel-checklist#prepare-for-the-unexpected) · Pak en udskrift med oplysningerne om din rejseforsikring, hvis du skulle miste telefonen. Tag de originale dokumenter med, som rejsen kræver.
+
+[Sammenlign apps til rejsedokumenter](https://traveldocumentvault.com/da/compare/)
 
 ## Hvad gør en app til opbevaring af pas helt konkret?
 

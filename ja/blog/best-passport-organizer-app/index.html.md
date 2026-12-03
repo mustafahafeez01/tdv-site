@@ -1,6 +1,6 @@
 # 家族のパスポートと旅行書類をまとめて管理できるアプリ
 
-> パスポート4冊、有効期限4つ、アプリは1つ。家族の書類のスキャンを預ける前に確認したいことと、端末内に保存することが大切な理由。家族別の管理、期限の通知、オフラインでの閲覧、端末のロックやプライバシーポリシーまで確認できます。
+> 旅行に備えてパスポートを管理する方法を比較。オフラインでの閲覧、有効期限の通知、家族のプロフィール、バックアップの確認点を紹介します。
 
 Source: https://traveldocumentvault.com/ja/blog/best-passport-organizer-app/
 
@@ -15,10 +15,23 @@ Source: https://traveldocumentvault.com/ja/blog/best-passport-organizer-app/
 - アカウント要件またはクラウドアップロードを導入するアプリは、機密の身分証明書に不要なリスクをもたらします。
 - オフラインアクセスは、アプリが必要な時に最も重要です。国境で、移動中で、またはSIMを失った後です。
 - 優れたパスポート整理アプリは、インターネット接続やサードパーティへの信頼がなくても、本当に役に立つはずです。
+- パスポートの管理方法を比較する
 
 国際旅行をする4人家族には、何か問題が起こるまで誰も考えない静かなロジスティック上の問題があります。4つのパスポート、複数のビザの可能性、旅行保険書類、そしてすべてがまだ有効であるかどうかの問題です。パスポート整理アプリはこれを解決することになっています。しかし、このカテゴリーは本当に役立つものから完全に無責任なデータの扱いまでの範囲です。App Storeの説明は、どちらがどちらであるかを明白にすることはめったにありません。
 
 このガイドは、パスポート整理アプリを選択する際に何を探すべきか、何を避けるべきか、そして実際に重要な機能を説明します。
+
+## パスポート管理アプリの選び方
+
+**Travel Document Vault を開発しているのは私です。** 保存したコピーをオフラインで開き、出発前に更新が必要な書類を確認できるように、Travel Document Vault を作りました。Pro なら家族全員の渡航書類をひとまとめにできます。
+
+- [Apple Notes](https://support.apple.com/en-us/102537) · iPhoneのロックされたメモにパスポート情報を保存する。
+- [Files by Google](https://support.google.com/files/answer/9935264?hl=en) · Android で少数のファイルを PIN またはパターンで保護する。
+- [1Password](https://support.1password.com/link-items/) · パスワードと同じ保管庫にパスポート情報を保存する。
+- [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) · 予約確認をもとに旅程を作る。
+- [紙のコピー](https://www.gov.uk/guidance/foreign-travel-checklist#prepare-for-the-unexpected) · スマートフォンをなくしたときに備え、旅行保険の情報を印刷して持って行きましょう。旅行に必要な書類の原本も携帯してください。
+
+[渡航書類の管理アプリを比較する](https://traveldocumentvault.com/ja/compare/)
 
 ## パスポート整理アプリは実際に何をしますか
 

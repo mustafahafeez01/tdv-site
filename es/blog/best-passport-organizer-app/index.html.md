@@ -1,6 +1,6 @@
 # La mejor app de pasaportes y documentos de viaje para la familia
 
-> Cuatro pasaportes, cuatro fechas de caducidad, una sola app. Qué comprobar antes de confiarle los escaneos de tu familia y dónde se guardan.
+> Compara formas de organizar los pasaportes para viajar. Revisa el acceso sin conexión, los avisos de caducidad, los perfiles familiares y las copias de seguridad.
 
 Source: https://traveldocumentvault.com/es/blog/best-passport-organizer-app/
 
@@ -15,10 +15,23 @@ Source: https://traveldocumentvault.com/es/blog/best-passport-organizer-app/
 - Las aplicaciones que requieren una cuenta o carga en la nube introducen riesgo innecesario para documentos de identidad sensibles.
 - El acceso sin conexión es más importante cuando necesitas la aplicación: en fronteras, en tránsito, o después de perder tu SIM.
 - Una buena aplicación organizadora de pasaportes debería ser genuinamente útil sin conexión a internet y sin requerir confianza en un tercero.
+- Compara las opciones para organizar tus pasaportes
 
 Una familia de cuatro viajando internacionalmente tiene un problema logístico silencioso que la mayoría de la gente no piensa hasta que algo sale mal: cuatro pasaportes, posiblemente múltiples visados, documentos de seguro de viaje, y la incertidumbre molesta sobre si todo aún es válido. Una aplicación organizadora de pasaportes está pensada para resolver esto. Pero la categoría va desde genuinamente útil hasta francamente irresponsable con tus datos. Las descripciones en el App Store rara vez hacen obvio cuál es cuál.
 
 Esta guía explica qué buscar, qué evitar, y cuáles funciones realmente importan cuando eliges una aplicación organizadora de pasaportes.
+
+## Cómo elegir una aplicación para organizar pasaportes
+
+**Soy el creador de Travel Document Vault.** Creé Travel Document Vault para abrir las copias sin conexión y ver qué documentos toca renovar antes de salir. Con Pro puedo reunir los documentos de viaje de toda mi familia.
+
+- [Apple Notes](https://support.apple.com/en-us/102537) · Guardar los datos del pasaporte en una nota bloqueada en el iPhone.
+- [Files by Google](https://support.google.com/files/answer/9935264?hl=en) · Proteger unos pocos archivos en Android con un PIN o un patrón.
+- [1Password](https://support.1password.com/link-items/) · Guardar los datos del pasaporte en la misma caja fuerte que las contraseñas.
+- [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) · Crear un itinerario con confirmaciones de reservas.
+- [Copias en papel](https://www.gov.uk/guidance/foreign-travel-checklist#prepare-for-the-unexpected) · Lleva una copia impresa de los datos del seguro de viaje por si pierdes el móvil. Lleva contigo los documentos originales que necesites para el viaje.
+
+[Compara las aplicaciones para documentos de viaje](https://traveldocumentvault.com/es/compare/)
 
 ## ¿Qué hace realmente una aplicación organizadora de pasaportes?
 

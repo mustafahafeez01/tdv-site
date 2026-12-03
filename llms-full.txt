@@ -4,7 +4,7 @@
 
 # Best Passport Organizer App: On-Device, Not Cloud
 
-> Four passports, four expiry dates, one app. What to check before you trust any organizer with your family's scans - encryption, backups, who can see them.
+> Compare ways to organise passports for travel. See what to check for offline access, expiry reminders, family profiles and backups.
 
 Source: https://traveldocumentvault.com/blog/best-passport-organizer-app/
 
@@ -19,10 +19,23 @@ Source: https://traveldocumentvault.com/blog/best-passport-organizer-app/
 - Apps requiring an account or cloud upload introduce unnecessary risk for sensitive identity documents.
 - Offline access matters most when you need the app: at borders, in transit, or after losing your SIM.
 - A good passport organizer app should be genuinely useful without an internet connection and without requiring trust in a third party.
+- Compare your passport organiser options
 
 A family of four travelling internationally has a quiet logistics problem most people don't think about until something goes wrong: four passports, potentially multiple visas, travel insurance documents, and the nagging uncertainty of whether everything is still valid. A passport organizer app is meant to solve this. But the category ranges from genuinely useful to outright irresponsible with your data. The App Store descriptions rarely make it obvious which is which.
 
 This guide explains what to look for, what to avoid, and what features actually matter when choosing a passport organizer app.
+
+## How to choose a passport organiser
+
+**I make Travel Document Vault.** I built Travel Document Vault so I could open saved copies offline and see what needs renewing before a trip. Pro brings the whole family’s travel papers into one place.
+
+- [Apple Notes](https://support.apple.com/en-us/102537) · Keeping passport details in a locked note on iPhone.
+- [Files by Google](https://support.google.com/files/answer/9935264?hl=en) · Locking a few files on Android with a PIN or pattern.
+- [1Password](https://support.1password.com/link-items/) · Keeping passport details in the same vault as your passwords.
+- [TripIt](https://help.tripit.com/en/support/solutions/articles/103000063396-tripit-or-tripit-pro-) · Turning booking confirmations into an itinerary.
+- [Paper copies](https://www.gov.uk/guidance/foreign-travel-checklist#prepare-for-the-unexpected) · Pack a printed copy of your travel insurance details in case you lose your phone. Carry the originals your trip requires.
+
+[Compare travel document apps side by side](https://traveldocumentvault.com/compare/)
 
 ## What Does a Passport Organizer App Actually Do?
 
