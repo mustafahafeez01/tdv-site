@@ -16,9 +16,9 @@ Source: https://traveldocumentvault.com/pt/blog/safest-way-to-store-passport-dig
 - Cada abordagem envolve compensações entre conveniência e segurança que deve compreender antes de escolher.
 - O método mais seguro depende da sua tolerância de risco pessoal, mas uma cópia digital do seu passaporte merece o mesmo cuidado que o original.
 
-Um passaporte é um dos documentos mais sensíveis que possui, contendo o seu nome completo, data de nascimento, número de passaporte e dados biométricos. Perder acesso a ele numa fronteira é stressante, mas perder controlo de uma cópia digital através de uma violação de segurança é uma preocupação mais séria que a maioria das pessoas não considera adequadamente. Contudo, essa é exatamente a razão pela qual a maioria das pessoas deveria pensar com mais cuidado sobre onde guarda cópias digitais em vez de simplesmente escolher o que se sente mais conveniente.
+Guarde a cópia do passaporte num local cifrado a que possa aceder sem internet. Certifique-se de que a consegue recuperar se perder o telemóvel.
 
-As três abordagens mais comuns (iCloud Photos, Google Photos, e aplicações encriptadas dedicadas) cada uma oferece um equilíbrio diferente entre conveniência e segurança. Este artigo explica o que cada uma faz, como diferem na proteção dos seus dados, e qual pode ser a correta para a sua situação.
+Se utilizar uma fototeca, verifique se sincroniza automaticamente e como protege a cópia sincronizada.
 
 ## Opção 1: iCloud Photos
 

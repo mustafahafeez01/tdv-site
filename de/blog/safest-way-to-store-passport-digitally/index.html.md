@@ -16,9 +16,9 @@ Source: https://traveldocumentvault.com/de/blog/safest-way-to-store-passport-dig
 - Jeder Ansatz beinhaltet Kompromisse zwischen Bequemlichkeit und Sicherheit, die Sie verstehen sollten, bevor Sie sich entscheiden.
 - Die sicherste Methode hängt von Ihrer persönlichen Risikotoleranz ab, aber eine digitale Kopie Ihres Reisepasses verdient dieselbe Sorgfalt wie das Original.
 
-Ein Reisepass ist eines der sensitivsten Dokumente, das Sie besitzen, da er Ihren vollständigen Namen, Ihr Geburtsdatum, Ihre Reisepassnummer und biometrische Daten enthält. Den Zugang dazu an der Grenze zu verlieren ist stressig, aber die Kontrolle über eine digitale Kopie durch eine Datenpanne zu verlieren ist ein ernsthafteres Problem, das die meisten Menschen nicht angemessen bedenken. Genau deshalb sollten die meisten Menschen sorgfältiger überlegen, wo sie digitale Kopien speichern, anstatt einfach das zu wählen, was sich am bequemsten anfühlt.
+Speichern Sie die Passkopie verschlüsselt an einem Ort, auf den Sie auch offline zugreifen können. Stellen Sie sicher, dass Sie die Kopie wiederherstellen können, falls Sie Ihr Handy verlieren.
 
-Die drei häufigsten Ansätze (iCloud Fotos, Google Fotos und dedizierte verschlüsselte Apps) bieten jeweils ein anderes Verhältnis zwischen Bequemlichkeit und Sicherheit. Dieser Artikel erklärt, was jeder tut, wie sie sich beim Schutz Ihrer Daten unterscheiden und welcher möglicherweise für Ihre Situation geeignet ist.
+Wenn Sie eine Fotomediathek verwenden, prüfen Sie, ob sie sich automatisch synchronisiert und wie sie die synchronisierte Kopie schützt.
 
 ## Möglichkeit 1: iCloud Fotos
 

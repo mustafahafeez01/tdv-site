@@ -16,9 +16,9 @@ Source: https://traveldocumentvault.com/fr/blog/digital-passport-copy-valid/
 - Les demandes de visa exigent **des formats spécifiques**. Certaines demandent des copies certifiées ; d'autres, comme le [visa électronique indien](https://indianvisaonline.gov.in/evisa/tvoa.html), acceptent un scan net de la page avec photo. Les consignes du visa électronique indien précisent qu'un document téléversé peut être refusé s'il n'est pas net ou ne respecte pas les spécifications requises. Consultez d'abord le site de l'ambassade.
 - Si votre passeport est perdu à l'étranger, une **copie de la page avec photo peut aider** votre ambassade à confirmer vos informations lors d'une demande de remplacement.
 
-Lorsque vous planifiez un voyage, de nombreux voyageurs se demandent s'ils peuvent stocker une copie numérique de leur passeport sur leur téléphone plutôt que de porter l'original. Vous devez savoir exactement où elle fonctionne et où elle ne fonctionne pas, pour ne pas vous retrouver mal à l'aise lors de l'enregistrement.
+Emportez le passeport original exigé pour votre voyage. Gardez en secours un scan ou une photo nette de la page d’identité.
 
-La réponse courte : une copie numérique est véritablement utile, mais seulement dans des situations spécifiques.
+Si vous perdez votre passeport, la copie vous permettra de retrouver les informations à communiquer quand vous demanderez de l’aide.
 
 ## Une copie numérique est une photo de votre passeport, pas un passeport numérique
 

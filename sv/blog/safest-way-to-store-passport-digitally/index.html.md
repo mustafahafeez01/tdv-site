@@ -16,9 +16,9 @@ Source: https://traveldocumentvault.com/sv/blog/safest-way-to-store-passport-dig
 - Varje metod innebär avvägningar mellan bekvämlighet och säkerhet som du bör förstå innan du väljer.
 - Den säkraste metoden beror på din personliga risktolerans, men en digital kopia av ditt pass förtjänar samma omsorg som originalet.
 
-Ett pass är en av de mest känsliga handlingar du äger, med ditt fullständiga namn, födelsedatum, passnummer och biometriska data. Att förlora tillgången till det vid en gräns är stressigt, men att förlora kontrollen över en digital kopia genom ett dataintrång är ett allvarligare problem som de flesta inte tänker tillräckligt på. Just därför bör de flesta fundera mer noggrant över var de sparar digitala kopior, i stället för att bara välja det som känns bekvämast.
+Spara passkopian krypterat på ett ställe där du kan öppna den utan uppkoppling. Se till att du kan få tillbaka kopian om du tappar bort mobilen.
 
-De tre vanligaste metoderna – iCloud Photos, Google Photos och dedikerade krypterade appar – erbjuder var sin balans mellan bekvämlighet och säkerhet. Den här artikeln förklarar vad var och en gör, hur de skiljer sig åt i att skydda din data, och vilken som kan passa din situation.
+Om du använder ett bildbibliotek, kolla om det synkroniseras automatiskt och hur den synkroniserade kopian skyddas.
 
 ## Alternativ 1: iCloud Photos
 

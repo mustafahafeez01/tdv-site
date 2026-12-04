@@ -16,9 +16,9 @@ Source: https://traveldocumentvault.com/blog/digital-passport-copy-valid/
 - Visa applications ask for **specific formats**. Some want certified copies, others ([India's e-visa](https://indianvisaonline.gov.in/evisa/tvoa.html), for example) take a clear scan of the photo page. India's e-visa guidance says an upload may be rejected if it is unclear or does not meet the required specifications. Check the embassy website first.
 - If your passport is lost abroad, a **copy of your photo page can help** your embassy confirm your details when you apply for a replacement.
 
-When planning a trip, many travellers wonder whether they can store a digital copy of their passport on their phone instead of carrying the original. You need to know exactly where it works and where it doesn't, so you don't end up caught out at check-in.
+Carry the original passport your trip requires. Keep a clear scan or photo of the identification page as a backup.
 
-The short answer: a digital copy is genuinely useful, but only in specific situations.
+If your passport goes missing, you can use the details from the copy when you ask for help.
 
 ## A Digital Copy Is a Photo of Your Passport, Not a Digital Passport
 

@@ -16,9 +16,9 @@ Source: https://traveldocumentvault.com/it/blog/digital-passport-copy-valid/
 - Le domande di visto richiedono **formati specifici**. Alcune richiedono copie certificate; altre, ad esempio quella per il [visto elettronico indiano](https://indianvisaonline.gov.in/evisa/tvoa.html), accettano una scansione nitida della pagina con la foto. Le istruzioni per il visto elettronico indiano indicano che un file caricato può essere rifiutato se non è nitido o non rispetta le specifiche richieste. Controlla prima il sito web dell'ambasciata.
 - Se perdi il passaporto all'estero, una **copia della pagina con la foto può aiutare** la tua ambasciata a confermare i tuoi dati quando chiedi un documento sostitutivo.
 
-Quando pianifichi un viaggio, ti chiedi se puoi tenere una copia digitale del passaporto sul telefono invece di portare l'originale. Ti conviene sapere esattamente dove funziona e dove no, così non finisci nei guai al check-in.
+Porta con te il passaporto originale richiesto per il viaggio. Tieni una scansione o una foto nitida della pagina con i dati personali come copia di riserva.
 
-La risposta breve: una copia digitale è davvero utile, ma solo in situazioni specifiche.
+Se smarrisci il passaporto, puoi usare i dati della copia quando chiedi aiuto.
 
 ## Una Copia Digitale È una Fotografia del Tuo Passaporto, Non un Passaporto Digitale
 

@@ -16,9 +16,9 @@ Source: https://traveldocumentvault.com/id/blog/digital-passport-copy-valid/
 - Permohonan visa meminta **format khusus**. Sebagian meminta salinan yang dilegalisasi, sementara yang lain (misalnya [e-visa India](https://indianvisaonline.gov.in/evisa/tvoa.html)) menerima pindaian halaman foto yang jelas. Panduan e-visa India menyebutkan bahwa unggahan dapat ditolak jika tidak jelas atau tidak sesuai spesifikasi yang diminta. Periksa dulu situs web kedutaan.
 - Jika paspor Anda hilang di luar negeri, **salinan halaman foto dapat membantu** kedutaan memastikan data Anda saat mengajukan penggantian.
 
-Saat merencanakan perjalanan, banyak pelancong bertanya-tanya apakah mereka bisa menyimpan salinan digital paspor di ponsel, alih-alih membawa dokumen aslinya. Anda perlu tahu persis di mana salinan itu berfungsi dan di mana tidak, agar tidak mengalami masalah saat check-in.
+Bawa paspor asli yang diperlukan untuk perjalanan Anda. Simpan hasil pindai atau foto yang jelas dari halaman identitas sebagai cadangan.
 
-Jawaban singkatnya: salinan digital memang berguna, tetapi hanya dalam situasi tertentu.
+Jika paspor hilang, Anda bisa menggunakan informasi dari salinan itu saat meminta bantuan.
 
 ## Salinan Digital Adalah Foto Paspor Anda, Bukan Paspor Digital
 

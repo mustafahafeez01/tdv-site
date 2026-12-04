@@ -16,9 +16,9 @@ Source: https://traveldocumentvault.com/fr/blog/safest-way-to-store-passport-dig
 - Chaque approche implique des compromis entre commodité et sécurité que vous devriez comprendre avant de choisir.
 - La méthode la plus sûre dépend de votre tolérance personnelle au risque, mais une copie numérique de votre passeport mérite les mêmes soins que l'original.
 
-Un passeport est l'un des documents les plus sensibles que vous possédiez, contenant votre nom complet, votre date de naissance, votre numéro de passeport et vos données biométriques. Perdre l'accès à celui-ci à la frontière est stressant, mais perdre le contrôle d'une copie numérique par une violation est un problème plus grave que la plupart des gens ne le considèrent correctement. Pourtant, c'est exactement pourquoi la plupart des gens devraient réfléchir davantage à l'endroit où ils stockent les copies numériques plutôt que de choisir simplement ce qui semble le plus pratique.
+Conservez la copie de votre passeport dans un espace chiffré que vous pouvez ouvrir hors ligne. Assurez-vous de pouvoir la récupérer si vous perdez votre téléphone.
 
-Les trois approches les plus courantes (iCloud Photos, Google Photos et les applications chiffrées dédiées) offrent chacune un équilibre différent entre commodité et sécurité. Cet article explique ce que chacune fait, en quoi elles diffèrent dans la protection de vos données et laquelle pourrait être adaptée à votre situation.
+Si vous utilisez une photothèque, vérifiez si elle se synchronise automatiquement et comment la copie synchronisée est protégée.
 
 ## Option 1 : iCloud Photos
 

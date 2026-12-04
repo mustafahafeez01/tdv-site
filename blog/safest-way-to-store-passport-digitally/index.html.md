@@ -16,9 +16,9 @@ Source: https://traveldocumentvault.com/blog/safest-way-to-store-passport-digita
 - Each approach involves trade-offs between convenience and security that you should understand before choosing.
 - The safest method depends on your personal risk tolerance, but a digital copy of your passport deserves the same care as the original.
 
-A passport is one of the most sensitive documents you own: full name, date of birth, passport number, and biometric data, all in one file. Losing access to it at a border is stressful, but losing control of a digital copy through a breach does more lasting damage, and it's the risk most people haven't properly weighed. That's worth doing before you pick whatever storage option feels easiest.
+Store your passport copy somewhere encrypted that you can open offline. Make sure you have a way to recover it if you lose your phone.
 
-The three most common approaches (iCloud Photos, Google Photos, and dedicated encrypted apps) each offer a different balance of convenience and security. This article explains what each does, how they differ in protecting your data, and which might be right for your situation.
+If you use a photo library, check whether it syncs automatically and how it protects the synced copy.
 
 ## Option 1: iCloud Photos
 

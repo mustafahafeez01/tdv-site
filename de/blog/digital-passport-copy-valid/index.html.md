@@ -16,9 +16,9 @@ Source: https://traveldocumentvault.com/de/blog/digital-passport-copy-valid/
 - Visaanträge verlangen **bestimmte Formate**: Manche verlangen beglaubigte Kopien, andere – etwa beim [indischen E-Visum](https://indianvisaonline.gov.in/evisa/tvoa.html) – einen klaren Scan der Fotoseite. Laut den Hinweisen zum indischen E-Visum kann eine hochgeladene Datei abgelehnt werden, wenn sie unscharf ist oder nicht den Vorgaben entspricht. Überprüfen Sie zuerst die Botschaftswebseite.
 - Wenn Ihr Reisepass im Ausland verloren geht, kann eine **Kopie der Fotoseite** Ihrer Botschaft helfen, Ihre Angaben beim Antrag auf Ersatz zu bestätigen.
 
-Bei der Planung einer Reise fragen sich viele Reisende, ob sie eine digitale Kopie ihres Reisepasses auf ihrem Telefon speichern können, anstatt das Original mitzunehmen. Sie müssen genau wissen, wo sie funktioniert und wo nicht, damit Sie nicht überraschend beim Check-in festsitzen.
+Nehmen Sie den Originalreisepass mit, den Sie für Ihre Reise benötigen. Bewahren Sie zur Sicherheit einen gut lesbaren Scan oder ein Foto der Datenseite auf.
 
-Die kurze Antwort: Eine digitale Kopie ist wirklich nützlich, aber nur in bestimmten Situationen.
+Falls Sie Ihren Reisepass verlieren, können Sie die Angaben aus der Kopie verwenden, wenn Sie um Hilfe bitten.
 
 ## Eine digitale Kopie ist ein Foto Ihres Reisepasses, kein digitaler Reisepass
 

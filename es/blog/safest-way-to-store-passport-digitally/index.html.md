@@ -16,9 +16,9 @@ Source: https://traveldocumentvault.com/es/blog/safest-way-to-store-passport-dig
 - Cada enfoque implica compromisos entre comodidad y seguridad que deberías entender antes de elegir.
 - El método más seguro depende de tu tolerancia personal al riesgo, pero una copia digital de tu pasaporte merece el mismo cuidado que el original.
 
-Un pasaporte es uno de los documentos más sensibles que posees, que contiene tu nombre completo, fecha de nacimiento, número de pasaporte y datos biométricos. Perder acceso a él en una frontera es estresante, pero perder el control de una copia digital a través de un incumplimiento es una preocupación más seria que la mayoría de las personas no considera adecuadamente. Sin embargo, esa es exactamente la razón por la que la mayoría de las personas deberían pensar más cuidadosamente sobre dónde almacenan copias digitales en lugar de simplemente elegir lo que parece más conveniente.
+Guarda la copia del pasaporte en un espacio cifrado al que puedas acceder sin conexión. Asegúrate de poder recuperarla si pierdes el móvil.
 
-Los tres enfoques más comunes (iCloud Photos, Google Photos y aplicaciones cifradas dedicadas) cada uno ofrece un equilibrio diferente de comodidad y seguridad. Este artículo explica qué hace cada uno, cómo se diferencian en la protección de tus datos y cuál podría ser adecuado para tu situación.
+Si usas una biblioteca de fotos, comprueba si se sincroniza automáticamente y cómo protege la copia sincronizada.
 
 ## Opción 1: iCloud Photos
 

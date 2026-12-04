@@ -16,9 +16,9 @@ Source: https://traveldocumentvault.com/nl/blog/safest-way-to-store-passport-dig
 - Elke aanpak brengt afwegingen tussen gemak en veiligheid met zich mee die je moet begrijpen voordat je kiest.
 - De veiligste methode hangt af van je persoonlijke risicotolerantie, maar een digitale kopie van je paspoort verdient dezelfde zorg als het origineel.
 
-Een paspoort is een van de meest gevoelige documenten die je bezit, met je volledige naam, geboortedatum, paspoortnummer en biometrische gegevens. Toegang verliezen tot je paspoort bij een grens is stressvol, maar de controle verliezen over een digitale kopie door een datalek is een serieuzer probleem waar de meeste mensen niet voldoende bij stilstaan. Juist daarom zouden de meeste mensen zorgvuldiger moeten nadenken over waar ze digitale kopieën bewaren, in plaats van simpelweg te kiezen voor wat het handigst aanvoelt.
+Bewaar de paspoortkopie op een versleutelde plek waar u die ook offline kunt openen. Zorg dat u de kopie kunt terughalen als u uw telefoon kwijtraakt.
 
-De drie meest gebruikte methoden – iCloud Photos, Google Photos en speciale versleutelde apps – bieden elk een andere balans tussen gemak en veiligheid. Dit artikel legt uit wat elke methode doet, hoe ze verschillen in het beschermen van je gegevens, en welke bij jouw situatie past.
+Gebruikt u een fotobibliotheek? Controleer of die automatisch synchroniseert en hoe de gesynchroniseerde kopie wordt beveiligd.
 
 ## Optie 1: iCloud Photos
 

@@ -640,9 +640,9 @@ Source: https://traveldocumentvault.com/blog/digital-passport-copy-valid/
 - Visa applications ask for **specific formats**. Some want certified copies, others ([India's e-visa](https://indianvisaonline.gov.in/evisa/tvoa.html), for example) take a clear scan of the photo page. India's e-visa guidance says an upload may be rejected if it is unclear or does not meet the required specifications. Check the embassy website first.
 - If your passport is lost abroad, a **copy of your photo page can help** your embassy confirm your details when you apply for a replacement.
 
-When planning a trip, many travellers wonder whether they can store a digital copy of their passport on their phone instead of carrying the original. You need to know exactly where it works and where it doesn't, so you don't end up caught out at check-in.
+Carry the original passport your trip requires. Keep a clear scan or photo of the identification page as a backup.
 
-The short answer: a digital copy is genuinely useful, but only in specific situations.
+If your passport goes missing, you can use the details from the copy when you ask for help.
 
 ## A Digital Copy Is a Photo of Your Passport, Not a Digital Passport
 
@@ -3569,9 +3569,9 @@ Source: https://traveldocumentvault.com/blog/safest-way-to-store-passport-digita
 - Each approach involves trade-offs between convenience and security that you should understand before choosing.
 - The safest method depends on your personal risk tolerance, but a digital copy of your passport deserves the same care as the original.
 
-A passport is one of the most sensitive documents you own: full name, date of birth, passport number, and biometric data, all in one file. Losing access to it at a border is stressful, but losing control of a digital copy through a breach does more lasting damage, and it's the risk most people haven't properly weighed. That's worth doing before you pick whatever storage option feels easiest.
+Store your passport copy somewhere encrypted that you can open offline. Make sure you have a way to recover it if you lose your phone.
 
-The three most common approaches (iCloud Photos, Google Photos, and dedicated encrypted apps) each offer a different balance of convenience and security. This article explains what each does, how they differ in protecting your data, and which might be right for your situation.
+If you use a photo library, check whether it syncs automatically and how it protects the synced copy.
 
 ## Option 1: iCloud Photos
 

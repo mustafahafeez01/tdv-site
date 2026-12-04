@@ -16,9 +16,9 @@ Source: https://traveldocumentvault.com/sv/blog/digital-passport-copy-valid/
 - Visumansökningar kräver **specifika format**. Vissa kräver bestyrkta kopior, medan andra (till exempel [Indiens e-visum](https://indianvisaonline.gov.in/evisa/tvoa.html)) godtar en tydlig skanning av fotosidan. Enligt anvisningarna för Indiens e-visum kan en uppladdad fil underkännas om den är otydlig eller inte uppfyller specifikationerna. Kontrollera ambassadens webbplats först.
 - Tappar du passet utomlands kan en kopia av fotosidan **hjälpa din ambassad att bekräfta dina uppgifter** när du ansöker om en ersättningshandling.
 
-Inför en resa undrar många resenärer om de kan spara en digital kopia av passet på telefonen i stället för att bära originalet. Du behöver veta exakt var den fungerar och var den inte gör det, så att du inte blir stående vid incheckningen.
+Ta med det pass i original som krävs för resan. Spara en tydlig skanning eller bild av sidan med dina personuppgifter som reserv.
 
-Det korta svaret: en digital kopia är genuint användbar, men bara i specifika situationer.
+Om passet försvinner kan du använda uppgifterna från kopian när du ber om hjälp.
 
 ## En digital kopia är ett foto av ditt pass, inte ett digitalt pass
 

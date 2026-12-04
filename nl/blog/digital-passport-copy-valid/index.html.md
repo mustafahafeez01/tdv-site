@@ -16,9 +16,9 @@ Source: https://traveldocumentvault.com/nl/blog/digital-passport-copy-valid/
 - Visumaanvragen vragen om **specifieke formaten**. Sommige vereisen gewaarmerkte kopieën, andere (bijvoorbeeld het [Indiase e-visum](https://indianvisaonline.gov.in/evisa/tvoa.html)) accepteren een duidelijke scan van de fotopagina. Volgens de richtlijnen voor het Indiase e-visum kan een upload worden afgewezen als die onduidelijk is of niet aan de vereiste specificaties voldoet. Controleer eerst de website van de ambassade.
 - Raakt je paspoort in het buitenland kwijt, dan kan een **kopie van de fotopagina je ambassade helpen** je gegevens te bevestigen als je een vervangend document aanvraagt.
 
-Bij het plannen van een reis vragen veel reizigers zich af of ze een digitale kopie van hun paspoort op hun telefoon kunnen bewaren in plaats van het origineel mee te dragen. Je moet precies weten waar hij werkt en waar niet, zodat je niet voor verrassingen komt te staan bij het inchecken.
+Neem het originele paspoort mee dat u nodig hebt voor uw reis. Bewaar voor de zekerheid een duidelijke scan of foto van de pagina met uw persoonsgegevens.
 
-Het korte antwoord: een digitale kopie is echt nuttig, maar alleen in specifieke situaties.
+Als uw paspoort kwijtraakt, kunt u de gegevens op de kopie gebruiken wanneer u om hulp vraagt.
 
 ## Een digitale kopie is een foto van je paspoort, geen digitaal paspoort
 

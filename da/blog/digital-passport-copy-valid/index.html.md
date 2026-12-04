@@ -16,9 +16,9 @@ Source: https://traveldocumentvault.com/da/blog/digital-passport-copy-valid/
 - Visumansøgninger kræver **specifikke formater**. Nogle kræver bekræftede kopier, mens andre (for eksempel [Indiens e-visum](https://indianvisaonline.gov.in/evisa/tvoa.html)) accepterer en tydelig scanning af fotosiden. Ifølge Indiens vejledning om e-visum kan en upload afvises, hvis den er utydelig eller ikke opfylder de krævede specifikationer. Tjek ambassadens hjemmeside først.
 - Mister du dit pas i udlandet, kan en **kopi af fotosiden hjælpe** ambassaden med at bekræfte dine oplysninger, når du søger om et nyt.
 
-Når man planlægger en rejse, spekulerer mange rejsende på, om de kan gemme en digital kopi af deres pas på telefonen i stedet for at bære originalen. Du skal vide præcis, hvor den virker, og hvor den ikke gør, så du ikke ender med at stå uden ved indtjekningen.
+Tag det originale pas med, som rejsen kræver. Gem en tydelig scanning eller et foto af siden med dine personoplysninger som backup.
 
-Det korte svar: en digital kopi er reelt nyttig, men kun i bestemte situationer.
+Hvis passet bliver væk, kan du bruge oplysningerne fra kopien, når du beder om hjælp.
 
 ## En digital kopi er et foto af dit pas, ikke et digitalt pas
 

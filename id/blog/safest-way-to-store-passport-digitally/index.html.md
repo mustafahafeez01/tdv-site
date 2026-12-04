@@ -16,9 +16,9 @@ Source: https://traveldocumentvault.com/id/blog/safest-way-to-store-passport-dig
 - Setiap pendekatan melibatkan kompromi antara kenyamanan dan keamanan yang perlu Anda pahami sebelum memilih.
 - Metode paling aman bergantung pada toleransi risiko pribadi Anda, tetapi salinan digital paspor Anda layak dijaga sama cermatnya dengan aslinya.
 
-Paspor adalah salah satu dokumen paling sensitif yang Anda miliki, memuat nama lengkap, tanggal lahir, nomor paspor, dan data biometrik Anda. Kehilangan akses ke paspor di perbatasan memang membuat stres, tetapi kehilangan kendali atas salinan digitalnya akibat kebocoran data adalah masalah yang lebih serius dan jarang dipikirkan secara memadai. Justru karena itulah kebanyakan orang perlu memikirkan lebih cermat di mana mereka menyimpan salinan digital, bukan sekadar memilih cara yang paling praktis.
+Simpan salinan paspor di tempat terenkripsi yang bisa dibuka tanpa internet. Pastikan salinannya bisa dipulihkan jika ponsel Anda hilang.
 
-Tiga pendekatan paling umum — iCloud Photos, Google Photos, dan aplikasi terenkripsi khusus — masing-masing menawarkan keseimbangan berbeda antara kenyamanan dan keamanan. Artikel ini menjelaskan cara kerja masing-masing, perbedaannya dalam melindungi data Anda, dan mana yang mungkin cocok untuk situasi Anda.
+Bila memakai galeri foto, periksa apakah foto disinkronkan secara otomatis dan bagaimana salinan yang tersinkron dilindungi.
 
 ## Opsi 1: iCloud Photos
 

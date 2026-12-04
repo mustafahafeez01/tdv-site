@@ -16,9 +16,9 @@ Source: https://traveldocumentvault.com/es/blog/digital-passport-copy-valid/
 - Las solicitudes de visa piden **formatos específicos**. Algunas requieren copias certificadas; otras —como [el visado electrónico de la India](https://indianvisaonline.gov.in/evisa/tvoa.html)— aceptan un escaneo nítido de la página de datos. Las instrucciones del visado electrónico de la India indican que un archivo puede ser rechazado si no es nítido o no cumple las especificaciones exigidas. Consulta primero el sitio web de la embajada.
 - Si tu pasaporte se pierde en el extranjero, una **copia de la página de datos puede ayudar** a tu embajada a confirmar tus datos cuando solicites un reemplazo.
 
-Cuando planificas un viaje, muchos viajeros se preguntan si pueden guardar una copia digital de su pasaporte en el teléfono en lugar de llevar el original. Necesitas saber exactamente dónde funciona y dónde no, para no quedar atrapado en el check-in.
+Lleva el pasaporte original que necesites para el viaje. Guarda como respaldo un escaneo o una foto nítida de la página de identificación.
 
-La respuesta corta: una copia digital es genuinamente útil, pero solo en situaciones específicas.
+Si pierdes el pasaporte, la copia te ayudará a facilitar los datos cuando pidas ayuda.
 
 ## Una copia digital es una foto de tu pasaporte, no un pasaporte digital
 
