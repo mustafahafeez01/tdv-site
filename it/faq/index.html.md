@@ -409,7 +409,7 @@ I promemoria sono una funzione di comodità e non dovrebbero essere l'unico sist
 
 ## Hai ancora domande?
 
-Siamo qui per aiutarti. Scrivici e ti risponderemo il prima possibile.
+Scrivimi via e-mail e ti risponderò appena possibile.
 
 [Contatta il Supporto](mailto:support@traveldocumentvault.com)
 

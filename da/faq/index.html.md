@@ -405,7 +405,7 @@ Påmindelser er en bekvemmelighedsfunktion og bør ikke være dit eneste påmind
 
 ## Har du stadig spørgsmål?
 
-Vi er her for at hjælpe. Kontakt os, og vi vender tilbage hurtigst muligt.
+Skriv en mail til mig, så svarer jeg så snart jeg kan.
 
 [Kontakt support](mailto:support@traveldocumentvault.com)
 

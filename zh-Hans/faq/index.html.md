@@ -409,7 +409,7 @@ PIN、Face ID 和恢复码如何一起工作?
 
 ## 还有问题吗？
 
-我们随时为您提供帮助。发送邮件给我们，我们会尽快回复。
+给我发邮件，我会尽快回复您。
 
 [联系支持](mailto:support@traveldocumentvault.com)
 

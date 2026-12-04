@@ -409,7 +409,7 @@ Os lembretes são uma funcionalidade de conveniência e não devem ser o seu ún
 
 ## Ainda tem dúvidas?
 
-Estamos aqui para ajudar. Contacte-nos e responderemos o mais brevemente possível.
+Envie-me um e-mail e responderei assim que puder.
 
 [Contactar Suporte](mailto:support@traveldocumentvault.com)
 

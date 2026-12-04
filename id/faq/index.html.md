@@ -402,7 +402,7 @@ Pengingat adalah fitur kemudahan dan tidak boleh menjadi satu-satunya sistem pen
 
 ## Masih punya pertanyaan?
 
-Kami siap membantu. Hubungi kami dan kami akan segera merespons.
+Kirim email kepada saya dan saya akan membalas secepatnya.
 
 [Hubungi Dukungan](mailto:support@traveldocumentvault.com)
 

@@ -409,7 +409,7 @@ Erinnerungen sind eine Komfortfunktion und sollten nicht Ihr einziges Erinnerung
 
 ## Noch Fragen?
 
-Wir helfen gerne weiter. Schreiben Sie uns und wir melden uns so schnell wie möglich.
+Schreiben Sie mir eine E-Mail. Ich melde mich so bald wie möglich.
 
 [Support kontaktieren](mailto:support@traveldocumentvault.com)
 

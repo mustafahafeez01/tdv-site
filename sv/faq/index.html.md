@@ -409,7 +409,7 @@ Påminnelser är en bekvämlighetsfunktion och bör inte vara ditt enda påminne
 
 ## Har du fortfarande frågor?
 
-Vi hjälper gärna till. Hör av dig så återkommer vi så snart som möjligt.
+Mejla mig så svarar jag så snart jag kan.
 
 [Kontakta support](mailto:support@traveldocumentvault.com)
 

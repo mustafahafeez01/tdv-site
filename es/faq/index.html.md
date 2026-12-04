@@ -409,7 +409,7 @@ Los recordatorios son una característica de conveniencia y no deben ser tu úni
 
 ## ¿Aún tienes preguntas?
 
-Estamos aquí para ayudar. Alcánzanos y te responderemos lo antes posible.
+Escríbeme por correo y te responderé en cuanto pueda.
 
 [Contactar Soporte](mailto:support@traveldocumentvault.com)
 

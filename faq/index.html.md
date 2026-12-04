@@ -390,7 +390,7 @@ Reminders are a convenience feature and should not be your only reminder system.
 
 ## Still have questions?
 
-We're here to help. Reach out and we'll get back to you as soon as possible.
+Email me and I’ll get back to you as soon as I can.
 
 [Contact Support](mailto:support@traveldocumentvault.com)
 

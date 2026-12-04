@@ -408,7 +408,7 @@ Herinneringen zijn een gemaksfunctie en mogen niet uw enige herinneringssysteem 
 
 ## Heeft u nog vragen?
 
-We zijn er om te helpen. Neem contact op en we reageren zo snel mogelijk.
+Mail me gerust. Ik antwoord zo snel mogelijk.
 
 [Contact opnemen](mailto:support@traveldocumentvault.com)
 

@@ -405,7 +405,7 @@ Les rappels sont une fonction de commodité et ne doivent pas être votre seul s
 
 ## Vous avez encore des questions ?
 
-Nous sommes là pour aider. Contactez-nous et nous vous répondrons dès que possible.
+Écrivez-moi par e-mail et je vous répondrai dès que possible.
 
 [Contacter le support](mailto:support@traveldocumentvault.com)
 
