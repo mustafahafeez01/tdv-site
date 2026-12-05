@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/pt/blog/
 
 ##
 
+[Documentos de viagem em famíliaVoo atrasado ou cancelado durante as festas? Que comprovativos guardar para reclamarO seu voo atrasou-se ou foi cancelado durante as festas de fim de ano? Guarde no telemóvel esta lista de comprovativos para consultar antes de sair, na porta de embarque e depois.5 de dezembro de 20267 min de leitura](https://traveldocumentvault.com/pt/blog/festive-flight-delay-documents/)
+
+##
+
 [Documentos de viagem em famíliaCartão de passaporte vs. caderneta de passaporte dos EUA: de qual precisa a sua família?Compare a caderneta e o cartão de passaporte dos EUA para voos, viagens de carro ao Canadá e cruzeiros, com uma lista de documentos para a família.24 de novembro de 20267 min de leitura](https://traveldocumentvault.com/pt/blog/passport-card-vs-book/)
 
 ##

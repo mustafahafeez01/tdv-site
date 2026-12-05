@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/ja/blog/
 
 ##
 
+[家族旅行の書類年末年始のフライトが遅延・欠航したら、請求に備えて何を残す？年末年始の便が遅延・欠航したら、このチェックリストをスマートフォンに保存。出発前、搭乗口、その後に残しておきたい書類が分かります。2026年12月5日読了の目安：7分](https://traveldocumentvault.com/ja/blog/festive-flight-delay-documents/)
+
+##
+
 [家族の渡航書類米国パスポートカードと冊子型パスポートの比較：ご家族に必要なのはどちら？空路での渡航、カナダへのドライブ旅行、クルーズごとに米国の冊子型パスポートとパスポートカードを比較し、ご家族で使える実用的な書類チェックリストをご紹介します。2026年11月24日読了目安7分](https://traveldocumentvault.com/ja/blog/passport-card-vs-book/)
 
 ##

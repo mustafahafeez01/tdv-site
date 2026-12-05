@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/
 
 ##
 
+[家庭旅行证件节日期间航班延误或取消？索赔时该留哪些凭证航班在节日期间延误或取消？把这份清单保存在手机上，出发前、在登机口或事后都能查到要留什么。2026 年 12 月 5 日阅读约需 7 分钟](https://traveldocumentvault.com/zh-Hans/blog/festive-flight-delay-documents/)
+
+##
+
 [家庭旅行证件美国护照卡与护照本对比：您的家庭需要哪一种？对比美国护照本与护照卡在航班、加拿大自驾游和邮轮出行中的适用规则，并附实用家庭证件核对清单。2026年11月24日阅读约 7 分钟](https://traveldocumentvault.com/zh-Hans/blog/passport-card-vs-book/)
 
 ##

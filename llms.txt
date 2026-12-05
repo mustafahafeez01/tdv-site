@@ -30,6 +30,8 @@ Every page listed below is also available as clean markdown: append `index.html.
 
 ## Blog posts
 
+- [Flight Disrupted Over the Festive Period? What to Keep for a Claim](https://traveldocumentvault.com/blog/festive-flight-delay-documents/index.html.md)
+
 - [U.S. Passport Card vs. Passport Book: Which Does Your Family Need?](https://traveldocumentvault.com/blog/passport-card-vs-book/index.html.md)
 
 - [Travelling with Two Passports: Which One Do You Show?](https://traveldocumentvault.com/blog/travelling-with-two-passports/index.html.md)

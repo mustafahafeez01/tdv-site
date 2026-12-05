@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/fr/blog/
 
 ##
 
+[Documents de voyage en familleVol perturbé pendant les fêtes ? Les justificatifs à garder pour votre demandeVol retardé ou annulé pendant les fêtes de fin d’année ? Gardez cette liste sur votre téléphone pour savoir quoi enregistrer avant de partir, à la porte d’embarquement et après.5 décembre 20267 min de lecture](https://traveldocumentvault.com/fr/blog/festive-flight-delay-documents/)
+
+##
+
 [Documents de voyage en familleCarte de passeport ou livret de passeport américain : lequel faut-il à votre famille ?Comparez livret et carte de passeport américains pour les vols, les trajets routiers au Canada et les croisières, avec une liste de documents par voyageur.24 novembre 20267 min de lecture](https://traveldocumentvault.com/fr/blog/passport-card-vs-book/)
 
 ##

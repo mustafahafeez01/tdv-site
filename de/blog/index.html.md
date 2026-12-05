@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/de/blog/
 
 ##
 
+[Reiseunterlagen für FamilienFlug über die Feiertage verspätet oder gestrichen? Diese Belege sollten Sie aufhebenIhr Flug zum Jahreswechsel ist verspätet oder fällt aus? Speichern Sie diese Checkliste auf Ihrem Handy. Sie zeigt, welche Belege Sie vor der Abreise, am Gate und danach sichern sollten.5. Dezember 20267 Min. Lesezeit](https://traveldocumentvault.com/de/blog/festive-flight-delay-documents/)
+
+##
+
 [Reisedokumente für FamilienUS-Reisepasskarte vs. Reisepassheft: Was braucht Ihre Familie?Vergleichen Sie US-Passhefte und US-Passkarten für Flüge, Autoreisen nach Kanada und Kreuzfahrten – mit einer praktischen Dokumentenliste für Ihre Familie.24. November 20267 Min. Lesezeit](https://traveldocumentvault.com/de/blog/passport-card-vs-book/)
 
 ##

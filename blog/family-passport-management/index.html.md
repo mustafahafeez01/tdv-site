@@ -130,6 +130,8 @@ You'll need to renew that person's passport before travel. If you're within 12 m
 
 ## Related Articles
 
+[Family Travel Documents7 min read · December 2026Flight Disrupted Over the Festive Period? What to Keep for a Claim](https://traveldocumentvault.com/blog/festive-flight-delay-documents/)
+
 [Family Travel8 min read · August 2026Travelling With a Child Without Both Parents: What to Carry](https://traveldocumentvault.com/blog/travelling-child-without-both-parents/)
 
 [Family Travel6 min read · July 2026Child Travel Consent Letter: What Parents Need to Know](https://traveldocumentvault.com/blog/child-travel-consent-letter/)

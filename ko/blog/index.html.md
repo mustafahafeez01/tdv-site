@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/ko/blog/
 
 ##
 
+[가족 여행 서류연말연시 항공편 지연·결항, 비용 청구에 대비해 챙길 자료연말연시에 항공편이 지연되거나 결항됐나요? 출발 전, 탑승구, 비용을 지불한 뒤에 무엇을 보관해야 하는지 휴대전화로 확인하세요.2026년 12월 5일읽는 데 약 7분](https://traveldocumentvault.com/ko/blog/festive-flight-delay-documents/)
+
+##
+
 [가족 여행 문서미국 여권 카드와 여권 책자 비교: 가족에게 어떤 서류가 필요합니까?항공편, 캐나다 자동차 여행 및 크루즈 일정별로 미국 여권 책자와 여권 카드를 비교하고, 실용적인 가족 문서 체크리스트를 확인하십시오.2026년 11월 24일읽는 시간 7분](https://traveldocumentvault.com/ko/blog/passport-card-vs-book/)
 
 ##

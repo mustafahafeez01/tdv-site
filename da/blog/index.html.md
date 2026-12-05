@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/da/blog/
 
 ##
 
+[Familiens rejsedokumenterForsinket eller aflyst fly i højtiden? Gem dette til dit kravEr flyet forsinket eller aflyst i højtiden? Gem tjeklisten på telefonen, så du ved, hvad du skal gemme før afrejse, ved gaten og bagefter.5. december 20267 min. læsetid](https://traveldocumentvault.com/da/blog/festive-flight-delay-documents/)
+
+##
+
 [Familiens rejsedokumenterPaskort eller pasbog fra USA: hvad har din familie brug for?Sammenlign amerikanske pasbøger og paskort til flyrejser, bilture til Canada og krydstogter, med en praktisk dokumenttjekliste til familien.24. november 20267 min. læsetid](https://traveldocumentvault.com/da/blog/passport-card-vs-book/)
 
 ##

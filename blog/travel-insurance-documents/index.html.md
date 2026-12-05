@@ -180,6 +180,8 @@ Cover isn't automatically worldwide, so ask your insurer whether your policy cov
 
 ## Related Articles
 
+[Family Travel Documents7 min read · December 2026Flight Disrupted Over the Festive Period? What to Keep for a Claim](https://traveldocumentvault.com/blog/festive-flight-delay-documents/)
+
 [Travel Essentials8 min readWhat Documents to Carry When Travelling Internationally](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/)
 
 [Travel Essentials7 min readLost Your Passport Abroad: Emergency Steps to Take Right Now](https://traveldocumentvault.com/blog/lost-passport-abroad/)

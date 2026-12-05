@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/es/blog/
 
 ##
 
+[Documentos para viajar en familia¿Problemas con tu vuelo durante las fiestas? Qué guardar para reclamar¿Tu vuelo se retrasa o se cancela durante las fiestas de fin de año? Guarda esta lista en el móvil para saber qué conservar antes de salir, en la puerta de embarque y después.5 de diciembre de 20267 min de lectura](https://traveldocumentvault.com/es/blog/festive-flight-delay-documents/)
+
+##
+
 [Documentos de viaje en familiaTarjeta de pasaporte frente a libreta de pasaporte de EE. UU.: ¿cuál necesita tu familia?Compara la libreta y la tarjeta de pasaporte de EE. UU. para vuelos, viajes en coche a Canadá y cruceros, con una lista familiar de documentos.24 de noviembre de 20267 min de lectura](https://traveldocumentvault.com/es/blog/passport-card-vs-book/)
 
 ##
