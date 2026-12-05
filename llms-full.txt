@@ -1255,6 +1255,10 @@ A booking confirmation in an inbox is easy to find at home. Try finding it once 
 
 The evening before you fly, switch on aeroplane mode and check that Wi-Fi is off. Open your itinerary and insurance details, then leave them saved somewhere you can find again.
 
+You can save a copy of your airline ticket and your travel insurance details in [Travel Document Vault](/features/) and check that they open offline before you leave home.
+
+![An illustrated family in a snowy airport with a gold star luggage tag](/blog/festive-flight-delay-documents/short-poster.jpg) What to save if your flight is disrupted. The voices are AI-generated. YouTube loads only when you press play and may set cookies.
+
 If a file refuses to open, download it to a local folder and try again. A printed summary sheet in your hand luggage works too. Name the folder after the trip so every new screenshot or receipt has somewhere to go.
 
 ## What to ask the airline for at the gate
