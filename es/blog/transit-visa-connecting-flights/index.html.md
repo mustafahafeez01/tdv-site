@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/transit-visa-connecting-flights/
 
 ---
 
+**No todos los vuelos de conexión requieren visado de tránsito.** Muchos dependen de si te quedas en el lado aire (la zona de tránsito internacional) o sales del aeropuerto.
+
 ## Puntos Clave
 
-- **No todos los vuelos de conexión requieren visado de tránsito.** Muchos dependen de si te quedas en el lado aire (la zona de tránsito internacional) o sales del aeropuerto.
 - La **nacionalidad de tu pasaporte importa mucho** —un mismo país puede exigir visado de tránsito a algunos viajeros y eximir a otros por completo.
 - El **Visado de Tránsito Aeroportuario Schengen (ATV)** solo se aplica a determinadas nacionalidades de fuera de la UE; muchas están exentas.
 - **Las escalas que no salen del lado aire suelen no requerir visado**, mientras que las escalas en las que sales del aeropuerto o pasas por inmigración a menudo lo exigen, según tu nacionalidad.

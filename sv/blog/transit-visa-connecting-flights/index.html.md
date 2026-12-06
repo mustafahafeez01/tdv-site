@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/transit-visa-connecting-flights/
 
 ---
 
+**Inte alla anslutningsflyg kräver transitvisum.** Det beror ofta på om du stannar airside (i den internationella transitzonen) eller lämnar flygplatsen.
+
 ## Viktiga punkter
 
-- **Inte alla anslutningsflyg kräver transitvisum.** Det beror ofta på om du stannar airside (i den internationella transitzonen) eller lämnar flygplatsen.
 - Ditt **passland spelar stor roll** – ett land kan kräva transitvisum av vissa resenärer men undanta andra helt.
 - **Schengens flygplatstransitvisum (ATV)** gäller bara vissa icke-EU-nationaliteter; många är undantagna.
 - **Ren airside-mellanlandning är ofta visumfri**, medan mellanlandningar där du lämnar flygplatsen eller passerar gränskontroll ofta kräver visum, beroende på din nationalitet.

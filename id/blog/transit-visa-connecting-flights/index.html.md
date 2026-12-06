@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/transit-visa-connecting-flights/
 
 ---
 
+**Tidak setiap penerbangan lanjutan memerlukan visa transit.** Banyak di antaranya bergantung pada apakah Anda tetap berada di area airside (zona transit internasional) atau meninggalkan bandara.
+
 ## Poin Penting
 
-- **Tidak setiap penerbangan lanjutan memerlukan visa transit.** Banyak di antaranya bergantung pada apakah Anda tetap berada di area airside (zona transit internasional) atau meninggalkan bandara.
 - Kewarganegaraan pada **paspor Anda sangat menentukan** - satu negara bisa mewajibkan visa transit bagi sebagian pelancong sementara membebaskan yang lain sepenuhnya.
 - **Schengen Airport Transit Visa (ATV)** hanya berlaku untuk kewarganegaraan non-UE tertentu; banyak yang dibebaskan.
 - **Layover yang hanya berlangsung di area airside sering kali bebas visa**, sementara layover yang mengharuskan Anda meninggalkan bandara atau melewati imigrasi sering kali memerlukan visa, tergantung kewarganegaraan Anda.

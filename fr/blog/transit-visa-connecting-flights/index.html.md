@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/transit-visa-connecting-flights/
 
 ---
 
+**Toutes les correspondances n'exigent pas de visa de transit.** Cela dépend souvent du fait que vous restiez en zone internationale ou que vous sortiez de l'aéroport.
+
 ## Points clés à retenir
 
-- **Toutes les correspondances n'exigent pas de visa de transit.** Cela dépend souvent du fait que vous restiez en zone internationale ou que vous sortiez de l'aéroport.
 - La **nationalité indiquée sur votre passeport compte énormément** - un même pays peut exiger un visa de transit de certains voyageurs tout en en exemptant d'autres.
 - Le **visa de transit aéroportuaire Schengen (ATV)** ne s'applique qu'à certaines nationalités hors UE ; beaucoup en sont exemptées.
 - **Les escales limitées à la zone internationale ne nécessitent souvent aucun visa**, tandis que celles où vous quittez l'aéroport ou passez par l'immigration en exigent souvent un, selon votre nationalité.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/transit-visa-connecting-flights/
 
 ---
 
+**Non tutti i voli in coincidenza richiedono un visto di transito.** Molto dipende dal fatto che tu resti airside (nella zona di transito internazionale) o lasci l'aeroporto.
+
 ## Punti chiave
 
-- **Non tutti i voli in coincidenza richiedono un visto di transito.** Molto dipende dal fatto che tu resti airside (nella zona di transito internazionale) o lasci l'aeroporto.
 - La **nazionalità del tuo passaporto conta molto** — uno stesso paese può richiedere un visto di transito ad alcuni viaggiatori ed esentarne completamente altri.
 - Il **visto di transito aeroportuale Schengen (ATV)** si applica solo a determinate nazionalità non UE; molte sono esenti.
 - **Gli scali solo airside sono spesso senza obbligo di visto**, mentre gli scali in cui esci dall'aeroporto o passi per l'immigrazione spesso richiedono un visto, a seconda della tua nazionalità.

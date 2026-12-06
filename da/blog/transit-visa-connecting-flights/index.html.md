@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/transit-visa-connecting-flights/
 
 ---
 
+**Ikke alle mellemlandinger kræver transitvisum.** Det afhænger ofte af, om du holder dig airside (i den internationale transitzone) eller forlader lufthavnen.
+
 ## Vigtigste punkter
 
-- **Ikke alle mellemlandinger kræver transitvisum.** Det afhænger ofte af, om du holder dig airside (i den internationale transitzone) eller forlader lufthavnen.
 - **Nationaliteten i dit pas har stor betydning** – et land kan kræve transitvisum af nogle rejsende og samtidig helt undtage andre.
 - **Schengens lufthavnstransitvisum (ATV)** gælder kun for visse ikke-EU-nationaliteter; mange er undtaget.
 - **Rene airside-mellemlandinger er ofte visumfri**, mens mellemlandinger, hvor du forlader lufthavnen eller passerer paskontrol, ofte kræver visum, afhængigt af din nationalitet.

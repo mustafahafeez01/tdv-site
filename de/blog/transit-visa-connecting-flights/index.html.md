@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/transit-visa-connecting-flights/
 
 ---
 
+**Nicht jeder Anschlussflug erfordert ein Transitvisum.** Vieles hängt davon ab, ob Sie im Airside-Bereich bleiben (in der internationalen Transitzone) oder den Flughafen verlassen.
+
 ## Wichtigste Erkenntnisse
 
-- **Nicht jeder Anschlussflug erfordert ein Transitvisum.** Vieles hängt davon ab, ob Sie im Airside-Bereich bleiben (in der internationalen Transitzone) oder den Flughafen verlassen.
 - Die **Staatsangehörigkeit Ihres Reisepasses spielt eine erhebliche Rolle** - ein Land kann von manchen Reisenden ein Transitvisum verlangen und andere vollständig davon befreien.
 - Das **Schengen-Flughafentransitvisum (ATV)** gilt nur für bestimmte Staatsangehörigkeiten außerhalb der EU; viele sind davon befreit.
 - **Reine Airside-Zwischenstopps sind oft visumfrei**, während Zwischenstopps, bei denen Sie den Flughafen verlassen oder durch die Einreisekontrolle gehen, je nach Ihrer Staatsangehörigkeit häufig ein Visum erfordern.

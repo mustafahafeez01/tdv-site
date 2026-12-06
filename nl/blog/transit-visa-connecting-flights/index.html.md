@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/transit-visa-connecting-flights/
 
 ---
 
+**Niet elke aansluitende vlucht vereist een transitvisum.** Het hangt vooral af van of je airside blijft (in de internationale transitzone) of de luchthaven verlaat.
+
 ## Belangrijkste punten
 
-- **Niet elke aansluitende vlucht vereist een transitvisum.** Het hangt vooral af van of je airside blijft (in de internationale transitzone) of de luchthaven verlaat.
 - Je **nationaliteit speelt een grote rol** - één land kan een transitvisum eisen van sommige reizigers, terwijl andere reizigers volledig zijn vrijgesteld.
 - Het **Schengen-luchthaventransitvisum (ATV)** geldt alleen voor bepaalde niet-EU-nationaliteiten; veel reizigers zijn vrijgesteld.
 - **Tussenlandingen die volledig airside verlopen zijn vaak visumvrij**, terwijl tussenlandingen waarbij je de luchthaven verlaat of door de grenscontrole gaat vaak een visum vereisen, afhankelijk van je nationaliteit.

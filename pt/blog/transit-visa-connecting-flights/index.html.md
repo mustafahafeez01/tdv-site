@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/pt/blog/transit-visa-connecting-flights/
 
 ---
 
+**Nem todos os voos de ligação exigem visto de trânsito.** Em muitos casos, depende de ficar airside (na área internacional de trânsito) ou de sair do aeroporto.
+
 ## Pontos-Chave
 
-- **Nem todos os voos de ligação exigem visto de trânsito.** Em muitos casos, depende de ficar airside (na área internacional de trânsito) ou de sair do aeroporto.
 - A **nacionalidade do seu passaporte importa muito** - um país pode exigir visto de trânsito a alguns viajantes e isentar outros por completo.
 - O **Visto de Trânsito Aeroportuário Schengen (ATV)** aplica-se apenas a certas nacionalidades fora da UE; muitas estão isentas.
 - **As escalas exclusivamente airside costumam ser isentas de visto**, enquanto as escalas em que sai do aeroporto ou passa pela imigração muitas vezes exigem um visto, dependendo da sua nacionalidade.
