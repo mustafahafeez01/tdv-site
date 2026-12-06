@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/proof-of-onward-travel/
 
 ---
 
+**La prova di prosecuzione del viaggio di solito significa un biglietto prenotato per uscire dal paese di destinazione,** verso casa o verso un paese in cui sei autorizzato a entrare.
+
 ## Punti chiave
 
-- **La prova di prosecuzione del viaggio di solito significa un biglietto prenotato per uscire dal paese di destinazione,** verso casa o verso un paese in cui sei autorizzato a entrare.
 - Sono due controlli diversi a chiederla. La compagnia aerea la verifica prima dell'imbarco perché è generalmente responsabile di farti rientrare se ti viene negato l'ingresso. L'agente di frontiera decide invece se ammetterti.
 - Alcune destinazioni inseriscono la prosecuzione del viaggio tra le regole d'ingresso per i visitatori, quindi quando la compagnia aerea la chiede sta spesso applicando in anticipo la regola della destinazione.
 - Una prenotazione d'albergo o un estratto conto rispondono a domande diverse, dove alloggerai e come ti manterrai, e in genere non sostituiscono un biglietto per uscire.

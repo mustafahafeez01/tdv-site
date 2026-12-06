@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/visa-expiry-tracker-app/
 
 ---
 
+Visa-Tracking ist **komplexer** als Passtracking – ein Visum hat ein Gültigkeitsdatum für die Einreise, eine maximale Aufenthaltsdauer und manchmal Einreisezahlbegrenzungen, die alle separat überwacht werden müssen.
+
 ## Wichtige Erkenntnisse
 
-- Visa-Tracking ist **komplexer** als Passtracking – ein Visum hat ein Gültigkeitsdatum für die Einreise, eine maximale Aufenthaltsdauer und manchmal Einreisezahlbegrenzungen, die alle separat überwacht werden müssen.
 - Visumsüberschreitung trägt ernsthafte Folgen mit sich: Geldstrafen, Wiedereinreisesperren von mehreren Jahren oder länger und in einigen Ländern strafrechtliche Anklagen.
 - Die besten Visa-Ablauf-Tracker-Apps funktionieren offline, unterstützen mehrere Visumtypen und ermöglichen benutzerdefinierte Erinnerungszeiten pro Dokument.
 - Schengen-Besucher müssen ein rollierendes 90/180-Tage-Fenster verfolgen, nicht nur ein einzelnes Ablaufdatum, weil die Zählung mit Ihrer tatsächlichen Reisehistorie mitläuft, nicht mit dem Kalender.

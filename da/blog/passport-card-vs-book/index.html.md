@@ -2,9 +2,10 @@
 
 ---
 
+**Flyrejser til udlandet kræver en pasbog.** Et amerikansk paskort er ikke gyldigt til internationale flyrejser.
+
 ## Hovedpunkter
 
-- **Flyrejser til udlandet kræver en pasbog.** Et amerikansk paskort er ikke gyldigt til internationale flyrejser.
 - **Et paskort har et mere begrænset anvendelsesområde.** Det dækker godkendt genindrejse til USA over land og til søs fra Canada, Mexico, Bermuda og visse caribiske destinationer samt legitimation til amerikanske indenrigsflyvninger.
 - **Krydstogtsregler kræver et særskilt tjek.** Et krydstogt, der vender tilbage til samme havn (closed-loop) og opfylder betingelserne, er omfattet af undtagelser ved indrejse til USA, men rederiet eller destinationen kan kræve en pasbog.
 - **Vælg for hver person og hver delstrækning.** Børn har særlige undtagelser. Paskopier erstatter ikke en pasbog eller et paskort; regler, der accepterer kopier af nærmere angivne beviser for statsborgerskab, er særskilte.

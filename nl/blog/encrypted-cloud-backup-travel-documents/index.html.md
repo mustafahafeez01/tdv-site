@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/encrypted-cloud-backup-travel-do
 
 ---
 
+**"Versleutelde back-up" betekent pas iets zodra je weet wie de sleutel heeft.** Kan het bedrijf je documenten lezen, dan beschermt de versleuteling ze tegen vreemden, niet tegen het bedrijf.
+
 ## Belangrijkste punten
 
-- **"Versleutelde back-up" betekent pas iets zodra je weet wie de sleutel heeft.** Kan het bedrijf je documenten lezen, dan beschermt de versleuteling ze tegen vreemden, niet tegen het bedrijf.
 - Een back-up die op je telefoon wordt versleuteld voordat hij wordt geüpload, komt in de cloud aan als onleesbare data. De opslagaanbieder bewaart cijfertekst, niet je paspoort.
 - **Geen account betekent geen wachtwoord resetten.** Verlies je de herstelcode en toegang tot elk apparaat dat de kluis nog kan openen, dan kunnen wij de versleutelde back-up niet herstellen. Dat is de bewuste afweging.
 - Schrijf de code op voordat je op de back-up vertrouwt, bewaar hem los van je telefoon, en lees hem één keer terug om te controleren of hij leesbaar is.

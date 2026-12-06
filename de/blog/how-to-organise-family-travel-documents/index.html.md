@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/how-to-organise-family-travel-do
 
 ---
 
+Ihre Checkliste für Familienreisedokumente muss Reisepässe, Visa, Reiseversicherung und Impfnachweise enthalten – und das ist nur der Anfang, wenn Sie mit Kindern reisen.
+
 ## Wichtigste Erkenntnisse
 
-- Ihre Checkliste für Familienreisedokumente muss Reisepässe, Visa, Reiseversicherung und Impfnachweise enthalten – und das ist nur der Anfang, wenn Sie mit Kindern reisen.
 - Bewahren Sie alle Reisepässe an einem Ort auf. Nicht in der Trödlerlade. Nicht in der Jackentasche. An einem Ort, immer.
 - Digitale Sicherungen bringen Sie nicht durch die Einwanderung, aber sie sparen Ihnen Stunden bei einer Botschaft, wenn etwas verloren geht. Speichern Sie sie verschlüsselt, nicht in Ihrer Fotobibliothek.
 - Das Überprüfen von Ablaufdaten, bevor Sie buchen – nicht eine Woche vor Ihrer Abreise –, ist die einzige Gewohnheit, die die meisten Reisedokument-Katastrophen verhindert.

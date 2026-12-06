@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/encrypted-cloud-backup-travel-do
 
 ---
 
+**«Copia de seguridad cifrada» solo significa algo cuando sabes quién tiene la clave.** Si la empresa puede leer tus documentos, el cifrado los protege de terceros, no de la empresa.
+
 ## Conclusiones Principales
 
-- **«Copia de seguridad cifrada» solo significa algo cuando sabes quién tiene la clave.** Si la empresa puede leer tus documentos, el cifrado los protege de terceros, no de la empresa.
 - Una copia de seguridad cifrada en tu teléfono antes de subirla llega a la nube como datos ilegibles. El proveedor de almacenamiento guarda texto cifrado, no tu pasaporte.
 - **Sin cuenta no hay restablecimiento de contraseña.** Si pierdes el código de recuperación y el acceso a todos los dispositivos que aún pueden abrir la bóveda, no podemos recuperar la copia de seguridad cifrada. Es la contrapartida deliberada.
 - Anota el código antes de depender de la copia de seguridad, guárdalo lejos del teléfono y léelo una vez para comprobar que es legible.

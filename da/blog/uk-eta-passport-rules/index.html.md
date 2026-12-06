@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/uk-eta-passport-rules/
 
 ---
 
+**Et britisk ETA er bundet til dit pasnummer.** Fornyer du passet og får et nyt nummer, bliver dit gamle ETA ugyldigt.
+
 ## Vigtigste punkter
 
-- **Et britisk ETA er bundet til dit pasnummer.** Fornyer du passet og får et nyt nummer, bliver dit gamle ETA ugyldigt.
 - Du skal rejse på **præcis det pas, du søgte med.** Et nyt pas betyder, at du skal have et nyt ETA, før du rejser.
 - **Alle, der skal have et ETA, skal have deres eget. Det gælder også børn og spædbørn.**
 - Indenrigsministeriet anbefaler at søge **mindst 3 hverdage i forvejen.** Det er en anbefaling, ikke en garanteret behandlingstid.

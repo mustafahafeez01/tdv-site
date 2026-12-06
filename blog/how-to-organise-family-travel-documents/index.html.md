@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/how-to-organise-family-travel-docum
 
 ---
 
+Your family travel document checklist needs passports, visas, travel insurance, and vaccination records - and that's before you factor in documents specific to travelling with kids.
+
 ## Key Takeaways
 
-- Your family travel document checklist needs passports, visas, travel insurance, and vaccination records - and that's before you factor in documents specific to travelling with kids.
 - Keep all passports in one dedicated place at home. Not the junk drawer. Not a coat pocket. One place, always.
 - Digital backups won't get you through immigration, but they will save you hours at an embassy if something goes missing. Store them encrypted, not in your camera roll.
 - Tracking expiry dates before you book - not the week before you fly - is the single habit that prevents most travel document disasters.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/uk-eta-passport-rules/
 
 ---
 
+**A UK ETA is tied to your passport number.** When you renew your passport and get a new number, your old ETA becomes invalid.
+
 ## Key Takeaways
 
-- **A UK ETA is tied to your passport number.** When you renew your passport and get a new number, your old ETA becomes invalid.
 - You must travel on **the exact passport you applied with.** A new passport means you need a new ETA before travelling.
 - **Every traveller who needs an ETA must have their own, including children and babies.**
 - The Home Office recommends applying **at least 3 working days ahead.** This is a recommendation, not a processing guarantee.

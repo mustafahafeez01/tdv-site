@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/uk-brp-expired-evisa-deadline/
 
 ---
 
+Sebagian besar pemegang BRP yang kedaluwarsa hanya perlu **membuat akun UKVI**, dan kartunya masih bisa membantu untuk sementara waktu.
+
 ## Poin Penting
 
-- Sebagian besar pemegang BRP yang kedaluwarsa hanya perlu **membuat akun UKVI**, dan kartunya masih bisa membantu untuk sementara waktu.
 - GOV.UK menyatakan Anda mungkin bisa memakainya selama **24 bulan** setelah tanggal kedaluwarsa tercetak, atau sampai 31 Desember 2026, mana yang lebih dulu.
 - Tidak punya kartu yang masih bisa dipakai? Paspor yang masih berlaku ditambah nomor permohonan visa atau nomor BRP juga bisa membawa Anda masuk.
 - Setiap anak memerlukan **akun sendiri**, yang bisa dikelola orang tua dengan nomor telepon dan email mereka sendiri.

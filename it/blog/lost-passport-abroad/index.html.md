@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/lost-passport-abroad/
 
 ---
 
+Presenta subito la denuncia alla polizia: in genere l'assicuratore la vuole, e alcune ambasciate la chiedono.
+
 ## Punti chiave
 
-- Presenta subito la denuncia alla polizia: in genere l'assicuratore la vuole, e alcune ambasciate la chiedono.
 - La tua ambasciata o il tuo consolato generalmente può aiutarti a ottenere un documento di viaggio d’emergenza, anche se non tutte le sedi offrono ogni servizio. **Chiama prima**: alcune sedi richiedono un appuntamento e possono dirti quanto tempo serve nel tuo caso.
 - Una copia dei dati del passaporto può velocizzare la procedura, ma non vale come documento d’identità.
 - Alcune polizze di viaggio coprono i costi di sostituzione del passaporto. Controlla la tua e tieni la denuncia alla polizia, che gli assicuratori spesso richiedono.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/family-passport-management/
 
 ---
 
+**Børnepas udløber ofte tidligere end voksenpas.** I Storbritannien gælder et børnepas i 5 år, så det yngste familiemedlemmes udløbsdato sætter ofte tidsfristen for din næste rejse.
+
 ## Vigtigste punkter
 
-- **Børnepas udløber ofte tidligere end voksenpas.** I Storbritannien gælder et børnepas i 5 år, så det yngste familiemedlemmes udløbsdato sætter ofte tidsfristen for din næste rejse.
 - Bær aldrig alle familiemedlemmers pas sammen på rejse. **Hver person bærer sit eget**, og lad kopier blive hos en betroet kontakt derhjemme.
 - **Opbevar digitale kopier på ét krypteret sted,** med én fysisk backup på et sikkert sted, du kan få adgang til hurtigt, hvis det bliver nødvendigt.
 - Opret et delt system til at spore udløbsdatoer for alle familiemedlemmer. **Én person, der håndterer dette, forhindrer oversete fornyelser.**

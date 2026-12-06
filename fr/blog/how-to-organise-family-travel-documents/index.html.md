@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/how-to-organise-family-travel-do
 
 ---
 
+Votre liste de contrôle des documents de voyage en famille doit inclure les passeports, les visas, l'assurance voyage et les dossiers de vaccination — et c'est avant de prendre en compte les documents spécifiques aux voyages avec des enfants.
+
 ## Points clés à retenir
 
-- Votre liste de contrôle des documents de voyage en famille doit inclure les passeports, les visas, l'assurance voyage et les dossiers de vaccination — et c'est avant de prendre en compte les documents spécifiques aux voyages avec des enfants.
 - Gardez tous les passeports au même endroit à la maison. Pas le tiroir à bric-à-brac. Pas une poche de manteau. Un seul endroit, toujours.
 - Les sauvegardes numériques ne vous aideront pas à passer l'immigration, mais elles vous sauveront des heures à l'ambassade si quelque chose disparaît. Stockez-les de manière chiffrée, pas dans votre galerie de photos.
 - Suivre les dates d'expiration avant de réserver — pas la semaine avant de voler — est l'habitude qui prévient la plupart des désastres documentaires.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/how-to-organise-family-travel-do
 
 ---
 
+Familjens checklista för resehandlingar behöver pass, visum, reseförsäkring och vaccinationsbevis – och det är innan ni räknar in handlingar som gäller specifikt för barn.
+
 ## Viktiga punkter
 
-- Familjens checklista för resehandlingar behöver pass, visum, reseförsäkring och vaccinationsbevis – och det är innan ni räknar in handlingar som gäller specifikt för barn.
 - Förvara alla pass på en dedikerad plats hemma. Inte skräplådan. Inte en jackficka. En plats, alltid.
 - Digitala säkerhetskopior tar er inte igenom gränskontrollen, men de sparar timmar på en ambassad om något försvinner. Förvara dem krypterade, inte i kamerarullen.
 - Att hålla koll på utgångsdatum innan ni bokar – inte veckan innan avresa – är den enskilda vana som förhindrar de flesta katastrofer med resehandlingar.

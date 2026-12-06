@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/encrypted-cloud-backup-travel-do
 
 ---
 
+**"Cadangan terenkripsi" baru berarti sesuatu setelah Anda tahu siapa yang memegang kuncinya.** Jika perusahaan bisa membaca dokumen Anda, enkripsi itu hanya menjaga dokumen dari orang asing, bukan dari perusahaan itu sendiri.
+
 ## Poin Penting
 
-- **"Cadangan terenkripsi" baru berarti sesuatu setelah Anda tahu siapa yang memegang kuncinya.** Jika perusahaan bisa membaca dokumen Anda, enkripsi itu hanya menjaga dokumen dari orang asing, bukan dari perusahaan itu sendiri.
 - Cadangan yang dienkripsi di ponsel Anda sebelum diunggah akan sampai ke cloud sebagai data yang tidak bisa dibaca. Penyedia penyimpanan hanya memegang ciphertext, bukan paspor Anda.
 - **Tanpa akun berarti tanpa reset kata sandi.** Jika Anda kehilangan kode pemulihan dan akses ke semua perangkat yang masih bisa membuka vault, saya tidak bisa memulihkan cadangan terenkripsi. Itu adalah kompromi yang memang disengaja.
 - Tulis kode itu sebelum Anda bergantung pada cadangan, simpan jauh dari ponsel, dan baca ulang sekali untuk memastikan tulisannya masih jelas terbaca.

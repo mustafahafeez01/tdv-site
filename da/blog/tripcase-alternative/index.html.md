@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/tripcase-alternative/
 
 ---
 
+**TripCase lukkede den 1. april 2025**, og Sabres meddelelse gav brugerne frem til den 30. juni 2025 til at downloade deres rejser, før de resterende data blev fjernet.
+
 ## Vigtigste punkter
 
-- **TripCase lukkede den 1. april 2025**, og Sabres meddelelse gav brugerne frem til den 30. juni 2025 til at downloade deres rejser, før de resterende data blev fjernet.
 - Funktionen **Document Vault** – ét sikkert hjem for pas, visa og boardingkort – er en funktion, tidligere brugere ofte nævner.
 - **Ingen enkelt app erstatter TripCase.** Flyalarmer, rejseplan-aflæsning og dokumentopbevaring lever nu i forskellige værktøjer.
 - Den egentlige lære: en gratis cloud-tjeneste holder **dine data på lånt tid**. Den kan forsvinde med få måneders varsel.

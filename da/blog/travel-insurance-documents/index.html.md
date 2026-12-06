@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/travel-insurance-documents/
 
 ---
 
+**Gem alle dine forsikringsdokumenter, policenummeret og nummeret til akut assistance** (ikke salgsnummeret).
+
 ## Vigtigste punkter
 
-- **Gem alle dine forsikringsdokumenter, policenummeret og nummeret til akut assistance** (ikke salgsnummeret).
 - Gem kopier offline, afprøv, at de kan åbnes, og hav en papirkopi adskilt fra både pas og telefon.
 - **Undersøg, hvornår dit forsikringsselskab kræver kontakt før behandling** – få akut lægehjælp først, og kontakt selskabet hurtigst muligt.
 - Gem kvitteringer og rapporter, og spørg dit forsikringsselskab, hvilke dokumenter det kræver ved en skadesanmeldelse.

@@ -4,9 +4,10 @@
 
 ---
 
+**Speichern Sie die wichtigsten Angaben vor der Abreise.** Halten Sie Buchungsnummer, Flugnummern, Namen der Reisenden und die Servicenummer Ihrer Reiseversicherung offline auf dem Handy verfügbar. Hinterlegen Sie eine Kopie der Versicherungsdaten bei einer Vertrauensperson.
+
 ## Das Wichtigste auf einen Blick
 
-- **Speichern Sie die wichtigsten Angaben vor der Abreise.** Halten Sie Buchungsnummer, Flugnummern, Namen der Reisenden und die Servicenummer Ihrer Reiseversicherung offline auf dem Handy verfügbar. Hinterlegen Sie eine Kopie der Versicherungsdaten bei einer Vertrauensperson.
 - **Sichern Sie die ursprünglichen Angaben vor der Umbuchung.** Fotografieren Sie die Anzeigetafel und sichern Sie Mitteilungen der Airline und digitale Bordkarten, sobald eine Verspätung oder Annullierung gemeldet wird. Bitten Sie um eine schriftliche Bestätigung von Grund und Dauer.
 - **Fragen Sie die Fluggesellschaft vor einer Ausgabe nach Unterstützung.** Wenn Sie während der Wartezeit für Essen oder ein Hotel bezahlen, heben Sie detaillierte Belege statt nur Kartenzahlungsbelege auf. Gehen Sie nicht davon aus, dass Sie das Geld zurückbekommen.
 - **Sammeln Sie die Unterlagen für die Airline und die Versicherung an einem Ort.** Ob die Fluggesellschaft Ihnen etwas schuldet, richtet sich nach den Vorschriften für die Strecke. Für die Versicherung zählt Ihre Police. Ein klarer Ablauf hilft bei beiden Anfragen.

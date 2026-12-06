@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/travel-insurance-documents/
 
 ---
 
+**Bewaar je volledige polisdocumenten, polisnummer en het nummer van de alarmcentrale** (niet het verkoopnummer).
+
 ## Belangrijkste punten
 
-- **Bewaar je volledige polisdocumenten, polisnummer en het nummer van de alarmcentrale** (niet het verkoopnummer).
 - Sla kopieën offline op, test of ze openen en bewaar een papieren back-up apart van je paspoort en telefoon.
 - **Zoek uit wanneer je vóór een behandeling contact moet opnemen met de verzekeraar**; schakel bij een medisch noodgeval eerst hulp in en neem zo snel mogelijk contact op met de verzekeraar.
 - Bewaar bonnen en rapporten en vraag je verzekeraar welke documenten nodig zijn voor een claim.

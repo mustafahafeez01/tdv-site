@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/family-passport-management/
 
 ---
 
+**Kinderpaspoorten verlopen vaak eerder dan paspoorten van volwassenen.** In het VK is [een kinderpaspoort 5 jaar geldig](https://www.gov.uk/get-a-child-passport), dus de vervaldatum van het jongste gezinslid bepaalt vaak de deadline voor je volgende reis.
+
 ## Belangrijkste punten
 
-- **Kinderpaspoorten verlopen vaak eerder dan paspoorten van volwassenen.** In het VK is [een kinderpaspoort 5 jaar geldig](https://www.gov.uk/get-a-child-passport), dus de vervaldatum van het jongste gezinslid bepaalt vaak de deadline voor je volgende reis.
 - Draag nooit alle familiepaspoorten samen mee als je reist. **Elk gezinslid draagt zijn eigen paspoort** en laat kopieën achter bij een vertrouwde persoon thuis.
 - **Bewaar digitale kopieën op één versleutelde plaats,** met één fysieke back-up op een veilige locatie die je snel kunt bereiken als dat nodig is.
 - Maak een gedeeld systeem om vervaldatums van alle gezinsleden bij te houden. **Als één persoon dit doet, voorkomt dat gemiste vernieuwingen.**

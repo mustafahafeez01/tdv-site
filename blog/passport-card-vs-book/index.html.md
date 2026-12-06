@@ -2,9 +2,10 @@
 
 ---
 
+**Flying abroad means taking a passport book.** A US passport card is not valid for international flights.
+
 ## Key Takeaways
 
-- **Flying abroad means taking a passport book.** A US passport card is not valid for international flights.
 - **A card has a narrower job.** It covers eligible US land and sea re-entry from Canada, Mexico, Bermuda and some Caribbean destinations, plus identification for US domestic flights.
 - **Cruise rules need a separate check.** A qualifying closed-loop cruise has US-entry exceptions, but the cruise line or destination may require a book.
 - **Choose for each person and each leg.** Children have specific exceptions. Passport copies do not replace a book or card; rules accepting copies of specified citizenship evidence are separate.

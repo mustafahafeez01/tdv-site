@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/how-to-organise-family-travel-do
 
 ---
 
+Daftar periksa dokumen perjalanan keluarga membutuhkan paspor, visa, asuransi perjalanan, dan catatan vaksinasi, dan itu belum termasuk dokumen khusus untuk perjalanan bersama anak.
+
 ## Poin Penting
 
-- Daftar periksa dokumen perjalanan keluarga membutuhkan paspor, visa, asuransi perjalanan, dan catatan vaksinasi, dan itu belum termasuk dokumen khusus untuk perjalanan bersama anak.
 - Simpan semua paspor di satu tempat khusus di rumah. Bukan laci serba guna. Bukan kantong jaket. Satu tempat, selalu.
 - Cadangan digital tidak akan membawa Anda melewati imigrasi, tapi bisa menghemat waktu berjam-jam di kedutaan jika sesuatu hilang. Simpan dalam bentuk terenkripsi, bukan di galeri kamera.
 - Melacak tanggal kedaluwarsa sebelum memesan, bukan seminggu sebelum berangkat, adalah satu kebiasaan yang mencegah sebagian besar bencana dokumen perjalanan.

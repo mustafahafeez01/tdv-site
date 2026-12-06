@@ -4,9 +4,10 @@
 
 ---
 
+**Simpan informasi penting sebelum meninggalkan rumah.** Pastikan kode pemesanan, nomor penerbangan, nama penumpang, dan nomor layanan asuransi bisa dibuka di ponsel tanpa internet. Titipkan salinan informasi asuransi kepada orang yang Anda percayai.
+
 ## Ringkasan
 
-- **Simpan informasi penting sebelum meninggalkan rumah.** Pastikan kode pemesanan, nomor penerbangan, nama penumpang, dan nomor layanan asuransi bisa dibuka di ponsel tanpa internet. Titipkan salinan informasi asuransi kepada orang yang Anda percayai.
 - **Simpan informasi penerbangan awal sebelum memesan ulang.** Begitu ada penundaan atau pembatalan, ambil tangkapan layar pemberitahuan maskapai, papan informasi keberangkatan, dan boarding pass digital. Minta konfirmasi tertulis tentang penyebab dan durasi gangguan.
 - **Tanyakan bantuan yang tersedia kepada maskapai sebelum mengeluarkan uang.** Jika Anda membayar makanan atau hotel selama menunggu, simpan kuitansi terperinci, bukan sekadar struk pembayaran kartu. Jangan berasumsi biaya Anda pasti diganti.
 - **Simpan dokumen maskapai dan asuransi di satu tempat.** Kewajiban maskapai bergantung pada aturan yang berlaku untuk rute Anda, sedangkan klaim asuransi mengikuti ketentuan polis. Kronologi yang jelas membantu dalam kedua proses.

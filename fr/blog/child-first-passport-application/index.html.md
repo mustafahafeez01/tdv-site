@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/child-first-passport-application
 
 ---
 
+**Le consentement à la demande est différent du consentement à voyager.** Les règles varient selon le pays : au Royaume-Uni, une personne ayant l'autorité parentale signe le formulaire et vous indiquez les coordonnées des deux parents ; d'autres pays demandent le consentement des deux parents. Vérifiez auprès de votre bureau des passeports.
+
 ## Points clés à retenir
 
-- **Le consentement à la demande est différent du consentement à voyager.** Les règles varient selon le pays : au Royaume-Uni, une personne ayant l'autorité parentale signe le formulaire et vous indiquez les coordonnées des deux parents ; d'autres pays demandent le consentement des deux parents. Vérifiez auprès de votre bureau des passeports.
 - **La plupart des demandes exigent trois types de justificatifs :** une preuve d'identité (acte de naissance), une preuve d'identité des parents, et une preuve du lien de filiation.
 - **Les photos de passeport pour bébé obéissent à des règles précises.** La plupart des autorités demandent les yeux ouverts et tournés vers l'objectif (GOV.UK assouplit cette règle pour les moins d'un an et les moins de 6 ans), sans tétine, jouet ni main visible — et l'arrière-plan derrière la tête de l'enfant doit être uni et dégagé.
 - **Vérifiez tout dès la réception.** L'orthographe, les noms des parents lorsqu'ils figurent sur le document, la date d'expiration — d'autant plus que les passeports d'enfants expirent souvent plus vite que ceux des adultes ([un passeport britannique pour enfant est valable 5 ans](https://www.gov.uk/get-a-child-passport)).

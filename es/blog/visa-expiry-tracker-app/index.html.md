@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/visa-expiry-tracker-app/
 
 ---
 
+El seguimiento de visados es **más complejo** que el seguimiento de pasaportes —un visado tiene una fecha de validez de entrada, una duración máxima de estancia, y a veces límites de número de entradas, todo lo cual necesita supervisión separada.
+
 ## Puntos Clave
 
-- El seguimiento de visados es **más complejo** que el seguimiento de pasaportes —un visado tiene una fecha de validez de entrada, una duración máxima de estancia, y a veces límites de número de entradas, todo lo cual necesita supervisión separada.
 - Excederse en un visado tiene consecuencias graves: multas, prohibiciones de reentrada de años o más, y en algunos países, cargos criminales.
 - Las mejores aplicaciones rastreadoras de visados funcionan sin conexión, admiten múltiples tipos de visados, y permiten tiempos de recordatorio personalizados por documento.
 - Los visitantes del Área de Schengen deben rastrear una ventana móvil de 90/180 días, no solo una única fecha de vencimiento, porque el cómputo avanza con tu historial real de viajes, no con el calendario.

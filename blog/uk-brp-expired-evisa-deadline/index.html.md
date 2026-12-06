@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/
 
 ---
 
+Most people with an expired BRP only need to **create a UKVI account**, and the card can still help you do it for a while.
+
 ## Key Takeaways
 
-- Most people with an expired BRP only need to **create a UKVI account**, and the card can still help you do it for a while.
 - GOV.UK says you might be able to use it for **24 months** after the printed expiry date, or until 31 December 2026, whichever comes first.
 - No usable card? A valid passport plus your visa application number or BRP number also gets you in.
 - Each child needs **their own account**, which a parent can run with their own phone and email.

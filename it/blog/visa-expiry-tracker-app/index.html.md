@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/visa-expiry-tracker-app/
 
 ---
 
+Tracciare un visto è **più complesso** che tracciare un passaporto: un visto ha una data di validità dell'ingresso, una durata massima di soggiorno e a volte un limite di ingressi, e ognuno va seguito a parte.
+
 ## Punti Chiave
 
-- Tracciare un visto è **più complesso** che tracciare un passaporto: un visto ha una data di validità dell'ingresso, una durata massima di soggiorno e a volte un limite di ingressi, e ognuno va seguito a parte.
 - Restare oltre la durata del visto ha conseguenze serie: ammende, divieti di rientro di anni o più, e in alcuni paesi, accuse penali.
 - Le migliori app per la scadenza dei visti funzionano offline, gestiscono più tipi di visto e permettono promemoria personalizzati per ogni documento.
 - Se visiti l'Area Schengen devi tracciare una finestra mobile di 90/180 giorni, non solo una singola data di scadenza, perché il conteggio scorre con la tua reale cronologia di viaggio, non con il calendario.

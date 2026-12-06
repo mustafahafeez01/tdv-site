@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/pt/blog/how-to-organise-family-travel-do
 
 ---
 
+A sua lista de verificação de documentos de viagem em família precisa de passaportes, vistos, seguro de viagem e registos de vacinação — e isto é antes de considerar documentos específicos para viajar com crianças.
+
 ## Pontos-Chave
 
-- A sua lista de verificação de documentos de viagem em família precisa de passaportes, vistos, seguro de viagem e registos de vacinação — e isto é antes de considerar documentos específicos para viajar com crianças.
 - Mantenha todos os passaportes num único local dedicado em casa. Não na gaveta de coisas várias. Não num bolso de casaco. Um único local, sempre.
 - As cópias digitais não o levarão através da imigração, mas poupam-lhe horas numa embaixada se algo se perder. Armazene-as encriptadas, não na sua galeria de fotos.
 - Acompanhar datas de validade antes de reservar — não uma semana antes de voar — é o único hábito que previne a maioria dos desastres de documentos de viagem.

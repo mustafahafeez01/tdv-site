@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/lost-passport-abroad/
 
 ---
 
+Gör en polisanmälan tidigt – ditt försäkringsbolag vill vanligtvis ha den, och en del ambassader begär den också.
+
 ## Viktiga punkter
 
-- Gör en polisanmälan tidigt – ditt försäkringsbolag vill vanligtvis ha den, och en del ambassader begär den också.
 - Din ambassad eller ditt konsulat kan i regel hjälpa till med ett provisoriskt resedokument, men alla kontor erbjuder inte alla tjänster. **Ring i förväg** – vissa kräver tidsbokning och kan tala om hur lång tid det tar i ditt fall.
 - En kopia av dina passuppgifter kan hjälpa till att skynda på processen, men den kan inte användas som legitimation.
 - Vissa reseförsäkringar täcker kostnaden för att ersätta passet. Kontrollera din försäkring och spara polisanmälan, som försäkringsbolag ofta begär.

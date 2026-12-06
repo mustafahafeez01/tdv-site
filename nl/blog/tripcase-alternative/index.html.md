@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/tripcase-alternative/
 
 ---
 
+**TripCase ging op 1 april 2025 offline** en de melding van Sabre gaf gebruikers tot 30 juni 2025 om hun reizen te downloaden voordat de resterende gegevens werden verwijderd.
+
 ## Belangrijkste punten
 
-- **TripCase ging op 1 april 2025 offline** en de melding van Sabre gaf gebruikers tot 30 juni 2025 om hun reizen te downloaden voordat de resterende gegevens werden verwijderd.
 - De functie **Document Vault** – één veilige plek voor paspoorten, visa en instapkaarten – is een functie die voormalige gebruikers vaak noemen.
 - **Geen enkele app vervangt TripCase volledig.** Vluchtmeldingen, reisplanverwerking en documentopslag leven nu in verschillende tools.
 - De echte les: een gratis clouddienst houdt **je gegevens op geleende tijd**. Ze kan verdwijnen met een paar maanden kennisgeving.

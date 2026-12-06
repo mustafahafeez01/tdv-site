@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/travel-document-checklist/
 
 ---
 
+The most useful travel document checklist is organised by **when you need to act** - not by document type. Sorting by stage means you catch problems while there's still time to fix them.
+
 ## Key Takeaways
 
-- The most useful travel document checklist is organised by **when you need to act** - not by document type. Sorting by stage means you catch problems while there's still time to fix them.
 - Passports need checking at booking time, not the night before. A passport with under six months left can get you turned away for some destinations, so check the exact figure for yours at booking.
 - Family travel adds a separate layer: every child needs their documents checked individually, and a parental consent letter may be needed if one parent isn't travelling.
 - Business travellers often carry multiple passports and work visas - these need their own tracking, separate from personal documents.

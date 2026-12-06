@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/etias-documents-2026/
 
 ---
 
+**ETIAS is een digitale reistoestemming** voor reizigers uit het VK, de VS en Canada – nodig voor visumvrije toegang tot het Schengengebied zodra het verplicht wordt
+
 ## Belangrijkste punten
 
-- **ETIAS is een digitale reistoestemming** voor reizigers uit het VK, de VS en Canada – nodig voor visumvrije toegang tot het Schengengebied zodra het verplicht wordt
 - **Je hebt een paspoort nodig dat nog meer dan 3 maanden geldig is** na je vertrekdatum, plus een e-mailadres om aan te vragen. Het paspoort moet ook in de afgelopen tien jaar zijn afgegeven.
 - De verwerkingstijd varieert, zeker vlak na de lancering; **vraag ruim op tijd aan** en raadpleeg de officiële EU-website voor actuele informatie
 - Check de [officiële EU-website](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en) voor de actuele kosten; **onder de 18 en boven de 70 betaal je niets**, maar je hebt nog steeds een goedkeuring nodig

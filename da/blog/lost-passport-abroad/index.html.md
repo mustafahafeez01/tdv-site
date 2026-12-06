@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/lost-passport-abroad/
 
 ---
 
+Indgiv en politianmeldelse hurtigt – dit forsikringsselskab vil som regel bede om den, og nogle ambassader spørger også om den.
+
 ## Vigtigste punkter
 
-- Indgiv en politianmeldelse hurtigt – dit forsikringsselskab vil som regel bede om den, og nogle ambassader spørger også om den.
 - Din ambassade eller dit konsulat kan som regel hjælpe med et nødpas, men ikke alle kontorer tilbyder alle tjenester. **Ring i forvejen** – nogle kræver en aftale og kan oplyse, hvor lang tid det tager.
 - En kopi af dine pasoplysninger kan hjælpe processen på vej, men kan ikke bruges som legitimation.
 - Nogle rejseforsikringer dækker udgifterne til et nyt pas. Tjek din police, og gem politianmeldelsen, som forsikringsselskaber ofte beder om.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/tripcase-alternative/
 
 ---
 
+**TripCase shut down on 1 April 2025** and Sabre's notice gave users until 30 June 2025 to download their trips before the remaining data was removed.
+
 ## Key Takeaways
 
-- **TripCase shut down on 1 April 2025** and Sabre's notice gave users until 30 June 2025 to download their trips before the remaining data was removed.
 - Its **Document Vault** - one secure home for passports, visas, and boarding passes - is a feature ex-users often mention.
 - **No single app replaces TripCase.** Flight alerts, itinerary parsing, and document storage now live in different tools.
 - The real lesson: a free cloud service keeps **your data on borrowed time**. It can vanish with a few months' notice.

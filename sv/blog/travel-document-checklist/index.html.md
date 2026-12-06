@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/travel-document-checklist/
 
 ---
 
+Den mest användbara checklistan för resehandlingar är organiserad efter **när du behöver agera**, inte efter dokumenttyp. Att sortera efter stadium betyder att du fångar problem medan det fortfarande finns tid att lösa dem.
+
 ## Viktiga punkter
 
-- Den mest användbara checklistan för resehandlingar är organiserad efter **när du behöver agera**, inte efter dokumenttyp. Att sortera efter stadium betyder att du fångar problem medan det fortfarande finns tid att lösa dem.
 - Pass behöver kontrolleras vid bokningstillfället, inte kvällen innan. Ett pass med mindre än sex månader kvar kan göra att du nekas för vissa resmål, så kontrollera exakt vad som gäller för ditt resmål när du bokar.
 - Familjeresor lägger till ett eget lager: varje barn behöver sina handlingar kontrollerade individuellt, och ett samtyckesbrev kan behövas om en förälder inte reser med.
 - Affärsresenärer har ofta flera pass och arbetsvisum, dessa behöver egen uppföljning, separat från personliga handlingar.

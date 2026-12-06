@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/etias-documents-2026/
 
 ---
 
+**ETIAS er en digital rejsetilladelse** for rejsende fra Storbritannien, USA og Canada – nødvendig for visumfri indrejse i Schengenområdet, når den bliver obligatorisk
+
 ## Vigtigste punkter
 
-- **ETIAS er en digital rejsetilladelse** for rejsende fra Storbritannien, USA og Canada – nødvendig for visumfri indrejse i Schengenområdet, når den bliver obligatorisk
 - **Du skal have et pas, der er gyldigt i mere end 3 måneder** efter din afrejsedato, samt en e-mailadresse for at ansøge. Passet skal også være udstedt inden for de seneste ti år.
 - Sagsbehandlingstiden varierer, især kort efter lanceringen; **ansøg i god tid før din rejse**, og tjek EU's officielle hjemmeside for aktuel vejledning
 - Tjek [EU's officielle hjemmeside](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en) for det aktuelle gebyr; **personer under 18 og over 70 år betaler ikke**, men skal stadig have tilladelse

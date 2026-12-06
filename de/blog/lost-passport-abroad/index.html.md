@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/lost-passport-abroad/
 
 ---
 
+Erstatten Sie früh eine Polizeianzeige – Ihr Versicherer wird sie meist verlangen, und manche Botschaften fragen auch danach.
+
 ## Wichtigste Erkenntnisse
 
-- Erstatten Sie früh eine Polizeianzeige – Ihr Versicherer wird sie meist verlangen, und manche Botschaften fragen auch danach.
 - Ihre Botschaft oder Ihr Konsulat kann in der Regel bei einem Notfallreisedokument helfen, aber nicht jede Vertretung bietet alle Leistungen an. **Rufen Sie vorher an** – manche verlangen einen Termin und können Ihnen die Bearbeitungszeit nennen.
 - Eine Kopie Ihrer Passdaten kann die Bearbeitung erleichtern, lässt sich aber nicht als Ausweis verwenden.
 - Manche Reiseversicherungen decken die Kosten für einen Passersatz. Prüfen Sie Ihre Police und bewahren Sie den Polizeibericht auf, den Versicherer häufig verlangen.

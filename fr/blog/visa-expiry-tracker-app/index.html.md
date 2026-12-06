@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/visa-expiry-tracker-app/
 
 ---
 
+Le suivi de l'expiration des visas est **plus complexe** que le suivi des passeports — un visa a une date de validité d'entrée, une durée maximale de séjour, et parfois des limites de nombre d'entrées, tous nécessitant un suivi séparé.
+
 ## Points clés à retenir
 
-- Le suivi de l'expiration des visas est **plus complexe** que le suivi des passeports — un visa a une date de validité d'entrée, une durée maximale de séjour, et parfois des limites de nombre d'entrées, tous nécessitant un suivi séparé.
 - Le dépassement d'un visa entraîne des conséquences graves: amendes, interdictions de réentrée de plusieurs années, et dans certains pays, des accusations criminelles.
 - Les meilleures applications de suivi des visas fonctionnent hors ligne, prennent en charge plusieurs types de visas, et permettent des rappels personnalisés par document.
 - Les visiteurs de l'espace Schengen doivent suivre une fenêtre glissante de 90/180 jours, pas seulement une seule date d'expiration, car le compte avance avec votre historique de voyage réel, pas avec le calendrier.

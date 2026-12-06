@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/uk-eta-passport-rules/
 
 ---
 
+**Una ETA del Reino Unido está vinculada a tu número de pasaporte.** Cuando renuevas tu pasaporte y obtienes un número nuevo, tu ETA anterior deja de ser válida.
+
 ## Puntos Clave
 
-- **Una ETA del Reino Unido está vinculada a tu número de pasaporte.** Cuando renuevas tu pasaporte y obtienes un número nuevo, tu ETA anterior deja de ser válida.
 - Debes viajar con **el pasaporte exacto con el que la solicitaste.** Un pasaporte nuevo significa que necesitas una ETA nueva antes de viajar.
 - **Cada viajero que necesite una ETA debe tener la suya, incluidos los niños y los bebés.**
 - El Home Office recomienda solicitarla **con al menos 3 días hábiles de antelación.** Es una recomendación, no una garantía de plazo de tramitación.

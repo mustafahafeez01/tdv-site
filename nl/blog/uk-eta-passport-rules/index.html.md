@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/uk-eta-passport-rules/
 
 ---
 
+**Een UK ETA is gekoppeld aan je paspoortnummer.** Als je je paspoort vernieuwt en een nieuw nummer krijgt, wordt je oude ETA ongeldig.
+
 ## Belangrijkste punten
 
-- **Een UK ETA is gekoppeld aan je paspoortnummer.** Als je je paspoort vernieuwt en een nieuw nummer krijgt, wordt je oude ETA ongeldig.
 - Je moet reizen met **exact het paspoort waarmee je hebt aangevraagd.** Een nieuw paspoort betekent dat je een nieuwe ETA nodig hebt voordat je vertrekt.
 - **Iedereen die een ETA nodig heeft, moet een eigen ETA hebben. Dat geldt ook voor kinderen en baby’s.**
 - De Home Office adviseert **minstens 3 werkdagen van tevoren** aan te vragen. Dit is een advies, geen garantie voor de verwerkingstijd.

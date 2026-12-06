@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/family-passport-management/
 
 ---
 
+**I passaporti dei bambini scadono spesso prima di quelli degli adulti.** Nel Regno Unito il passaporto di un bambino è valido per 5 anni, quindi la scadenza del più piccolo di casa spesso decide la data limite per il prossimo viaggio.
+
 ## Punti Chiave
 
-- **I passaporti dei bambini scadono spesso prima di quelli degli adulti.** Nel Regno Unito il passaporto di un bambino è valido per 5 anni, quindi la scadenza del più piccolo di casa spesso decide la data limite per il prossimo viaggio.
 - Non portare mai tutti i passaporti della famiglia insieme quando viaggi. **Ognuno porta il proprio**, e lascia le copie a una persona di fiducia a casa.
 - **Conserva copie digitali in un'unica posizione crittografata,** con un backup su carta in un luogo sicuro a cui puoi accedere in fretta se serve.
 - Crea un sistema condiviso per tenere d'occhio le scadenze di tutta la famiglia. **Una sola persona che se ne occupa evita i rinnovi dimenticati.**

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/child-first-passport-application
 
 ---
 
+**Toestemming om aan te vragen is iets anders dan toestemming om te reizen.** De regels verschillen per land: in het VK tekent bijvoorbeeld iemand met ouderlijk gezag het formulier en geef je de gegevens van beide ouders op, terwijl andere landen toestemming van beide ouders vragen. Controleer dit bij je eigen paspoortinstantie.
+
 ## Belangrijkste punten
 
-- **Toestemming om aan te vragen is iets anders dan toestemming om te reizen.** De regels verschillen per land: in het VK tekent bijvoorbeeld iemand met ouderlijk gezag het formulier en geef je de gegevens van beide ouders op, terwijl andere landen toestemming van beide ouders vragen. Controleer dit bij je eigen paspoortinstantie.
 - **De meeste aanvragen vragen om drie soorten bewijs:** bewijs van identiteit van het kind (geboorteakte), bewijs van identiteit van de ouders, en bewijs van de ouderlijke relatie.
 - **Voor babyfoto's op een paspoort gelden specifieke regels.** De meeste instanties willen open ogen die naar de camera kijken (GOV.UK verzacht dit voor kinderen onder één jaar en onder zes jaar), zonder speen, speelgoed of handen van anderen in beeld – en de achtergrond achter het hoofd van het kind moet effen en onbelemmerd zijn.
 - **Controleer alles zodra het paspoort binnenkomt.** Spelling, namen van de ouders waar die vermeld staan, vervaldatum – vooral omdat paspoorten van kinderen vaak eerder verlopen dan die van volwassenen ([een Brits kinderpaspoort is 5 jaar geldig](https://www.gov.uk/get-a-child-passport)).

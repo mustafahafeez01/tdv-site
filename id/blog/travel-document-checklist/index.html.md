@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/travel-document-checklist/
 
 ---
 
+Daftar periksa dokumen perjalanan yang paling berguna disusun berdasarkan **kapan Anda perlu bertindak**, bukan berdasarkan jenis dokumen. Menyortir berdasarkan tahap berarti Anda menangkap masalah selagi masih ada waktu untuk memperbaikinya.
+
 ## Poin Penting
 
-- Daftar periksa dokumen perjalanan yang paling berguna disusun berdasarkan **kapan Anda perlu bertindak**, bukan berdasarkan jenis dokumen. Menyortir berdasarkan tahap berarti Anda menangkap masalah selagi masih ada waktu untuk memperbaikinya.
 - Paspor perlu diperiksa saat pemesanan, bukan malam sebelumnya. Paspor dengan sisa masa berlaku kurang dari enam bulan bisa membuat Anda ditolak untuk beberapa destinasi, jadi periksa angka pastinya untuk destinasi Anda saat pemesanan.
 - Perjalanan keluarga menambah satu lapisan tersendiri: dokumen setiap anak perlu diperiksa satu per satu, dan surat izin orang tua mungkin diperlukan jika salah satu orang tua tidak ikut bepergian.
 - Pelancong bisnis sering membawa beberapa paspor dan visa kerja, ini perlu dilacak tersendiri, terpisah dari dokumen pribadi.

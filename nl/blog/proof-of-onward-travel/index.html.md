@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/proof-of-onward-travel/
 
 ---
 
+**Bewijs van verder reizen betekent meestal een geboekt ticket uit het land waar je naartoe vliegt,** naar huis of door naar een land waar je mag inreizen.
+
 ## Belangrijkste punten
 
-- **Bewijs van verder reizen betekent meestal een geboekt ticket uit het land waar je naartoe vliegt,** naar huis of door naar een land waar je mag inreizen.
 - Twee verschillende controles vragen hierom. De luchtvaartmaatschappij controleert voor het instappen, omdat ze doorgaans verantwoordelijk is om je terug te vliegen als je de toegang wordt geweigerd. De grensbeambte beslist of je wordt toegelaten.
 - Sommige bestemmingen nemen verder reizen op in hun toelatingsregels voor bezoekers, dus als een luchtvaartmaatschappij hiernaar vraagt, past ze vaak alleen de regel van de bestemming iets eerder toe.
 - Een hotelboeking of een bankafschrift beantwoordt andere vragen, waar je verblijft en hoe je jezelf onderhoudt, en vervangt doorgaans geen ticket om het land te verlaten.

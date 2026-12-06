@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/visa-expiry-tracker-app/
 
 ---
 
+Visumbevakning är **mer komplext** än passbevakning – ett visum har ett inresedatum, en maximal vistelsetid och ibland en gräns för antal inresor, och allt detta måste bevakas separat.
+
 ## Viktiga punkter
 
-- Visumbevakning är **mer komplext** än passbevakning – ett visum har ett inresedatum, en maximal vistelsetid och ibland en gräns för antal inresor, och allt detta måste bevakas separat.
 - En overstay på ett visum får allvarliga följder: böter, återinreseförbud på flera år eller längre, och i vissa länder även åtal.
 - De bästa apparna för visumbevakning fungerar offline, stödjer flera visumtyper och låter dig ställa in egna påminnelsetider per dokument.
 - Besökare i Schengenområdet måste bevaka ett rullande 90/180-dagarsfönster, inte bara ett enda utgångsdatum, eftersom räkningen följer din faktiska reshistorik och inte kalendern.

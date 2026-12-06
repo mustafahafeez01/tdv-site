@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/pt/blog/travel-insurance-documents/
 
 ---
 
+**Guarde os documentos completos da apólice, o número da apólice e o número de assistência de emergência** (não o número de vendas).
+
 ## Pontos-Chave
 
-- **Guarde os documentos completos da apólice, o número da apólice e o número de assistência de emergência** (não o número de vendas).
 - Guarde cópias offline, teste se abrem e leve uma cópia de segurança em papel, separada do passaporte e do telemóvel.
 - **Saiba em que situações a seguradora exige contacto antes do tratamento**; numa emergência médica, procure primeiro ajuda médica e contacte a seguradora assim que possível.
 - Guarde recibos e relatórios e pergunte à seguradora quais os documentos necessários para um pedido de reembolso.

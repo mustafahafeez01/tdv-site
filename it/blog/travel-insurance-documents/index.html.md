@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/travel-insurance-documents/
 
 ---
 
+**Salva tutti i documenti della polizza, il numero di polizza e il numero di assistenza di emergenza** (non il numero commerciale).
+
 ## Punti chiave
 
-- **Salva tutti i documenti della polizza, il numero di polizza e il numero di assistenza di emergenza** (non il numero commerciale).
 - Salva le copie offline, prova ad aprirle e porta una copia cartacea separata dal passaporto e dal telefono.
 - **Informati su quando la compagnia richiede di essere contattata prima delle cure**; in un’emergenza medica, chiama prima i soccorsi e contatta l’assicuratore appena possibile.
 - Conserva ricevute e verbali e chiedi alla compagnia quali documenti servono per una richiesta di rimborso.

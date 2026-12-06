@@ -4,9 +4,10 @@
 
 ---
 
+**Gem de vigtigste oplysninger, inden du tager hjemmefra.** Sørg for, at bookingreferencer, flynumre, passagerernes navne og forsikringens hjælpenummer kan læses på telefonen uden netforbindelse. Giv en kopi af forsikringsoplysningerne til en, du stoler på.
+
 ## Det vigtigste i korte træk
 
-- **Gem de vigtigste oplysninger, inden du tager hjemmefra.** Sørg for, at bookingreferencer, flynumre, passagerernes navne og forsikringens hjælpenummer kan læses på telefonen uden netforbindelse. Giv en kopi af forsikringsoplysningerne til en, du stoler på.
 - **Gem de oprindelige oplysninger, inden du booker om.** Tag skærmbilleder af flyselskabets beskeder, afgangstavlen og de digitale boardingkort, så snart du opdager en forsinkelse eller aflysning. Bed om skriftlig bekræftelse på årsagen og varigheden.
 - **Spørg flyselskabet om hjælp, før du bruger penge.** Hvis du betaler for mad eller hotel, mens du venter, så gem specificerede kvitteringer frem for kortboner med et samlet beløb. Gå aldrig ud fra, at du får pengene tilbage.
 - **Saml papirerne til flyselskabet og forsikringen ét sted.** Reglerne for ruten afgør, hvad flyselskabet kan være forpligtet til at yde. Dine forsikringsvilkår afgør, hvad forsikringen dækker. En klar tidslinje hjælper i begge tilfælde.

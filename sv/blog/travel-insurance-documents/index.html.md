@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/travel-insurance-documents/
 
 ---
 
+**Spara dina fullständiga försäkringshandlingar, ditt försäkringsnummer och numret till försäkringsbolagets larmcentral** (inte försäljningsnumret).
+
 ## Viktiga punkter
 
-- **Spara dina fullständiga försäkringshandlingar, ditt försäkringsnummer och numret till försäkringsbolagets larmcentral** (inte försäljningsnumret).
 - Spara kopior offline, prova att öppna dem och ha en papperskopia separat från både passet och telefonen.
 - **Ta reda på när försäkringsbolaget kräver kontakt före behandling**; sök akut vård först och kontakta sedan bolaget så snart som möjligt.
 - Spara kvitton och rapporter och fråga försäkringsbolaget vilka handlingar det behöver för en skadeanmälan.

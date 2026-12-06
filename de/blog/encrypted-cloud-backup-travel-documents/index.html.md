@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/encrypted-cloud-backup-travel-do
 
 ---
 
+**„Verschlüsseltes Backup" bedeutet erst dann etwas, wenn Sie wissen, wer den Schlüssel hält.** Kann das Unternehmen Ihre Dokumente lesen, schützt die Verschlüsselung sie vor Fremden, nicht vor dem Unternehmen.
+
 ## Die wichtigsten Punkte
 
-- **„Verschlüsseltes Backup" bedeutet erst dann etwas, wenn Sie wissen, wer den Schlüssel hält.** Kann das Unternehmen Ihre Dokumente lesen, schützt die Verschlüsselung sie vor Fremden, nicht vor dem Unternehmen.
 - Ein Backup, das vor dem Hochladen auf Ihrem Telefon verschlüsselt wird, erreicht die Cloud als unlesbare Daten. Der Speicheranbieter hält Chiffretext, nicht Ihren Pass.
 - **Kein Konto bedeutet kein Zurücksetzen des Passworts.** Verlieren Sie den Wiederherstellungscode und den Zugang zu allen Geräten, die den Tresor noch öffnen können, können wir das verschlüsselte Backup nicht wiederherstellen. Das ist der bewusste Tausch.
 - Schreiben Sie den Code auf, bevor Sie sich auf das Backup verlassen, bewahren Sie ihn getrennt vom Telefon auf und lesen Sie ihn einmal vor, um zu prüfen, ob er lesbar ist.

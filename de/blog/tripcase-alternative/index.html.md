@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/tripcase-alternative/
 
 ---
 
+**TripCase wurde am 1. April 2025 eingestellt**, und laut Sabres Mitteilung hatten Nutzer bis zum 30. Juni 2025 Zeit, ihre Reisen herunterzuladen, bevor die verbleibenden Daten entfernt wurden.
+
 ## Wichtigste Erkenntnisse
 
-- **TripCase wurde am 1. April 2025 eingestellt**, und laut Sabres Mitteilung hatten Nutzer bis zum 30. Juni 2025 Zeit, ihre Reisen herunterzuladen, bevor die verbleibenden Daten entfernt wurden.
 - Das **Document Vault** – ein sicherer Ort für Reisepässe, Visa und Bordkarten – nennen Ex-Nutzer häufig als vermisst.
 - **Keine einzelne App ersetzt TripCase vollständig.** Flugwarnungen, Reiseplan-Analyse und Dokumentspeicherung verteilen sich jetzt auf verschiedene Apps.
 - Die eigentliche Lektion: Ein kostenloser Cloud-Dienst speichert **Ihre Daten auf ausgeliehene Zeit**. Er kann mit wenigen Monaten Vorankündigung verschwinden.

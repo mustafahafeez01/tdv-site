@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/pt/blog/child-first-passport-application
 
 ---
 
+**O consentimento para pedir o passaporte é diferente do consentimento para viajar.** As regras variam por país: no Reino Unido, por exemplo, uma pessoa com responsabilidade parental assina o formulário e são fornecidos os dados de ambos os pais, enquanto outros países pedem o consentimento de ambos. Confirme junto do serviço de passaportes do seu país.
+
 ## Pontos-Chave
 
-- **O consentimento para pedir o passaporte é diferente do consentimento para viajar.** As regras variam por país: no Reino Unido, por exemplo, uma pessoa com responsabilidade parental assina o formulário e são fornecidos os dados de ambos os pais, enquanto outros países pedem o consentimento de ambos. Confirme junto do serviço de passaportes do seu país.
 - **A maioria dos pedidos exige três tipos de prova:** prova de identidade da criança (certidão de nascimento), prova de identidade dos pais, e prova da relação parental.
 - **As fotos de passaporte de bebés têm regras específicas.** A maioria das autoridades quer os olhos abertos e a olhar para a câmara (o GOV.UK flexibiliza isto para menores de 1 ano e de 6 anos), sem chupetas, brinquedos ou mãos de outras pessoas visíveis — e o fundo atrás da cabeça da criança tem de ser liso e sem obstruções.
 - **Verifique tudo assim que o passaporte chegar.** Ortografia, nomes dos pais quando aparecem, data de validade — sobretudo porque os passaportes de crianças muitas vezes expiram mais cedo do que os de adultos (no Reino Unido, [são válidos por 5 anos](https://www.gov.uk/get-a-child-passport)).

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/child-first-passport-application
 
 ---
 
+**Die Zustimmung zur Beantragung ist etwas anderes als die Zustimmung zur Reise.** Die Regeln unterscheiden sich je nach Land: Im Vereinigten Königreich unterschreibt beispielsweise eine sorgeberechtigte Person das Formular, und Sie geben die Daten beider Elternteile an. Andere Länder verlangen die Zustimmung beider Eltern. Fragen Sie bei Ihrer Passbehörde nach.
+
 ## Wichtigste Erkenntnisse
 
-- **Die Zustimmung zur Beantragung ist etwas anderes als die Zustimmung zur Reise.** Die Regeln unterscheiden sich je nach Land: Im Vereinigten Königreich unterschreibt beispielsweise eine sorgeberechtigte Person das Formular, und Sie geben die Daten beider Elternteile an. Andere Länder verlangen die Zustimmung beider Eltern. Fragen Sie bei Ihrer Passbehörde nach.
 - **Die meisten Anträge verlangen drei Arten von Nachweisen:** einen Identitätsnachweis (Geburtsurkunde), einen Identitätsnachweis der Eltern und einen Nachweis des Eltern-Kind-Verhältnisses.
 - **Für Babyfotos im Reisepass gelten besondere Regeln.** Die meisten Behörden wollen offene Augen, die in die Kamera schauen (GOV.UK lockert dies für Kinder unter 1 und unter 6 Jahren), ohne sichtbaren Schnuller, Spielzeug oder fremde Hände – und der Hintergrund hinter dem Kopf des Kindes muss einfarbig und frei sein.
 - **Prüfen Sie alles, sobald der Reisepass ankommt.** Schreibweise, die Namen der Eltern, sofern sie aufgeführt sind, das Ablaufdatum – besonders wichtig, weil Kinderreisepässe oft früher ablaufen als die von Erwachsenen ([ein britischer Kinderreisepass ist 5 Jahre gültig](https://www.gov.uk/get-a-child-passport)).

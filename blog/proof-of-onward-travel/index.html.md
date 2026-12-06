@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/proof-of-onward-travel/
 
 ---
 
+**Proof of onward travel usually means a booked ticket out of the country you're flying to,** either home or on to a country you're allowed to enter.
+
 ## Key Takeaways
 
-- **Proof of onward travel usually means a booked ticket out of the country you're flying to,** either home or on to a country you're allowed to enter.
 - Two different checks ask about it. The airline checks before you board because it's generally responsible for flying you out again if you're refused entry. The border officer decides whether to admit you.
 - Some destinations write onward travel into their entry rules for visitors, so an airline asking is often applying the destination's rule early.
 - A hotel booking or a bank statement answers different questions, where you'll stay and how you'll support yourself, and typically doesn't stand in for a ticket out.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/family-passport-management/
 
 ---
 
+**Kinderreisepässe laufen oft früher ab als Erwachsenenpässe.** Im Vereinigten Königreich ist ein Kinderreisepass 5 Jahre gültig, daher bestimmt das Ablaufdatum des jüngsten Familienmitglieds oft die Deadline für Ihre nächste Reise.
+
 ## Wichtigste Erkenntnisse
 
-- **Kinderreisepässe laufen oft früher ab als Erwachsenenpässe.** Im Vereinigten Königreich ist ein Kinderreisepass 5 Jahre gültig, daher bestimmt das Ablaufdatum des jüngsten Familienmitglieds oft die Deadline für Ihre nächste Reise.
 - Tragen Sie nie alle Familienpässe gemeinsam auf Reisen. **Jede Person trägt seinen/ihren eigenen**, und hinterlassen Sie Kopien bei einer vertrauenswürdigen Kontaktperson zu Hause.
 - **Speichern Sie digitale Kopien an einem verschlüsselten Ort**, mit einer physischen Sicherung an einem sicheren Ort, auf den Sie schnell zugreifen können, wenn nötig.
 - Erstellen Sie ein gemeinsames System zum Verfolgen von Ablaufdaten für jedes Familienmitglied. **Eine Person, die sich darum kümmert, verhindert verpasste Erneuerungen.**

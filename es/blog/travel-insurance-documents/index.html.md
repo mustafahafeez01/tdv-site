@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/travel-insurance-documents/
 
 ---
 
+**Guarda los documentos completos de tu póliza, el número de póliza y el teléfono de asistencia de emergencia** (no el número de ventas).
+
 ## Conclusiones Principales
 
-- **Guarda los documentos completos de tu póliza, el número de póliza y el teléfono de asistencia de emergencia** (no el número de ventas).
 - Guarda copias sin conexión, prueba que se abren y lleva una copia en papel separada del pasaporte y del teléfono.
 - **Averigua cuándo exige tu aseguradora que contactes con ella antes del tratamiento**; en una emergencia, busca ayuda médica primero y avisa a la aseguradora lo antes posible.
 - Conserva los recibos e informes y pregunta a tu aseguradora qué documentos necesita para una reclamación.

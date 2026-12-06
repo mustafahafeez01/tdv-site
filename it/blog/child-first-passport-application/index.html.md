@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/child-first-passport-application
 
 ---
 
+**Il consenso per fare domanda è diverso dal consenso per viaggiare.** Le regole cambiano da paese a paese: nel Regno Unito, ad esempio, firma una persona con responsabilità genitoriale e si indicano i dati di entrambi i genitori; altri paesi chiedono il consenso di entrambi. Controlla con il tuo ufficio passaporti.
+
 ## Punti Chiave
 
-- **Il consenso per fare domanda è diverso dal consenso per viaggiare.** Le regole cambiano da paese a paese: nel Regno Unito, ad esempio, firma una persona con responsabilità genitoriale e si indicano i dati di entrambi i genitori; altri paesi chiedono il consenso di entrambi. Controlla con il tuo ufficio passaporti.
 - **La maggior parte delle domande richiede tre tipi di prove:** un documento che identifica il bambino (il certificato di nascita), uno che identifica i genitori e uno che dimostra il legame di parentela.
 - **Le foto passaporto dei neonati hanno regole specifiche.** La maggior parte delle autorità chiede occhi aperti e rivolti verso la fotocamera (GOV.UK fa eccezione per i bambini sotto un anno e sotto i 6 anni), senza ciucci, giocattoli o mani di altre persone in vista. Lo sfondo dietro la testa del bambino deve essere semplice e libero.
 - **Controlla tutto appena arriva.** Ortografia, nomi dei genitori dove compaiono, data di scadenza: soprattutto perché i passaporti dei bambini scadono spesso prima di quelli degli adulti ([quello britannico è valido per 5 anni](https://www.gov.uk/get-a-child-passport)).

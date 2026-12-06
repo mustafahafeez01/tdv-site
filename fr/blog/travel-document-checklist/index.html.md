@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/travel-document-checklist/
 
 ---
 
+La liste de contrôle des documents de voyage la plus utile est organisée par **quand vous devez agir** — pas par type de document. Trier par étape signifie que vous identifiez les problèmes tant qu'il y a encore temps de les résoudre.
+
 ## Points clés à retenir
 
-- La liste de contrôle des documents de voyage la plus utile est organisée par **quand vous devez agir** — pas par type de document. Trier par étape signifie que vous identifiez les problèmes tant qu'il y a encore temps de les résoudre.
 - Les passeports doivent être vérifiés au moment de la réservation, pas la veille. Un passeport avec moins de six mois de validité restante peut vous faire refuser l'embarquement pour certaines destinations : vérifiez le chiffre exact pour la vôtre au moment de la réservation.
 - Les voyages en famille ajoutent une couche supplémentaire : chaque enfant a besoin d'une vérification individuelle de ses documents, et une lettre de consentement parental peut être nécessaire si un parent ne voyage pas.
 - Les voyageurs d'affaires transportent souvent plusieurs passeports et visas de travail — ceux-ci ont besoin de leur propre suivi, séparé des documents personnels.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/travel-insurance-documents/
 
 ---
 
+**Simpan dokumen polis lengkap, nomor polis, dan nomor bantuan darurat** (bukan nomor penjualan).
+
 ## Poin Penting
 
-- **Simpan dokumen polis lengkap, nomor polis, dan nomor bantuan darurat** (bukan nomor penjualan).
 - Simpan salinan secara offline, coba buka filenya, dan bawa salinan kertas yang disimpan terpisah dari paspor dan ponsel.
 - **Pelajari kapan perusahaan asuransi mewajibkan Anda menghubungi mereka sebelum perawatan**; dalam keadaan darurat medis, cari pertolongan terlebih dahulu, lalu hubungi perusahaan asuransi sesegera mungkin.
 - Simpan kuitansi dan laporan, lalu tanyakan kepada perusahaan asuransi dokumen apa saja yang diperlukan untuk klaim.

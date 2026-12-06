@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/etias-documents-2026/
 
 ---
 
+**ETIAS är ett digitalt resetillstånd** för resenärer från Storbritannien, USA och Kanada – som krävs för viseringsfri inresa till Schengenområdet när det blir obligatoriskt
+
 ## Viktiga punkter
 
-- **ETIAS är ett digitalt resetillstånd** för resenärer från Storbritannien, USA och Kanada – som krävs för viseringsfri inresa till Schengenområdet när det blir obligatoriskt
 - **Du behöver ett pass som är giltigt i mer än 3 månader** efter avresedatumet och en e-postadress för att ansöka. Passet måste också ha utfärdats under de senaste tio åren.
 - Handläggningstiden varierar, särskilt strax efter lanseringen; **ansök god tid före resan** och kontrollera EU:s officiella webbplats för aktuell information
 - Kontrollera [EU:s officiella webbplats](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en) för aktuell avgift; **personer under 18 och över 70 år betalar inget** men behöver ändå tillstånd

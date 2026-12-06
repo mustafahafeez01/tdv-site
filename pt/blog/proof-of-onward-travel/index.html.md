@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/pt/blog/proof-of-onward-travel/
 
 ---
 
+**A prova de continuação de viagem costuma ser um bilhete reservado para saída do país onde vai aterrar,** seja de regresso a casa seja para um país onde pode entrar.
+
 ## Pontos-chave
 
-- **A prova de continuação de viagem costuma ser um bilhete reservado para saída do país onde vai aterrar,** seja de regresso a casa seja para um país onde pode entrar.
 - Duas verificações diferentes perguntam por ela. A companhia aérea verifica antes de embarcar, porque é geralmente responsável por o trazer de volta se lhe recusarem a entrada. O agente de fronteira decide se o admite.
 - Alguns destinos incluem a continuação de viagem nas suas regras de entrada para visitantes, por isso a companhia aérea, ao perguntar, está muitas vezes a aplicar a regra do destino mais cedo.
 - Uma reserva de hotel ou um extrato bancário respondem a perguntas diferentes — onde vai ficar e como se vai sustentar — e normalmente não substituem um bilhete de saída.

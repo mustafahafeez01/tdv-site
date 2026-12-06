@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/family-passport-management/
 
 ---
 
+**Les passeports des enfants expirent souvent plus tôt que ceux des adultes.** Au Royaume-Uni, un passeport pour enfant est valable 5 ans : la date d'expiration du plus jeune fixe donc souvent l'échéance pour votre prochain voyage.
+
 ## Points clés à retenir
 
-- **Les passeports des enfants expirent souvent plus tôt que ceux des adultes.** Au Royaume-Uni, un passeport pour enfant est valable 5 ans : la date d'expiration du plus jeune fixe donc souvent l'échéance pour votre prochain voyage.
 - Ne transportez jamais tous les passeports familiaux ensemble en voyage. **Chaque personne transporte le sien**, et laissez des copies avec un contact de confiance à la maison.
 - **Stockez les copies numériques dans un seul endroit chiffré,** avec une sauvegarde physique dans un endroit sûr que vous pouvez accéder rapidement si nécessaire.
 - Créez un système partagé pour suivre les dates d'expiration de chaque membre de la famille. **Une personne gérant cela prévient les renouvellements manqués.**

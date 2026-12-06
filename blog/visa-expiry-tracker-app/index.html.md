@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/visa-expiry-tracker-app/
 
 ---
 
+Visa expiry tracking is **more complex** than passport tracking - a visa has an entry validity date, a maximum stay duration, and sometimes entry count limits, all of which need separate monitoring.
+
 ## Key Takeaways
 
-- Visa expiry tracking is **more complex** than passport tracking - a visa has an entry validity date, a maximum stay duration, and sometimes entry count limits, all of which need separate monitoring.
 - Overstaying a visa carries serious consequences: fines, re-entry bans of years or longer, and in some countries, criminal charges.
 - The best visa expiry tracker apps work offline, support multiple visa types, and allow custom reminder timings per document.
 - Schengen Area visitors must track a rolling 90/180-day window, not just a single expiry date, because the count rolls with your actual travel history, not the calendar.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/family-passport-management/
 
 ---
 
+**Paspor anak sering kali kedaluwarsa lebih cepat daripada paspor dewasa.** Di Inggris, paspor anak berlaku 5 tahun, sehingga tanggal kedaluwarsa anggota keluarga termuda sering kali menjadi batas waktu untuk perjalanan berikutnya.
+
 ## Poin Penting
 
-- **Paspor anak sering kali kedaluwarsa lebih cepat daripada paspor dewasa.** Di Inggris, paspor anak berlaku 5 tahun, sehingga tanggal kedaluwarsa anggota keluarga termuda sering kali menjadi batas waktu untuk perjalanan berikutnya.
 - Jangan pernah membawa semua paspor keluarga bersamaan saat bepergian. **Setiap orang membawa paspornya sendiri**, dan simpan salinannya bersama kontak tepercaya di rumah.
 - **Simpan salinan digital di satu lokasi terenkripsi,** dengan satu cadangan fisik di tempat aman yang bisa Anda akses dengan cepat jika diperlukan.
 - Buat sistem bersama untuk melacak tanggal kedaluwarsa setiap anggota keluarga. **Satu orang yang menanganinya mencegah perpanjangan terlewat.**

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/encrypted-cloud-backup-travel-do
 
 ---
 
+**"Backup crittografato" ha senso solo quando sai chi ha la chiave.** Se l'azienda può leggere i tuoi documenti, la cifratura li protegge dagli estranei, non dall'azienda.
+
 ## Punti Chiave
 
-- **"Backup crittografato" ha senso solo quando sai chi ha la chiave.** Se l'azienda può leggere i tuoi documenti, la cifratura li protegge dagli estranei, non dall'azienda.
 - Un backup cifrato sul telefono prima del caricamento arriva nel cloud come dati illeggibili. Il fornitore di archiviazione conserva testo cifrato, non il tuo passaporto.
 - **Nessun account significa nessun reset della password.** Perdi il codice di recupero e l’accesso a tutti i dispositivi che possono ancora aprire il vault e non possiamo recuperare il backup crittografato. È un compromesso voluto.
 - Scrivi il codice prima di dipendere dal backup, tienilo lontano dal telefono, e rileggilo una volta per verificare che sia leggibile.

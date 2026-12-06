@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/encrypted-cloud-backup-travel-do
 
 ---
 
+**"Krypterad säkerhetskopiering" betyder bara något när du vet vem som har nyckeln.** Om företaget kan läsa dina handlingar skyddar krypteringen dem från främlingar, inte från företaget.
+
 ## Viktiga punkter
 
-- **"Krypterad säkerhetskopiering" betyder bara något när du vet vem som har nyckeln.** Om företaget kan läsa dina handlingar skyddar krypteringen dem från främlingar, inte från företaget.
 - En säkerhetskopia krypterad på din telefon före uppladdning når molnet som oläsbar data. Lagringsleverantören har krypterad text, inte ditt pass.
 - **Inget konto betyder ingen lösenordsåterställning.** Förlorar du återställningskoden och tillgången till alla enheter som fortfarande kan öppna valvet kan vi inte återställa den krypterade säkerhetskopian. Det är den medvetna avvägningen.
 - Skriv ner koden innan du förlitar dig på säkerhetskopian, förvara den borta från telefonen, och läs upp den en gång för att kontrollera att den går att läsa.

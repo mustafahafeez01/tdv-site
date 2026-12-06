@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/uk-brp-expired-evisa-deadline/
 
 ---
 
+La mayoría de las personas con un BRP caducado solo necesitan **crear una cuenta UKVI**, y la tarjeta todavía puede ayudarte a hacerlo durante un tiempo.
+
 ## Puntos clave
 
-- La mayoría de las personas con un BRP caducado solo necesitan **crear una cuenta UKVI**, y la tarjeta todavía puede ayudarte a hacerlo durante un tiempo.
 - GOV.UK dice que puede que puedas usarla durante **24 meses** después de la fecha de caducidad impresa, o hasta el 31 de diciembre de 2026, lo que ocurra antes.
 - ¿Sin tarjeta válida? Un pasaporte válido junto con tu número de solicitud de visado o tu número de BRP también te da acceso.
 - Cada hijo necesita **su propia cuenta**, que un progenitor puede gestionar con su propio teléfono y correo electrónico.

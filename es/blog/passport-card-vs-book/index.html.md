@@ -2,9 +2,10 @@
 
 ---
 
+**Volar al extranjero implica llevar una libreta de pasaporte.** La tarjeta de pasaporte estadounidense no es válida para vuelos internacionales.
+
 ## Puntos clave
 
-- **Volar al extranjero implica llevar una libreta de pasaporte.** La tarjeta de pasaporte estadounidense no es válida para vuelos internacionales.
 - **La tarjeta tiene un uso más limitado.** Cubre el reingreso elegible a Estados Unidos por tierra o mar desde Canadá, México, Bermudas y algunos destinos del Caribe, además de servir como identificación para vuelos nacionales en EE. UU.
 - **Las normas de los cruceros requieren una verificación aparte.** Un crucero de circuito cerrado que cumpla los requisitos tiene excepciones para entrar a Estados Unidos, pero la naviera o el destino pueden exigir una libreta.
 - **Elige para cada persona y cada tramo.** Los menores tienen excepciones específicas. Las copias del pasaporte no sustituyen a una libreta ni a una tarjeta; las normas que aceptan copias de determinados comprobantes de ciudadanía son aparte.

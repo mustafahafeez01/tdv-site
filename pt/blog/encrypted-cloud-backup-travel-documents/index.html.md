@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/pt/blog/encrypted-cloud-backup-travel-do
 
 ---
 
+**"Cópia de segurança encriptada" só significa alguma coisa quando sabe quem tem a chave.** Se a empresa conseguir ler os seus documentos, a encriptação está a protegê-los de estranhos, não da empresa.
+
 ## Pontos-Chave
 
-- **"Cópia de segurança encriptada" só significa alguma coisa quando sabe quem tem a chave.** Se a empresa conseguir ler os seus documentos, a encriptação está a protegê-los de estranhos, não da empresa.
 - Uma cópia de segurança encriptada no telemóvel antes do envio chega à cloud como dados ilegíveis. O fornecedor de armazenamento fica com texto cifrado, não com o seu passaporte.
 - **Sem conta significa sem reposição de palavra-passe.** Se perder o código de recuperação e o acesso a todos os dispositivos que ainda conseguem abrir o cofre, não podemos recuperar a cópia de segurança encriptada. Essa é a troca deliberada.
 - Escreva o código antes de depender da cópia de segurança, guarde-o longe do telemóvel, e releia-o uma vez para confirmar que está legível.

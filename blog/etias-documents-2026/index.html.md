@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/etias-documents-2026/
 
 ---
 
+**ETIAS is a digital travel authorisation** for UK, US, and Canadian travellers, required for visa-exempt entry to the Schengen area once it becomes mandatory
+
 ## Key Takeaways
 
-- **ETIAS is a digital travel authorisation** for UK, US, and Canadian travellers, required for visa-exempt entry to the Schengen area once it becomes mandatory
 - **You need a passport valid for more than 3 months** beyond your departure date and an email address to apply. It must also have been issued within the last ten years.
 - Processing time varies, especially soon after launch; **apply well ahead of your trip** and check the official EU site for current guidance
 - Check [the official EU site](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en) for the current fee; **under-18s and over-70s don't pay** but still need authorisation

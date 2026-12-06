@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/etias-documents-2026/
 
 ---
 
+**ETIAS è un'autorizzazione di viaggio digitale** per i viaggiatori del Regno Unito, USA e Canada — necessaria per l'ingresso senza visto nell'area Schengen una volta diventata obbligatoria
+
 ## Punti chiave
 
-- **ETIAS è un'autorizzazione di viaggio digitale** per i viaggiatori del Regno Unito, USA e Canada — necessaria per l'ingresso senza visto nell'area Schengen una volta diventata obbligatoria
 - **Ti serve un passaporto valido per più di 3 mesi** oltre la data di partenza e un indirizzo email per richiedere. Il passaporto deve anche essere stato rilasciato negli ultimi dieci anni.
 - Il tempo di elaborazione varia, specialmente subito dopo il lancio; **richiedi con largo anticipo rispetto al tuo viaggio** e consulta il sito ufficiale dell'UE per le indicazioni attuali
 - Consulta la tariffa attuale sul [sito ufficiale dell'UE](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en); **i minori di 18 anni e i maggiori di 70 non pagano** ma hanno comunque bisogno di un'autorizzazione

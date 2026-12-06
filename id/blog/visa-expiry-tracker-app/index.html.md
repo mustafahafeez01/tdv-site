@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/visa-expiry-tracker-app/
 
 ---
 
+Pelacakan visa **lebih kompleks** dibanding pelacakan paspor — visa memiliki tanggal masa berlaku izin masuk, batas maksimal lama tinggal, dan terkadang batas jumlah kunjungan, yang semuanya perlu dipantau secara terpisah.
+
 ## Poin Penting
 
-- Pelacakan visa **lebih kompleks** dibanding pelacakan paspor — visa memiliki tanggal masa berlaku izin masuk, batas maksimal lama tinggal, dan terkadang batas jumlah kunjungan, yang semuanya perlu dipantau secara terpisah.
 - Overstay pada visa membawa konsekuensi serius: denda, larangan masuk kembali selama bertahun-tahun atau lebih lama, dan di beberapa negara bahkan tuntutan pidana.
 - Aplikasi pelacak kedaluwarsa visa terbaik bekerja secara luring, mendukung berbagai jenis visa, dan memungkinkan pengaturan waktu pengingat khusus per dokumen.
 - Pengunjung Wilayah Schengen harus melacak jendela bergulir 90/180 hari, bukan sekadar satu tanggal kedaluwarsa saja, karena hitungannya bergulir mengikuti riwayat perjalanan Anda yang sebenarnya, bukan kalender.

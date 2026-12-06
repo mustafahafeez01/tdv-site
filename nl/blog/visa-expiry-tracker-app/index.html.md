@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/visa-expiry-tracker-app/
 
 ---
 
+Visumbeheer is **complexer** dan paspoortbeheer – een visum heeft een geldigheidsdatum voor inreis, een maximale verblijfsduur en soms een limiet op het aantal inreizen, en dat moet allemaal apart worden bijgehouden.
+
 ## Belangrijkste punten
 
-- Visumbeheer is **complexer** dan paspoortbeheer – een visum heeft een geldigheidsdatum voor inreis, een maximale verblijfsduur en soms een limiet op het aantal inreizen, en dat moet allemaal apart worden bijgehouden.
 - Een overstay op een visum heeft serieuze gevolgen: boetes, inreisverboden van jaren of langer, en in sommige landen strafrechtelijke vervolging.
 - De beste apps voor visumvervaldatums werken offline, ondersteunen meerdere visumtypen en laten je zelf herinneringstijden per document instellen.
 - Bezoekers van het Schengengebied moeten een voortschrijdend venster van 90/180 dagen bijhouden, niet slechts één enkele vervaldatum, omdat de telling meeloopt met je werkelijke reisgeschiedenis, niet met de kalender.

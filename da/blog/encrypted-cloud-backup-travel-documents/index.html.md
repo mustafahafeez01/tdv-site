@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/encrypted-cloud-backup-travel-do
 
 ---
 
+**"Krypteret backup" betyder kun noget, når du ved, hvem der har nøglen.** Hvis virksomheden kan læse dine dokumenter, beskytter krypteringen dem mod fremmede – ikke mod virksomheden.
+
 ## Vigtigste punkter
 
-- **"Krypteret backup" betyder kun noget, når du ved, hvem der har nøglen.** Hvis virksomheden kan læse dine dokumenter, beskytter krypteringen dem mod fremmede – ikke mod virksomheden.
 - En backup, der er krypteret på din telefon før upload, når skyen som ulæselige data. Lagringsudbyderen opbevarer krypteret tekst, ikke dit pas.
 - **Ingen konto betyder ingen nulstilling af adgangskode.** Hvis du mister gendannelseskoden og adgang til alle enheder, der stadig kan åbne boksen, kan vi ikke gendanne den krypterede backup. Det er den bevidste afvejning.
 - Skriv koden ned, før du er afhængig af backuppen, opbevar den væk fra telefonen, og læs den igennem én gang for at tjekke, at den er læselig.

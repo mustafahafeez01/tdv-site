@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/etias-documents-2026/
 
 ---
 
+**ETIAS adalah izin perjalanan digital** bagi pelancong dari Inggris, AS, dan Kanada, diperlukan untuk masuk bebas visa ke kawasan Schengen setelah menjadi wajib
+
 ## Poin Penting
 
-- **ETIAS adalah izin perjalanan digital** bagi pelancong dari Inggris, AS, dan Kanada, diperlukan untuk masuk bebas visa ke kawasan Schengen setelah menjadi wajib
 - **Anda memerlukan paspor yang berlaku lebih dari 3 bulan** setelah tanggal keberangkatan serta alamat email untuk mengajukan permohonan. Paspor juga harus diterbitkan dalam sepuluh tahun terakhir.
 - Waktu pemrosesan bervariasi, terutama segera setelah peluncuran; **ajukan jauh-jauh hari sebelum perjalanan** dan periksa situs resmi UE untuk panduan terkini
 - Periksa [situs resmi UE](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en) untuk biaya terkini; **anak di bawah 18 tahun dan dewasa di atas 70 tahun tidak membayar** tetapi tetap memerlukan izin

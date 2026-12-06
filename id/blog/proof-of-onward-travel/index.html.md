@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/proof-of-onward-travel/
 
 ---
 
+**Bukti perjalanan lanjutan umumnya berarti tiket yang sudah dipesan keluar dari negara tujuan Anda,** baik pulang ke rumah atau menuju negara lain yang boleh Anda masuki.
+
 ## Poin Penting
 
-- **Bukti perjalanan lanjutan umumnya berarti tiket yang sudah dipesan keluar dari negara tujuan Anda,** baik pulang ke rumah atau menuju negara lain yang boleh Anda masuki.
 - Dua pemeriksaan berbeda menanyakan hal ini. Maskapai memeriksa sebelum Anda naik pesawat karena mereka umumnya bertanggung jawab menerbangkan Anda kembali jika ditolak masuk. Petugas perbatasan memutuskan apakah akan mengizinkan Anda masuk.
 - Beberapa negara tujuan mencantumkan perjalanan lanjutan dalam aturan masuk mereka untuk pengunjung, sehingga maskapai yang menanyakannya sering kali hanya menerapkan aturan tujuan itu lebih awal.
 - Reservasi hotel atau rekening koran menjawab pertanyaan yang berbeda - di mana Anda akan menginap dan bagaimana Anda membiayai diri - dan biasanya tidak dapat menggantikan tiket keluar.

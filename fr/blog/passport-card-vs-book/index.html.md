@@ -2,9 +2,10 @@
 
 ---
 
+**Prendre l’avion pour l’étranger impose un livret de passeport.** Une carte de passeport américaine n’est pas valable pour les vols internationaux.
+
 ## Points clés à retenir
 
-- **Prendre l’avion pour l’étranger impose un livret de passeport.** Une carte de passeport américaine n’est pas valable pour les vols internationaux.
 - **La carte a un usage plus restreint.** Elle couvre le retour admissible aux États-Unis par voie terrestre ou maritime depuis le Canada, le Mexique, les Bermudes et certaines destinations des Caraïbes, ainsi que l’identification pour les vols intérieurs américains.
 - **Les règles de croisière nécessitent une vérification séparée.** Une croisière en boucle fermée admissible bénéficie d’exceptions pour l’entrée aux États-Unis, mais la compagnie de croisière ou la destination peuvent exiger un livret.
 - **Choisissez pour chaque personne et chaque étape.** Les enfants bénéficient d’exceptions particulières. Les copies de passeport ne remplacent ni un livret ni une carte ; les règles acceptant des copies de certains justificatifs de citoyenneté sont distinctes.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/pt/blog/family-passport-management/
 
 ---
 
+**Os passaportes de crianças muitas vezes expiram mais cedo do que os de adultos.** No Reino Unido, um passaporte de criança é válido por 5 anos, pelo que a data de expiração do membro mais jovem da família geralmente define o prazo para a sua próxima viagem.
+
 ## Pontos-Chave
 
-- **Os passaportes de crianças muitas vezes expiram mais cedo do que os de adultos.** No Reino Unido, um passaporte de criança é válido por 5 anos, pelo que a data de expiração do membro mais jovem da família geralmente define o prazo para a sua próxima viagem.
 - Nunca transporte todos os passaportes familiares juntos quando viaja. **Cada pessoa leva o seu próprio**, e deixe cópias com um contacto de confiança em casa.
 - **Guarde cópias digitais num local encriptado,** com uma cópia de segurança física num local seguro a que possa aceder rapidamente se necessário.
 - Crie um sistema partilhado para acompanhar datas de expiração de cada membro da família. **Uma pessoa tratando disto evita renovações perdidas.**

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/how-to-organise-family-travel-do
 
 ---
 
+Familiens tjekliste for rejsedokumenter kræver pas, visa, rejseforsikring og vaccinationsbeviser – og det er før I regner børnespecifikke dokumenter med.
+
 ## Vigtigste punkter
 
-- Familiens tjekliste for rejsedokumenter kræver pas, visa, rejseforsikring og vaccinationsbeviser – og det er før I regner børnespecifikke dokumenter med.
 - Opbevar alle pas ét dedikeret sted hjemme. Ikke rodeskuffen. Ikke en jakkelomme. Ét sted, altid.
 - Digitale backups kan ikke tage jer gennem grænsekontrol, men de sparer timer på en ambassade, hvis noget forsvinder. Gem dem krypteret, ikke i kamerarullen.
 - At holde styr på udløbsdatoer, før I booker – ikke ugen før afrejse – er den vane, der forhindrer de fleste dokumentkatastrofer på rejsen.

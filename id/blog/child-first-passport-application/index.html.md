@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/child-first-passport-application
 
 ---
 
+**Persetujuan untuk mengajukan berbeda dari persetujuan untuk bepergian.** Aturannya berbeda menurut negara: di Inggris, misalnya, seseorang yang memiliki tanggung jawab orang tua menandatangani formulir dan Anda memberikan detail kedua orang tua, sedangkan negara lain meminta persetujuan keduanya. Periksa ketentuan kantor paspor Anda.
+
 ## Poin Penting
 
-- **Persetujuan untuk mengajukan berbeda dari persetujuan untuk bepergian.** Aturannya berbeda menurut negara: di Inggris, misalnya, seseorang yang memiliki tanggung jawab orang tua menandatangani formulir dan Anda memberikan detail kedua orang tua, sedangkan negara lain meminta persetujuan keduanya. Periksa ketentuan kantor paspor Anda.
 - **Sebagian besar permohonan memerlukan tiga jenis bukti:** bukti identitas anak (akta kelahiran), bukti identitas orang tua, dan bukti hubungan orang tua dengan anak.
 - **Foto paspor bayi memiliki aturan khusus.** Sebagian besar otoritas menginginkan mata terbuka dan menghadap kamera (GOV.UK melonggarkan ini untuk anak di bawah 1 dan di bawah 6 tahun), tanpa empeng, mainan, atau tangan orang lain yang terlihat, dan latar belakang di belakang kepala anak harus polos dan jelas.
 - **Periksa semuanya begitu paspor tiba.** Ejaan nama, nama orang tua di bagian yang mencantumkannya, dan tanggal kedaluwarsa, terutama karena paspor anak sering kali kedaluwarsa lebih cepat daripada paspor dewasa ([paspor anak Inggris berlaku selama 5 tahun](https://www.gov.uk/get-a-child-passport)).

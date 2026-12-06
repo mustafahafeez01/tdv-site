@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/encrypted-cloud-backup-travel-docum
 
 ---
 
+**"Encrypted backup" only means something once you know who holds the key.** If the company can read your documents, the encryption is guarding them from strangers, not from the company.
+
 ## Key Takeaways
 
-- **"Encrypted backup" only means something once you know who holds the key.** If the company can read your documents, the encryption is guarding them from strangers, not from the company.
 - A backup encrypted on your phone before upload reaches the cloud as unreadable data. The storage provider holds ciphertext, not your passport.
 - **No account means no password reset.** Lose the recovery code and access to every device that can still open the vault and I cannot recover the encrypted backup. That is the deliberate trade.
 - Write the code down before you depend on the backup, keep it away from the phone, and read it back once to check it is legible.

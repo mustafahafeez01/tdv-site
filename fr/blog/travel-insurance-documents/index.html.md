@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/travel-insurance-documents/
 
 ---
 
+**Conservez l'ensemble des documents de votre contrat, votre numéro de police et le numéro d'assistance d'urgence** (et non le numéro commercial).
+
 ## Points clés à retenir
 
-- **Conservez l'ensemble des documents de votre contrat, votre numéro de police et le numéro d'assistance d'urgence** (et non le numéro commercial).
 - Enregistrez des copies hors ligne, testez leur ouverture et emportez une copie papier séparément de votre passeport et de votre téléphone.
 - **Renseignez-vous sur les situations où votre assureur exige un contact avant les soins** ; en cas d'urgence médicale, faites d'abord appel aux secours, puis contactez l'assureur dès que possible.
 - Conservez les reçus et les rapports, et demandez à votre assureur quels documents fournir pour une demande d'indemnisation.

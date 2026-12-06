@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/travel-document-checklist/
 
 ---
 
+Die nützlichste Reisedokument-Checkliste ist nach **Zeitpunkt der Handlung** organisiert – nicht nach Dokumenttyp. Die Sortierung nach Reisestadien bedeutet, dass Sie Probleme fangen, während noch Zeit bleibt, sie zu beheben.
+
 ## Wichtigste Erkenntnisse
 
-- Die nützlichste Reisedokument-Checkliste ist nach **Zeitpunkt der Handlung** organisiert – nicht nach Dokumenttyp. Die Sortierung nach Reisestadien bedeutet, dass Sie Probleme fangen, während noch Zeit bleibt, sie zu beheben.
 - Pässe müssen bei der Buchung überprüft werden, nicht am Vorabend. Mit weniger als sechs Monaten Restgültigkeit kann Ihnen bei manchen Reisezielen die Reise verweigert werden. Prüfen Sie deshalb bei der Buchung die genaue Anforderung Ihres Ziellands.
 - Familienreisen bringen eine zusätzliche Ebene: Jedes Kind braucht eine individuelle Überprüfung, und eine elterliche Zustimmungserklärung kann erforderlich sein, wenn ein Elternteil nicht mitreist.
 - Geschäftsreisende tragen oft mehrere Pässe und Visa – diese benötigen separate Verfolgung, getrennt von persönlichen Dokumenten.

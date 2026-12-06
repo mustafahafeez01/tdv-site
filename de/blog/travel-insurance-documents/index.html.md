@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/travel-insurance-documents/
 
 ---
 
+**Speichern Sie Ihre vollständigen Versicherungsunterlagen, Ihre Versicherungsnummer und die Nummer der Notfallassistenz** (nicht die Vertriebsnummer).
+
 ## Wichtigste Erkenntnisse
 
-- **Speichern Sie Ihre vollständigen Versicherungsunterlagen, Ihre Versicherungsnummer und die Nummer der Notfallassistenz** (nicht die Vertriebsnummer).
 - Speichern Sie Kopien offline, testen Sie, ob sie sich öffnen lassen, und bewahren Sie eine Papierkopie getrennt von Pass und Telefon auf.
 - **Klären Sie, wann Ihr Versicherer vor einer Behandlung kontaktiert werden muss**; holen Sie in einem medizinischen Notfall zuerst Hilfe und kontaktieren Sie den Versicherer so bald wie möglich.
 - Bewahren Sie Belege und Berichte auf und fragen Sie Ihren Versicherer, welche Unterlagen er für eine Schadenmeldung benötigt.

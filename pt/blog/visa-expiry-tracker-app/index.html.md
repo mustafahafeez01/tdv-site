@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/pt/blog/visa-expiry-tracker-app/
 
 ---
 
+O rastreamento de visto é **mais complexo** do que o rastreamento de passaporte — um visto tem uma data de validade de entrada, uma duração máxima de permanência, e por vezes limites de contagem de entrada, todos os quais precisam de monitorização separada.
+
 ## Pontos-Chave
 
-- O rastreamento de visto é **mais complexo** do que o rastreamento de passaporte — um visto tem uma data de validade de entrada, uma duração máxima de permanência, e por vezes limites de contagem de entrada, todos os quais precisam de monitorização separada.
 - Ultrapassar a duração de um visto tem consequências sérias: multas, proibições de reentrada de anos ou mais, e nalguns países acusações criminais.
 - As melhores aplicações de rastreamento de visto funcionam sem ligação à internet, suportam múltiplos tipos de visto, e permitem lembretes personalizados por documento.
 - Os visitantes da Área de Schengen devem rastrear uma janela móvel de 90/180 dias, não apenas uma única data de validade, porque a contagem acompanha o seu histórico real de viagens, não o calendário.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/lost-passport-abroad/
 
 ---
 
+Doe vroeg aangifte bij de politie – je verzekeraar zal er meestal om vragen, en sommige ambassades ook.
+
 ## Belangrijkste punten
 
-- Doe vroeg aangifte bij de politie – je verzekeraar zal er meestal om vragen, en sommige ambassades ook.
 - Je ambassade of consulaat kan doorgaans helpen met een noodreisdocument, al biedt niet elke post alle diensten aan. **Bel van tevoren** – sommige vereisen een afspraak en kunnen je vertellen hoe lang het in jouw geval duurt.
 - Een kopie van je paspoortgegevens kan helpen het proces te versnellen, maar is geen identiteitsbewijs.
 - Sommige reisverzekeringen dekken de kosten van een vervangend paspoort. Controleer je polis en bewaar het proces-verbaal, waar verzekeraars vaak om vragen.

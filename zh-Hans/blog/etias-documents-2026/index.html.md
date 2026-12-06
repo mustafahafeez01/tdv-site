@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/etias-documents-2026/
 
 ---
 
+**ETIAS是数字旅行授权**——面向英国、美国和加拿大旅客，一旦成为强制要求，将用于免签进入申根区
+
 ## 关键要点
 
-- **ETIAS是数字旅行授权**——面向英国、美国和加拿大旅客，一旦成为强制要求，将用于免签进入申根区
 - **您需要在预计离境后仍有超过3个月有效期的护照**及电子邮件地址才能申请。护照还须在最近十年内签发。
 - 处理时间会有所变动，尤其是在系统刚上线之后；**请提前充分申请**，并查看欧盟官方网站获取最新指引
 - 最新费用请查看[欧盟官方网站](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en)；**18岁以下和70岁以上无需付费**，但仍需获得授权

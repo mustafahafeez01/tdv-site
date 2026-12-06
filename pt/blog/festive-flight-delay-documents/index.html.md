@@ -4,9 +4,10 @@
 
 ---
 
+**Guarde o essencial antes de sair de casa.** Assegure-se de que consegue consultar sem ligação à Internet a referência da reserva, os números dos voos, os nomes dos passageiros e o número de assistência do seguro. Deixe também uma cópia dos dados do seguro com alguém da sua confiança.
+
 ## O essencial
 
-- **Guarde o essencial antes de sair de casa.** Assegure-se de que consegue consultar sem ligação à Internet a referência da reserva, os números dos voos, os nomes dos passageiros e o número de assistência do seguro. Deixe também uma cópia dos dados do seguro com alguém da sua confiança.
 - **Guarde os dados originais antes de mudar de voo.** Assim que souber de um atraso ou cancelamento, faça capturas dos avisos da companhia aérea, do painel de partidas e dos cartões de embarque digitais. Peça confirmação por escrito do motivo e da duração.
 - **Pergunte à companhia aérea que assistência oferece antes de gastar dinheiro.** Se pagar refeições ou hotel durante a espera, guarde os recibos discriminados em vez de ficar apenas com os talões do cartão. Não conte com o reembolso como garantido.
 - **Junte os documentos da companhia aérea e da seguradora.** As regras aplicáveis ao trajeto determinam o que a companhia lhe poderá dever. As condições da apólice regem o pedido à seguradora. Uma cronologia clara ajuda em ambos os casos.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/lost-passport-abroad/
 
 ---
 
+Buat laporan polisi lebih awal, perusahaan asuransi Anda biasanya akan memintanya, dan sebagian kedutaan juga memintanya.
+
 ## Poin Penting
 
-- Buat laporan polisi lebih awal, perusahaan asuransi Anda biasanya akan memintanya, dan sebagian kedutaan juga memintanya.
 - Kedutaan atau konsulat Anda umumnya dapat membantu mengurus dokumen perjalanan darurat, meski tidak setiap kantor menyediakan semua layanan. **Telepon terlebih dahulu**, sebagian mengharuskan janji temu dan dapat memberi tahu waktu pemrosesan kasus Anda.
 - Salinan data paspor Anda dapat membantu mempercepat proses, meski tidak bisa digunakan sebagai identitas.
 - Sebagian polis asuransi perjalanan menanggung biaya penggantian paspor. Periksa polis Anda dan simpan laporan polisi, yang sering diminta perusahaan asuransi.

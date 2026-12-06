@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/how-to-organise-family-travel-do
 
 ---
 
+Per la famiglia servono passaporti, visti, assicurazione viaggio e certificati di vaccinazione, più i documenti in più se viaggi con bambini.
+
 ## Punti chiave
 
-- Per la famiglia servono passaporti, visti, assicurazione viaggio e certificati di vaccinazione, più i documenti in più se viaggi con bambini.
 - Tieni tutti i passaporti in un solo posto, a casa. Non nel cassetto dei "vari", non nella tasca di un cappotto. Sempre lo stesso posto.
 - Le copie digitali non ti fanno passare l'immigrazione, ma ti fanno risparmiare ore in ambasciata se qualcosa si perde. Tienile crittografate, non nel rullino fotografico.
 - Controllare le scadenze prima di prenotare, non la settimana prima di partire, è l'abitudine che evita la maggior parte dei guai con i documenti.

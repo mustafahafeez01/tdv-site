@@ -176,9 +176,10 @@ Source: https://traveldocumentvault.com/blog/child-first-passport-application/
 
 ---
 
+**Consent to apply is different from consent to travel.** Rules differ by country: in the UK, for example, someone with parental responsibility signs the form and you give both parents' details, while other countries ask for both parents to consent. Check your own passport office.
+
 ## Key Takeaways
 
-- **Consent to apply is different from consent to travel.** Rules differ by country: in the UK, for example, someone with parental responsibility signs the form and you give both parents' details, while other countries ask for both parents to consent. Check your own passport office.
 - **Most applications ask for three types of evidence:** proof of identity (birth certificate), proof of parents' identity, and proof of parental relationship.
 - **Baby passport photos have specific rules.** Most authorities want eyes open and looking at the camera (GOV.UK relaxes this for under-1s and under-6s), with no dummies, toys, or other hands visible - and the background behind the child's head must be plain and clear.
 - **Check everything the moment it arrives.** Spelling, parent names where they appear, expiry date - especially since child passports often expire sooner than adult ones ([a UK child passport is valid for 5 years](https://www.gov.uk/get-a-child-passport)).
@@ -771,9 +772,10 @@ Source: https://traveldocumentvault.com/blog/encrypted-cloud-backup-travel-docum
 
 ---
 
+**"Encrypted backup" only means something once you know who holds the key.** If the company can read your documents, the encryption is guarding them from strangers, not from the company.
+
 ## Key Takeaways
 
-- **"Encrypted backup" only means something once you know who holds the key.** If the company can read your documents, the encryption is guarding them from strangers, not from the company.
 - A backup encrypted on your phone before upload reaches the cloud as unreadable data. The storage provider holds ciphertext, not your passport.
 - **No account means no password reset.** Lose the recovery code and access to every device that can still open the vault and I cannot recover the encrypted backup. That is the deliberate trade.
 - Write the code down before you depend on the backup, keep it away from the phone, and read it back once to check it is legible.
@@ -925,9 +927,10 @@ Source: https://traveldocumentvault.com/blog/etias-documents-2026/
 
 ---
 
+**ETIAS is a digital travel authorisation** for UK, US, and Canadian travellers, required for visa-exempt entry to the Schengen area once it becomes mandatory
+
 ## Key Takeaways
 
-- **ETIAS is a digital travel authorisation** for UK, US, and Canadian travellers, required for visa-exempt entry to the Schengen area once it becomes mandatory
 - **You need a passport valid for more than 3 months** beyond your departure date and an email address to apply. It must also have been issued within the last ten years.
 - Processing time varies, especially soon after launch; **apply well ahead of your trip** and check the official EU site for current guidance
 - Check [the official EU site](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en) for the current fee; **under-18s and over-70s don't pay** but still need authorisation
@@ -1081,9 +1084,10 @@ Source: https://traveldocumentvault.com/blog/family-passport-management/
 
 ---
 
+**Children's passports often expire sooner than adults'.** In the UK a child passport is valid for 5 years, so the youngest family member's expiry date often sets the deadline for your next trip.
+
 ## Key Takeaways
 
-- **Children's passports often expire sooner than adults'.** In the UK a child passport is valid for 5 years, so the youngest family member's expiry date often sets the deadline for your next trip.
 - Never carry all family passports together when travelling. **Each person carries their own**, and leave copies with a trusted contact at home.
 - **Store digital copies in one encrypted location,** with one physical backup in a secure place you can access quickly if needed.
 - Create a shared system for tracking expiry dates across every family member. **One person handling this prevents missed renewals.**
@@ -1227,9 +1231,10 @@ You'll need to renew that person's passport before travel. If you're within 12 m
 
 ---
 
+**Save the basics before you leave home.** Keep booking references, flight numbers, passenger names, and your insurance policy helpline readable offline on your phone, and leave a copy of your insurance information with someone you trust.
+
 ## Key Takeaways
 
-- **Save the basics before you leave home.** Keep booking references, flight numbers, passenger names, and your insurance policy helpline readable offline on your phone, and leave a copy of your insurance information with someone you trust.
 - **Save the original details before rebooking.** Screenshot airline alerts, departure boards, and mobile boarding passes as soon as a delay or cancellation appears, and ask for written confirmation of the reason and length.
 - **Ask the airline about assistance before spending.** If you pay for meals or a hotel while waiting, keep itemised receipts rather than summary card slips, and never assume reimbursement is guaranteed.
 - **Keep airline and insurer paperwork together.** Route rules govern what a carrier may owe, while your policy wording governs an insurance claim, and a clear timeline can help with either request.
@@ -1789,9 +1794,10 @@ Source: https://traveldocumentvault.com/blog/how-to-organise-family-travel-docum
 
 ---
 
+Your family travel document checklist needs passports, visas, travel insurance, and vaccination records - and that's before you factor in documents specific to travelling with kids.
+
 ## Key Takeaways
 
-- Your family travel document checklist needs passports, visas, travel insurance, and vaccination records - and that's before you factor in documents specific to travelling with kids.
 - Keep all passports in one dedicated place at home. Not the junk drawer. Not a coat pocket. One place, always.
 - Digital backups won't get you through immigration, but they will save you hours at an embassy if something goes missing. Store them encrypted, not in your camera roll.
 - Tracking expiry dates before you book - not the week before you fly - is the single habit that prevents most travel document disasters.
@@ -2409,9 +2415,10 @@ Source: https://traveldocumentvault.com/blog/lost-passport-abroad/
 
 ---
 
+File a police report early - your insurer will usually want it, and some embassies ask for it too.
+
 ## Key Takeaways
 
-- File a police report early - your insurer will usually want it, and some embassies ask for it too.
 - Your embassy or consulate can generally help with an emergency travel document, though not every office offers every service. **Call ahead** - some require an appointment, and they can tell you how long yours takes.
 - A copy of your passport details can help speed things up, though it can't be used as identification.
 - Some travel insurance policies cover passport replacement costs. Check yours, and keep the police report, which insurers often ask for.
@@ -2660,9 +2667,10 @@ If your ID card is refused, ask what the airline or border authority needs. A va
 
 ---
 
+**Flying abroad means taking a passport book.** A US passport card is not valid for international flights.
+
 ## Key Takeaways
 
-- **Flying abroad means taking a passport book.** A US passport card is not valid for international flights.
 - **A card has a narrower job.** It covers eligible US land and sea re-entry from Canada, Mexico, Bermuda and some Caribbean destinations, plus identification for US domestic flights.
 - **Cruise rules need a separate check.** A qualifying closed-loop cruise has US-entry exceptions, but the cruise line or destination may require a book.
 - **Choose for each person and each leg.** Children have specific exceptions. Passport copies do not replace a book or card; rules accepting copies of specified citizenship evidence are separate.
@@ -3464,9 +3472,10 @@ Source: https://traveldocumentvault.com/blog/proof-of-onward-travel/
 
 ---
 
+**Proof of onward travel usually means a booked ticket out of the country you're flying to,** either home or on to a country you're allowed to enter.
+
 ## Key Takeaways
 
-- **Proof of onward travel usually means a booked ticket out of the country you're flying to,** either home or on to a country you're allowed to enter.
 - Two different checks ask about it. The airline checks before you board because it's generally responsible for flying you out again if you're refused entry. The border officer decides whether to admit you.
 - Some destinations write onward travel into their entry rules for visitors, so an airline asking is often applying the destination's rule early.
 - A hotel booking or a bank statement answers different questions, where you'll stay and how you'll support yourself, and typically doesn't stand in for a ticket out.
@@ -4302,9 +4311,10 @@ Source: https://traveldocumentvault.com/blog/travel-document-checklist/
 
 ---
 
+The most useful travel document checklist is organised by **when you need to act** - not by document type. Sorting by stage means you catch problems while there's still time to fix them.
+
 ## Key Takeaways
 
-- The most useful travel document checklist is organised by **when you need to act** - not by document type. Sorting by stage means you catch problems while there's still time to fix them.
 - Passports need checking at booking time, not the night before. A passport with under six months left can get you turned away for some destinations, so check the exact figure for yours at booking.
 - Family travel adds a separate layer: every child needs their documents checked individually, and a parental consent letter may be needed if one parent isn't travelling.
 - Business travellers often carry multiple passports and work visas - these need their own tracking, separate from personal documents.
@@ -4631,9 +4641,10 @@ Source: https://traveldocumentvault.com/blog/travel-insurance-documents/
 
 ---
 
+**Save your full policy documents, policy number and emergency assistance number** (not the sales number).
+
 ## Key Takeaways
 
-- **Save your full policy documents, policy number and emergency assistance number** (not the sales number).
 - Save copies offline, test that they open and carry a paper backup separately from your passport and phone.
 - **Check when your insurer requires contact before treatment**; get emergency medical help first and contact the insurer as soon as possible.
 - Keep receipts and reports, and ask your insurer which documents it needs for a claim.
@@ -5251,9 +5262,10 @@ Source: https://traveldocumentvault.com/blog/tripcase-alternative/
 
 ---
 
+**TripCase shut down on 1 April 2025** and Sabre's notice gave users until 30 June 2025 to download their trips before the remaining data was removed.
+
 ## Key Takeaways
 
-- **TripCase shut down on 1 April 2025** and Sabre's notice gave users until 30 June 2025 to download their trips before the remaining data was removed.
 - Its **Document Vault** - one secure home for passports, visas, and boarding passes - is a feature ex-users often mention.
 - **No single app replaces TripCase.** Flight alerts, itinerary parsing, and document storage now live in different tools.
 - The real lesson: a free cloud service keeps **your data on borrowed time**. It can vanish with a few months' notice.
@@ -5371,9 +5383,10 @@ Source: https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/
 
 ---
 
+Most people with an expired BRP only need to **create a UKVI account**, and the card can still help you do it for a while.
+
 ## Key Takeaways
 
-- Most people with an expired BRP only need to **create a UKVI account**, and the card can still help you do it for a while.
 - GOV.UK says you might be able to use it for **24 months** after the printed expiry date, or until 31 December 2026, whichever comes first.
 - No usable card? A valid passport plus your visa application number or BRP number also gets you in.
 - Each child needs **their own account**, which a parent can run with their own phone and email.
@@ -5485,9 +5498,10 @@ Source: https://traveldocumentvault.com/blog/uk-eta-passport-rules/
 
 ---
 
+**A UK ETA is tied to your passport number.** When you renew your passport and get a new number, your old ETA becomes invalid.
+
 ## Key Takeaways
 
-- **A UK ETA is tied to your passport number.** When you renew your passport and get a new number, your old ETA becomes invalid.
 - You must travel on **the exact passport you applied with.** A new passport means you need a new ETA before travelling.
 - **Every traveller who needs an ETA must have their own, including children and babies.**
 - The Home Office recommends applying **at least 3 working days ahead.** This is a recommendation, not a processing guarantee.
@@ -5737,9 +5751,10 @@ Source: https://traveldocumentvault.com/blog/visa-expiry-tracker-app/
 
 ---
 
+Visa expiry tracking is **more complex** than passport tracking - a visa has an entry validity date, a maximum stay duration, and sometimes entry count limits, all of which need separate monitoring.
+
 ## Key Takeaways
 
-- Visa expiry tracking is **more complex** than passport tracking - a visa has an entry validity date, a maximum stay duration, and sometimes entry count limits, all of which need separate monitoring.
 - Overstaying a visa carries serious consequences: fines, re-entry bans of years or longer, and in some countries, criminal charges.
 - The best visa expiry tracker apps work offline, support multiple visa types, and allow custom reminder timings per document.
 - Schengen Area visitors must track a rolling 90/180-day window, not just a single expiry date, because the count rolls with your actual travel history, not the calendar.

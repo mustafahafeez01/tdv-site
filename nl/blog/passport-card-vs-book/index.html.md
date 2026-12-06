@@ -2,9 +2,10 @@
 
 ---
 
+**Naar het buitenland vliegen betekent een paspoortboekje meenemen.** Een Amerikaanse paspoortkaart is niet geldig voor internationale vluchten.
+
 ## Belangrijkste punten
 
-- **Naar het buitenland vliegen betekent een paspoortboekje meenemen.** Een Amerikaanse paspoortkaart is niet geldig voor internationale vluchten.
 - **Een kaart heeft een beperktere functie.** Deze geldt voor in aanmerking komende terugreizen naar de VS over land of zee vanuit Canada, Mexico, Bermuda en sommige Caribische bestemmingen, en als identiteitsbewijs voor binnenlandse vluchten in de VS.
 - **Cruiseregels vragen om een afzonderlijke controle.** Voor een retourcruise die aan de voorwaarden voldoet, gelden uitzonderingen voor inreis in de VS, maar de rederij of bestemming kan toch een boekje vereisen.
 - **Kies per persoon en per traject.** Voor kinderen gelden specifieke uitzonderingen. Paspoortkopieën vervangen geen paspoortboekje of -kaart; regels die kopieën van specifieke bewijzen van staatsburgerschap toestaan, staan daar los van.

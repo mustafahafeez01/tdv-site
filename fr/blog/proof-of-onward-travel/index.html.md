@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/proof-of-onward-travel/
 
 ---
 
+**La preuve de continuation de voyage, c'est généralement un billet réservé de sortie du pays où vous atterrissez,** soit vers votre domicile, soit vers un pays où vous êtes autorisé à entrer.
+
 ## Points clés à retenir
 
-- **La preuve de continuation de voyage, c'est généralement un billet réservé de sortie du pays où vous atterrissez,** soit vers votre domicile, soit vers un pays où vous êtes autorisé à entrer.
 - Deux contrôles distincts s'y intéressent. La compagnie aérienne vérifie avant l'embarquement car elle doit généralement vous ramener si l'entrée vous est refusée. L'agent frontalier décide s'il vous admet.
 - Certaines destinations inscrivent la continuation de voyage dans leurs règles d'entrée pour les visiteurs, donc une compagnie qui la demande applique souvent la règle de la destination un peu plus tôt.
 - Une réservation d'hôtel ou un relevé bancaire répondent à d'autres questions, où vous logerez et comment vous subviendrez à vos besoins, et ne remplacent généralement pas un billet de sortie.

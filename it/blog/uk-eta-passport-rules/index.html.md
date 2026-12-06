@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/uk-eta-passport-rules/
 
 ---
 
+**L'ETA del Regno Unito è legata al numero del tuo passaporto.** Quando rinnovi il passaporto e ricevi un nuovo numero, la vecchia ETA non è più valida.
+
 ## Punti chiave
 
-- **L'ETA del Regno Unito è legata al numero del tuo passaporto.** Quando rinnovi il passaporto e ricevi un nuovo numero, la vecchia ETA non è più valida.
 - Devi viaggiare con **lo stesso identico passaporto con cui hai fatto domanda.** Un nuovo passaporto significa che serve una nuova ETA prima di partire.
 - **Ogni viaggiatore che ha bisogno di un’ETA deve avere la propria, compresi i bambini e i neonati.**
 - L'Home Office consiglia di fare domanda **con almeno 3 giorni lavorativi di anticipo.** È un consiglio, non una garanzia sui tempi di elaborazione.

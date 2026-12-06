@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/travel-document-checklist/
 
 ---
 
+Den mest nyttige tjekliste til rejsedokumenter er organiseret efter **hvornår du skal handle**, ikke efter dokumenttype. At sortere efter stadie betyder, at du opdager problemer, mens der stadig er tid til at løse dem.
+
 ## Vigtigste punkter
 
-- Den mest nyttige tjekliste til rejsedokumenter er organiseret efter **hvornår du skal handle**, ikke efter dokumenttype. At sortere efter stadie betyder, at du opdager problemer, mens der stadig er tid til at løse dem.
 - Pas skal tjekkes på bookingtidspunktet, ikke aftenen før. Et pas med under seks måneders gyldighed tilbage kan gøre, at du bliver afvist til nogle destinationer, så tjek det præcise krav for din destination ved booking.
 - Familierejser tilføjer et ekstra lag: hvert barns dokumenter skal tjekkes individuelt, og et samtykkebrev kan være nødvendigt, hvis den ene forælder ikke rejser med.
 - Forretningsrejsende har ofte flere pas og arbejdsvisa, disse skal spores separat fra personlige dokumenter.

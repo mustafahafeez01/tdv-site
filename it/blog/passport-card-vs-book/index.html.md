@@ -2,9 +2,10 @@
 
 ---
 
+**Volare all'estero significa portare il libretto di passaporto.** La carta passaporto statunitense non è valida per i voli internazionali.
+
 ## Punti chiave
 
-- **Volare all'estero significa portare il libretto di passaporto.** La carta passaporto statunitense non è valida per i voli internazionali.
 - **La carta ha un ambito più ristretto.** Consente il rientro negli Stati Uniti via terra e via mare da Canada, Messico, Bermuda e alcune destinazioni dei Caraibi nei casi previsti, oltre all’identificazione per i voli interni statunitensi.
 - **Le regole delle crociere richiedono un controllo separato.** Una crociera a circuito chiuso che soddisfa i requisiti previsti consente di beneficiare di eccezioni per l’ingresso negli Stati Uniti, ma la compagnia di crociera o la destinazione può richiedere il libretto.
 - **Scegli per ciascuna persona e per ciascuna tratta.** Per i minori esistono eccezioni specifiche. Le copie del passaporto non sostituiscono il libretto o la carta; le norme che accettano copie di specifiche prove di cittadinanza sono separate.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/proof-of-onward-travel/
 
 ---
 
+**Der Nachweis der Weiterreise bedeutet meist ein gebuchtes Ticket aus dem Land, in das Sie fliegen,** entweder nach Hause oder weiter in ein Land, in das Sie einreisen dürfen.
+
 ## Wichtigste Erkenntnisse
 
-- **Der Nachweis der Weiterreise bedeutet meist ein gebuchtes Ticket aus dem Land, in das Sie fliegen,** entweder nach Hause oder weiter in ein Land, in das Sie einreisen dürfen.
 - Zwei verschiedene Prüfungen fragen danach. Die Fluggesellschaft prüft vor dem Boarding, weil sie in der Regel dafür verantwortlich ist, Sie zurückzufliegen, falls Ihnen die Einreise verweigert wird. Der Grenzbeamte entscheidet, ob Sie einreisen dürfen.
 - Manche Ziele verankern die Weiterreise in ihren Einreisebestimmungen für Besucher, sodass eine Fluggesellschaft, die danach fragt, oft nur die Regel des Ziellands früher anwendet.
 - Eine Hotelbuchung oder ein Kontoauszug beantwortet andere Fragen – wo Sie übernachten und wie Sie sich finanzieren – und ersetzt in der Regel kein Ausreiseticket.

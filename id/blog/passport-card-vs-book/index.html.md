@@ -2,9 +2,10 @@
 
 ---
 
+**Terbang ke luar negeri berarti membawa buku paspor.** Kartu paspor AS tidak berlaku untuk penerbangan internasional.
+
 ## Poin-poin utama
 
-- **Terbang ke luar negeri berarti membawa buku paspor.** Kartu paspor AS tidak berlaku untuk penerbangan internasional.
 - **Fungsi kartu paspor lebih terbatas.** Kartu ini dapat digunakan untuk masuk kembali ke AS lewat darat dan laut dari Kanada, Meksiko, Bermuda, dan beberapa tujuan di Karibia pada rute yang memenuhi syarat, serta sebagai identitas untuk penerbangan domestik AS.
 - **Aturan pelayaran perlu diperiksa secara terpisah.** Pelayaran rute tertutup (closed-loop) yang memenuhi syarat memiliki pengecualian masuk ke AS, tetapi perusahaan pelayaran atau negara tujuan dapat mewajibkan buku paspor.
 - **Pilih dokumen untuk setiap orang dan setiap segmen perjalanan.** Anak-anak memiliki pengecualian khusus. Salinan paspor tidak dapat menggantikan buku atau kartu paspor; aturan yang menerima salinan bukti kewarganegaraan tertentu merupakan ketentuan terpisah.

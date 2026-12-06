@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/uk-brp-expired-evisa-deadline/
 
 ---
 
+La maggior parte delle persone con un BRP scaduto deve solo **creare un account UKVI**, e la carta può ancora aiutarti a farlo per un po'.
+
 ## Punti chiave
 
-- La maggior parte delle persone con un BRP scaduto deve solo **creare un account UKVI**, e la carta può ancora aiutarti a farlo per un po'.
 - GOV.UK dice che potresti riuscire a usarla per **24 mesi** dopo la data di scadenza stampata, oppure fino al 31 dicembre 2026, a seconda di cosa avviene prima.
 - Niente carta utilizzabile? Un passaporto valido più il numero della domanda di visto o il numero del BRP ti permettono comunque di entrare.
 - Ogni figlio ha bisogno del **proprio account**, che un genitore può gestire con il proprio telefono e la propria email.

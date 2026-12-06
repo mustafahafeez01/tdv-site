@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/proof-of-onward-travel/
 
 ---
 
+**La prueba de viaje de continuación suele ser un billete reservado para salir del país al que vuelas,** ya sea de vuelta a casa o hacia un país al que puedas entrar.
+
 ## Puntos clave
 
-- **La prueba de viaje de continuación suele ser un billete reservado para salir del país al que vuelas,** ya sea de vuelta a casa o hacia un país al que puedas entrar.
 - Dos controles distintos la piden. La aerolínea comprueba antes de que embarques porque, por lo general, es responsable de llevarte de vuelta si te deniegan la entrada. El funcionario de fronteras decide si te admite.
 - Algunos destinos incluyen el viaje de continuación en sus normas de entrada para visitantes, así que cuando la aerolínea lo pide, a menudo solo está aplicando antes la norma del destino.
 - Una reserva de hotel o un extracto bancario responden a preguntas distintas, dónde te vas a alojar y cómo vas a mantenerte, y normalmente no sustituyen a un billete de salida.

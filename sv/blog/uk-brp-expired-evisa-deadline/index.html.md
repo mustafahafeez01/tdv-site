@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/uk-brp-expired-evisa-deadline/
 
 ---
 
+De flesta med ett utgånget BRP behöver bara **skapa ett UKVI-konto**, och kortet kan fortfarande hjälpa dig göra det en tid.
+
 ## Viktiga punkter
 
-- De flesta med ett utgånget BRP behöver bara **skapa ett UKVI-konto**, och kortet kan fortfarande hjälpa dig göra det en tid.
 - GOV.UK säger att du eventuellt kan använda det i **24 månader** efter det tryckta utgångsdatumet, eller fram till 31 december 2026, beroende på vad som inträffar först.
 - Inget användbart kort? Ett giltigt pass plus ditt ansökningsnummer för visum eller BRP-nummer fungerar också.
 - Varje barn behöver **sitt eget konto**, som en förälder kan sköta med sitt eget telefonnummer och sin egen e-post.

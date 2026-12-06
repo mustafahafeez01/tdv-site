@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/child-first-passport-application
 
 ---
 
+**El consentimiento para solicitar el pasaporte es distinto del consentimiento para viajar.** Las normas varían según el país: en el Reino Unido, por ejemplo, firma alguien con responsabilidad parental y se facilitan los datos de ambos progenitores, mientras que otros países piden el consentimiento de los dos. Consulta tu oficina de pasaportes.
+
 ## Puntos Clave
 
-- **El consentimiento para solicitar el pasaporte es distinto del consentimiento para viajar.** Las normas varían según el país: en el Reino Unido, por ejemplo, firma alguien con responsabilidad parental y se facilitan los datos de ambos progenitores, mientras que otros países piden el consentimiento de los dos. Consulta tu oficina de pasaportes.
 - **La mayoría de las solicitudes piden tres tipos de pruebas:** prueba de identidad (certificado de nacimiento), prueba de identidad de los padres y prueba del vínculo parental.
 - **Las fotos de pasaporte de bebés tienen normas específicas.** La mayoría de las autoridades quieren los ojos abiertos y mirando a la cámara (GOV.UK relaja esto para menores de 1 y de 6 años), sin chupetes, juguetes ni manos visibles —y el fondo detrás de la cabeza del niño debe ser liso y despejado.
 - **Revísalo todo en cuanto llegue.** La ortografía, los nombres de los padres donde aparezcan, la fecha de caducidad —sobre todo porque los pasaportes infantiles suelen caducar antes que los de los adultos ([los británicos tienen una validez de 5 años](https://www.gov.uk/get-a-child-passport)).

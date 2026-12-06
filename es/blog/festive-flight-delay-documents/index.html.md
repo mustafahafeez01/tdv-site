@@ -4,9 +4,10 @@
 
 ---
 
+**Guarda lo imprescindible antes de salir de casa.** Asegúrate de poder consultar sin conexión el localizador de la reserva, los números de vuelo, los nombres de los pasajeros y el teléfono de asistencia de tu seguro. Deja una copia de los datos del seguro a alguien de confianza.
+
 ## Puntos clave
 
-- **Guarda lo imprescindible antes de salir de casa.** Asegúrate de poder consultar sin conexión el localizador de la reserva, los números de vuelo, los nombres de los pasajeros y el teléfono de asistencia de tu seguro. Deja una copia de los datos del seguro a alguien de confianza.
 - **Guarda los datos originales antes de cambiar de vuelo.** En cuanto se anuncie un retraso o una cancelación, haz capturas de los avisos de la aerolínea, del panel de salidas y de las tarjetas de embarque digitales. Pide confirmación por escrito del motivo y la duración.
 - **Pregunta a la aerolínea qué ayuda ofrece antes de gastar.** Si pagas comidas o alojamiento durante la espera, guarda los recibos detallados en lugar de quedarte solo con el comprobante de la tarjeta. No des por hecho que te reembolsarán.
 - **Reúne los documentos de la aerolínea y de la aseguradora.** Las normas aplicables a la ruta determinan qué puede corresponderte de la compañía, y las condiciones de la póliza rigen la reclamación al seguro. Una cronología clara te servirá en ambos casos.

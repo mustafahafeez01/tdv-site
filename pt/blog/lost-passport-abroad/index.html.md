@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/pt/blog/lost-passport-abroad/
 
 ---
 
+Apresente um relatório de polícia desde o início — a sua seguradora normalmente vai querê-lo, e algumas embaixadas também pedem.
+
 ## Pontos-Chave
 
-- Apresente um relatório de polícia desde o início — a sua seguradora normalmente vai querê-lo, e algumas embaixadas também pedem.
 - A sua embaixada ou consulado geralmente pode ajudar com um documento de viagem de emergência, embora nem todos os postos disponibilizem todos os serviços. **Contacte antes** — alguns exigem marcação e podem dizer-lhe quanto tempo demora no seu caso.
 - Uma cópia dos dados do passaporte pode ajudar a acelerar o processo, embora não possa ser usada como identificação.
 - Algumas apólices de seguro de viagem cobrem os custos de substituição do passaporte. Confirme a sua e guarde o relatório da polícia, que as seguradoras pedem frequentemente.

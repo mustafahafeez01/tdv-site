@@ -4,9 +4,10 @@
 
 ---
 
+**Enregistrez l’essentiel avant de quitter la maison.** Assurez-vous de pouvoir consulter hors ligne les références de réservation, les numéros de vol, les noms des passagers et le numéro d’assistance de votre assureur. Laissez aussi une copie des informations d’assurance à une personne de confiance.
+
 ## L’essentiel à retenir
 
-- **Enregistrez l’essentiel avant de quitter la maison.** Assurez-vous de pouvoir consulter hors ligne les références de réservation, les numéros de vol, les noms des passagers et le numéro d’assistance de votre assureur. Laissez aussi une copie des informations d’assurance à une personne de confiance.
 - **Gardez les informations du vol initial avant d’en réserver un autre.** Dès que le vol est annoncé comme retardé ou annulé, faites des captures des notifications de la compagnie, du tableau des départs et des cartes d’embarquement mobiles. Demandez une confirmation écrite du motif et de la durée.
 - **Demandez à la compagnie quelle aide elle propose avant de dépenser.** Si vous payez des repas ou un hôtel pendant l’attente, gardez les reçus détaillés plutôt que les seuls tickets de carte bancaire. Ne partez jamais du principe que vous serez remboursé.
 - **Regroupez les documents de la compagnie et de l’assureur.** Les règles applicables au trajet déterminent ce que la compagnie peut vous devoir, et les conditions du contrat régissent la demande auprès de l’assureur. Une chronologie claire est utile dans les deux cas.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/uk-eta-passport-rules/
 
 ---
 
+**ETA Inggris terikat dengan nomor paspor Anda.** Saat Anda memperpanjang paspor dan mendapat nomor baru, ETA lama otomatis tidak berlaku.
+
 ## Poin Penting
 
-- **ETA Inggris terikat dengan nomor paspor Anda.** Saat Anda memperpanjang paspor dan mendapat nomor baru, ETA lama otomatis tidak berlaku.
 - Anda harus bepergian dengan **paspor yang sama persis dengan yang digunakan saat mengajukan ETA**. Paspor baru berarti Anda memerlukan ETA baru sebelum berangkat.
 - **Setiap pelancong yang memerlukan ETA harus memiliki ETA sendiri, termasuk anak dan bayi.**
 - Home Office menyarankan mengajukan permohonan **setidaknya 3 hari kerja sebelumnya**. Ini hanya saran, bukan jaminan waktu pemrosesan.

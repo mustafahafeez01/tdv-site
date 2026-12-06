@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/travel-document-checklist/
 
 ---
 
+La lista de verificación de documentos de viaje más útil se organiza por **cuándo necesitas actuar** —no por tipo de documento. Ordenar por etapa significa que detectas problemas mientras aún hay tiempo para solucionarlos.
+
 ## Puntos clave
 
-- La lista de verificación de documentos de viaje más útil se organiza por **cuándo necesitas actuar** —no por tipo de documento. Ordenar por etapa significa que detectas problemas mientras aún hay tiempo para solucionarlos.
 - Los pasaportes necesitan verificarse en el momento de la reserva, no la noche anterior. Un pasaporte con menos de seis meses de validez puede impedirte viajar a algunos destinos, así que comprueba la cifra exacta del tuyo al reservar.
 - Los viajes en familia añaden una capa extra: cada hijo necesita que se verifiquen sus documentos individualmente, y puede ser necesaria una carta de consentimiento de los padres si uno de ellos no viaja.
 - Los viajeros de negocio a menudo llevan múltiples pasaportes y visados de trabajo —estos necesitan seguimiento propio, separado de los documentos personales.

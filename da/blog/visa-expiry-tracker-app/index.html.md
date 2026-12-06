@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/visa-expiry-tracker-app/
 
 ---
 
+Visumovervågning er **mere kompleks** end pasovervågning – et visum har en indrejse-gyldighedsdato, en maksimal opholdstid og nogle gange en grænse for antal indrejser, som alle skal overvåges hver for sig.
+
 ## Vigtigste punkter
 
-- Visumovervågning er **mere kompleks** end pasovervågning – et visum har en indrejse-gyldighedsdato, en maksimal opholdstid og nogle gange en grænse for antal indrejser, som alle skal overvåges hver for sig.
 - En overstay på et visum har alvorlige konsekvenser: bøder, indrejseforbud på flere år eller mere, og i nogle lande strafferetlige tiltaler.
 - De bedste apps til visumovervågning virker offline, understøtter flere visumtyper og lader dig indstille tilpassede påmindelsestidspunkter pr. dokument.
 - Rejsende i Schengenområdet skal overvåge et glidende 90/180-dages-vindue, ikke bare én enkelt udløbsdato, fordi optællingen glider med din faktiske rejsehistorik, ikke med kalenderen.

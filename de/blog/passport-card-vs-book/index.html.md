@@ -2,9 +2,10 @@
 
 ---
 
+**Auslandsflüge erfordern ein Reisepassheft.** Eine US-Reisepasskarte ist für internationale Flüge nicht gültig.
+
 ## Das Wichtigste in Kürze
 
-- **Auslandsflüge erfordern ein Reisepassheft.** Eine US-Reisepasskarte ist für internationale Flüge nicht gültig.
 - **Eine Karte hat einen engeren Zweck.** Sie gilt für die zulässige Wiedereinreise in die USA auf dem Land- oder Seeweg aus Kanada, Mexiko, Bermuda und einigen karibischen Reisezielen sowie als Ausweis bei US-Inlandsflügen.
 - **Kreuzfahrtregeln müssen gesondert geprüft werden.** Für eine berechtigte Closed-Loop-Kreuzfahrt gelten Ausnahmen bei der US-Einreise, doch die Reederei oder das Reiseziel kann ein Reisepassheft verlangen.
 - **Wählen Sie für jede Person und jede Teilstrecke einzeln.** Für Kinder gelten besondere Ausnahmen. Passkopien ersetzen weder ein Passheft noch eine Passkarte; Vorschriften, die Kopien bestimmter Staatsbürgerschaftsnachweise zulassen, sind davon getrennt.

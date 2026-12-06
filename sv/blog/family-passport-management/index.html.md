@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/family-passport-management/
 
 ---
 
+**Barnpass upphör ofta att gälla tidigare än vuxenpass.** I Storbritannien gäller ett barnpass i 5 år, så utgångsdatum för den yngsta familjemedlemmen avgör ofta deadline för nästa resa.
+
 ## Viktiga punkter
 
-- **Barnpass upphör ofta att gälla tidigare än vuxenpass.** I Storbritannien gäller ett barnpass i 5 år, så utgångsdatum för den yngsta familjemedlemmen avgör ofta deadline för nästa resa.
 - Bär aldrig alla familjepass tillsammans när du reser. **Varje person bär sitt eget**, och lämna kopior hos en betrodd kontakt hemma.
 - **Förvara digitala kopior på en krypterad plats,** med en fysisk säkerhetskopiering på en säker plats som du snabbt kan nå vid behov.
 - Skapa ett delat system för spårning av utgångsdatum för alla familjemedlemmar. **En person som hanterar detta förhindrar missade förnyelser.**

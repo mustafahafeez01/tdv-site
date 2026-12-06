@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/uk-brp-expired-evisa-deadline/
 
 ---
 
+Die meisten Menschen mit abgelaufenem BRP müssen nur **ein UKVI-Konto einrichten**, und die Karte kann dabei noch eine Weile helfen.
+
 ## Wichtigste Erkenntnisse
 
-- Die meisten Menschen mit abgelaufenem BRP müssen nur **ein UKVI-Konto einrichten**, und die Karte kann dabei noch eine Weile helfen.
 - GOV.UK sagt, Sie können ihn womöglich noch **24 Monate** nach dem aufgedruckten Ablaufdatum nutzen, oder bis zum 31. Dezember 2026, je nachdem, was früher eintritt.
 - Keine brauchbare Karte? Ein gültiger Reisepass plus Ihre Visumantragsnummer oder Ihre BRP-Nummer verschafft Ihnen ebenfalls Zugang.
 - Jedes Kind braucht **sein eigenes Konto**, das ein Elternteil mit eigener Telefonnummer und E-Mail-Adresse führen kann.

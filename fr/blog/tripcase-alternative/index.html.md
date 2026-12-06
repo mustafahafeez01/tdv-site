@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/tripcase-alternative/
 
 ---
 
+**TripCase a fermé le 1er avril 2025** et l'avis de Sabre donnait aux utilisateurs jusqu'au 30 juin 2025 pour télécharger leurs voyages avant la suppression des données restantes.
+
 ## Points clés
 
-- **TripCase a fermé le 1er avril 2025** et l'avis de Sabre donnait aux utilisateurs jusqu'au 30 juin 2025 pour télécharger leurs voyages avant la suppression des données restantes.
 - Son **coffre-fort de documents** — un endroit unique et sécurisé pour les passeports, visas et cartes d'embarquement — est une fonctionnalité que les anciens utilisateurs mentionnent souvent.
 - **Aucune application ne remplace complètement TripCase.** Les alertes de vol, l'analyse des itinéraires et le stockage des documents vivent maintenant dans différents outils.
 - La vraie leçon : un service cloud gratuit place **vos données sur un temps emprunté**. Cela peut disparaître avec quelques mois de préavis.

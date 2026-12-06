@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/uk-eta-passport-rules/
 
 ---
 
+**Une ETA britannique est liée à votre numéro de passeport.** Quand vous renouvelez votre passeport et recevez un nouveau numéro, votre ancienne ETA devient invalide.
+
 ## Points clés à retenir
 
-- **Une ETA britannique est liée à votre numéro de passeport.** Quand vous renouvelez votre passeport et recevez un nouveau numéro, votre ancienne ETA devient invalide.
 - Vous devez voyager avec **le passeport exact utilisé pour la demande.** Un nouveau passeport signifie qu'il vous faut une nouvelle ETA avant de partir.
 - **Chaque voyageur qui a besoin d’une ETA doit avoir la sienne, y compris les enfants et les bébés.**
 - Le Home Office recommande de faire la demande **au moins 3 jours ouvrés à l'avance.** C'est une recommandation, pas une garantie de délai de traitement.

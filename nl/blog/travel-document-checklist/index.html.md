@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/travel-document-checklist/
 
 ---
 
+De handigste checklist voor reisdocumenten is georganiseerd naar **wanneer je moet handelen**, niet naar documenttype. Sorteren op fase betekent dat je problemen opmerkt terwijl er nog tijd is om ze op te lossen.
+
 ## Belangrijkste punten
 
-- De handigste checklist voor reisdocumenten is georganiseerd naar **wanneer je moet handelen**, niet naar documenttype. Sorteren op fase betekent dat je problemen opmerkt terwijl er nog tijd is om ze op te lossen.
 - Paspoorten moeten bij het boeken worden gecontroleerd, niet de avond ervoor. Een paspoort met minder dan zes maanden geldigheid kan je voor sommige bestemmingen de toegang weigeren, dus check bij het boeken de exacte eis voor jouw bestemming.
 - Gezinsreizen voegen een extra laag toe: de documenten van elk kind moeten afzonderlijk worden gecontroleerd, en een toestemmingsverklaring kan nodig zijn als een van de ouders niet meereist.
 - Zakenreizigers hebben vaak meerdere paspoorten en werkvisa, deze moeten apart worden bijgehouden, los van persoonlijke documenten.

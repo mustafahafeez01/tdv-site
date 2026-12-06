@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/travel-insurance-documents/
 
 ---
 
+**Save your full policy documents, policy number and emergency assistance number** (not the sales number).
+
 ## Key Takeaways
 
-- **Save your full policy documents, policy number and emergency assistance number** (not the sales number).
 - Save copies offline, test that they open and carry a paper backup separately from your passport and phone.
 - **Check when your insurer requires contact before treatment**; get emergency medical help first and contact the insurer as soon as possible.
 - Keep receipts and reports, and ask your insurer which documents it needs for a claim.

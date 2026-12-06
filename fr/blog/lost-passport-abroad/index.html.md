@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/lost-passport-abroad/
 
 ---
 
+Déposez un rapport de police dès que possible — votre assureur le demandera généralement, et certaines ambassades aussi.
+
 ## Points clés
 
-- Déposez un rapport de police dès que possible — votre assureur le demandera généralement, et certaines ambassades aussi.
 - Votre ambassade ou consulat peut généralement vous aider à obtenir un document de voyage d'urgence, mais tous les bureaux ne proposent pas tous les services. **Appelez à l'avance** — certains exigent un rendez-vous et pourront vous indiquer le délai.
 - Une copie des informations de votre passeport peut faciliter les démarches, mais elle ne peut pas servir de pièce d'identité.
 - Certaines assurances voyage couvrent les frais de remplacement du passeport. Vérifiez votre contrat et conservez le rapport de police, souvent demandé par les assureurs.

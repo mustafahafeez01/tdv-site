@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/travel-document-checklist/
 
 ---
 
+L'elenco di controllo dei documenti di viaggio più utile è organizzato per **quando devi agire**, non per tipo di documento. Ordinarlo per fase ti fa scoprire i problemi quando c'è ancora tempo per risolverli.
+
 ## Punti Chiave
 
-- L'elenco di controllo dei documenti di viaggio più utile è organizzato per **quando devi agire**, non per tipo di documento. Ordinarlo per fase ti fa scoprire i problemi quando c'è ancora tempo per risolverli.
 - I documenti di viaggio devono essere controllati al momento della prenotazione, non la sera prima. Un passaporto con meno di sei mesi di validità può causare il rifiuto dell’imbarco per alcune destinazioni: controlla il requisito esatto della tua destinazione al momento della prenotazione.
 - I viaggi in famiglia aggiungono un livello separato: i documenti di ogni figlio vanno controllati uno per uno, e può servire una lettera di consenso dei genitori se uno dei due non viaggia.
 - I viaggiatori d'affari spesso portano più passaporti e visti di lavoro — vanno seguiti a parte, separati dai documenti personali.

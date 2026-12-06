@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/child-first-passport-application
 
 ---
 
+**Samtykke til at ansøge er ikke det samme som samtykke til at rejse.** Reglerne varierer fra land til land: I Storbritannien underskriver [en person med forældreansvar](https://www.gov.uk/get-a-child-passport/first-child-passport) for eksempel formularen, og du oplyser begge forældres oplysninger, mens andre lande kræver begge forældres samtykke. Tjek hos dit pasudstedende kontor.
+
 ## Vigtigste punkter
 
-- **Samtykke til at ansøge er ikke det samme som samtykke til at rejse.** Reglerne varierer fra land til land: I Storbritannien underskriver [en person med forældreansvar](https://www.gov.uk/get-a-child-passport/first-child-passport) for eksempel formularen, og du oplyser begge forældres oplysninger, mens andre lande kræver begge forældres samtykke. Tjek hos dit pasudstedende kontor.
 - **De fleste ansøgninger kræver tre typer bevis:** bevis for identitet (fødselsattest), bevis for forældrenes identitet, og bevis for forældreskab.
 - **Babyfotos til pas har specifikke regler.** De fleste myndigheder vil have øjnene åbne og vendt mod kameraet (GOV.UK lemper dette for børn under 1 år og under 6 år), uden sut, legetøj eller andre hænder synlige – og baggrunden bag barnets hoved skal være ensfarvet og tydelig.
 - **Tjek alt, i det øjeblik det ankommer.** Stavning, forældrenavne hvor de forekommer, udløbsdato – især fordi børnepas ofte udløber tidligere end voksenpas ([et britisk børnepas gælder i 5 år](https://www.gov.uk/get-a-child-passport)).

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/family-passport-management/
 
 ---
 
+**Los pasaportes de los niños suelen vencer antes que los de los adultos.** En el Reino Unido tienen una validez de 5 años, así que la fecha de vencimiento del miembro más joven de la familia a menudo marca el límite para tu próximo viaje.
+
 ## Conclusiones Principales
 
-- **Los pasaportes de los niños suelen vencer antes que los de los adultos.** En el Reino Unido tienen una validez de 5 años, así que la fecha de vencimiento del miembro más joven de la familia a menudo marca el límite para tu próximo viaje.
 - Nunca lleves todos los pasaportes familiares juntos cuando viajes. **Cada persona lleva el suyo**, y deja copias con un contacto de confianza en casa.
 - **Guarda copias digitales en un único lugar cifrado,** con una copia de seguridad física en un lugar seguro al que puedas acceder rápidamente si es necesario.
 - Crea un sistema compartido para realizar un seguimiento de las fechas de vencimiento de todos los miembros de la familia. **Una persona gestionando esto previene renovaciones perdidas.**

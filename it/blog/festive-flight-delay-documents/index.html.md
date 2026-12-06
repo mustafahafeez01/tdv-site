@@ -4,9 +4,10 @@
 
 ---
 
+**Salva l’essenziale prima di uscire di casa.** Assicurati di poter consultare senza connessione il codice di prenotazione, i numeri dei voli, i nomi dei passeggeri e il contatto dell’assistenza assicurativa. Lascia una copia dei dati dell’assicurazione a una persona di fiducia.
+
 ## In breve
 
-- **Salva l’essenziale prima di uscire di casa.** Assicurati di poter consultare senza connessione il codice di prenotazione, i numeri dei voli, i nomi dei passeggeri e il contatto dell’assistenza assicurativa. Lascia una copia dei dati dell’assicurazione a una persona di fiducia.
 - **Salva i dati del volo originale prima di cambiare prenotazione.** Appena viene annunciato un ritardo o una cancellazione, fai uno screenshot degli avvisi della compagnia, del tabellone delle partenze e delle carte d’imbarco digitali. Chiedi una conferma scritta del motivo e della durata.
 - **Chiedi alla compagnia quale assistenza offre prima di spendere.** Se paghi un pasto o un albergo durante l’attesa, conserva le ricevute dettagliate anziché il solo scontrino della carta. Non dare per scontato il rimborso.
 - **Tieni insieme i documenti della compagnia e dell’assicurazione.** Le regole della tratta determinano quanto può spettarti dalla compagnia, mentre per l’assicurazione valgono le condizioni della polizza. Una cronologia chiara è utile in entrambi i casi.

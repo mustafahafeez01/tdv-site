@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/lost-passport-abroad/
 
 ---
 
+Presenta una denuncia policial pronto —tu asegurador normalmente la pedirá, y algunas embajadas también.
+
 ## Puntos Clave
 
-- Presenta una denuncia policial pronto —tu asegurador normalmente la pedirá, y algunas embajadas también.
 - Tu embajada o consulado suele poder ayudarte con un documento de viaje de emergencia, aunque no todas las oficinas ofrecen todos los servicios. **Llama antes** —algunas requieren cita previa y pueden decirte cuánto tardará el tuyo.
 - Una copia de los datos de tu pasaporte puede ayudar a agilizar los trámites, aunque no sirve como identificación.
 - Algunas pólizas de seguro de viaje cubren los costos de reemplazo del pasaporte. Comprueba la tuya y conserva la denuncia policial, que las aseguradoras suelen pedir.

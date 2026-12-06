@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/proof-of-onward-travel/
 
 ---
 
+**Bevis for videre rejse betyder som regel en booket billet ud af det land, du flyver til,** enten hjem eller videre til et land, du må indrejse i.
+
 ## Vigtigste punkter
 
-- **Bevis for videre rejse betyder som regel en booket billet ud af det land, du flyver til,** enten hjem eller videre til et land, du må indrejse i.
 - To forskellige kontroller spørger om det. Flyselskabet kontrollerer, før du boarder, fordi det som regel er ansvarligt for at flyve dig ud igen, hvis du bliver nægtet indrejse. Grænsebetjenten afgør, om du må indrejse.
 - Nogle rejsemål skriver videre rejse ind i deres indrejseregler for besøgende, så når flyselskabet spørger, anvender det ofte bare rejsemålets regel lidt tidligere.
 - En hotelbooking eller et kontoudtog besvarer andre spørgsmål – hvor du skal bo, og hvordan du forsørger dig selv – og erstatter normalt ikke en billet ud.

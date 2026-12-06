@@ -4,9 +4,10 @@
 
 ---
 
+**Save the basics before you leave home.** Keep booking references, flight numbers, passenger names, and your insurance policy helpline readable offline on your phone, and leave a copy of your insurance information with someone you trust.
+
 ## Key Takeaways
 
-- **Save the basics before you leave home.** Keep booking references, flight numbers, passenger names, and your insurance policy helpline readable offline on your phone, and leave a copy of your insurance information with someone you trust.
 - **Save the original details before rebooking.** Screenshot airline alerts, departure boards, and mobile boarding passes as soon as a delay or cancellation appears, and ask for written confirmation of the reason and length.
 - **Ask the airline about assistance before spending.** If you pay for meals or a hotel while waiting, keep itemised receipts rather than summary card slips, and never assume reimbursement is guaranteed.
 - **Keep airline and insurer paperwork together.** Route rules govern what a carrier may owe, while your policy wording governs an insurance claim, and a clear timeline can help with either request.

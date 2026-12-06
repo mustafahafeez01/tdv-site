@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/encrypted-cloud-backup-travel-do
 
 ---
 
+**Une « sauvegarde chiffrée » ne veut dire quelque chose que si vous savez qui détient la clé.** Si l'entreprise peut lire vos documents, le chiffrement les protège des inconnus, pas de l'entreprise.
+
 ## Points clés à retenir
 
-- **Une « sauvegarde chiffrée » ne veut dire quelque chose que si vous savez qui détient la clé.** Si l'entreprise peut lire vos documents, le chiffrement les protège des inconnus, pas de l'entreprise.
 - Une sauvegarde chiffrée sur votre téléphone avant l'envoi arrive dans le cloud sous forme de données illisibles. Le fournisseur de stockage détient du texte chiffré, pas votre passeport.
 - **Pas de compte signifie pas de réinitialisation de mot de passe.** Perdez le code de récupération et l’accès à tous les appareils capables d’ouvrir encore le coffre, et nous ne pouvons pas récupérer la sauvegarde chiffrée. C'est un compromis voulu.
 - Notez le code avant de dépendre de la sauvegarde, gardez-le loin du téléphone, et relisez-le une fois pour vérifier qu'il est lisible.

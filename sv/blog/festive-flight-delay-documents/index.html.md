@@ -4,9 +4,10 @@
 
 ---
 
+**Spara det viktigaste innan du åker hemifrån.** Se till att bokningsreferenser, flygnummer, passagerarnas namn och försäkringsbolagets hjälpnummer går att läsa i mobilen utan uppkoppling. Lämna en kopia av försäkringsuppgifterna till någon du litar på.
+
 ## Det viktigaste i korthet
 
-- **Spara det viktigaste innan du åker hemifrån.** Se till att bokningsreferenser, flygnummer, passagerarnas namn och försäkringsbolagets hjälpnummer går att läsa i mobilen utan uppkoppling. Lämna en kopia av försäkringsuppgifterna till någon du litar på.
 - **Spara de ursprungliga uppgifterna före ombokningen.** Ta skärmbilder av flygbolagets meddelanden, avgångstavlan och de digitala boardingkorten så snart du ser att flyget är försenat eller inställt. Be om en skriftlig bekräftelse på orsaken och hur länge störningen varar.
 - **Fråga flygbolaget vilken hjälp det erbjuder innan du betalar.** Betalar du för mat eller hotell under väntan, spara specificerade kvitton. Ett kortkvitto visar bara totalsumman. Räkna aldrig med att du får pengarna tillbaka.
 - **Samla underlagen till flygbolaget och försäkringsbolaget på samma ställe.** Reglerna för din flygresa avgör vad flygbolaget kan vara skyldigt att göra. Försäkringsvillkoren avgör vad din försäkring täcker. En tydlig tidslinje underlättar båda ärendena.

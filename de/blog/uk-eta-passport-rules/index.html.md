@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/uk-eta-passport-rules/
 
 ---
 
+**Eine britische ETA ist an Ihre Reisepassnummer gebunden.** Wenn Sie Ihren Reisepass erneuern und eine neue Nummer erhalten, wird Ihre alte ETA ungültig.
+
 ## Wichtigste Erkenntnisse
 
-- **Eine britische ETA ist an Ihre Reisepassnummer gebunden.** Wenn Sie Ihren Reisepass erneuern und eine neue Nummer erhalten, wird Ihre alte ETA ungültig.
 - Sie müssen mit **genau dem Reisepass reisen, mit dem Sie beantragt haben.** Ein neuer Reisepass bedeutet, dass Sie vor der Reise eine neue ETA benötigen.
 - **Wer eine ETA benötigt, braucht eine eigene. Das gilt auch für Kinder und Babys.**
 - Das Home Office empfiehlt, **mindestens 3 Werktage im Voraus zu beantragen.** Das ist eine Empfehlung, keine Bearbeitungsgarantie.

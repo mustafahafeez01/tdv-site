@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/pt/blog/uk-eta-passport-rules/
 
 ---
 
+**A ETA do Reino Unido está associada ao número do seu passaporte.** Quando renova o passaporte e recebe um novo número, a sua ETA anterior deixa de ser válida.
+
 ## Pontos-Chave
 
-- **A ETA do Reino Unido está associada ao número do seu passaporte.** Quando renova o passaporte e recebe um novo número, a sua ETA anterior deixa de ser válida.
 - Tem de viajar com **o passaporte exato com que se candidatou.** Um novo passaporte significa que precisa de uma nova ETA antes de viajar.
 - **Cada viajante que precise de uma ETA tem de ter a sua própria autorização, incluindo crianças e bebés.**
 - O Home Office recomenda candidatar-se **com pelo menos 3 dias úteis de antecedência.** Isto é uma recomendação, não uma garantia de processamento.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/uk-brp-expired-evisa-deadline/
 
 ---
 
+De meeste mensen met een verlopen BRP hoeven maar één ding te doen: **een UKVI-account aanmaken**, en de kaart kan daarbij nog een tijdje helpen.
+
 ## Belangrijkste punten
 
-- De meeste mensen met een verlopen BRP hoeven maar één ding te doen: **een UKVI-account aanmaken**, en de kaart kan daarbij nog een tijdje helpen.
 - GOV.UK zegt dat je hem mogelijk **24 maanden** na de afgedrukte vervaldatum kunt gebruiken, of tot 31 december 2026, wat het eerst komt.
 - Geen bruikbare kaart? Een geldig paspoort plus je visumaanvraagnummer of BRP-nummer werkt ook.
 - Elk kind heeft **zijn eigen account** nodig, dat een ouder kan beheren met zijn eigen telefoon en e-mail.

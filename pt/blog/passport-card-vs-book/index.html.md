@@ -2,9 +2,10 @@
 
 ---
 
+**Voar para o estrangeiro implica levar uma caderneta de passaporte.** O cartão de passaporte dos EUA não é válido para voos internacionais.
+
 ## Pontos principais
 
-- **Voar para o estrangeiro implica levar uma caderneta de passaporte.** O cartão de passaporte dos EUA não é válido para voos internacionais.
 - **O cartão tem uma função mais restrita.** Cobre a reentrada elegível nos EUA por via terrestre e marítima a partir do Canadá, do México, das Bermudas e de alguns destinos das Caraíbas, bem como a identificação em voos domésticos nos EUA.
 - **As regras dos cruzeiros exigem uma verificação à parte.** Um cruzeiro de circuito fechado elegível tem exceções para a entrada nos EUA, mas a companhia de cruzeiros ou o destino podem exigir uma caderneta.
 - **Escolha para cada pessoa e para cada troço.** As crianças têm exceções específicas. As cópias de passaporte não substituem a caderneta nem o cartão; as regras que aceitam cópias de comprovativos de cidadania específicos são distintas.

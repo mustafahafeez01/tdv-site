@@ -2,9 +2,10 @@
 
 ---
 
+**Att flyga utomlands kräver en passbok.** Ett amerikanskt passkort är inte giltigt för internationella flygningar.
+
 ## Viktigaste punkterna
 
-- **Att flyga utomlands kräver en passbok.** Ett amerikanskt passkort är inte giltigt för internationella flygningar.
 - **Ett passkort har ett mer begränsat användningsområde.** Det täcker godkända återresor till USA land- och sjövägen från Kanada, Mexiko, Bermuda och vissa karibiska resmål, samt legitimation för inrikesflyg i USA.
 - **Kryssningsregler kräver en separat kontroll.** En kryssning som återvänder till samma hamn (closed-loop) och uppfyller villkoren omfattas av undantag för inresa till USA, men rederiet eller resmålet kan kräva en passbok.
 - **Välj för varje person och varje delsträcka.** Barn har särskilda undantag. Passkopior ersätter inte en passbok eller ett passkort; regler som godtar kopior av specificerade medborgarskapsbevis är separata.

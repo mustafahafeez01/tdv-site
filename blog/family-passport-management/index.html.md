@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/family-passport-management/
 
 ---
 
+**Children's passports often expire sooner than adults'.** In the UK a child passport is valid for 5 years, so the youngest family member's expiry date often sets the deadline for your next trip.
+
 ## Key Takeaways
 
-- **Children's passports often expire sooner than adults'.** In the UK a child passport is valid for 5 years, so the youngest family member's expiry date often sets the deadline for your next trip.
 - Never carry all family passports together when travelling. **Each person carries their own**, and leave copies with a trusted contact at home.
 - **Store digital copies in one encrypted location,** with one physical backup in a secure place you can access quickly if needed.
 - Create a shared system for tracking expiry dates across every family member. **One person handling this prevents missed renewals.**

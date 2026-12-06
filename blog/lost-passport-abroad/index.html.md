@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/lost-passport-abroad/
 
 ---
 
+File a police report early - your insurer will usually want it, and some embassies ask for it too.
+
 ## Key Takeaways
 
-- File a police report early - your insurer will usually want it, and some embassies ask for it too.
 - Your embassy or consulate can generally help with an emergency travel document, though not every office offers every service. **Call ahead** - some require an appointment, and they can tell you how long yours takes.
 - A copy of your passport details can help speed things up, though it can't be used as identification.
 - Some travel insurance policies cover passport replacement costs. Check yours, and keep the police report, which insurers often ask for.

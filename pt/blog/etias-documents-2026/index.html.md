@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/pt/blog/etias-documents-2026/
 
 ---
 
+**ETIAS é uma autorização de viagem digital** para viajantes do Reino Unido, EUA e Canadá — necessária para a entrada sem visto no espaço Schengen assim que se tornar obrigatória
+
 ## Pontos-Chave
 
-- **ETIAS é uma autorização de viagem digital** para viajantes do Reino Unido, EUA e Canadá — necessária para a entrada sem visto no espaço Schengen assim que se tornar obrigatória
 - **Precisa de um passaporte válido por mais de 3 meses** além da sua data de saída e um endereço de email para se candidatar. O passaporte também deve ter sido emitido nos últimos dez anos.
 - O tempo de processamento varia, especialmente logo após o lançamento; **candidate-se com boa antecedência à sua viagem** e consulte o site oficial da UE para orientações atuais
 - Consulte a taxa atual no [site oficial da UE](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en); **menores de 18 e maiores de 70 não pagam** mas ainda precisam de autorização

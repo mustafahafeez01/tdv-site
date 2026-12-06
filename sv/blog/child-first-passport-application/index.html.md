@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/child-first-passport-application
 
 ---
 
+**Samtycke att ansöka skiljer sig från samtycke att resa.** Reglerna skiljer sig mellan länder: i Storbritannien skriver till exempel någon med föräldraansvar under och båda föräldrarnas uppgifter anges, medan andra länder kräver båda föräldrarnas samtycke. Kontrollera med din passmyndighet.
+
 ## Viktiga punkter
 
-- **Samtycke att ansöka skiljer sig från samtycke att resa.** Reglerna skiljer sig mellan länder: i Storbritannien skriver till exempel någon med föräldraansvar under och båda föräldrarnas uppgifter anges, medan andra länder kräver båda föräldrarnas samtycke. Kontrollera med din passmyndighet.
 - **De flesta ansökningar kräver tre typer av bevis:** bevis på identitet (födelsebevis), bevis på föräldrarnas identitet, och bevis på föräldraskap.
 - **Babyfoton för pass har specifika regler.** De flesta myndigheter vill att ögonen ska vara öppna och rikta sig mot kameran (GOV.UK lättar på detta för barn under 1 år och under 6 år), utan napp, leksaker eller andra händer synliga – och bakgrunden bakom barnets huvud måste vara enfärgad och tydlig.
 - **Kontrollera allt så snart det kommer.** Stavning, föräldrarnas namn där de förekommer, utgångsdatum – särskilt eftersom barnpass ofta går ut tidigare än vuxenpass ([ett brittiskt barnpass gäller i 5 år](https://www.gov.uk/get-a-child-passport)).

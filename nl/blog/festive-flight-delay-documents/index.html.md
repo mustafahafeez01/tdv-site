@@ -4,9 +4,10 @@
 
 ---
 
+**Sla de belangrijkste gegevens op voordat je vertrekt.** Zorg dat je boekingscodes, vluchtnummers, namen van passagiers en het hulpnummer van je reisverzekeraar ook offline kunt lezen. Laat een kopie van je verzekeringsgegevens achter bij iemand die je vertrouwt.
+
 ## In het kort
 
-- **Sla de belangrijkste gegevens op voordat je vertrekt.** Zorg dat je boekingscodes, vluchtnummers, namen van passagiers en het hulpnummer van je reisverzekeraar ook offline kunt lezen. Laat een kopie van je verzekeringsgegevens achter bij iemand die je vertrouwt.
 - **Bewaar de oorspronkelijke gegevens voor je omboekt.** Maak screenshots van de meldingen van de luchtvaartmaatschappij en je digitale instapkaarten, en leg het vertrekbord vast zodra de vertraging of annulering verschijnt. Vraag om een schriftelijke bevestiging van de oorzaak en duur.
 - **Vraag de luchtvaartmaatschappij om hulp voordat je geld uitgeeft.** Betaal je tijdens het wachten voor eten of een hotel? Bewaar gespecificeerde bonnetjes. Op een betaalbewijs van de kaartautomaat staat alleen het totaal. Ga er nooit van uit dat je de kosten terugkrijgt.
 - **Bewaar de stukken voor de luchtvaartmaatschappij en de verzekeraar bij elkaar.** De regels voor jouw vlucht bepalen wat de maatschappij eventueel moet bieden. Je polisvoorwaarden bepalen wat de verzekering dekt. Een duidelijk overzicht van wat er wanneer is gebeurd kan in beide gevallen helpen.

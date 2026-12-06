@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/tripcase-alternative/
 
 ---
 
+**TripCase berhenti beroperasi pada 1 April 2025** dan pemberitahuan Sabre memberi pengguna waktu hingga 30 Juni 2025 untuk mengunduh perjalanan mereka sebelum sisa data dihapus.
+
 ## Poin Penting
 
-- **TripCase berhenti beroperasi pada 1 April 2025** dan pemberitahuan Sabre memberi pengguna waktu hingga 30 Juni 2025 untuk mengunduh perjalanan mereka sebelum sisa data dihapus.
 - Fitur **Document Vault** — satu tempat aman untuk paspor, visa, dan boarding pass — adalah fitur yang sering disebut mantan pengguna.
 - **Tidak ada satu aplikasi pun yang menggantikan TripCase sepenuhnya.** Notifikasi penerbangan, parsing itinerary, dan penyimpanan dokumen kini tersebar di berbagai alat berbeda.
 - Pelajaran sesungguhnya: layanan cloud gratis membuat **data Anda berada dalam waktu pinjaman**. Layanan itu bisa lenyap dengan pemberitahuan beberapa bulan.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/how-to-organise-family-travel-do
 
 ---
 
+De checklist voor de reisdocumenten van je gezin vraagt om paspoorten, visa, reisverzekering en vaccinatiebewijzen – en dat is nog voordat je documenten specifiek voor reizen met kinderen meerekent.
+
 ## Belangrijkste punten
 
-- De checklist voor de reisdocumenten van je gezin vraagt om paspoorten, visa, reisverzekering en vaccinatiebewijzen – en dat is nog voordat je documenten specifiek voor reizen met kinderen meerekent.
 - Bewaar alle paspoorten op één vaste plek thuis. Niet de rommella. Niet een jaszak. Eén plek, altijd.
 - Digitale back-ups komen je niet door de grenscontrole, maar ze besparen je uren bij een ambassade als er iets kwijtraakt. Bewaar ze versleuteld, niet in je cameraroll.
 - Vervaldatums bijhouden voordat je boekt – niet de week voor vertrek – is de ene gewoonte die de meeste rampen met reisdocumenten voorkomt.
