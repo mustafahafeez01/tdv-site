@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/child-travel-consent-letter/
 
 ---
 
+Los requisitos varían significativamente según el país. **Una carta que funciona en un destino puede no ser aceptada en otro.**
+
 ## Puntos Clave
 
-- Los requisitos varían significativamente según el país. **Una carta que funciona en un destino puede no ser aceptada en otro.**
 - Canadá **recomienda encarecidamente que un notario público presencie la firma**.
 - La carta suele incluir el nombre completo del menor, fecha de nacimiento, número de pasaporte, fechas exactas de viaje, destinos y datos de contacto del progenitor ausente.
 - Los rechazos frecuentes provienen de información faltante, falta de autenticación notarial o firmas desactualizadas.

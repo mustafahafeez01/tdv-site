@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/travelling-child-without-both-pa
 
 ---
 
+**Il personale del check-in e gli ufficiali di frontiera controllano cose diverse.** Soddisfare uno non vale per l'altro, né all'arrivo né in uscita.
+
 ## Punti chiave
 
-- **Il personale del check-in e gli ufficiali di frontiera controllano cose diverse.** Soddisfare uno non vale per l'altro, né all'arrivo né in uscita.
 - Un genitore che viaggia da solo: porta con te una **lettera di consenso e il certificato di nascita del bambino**.
 - Custodia esclusiva: porta il **provvedimento di affidamento o l'ordinanza del tribunale** e gli eventuali consensi necessari di altre persone con responsabilità genitoriale.
 - L'altro genitore è deceduto: se hai la responsabilità decisionale esclusiva, le indicazioni canadesi raccomandano una **copia del certificato di morte**.

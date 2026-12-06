@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/child-travel-consent-letter/
 
 ---
 
+Kraven varierar kraftigt mellan länder. **Ett brev som fungerar för ett resmål accepteras kanske inte på ett annat.**
+
 ## Viktiga punkter
 
-- Kraven varierar kraftigt mellan länder. **Ett brev som fungerar för ett resmål accepteras kanske inte på ett annat.**
 - Kanada **rekommenderar starkt att en notarius publicus bevittnar underskriften**.
 - Brevet innehåller vanligtvis barnets fullständiga namn, födelsedatum, passnummer, exakta resdatum, resmål och kontaktuppgifter till den frånvarande föräldern.
 - Vanliga avslag beror på saknad information, avsaknad av bestyrkning eller föråldrade underskrifter.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/travelling-child-without-both-pa
 
 ---
 
+**Check-in-Personal und Grenzbeamte prüfen unterschiedliche Dinge.** Die Erfüllung der einen Prüfung bindet die andere nicht, weder bei der Einreise noch bei der Ausreise.
+
 ## Wichtigste Erkenntnisse
 
-- **Check-in-Personal und Grenzbeamte prüfen unterschiedliche Dinge.** Die Erfüllung der einen Prüfung bindet die andere nicht, weder bei der Einreise noch bei der Ausreise.
 - Reist ein Elternteil allein: Nehmen Sie eine **Einverständniserklärung und die Geburtsurkunde des Kindes** mit.
 - Alleiniges Sorgerecht: Nehmen Sie den **Sorgerechtsbeschluss oder Gerichtsbeschluss** und gegebenenfalls nötige Zustimmungen weiterer Sorgeberechtigter mit.
 - Der andere Elternteil ist verstorben: Wenn Sie allein entscheidungsbefugt sind, empfehlen die kanadischen Hinweise eine **Kopie der Sterbeurkunde**.

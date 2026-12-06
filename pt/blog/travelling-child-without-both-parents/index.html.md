@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/pt/blog/travelling-child-without-both-pa
 
 ---
 
+**O pessoal do check-in e os agentes de fronteira não verificam a mesma coisa.** Satisfazer um não vincula o outro, nem à chegada nem à partida.
+
 ## Pontos-Chave
 
-- **O pessoal do check-in e os agentes de fronteira não verificam a mesma coisa.** Satisfazer um não vincula o outro, nem à chegada nem à partida.
 - Viaja um só progenitor: leve uma **carta de consentimento e a certidão de nascimento da criança**.
 - Guarda exclusiva: leve a **decisão de guarda ou a decisão judicial** e qualquer consentimento necessário de outras pessoas com responsabilidade parental.
 - O outro progenitor faleceu: se só a si cabe tomar as decisões relativas à criança, as orientações canadianas recomendam uma **cópia da certidão de óbito**.

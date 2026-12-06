@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/child-travel-consent-letter/
 
 ---
 
+Persyaratan sangat berbeda tiap negara. **Surat yang berlaku untuk satu tujuan mungkin tidak diterima di tempat lain.**
+
 ## Poin Penting
 
-- Persyaratan sangat berbeda tiap negara. **Surat yang berlaku untuk satu tujuan mungkin tidak diterima di tempat lain.**
 - Kanada **sangat menganjurkan agar notaris menyaksikan penandatanganan surat**.
 - Surat biasanya mencantumkan nama lengkap anak, tanggal lahir, nomor paspor, tanggal perjalanan pasti, tujuan, dan detail kontak orang tua yang tidak ikut serta.
 - Penolakan yang umum terjadi karena informasi yang hilang, tidak adanya notarisasi, atau tanda tangan usang.

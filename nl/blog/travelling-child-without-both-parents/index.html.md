@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/travelling-child-without-both-pa
 
 ---
 
+**Incheckpersoneel en grensbeambten controleren verschillende dingen.** Aan de ene eis voldoen bindt de andere niet, niet bij aankomst en niet bij vertrek.
+
 ## Belangrijkste punten
 
-- **Incheckpersoneel en grensbeambten controleren verschillende dingen.** Aan de ene eis voldoen bindt de andere niet, niet bij aankomst en niet bij vertrek.
 - Eén ouder reist: neem een **toestemmingsbrief en de geboorteakte van het kind** mee.
 - Eenhoofdig gezag: neem de **voogdij- of gezagsbeschikking** mee en eventuele toestemming van anderen met ouderlijk gezag.
 - De andere ouder is overleden: als alleen jij beslissingsbevoegd bent, raden de Canadese richtlijnen een **kopie van de overlijdensakte** aan.

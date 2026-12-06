@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/travelling-child-without-both-pa
 
 ---
 
+**Indtjekningspersonale og grænsevagter tjekker forskellige ting.** At opfylde det ene krav binder ikke det andet, hverken ved ankomst eller udrejse.
+
 ## Vigtigste punkter
 
-- **Indtjekningspersonale og grænsevagter tjekker forskellige ting.** At opfylde det ene krav binder ikke det andet, hverken ved ankomst eller udrejse.
 - Én forælder rejser: medbring et **samtykkebrev og barnets fødselsattest**.
 - Eneforældremyndighed: medbring **afgørelsen om forældremyndighed** og eventuelt nødvendigt samtykke fra andre med forældreansvar.
 - Den anden forælder er død: hvis du alene har retten til at træffe beslutninger for barnet, anbefaler de canadiske myndigheder en **kopi af dødsattesten**.

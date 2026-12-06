@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/child-travel-consent-letter/
 
 ---
 
+Requirements vary significantly by country. **A letter that works for one destination may not be accepted elsewhere.**
+
 ## Key Takeaways
 
-- Requirements vary significantly by country. **A letter that works for one destination may not be accepted elsewhere.**
 - Canada **strongly recommends a notary public witness the signature**.
 - A letter usually includes the child's full name, date of birth, passport number, exact travel dates, destinations, and contact details for the absent parent.
 - Common rejections come from missing information, lack of notarisation or outdated signatures.

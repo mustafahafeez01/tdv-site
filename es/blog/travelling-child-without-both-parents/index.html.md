@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/travelling-child-without-both-pa
 
 ---
 
+**El personal de facturación y los agentes de fronteras no comprueban lo mismo.** Satisfacer a uno no vincula al otro, ni a la llegada ni a la salida.
+
 ## Conclusiones Principales
 
-- **El personal de facturación y los agentes de fronteras no comprueban lo mismo.** Satisfacer a uno no vincula al otro, ni a la llegada ni a la salida.
 - Viaja un solo progenitor: lleva una **carta de consentimiento y el certificado de nacimiento del niño**.
 - Custodia exclusiva: lleva la **orden de custodia o la resolución judicial** y cualquier consentimiento necesario de otras personas con responsabilidad parental.
 - El otro progenitor ha fallecido: si solo tú tienes la responsabilidad de tomar decisiones sobre el niño, las autoridades canadienses recomiendan una **copia del certificado de defunción**.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/travelling-child-without-both-pa
 
 ---
 
+**Petugas check-in dan petugas imigrasi memeriksa hal yang berbeda.** Memenuhi syarat salah satu tidak mengikat yang lain, baik saat kedatangan maupun keberangkatan.
+
 ## Poin Penting
 
-- **Petugas check-in dan petugas imigrasi memeriksa hal yang berbeda.** Memenuhi syarat salah satu tidak mengikat yang lain, baik saat kedatangan maupun keberangkatan.
 - Satu orang tua bepergian: bawa **surat izin dan akta kelahiran anak**.
 - Hak asuh tunggal: bawa **surat penetapan hak asuh atau putusan pengadilan** serta persetujuan yang diperlukan dari pihak lain yang memiliki tanggung jawab orang tua.
 - Orang tua lainnya telah meninggal: jika Anda memiliki tanggung jawab tunggal dalam pengambilan keputusan, panduan Kanada menyarankan membawa **salinan akta kematian**.

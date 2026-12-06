@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/child-travel-consent-letter/
 
 ---
 
+I requisiti cambiano molto da un paese all'altro. **Una lettera che va bene per una destinazione potrebbe non essere accettata altrove.**
+
 ## Punti Chiave
 
-- I requisiti cambiano molto da un paese all'altro. **Una lettera che va bene per una destinazione potrebbe non essere accettata altrove.**
 - Il Canada **raccomanda caldamente che un notaio assista alla firma**.
 - La lettera di solito include il nome completo del minore, la data di nascita, il numero di passaporto, le date esatte di viaggio, le destinazioni e i dettagli di contatto del genitore assente.
 - I rifiuti più comuni dipendono da dati mancanti, autenticazione assente o firme troppo vecchie.

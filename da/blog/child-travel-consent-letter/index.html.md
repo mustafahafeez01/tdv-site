@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/child-travel-consent-letter/
 
 ---
 
+Kravene varierer betydeligt fra land til land. **Et brev, der fungerer til én destination, accepteres muligvis ikke et andet sted.**
+
 ## Vigtigste punkter
 
-- Kravene varierer betydeligt fra land til land. **Et brev, der fungerer til én destination, accepteres muligvis ikke et andet sted.**
 - Canada **anbefaler kraftigt, at en notar er vidne til underskriften**.
 - Brevet indeholder som regel barnets fulde navn, fødselsdato, pasnummer, præcise rejsedatoer, destinationer og kontaktoplysninger på den fraværende forælder.
 - Almindelige afvisninger skyldes manglende oplysninger, manglende notarbekræftelse eller forældede underskrifter.

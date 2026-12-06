@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/travelling-child-without-both-pa
 
 ---
 
+**Le personnel d'enregistrement et les agents frontaliers ne vérifient pas la même chose.** Satisfaire l'un ne lie pas l'autre, à l'arrivée comme au départ.
+
 ## Points clés à retenir
 
-- **Le personnel d'enregistrement et les agents frontaliers ne vérifient pas la même chose.** Satisfaire l'un ne lie pas l'autre, à l'arrivée comme au départ.
 - Un seul parent voyage : munissez-vous d'une **lettre de consentement et de l'acte de naissance de l'enfant**.
 - Garde exclusive : emportez l'**ordonnance de garde ou la décision de justice** et tout consentement nécessaire des autres personnes détenant l'autorité parentale.
 - L'autre parent est décédé : si vous assumez seul la responsabilité des décisions concernant votre enfant, les autorités canadiennes recommandent une **copie de l'acte de décès**.

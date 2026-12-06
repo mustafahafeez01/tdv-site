@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/travelling-child-without-both-pa
 
 ---
 
+**Incheckningspersonal och gränskontrollanter kontrollerar olika saker.** Att uppfylla ett krav binder inte det andra, varken vid ankomst eller utresa.
+
 ## Viktiga punkter
 
-- **Incheckningspersonal och gränskontrollanter kontrollerar olika saker.** Att uppfylla ett krav binder inte det andra, varken vid ankomst eller utresa.
 - En förälder reser: ta med ett **samtyckesbrev och barnets födelsebevis**.
 - Ensam vårdnad: ta med **vårdnadsbeslutet eller domstolsbeslutet** och eventuellt samtycke som behövs från andra med föräldraansvar.
 - Den andra föräldern har avlidit: om du har ensam rätt att fatta beslut för barnet rekommenderar Kanadas riktlinjer en **kopia av dödsattesten**.

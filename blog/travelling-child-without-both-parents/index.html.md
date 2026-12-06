@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/travelling-child-without-both-paren
 
 ---
 
+**Check-in staff and border officers check different things.** Satisfying one does not bind the other, at arrival or on the way out.
+
 ## Key Takeaways
 
-- **Check-in staff and border officers check different things.** Satisfying one does not bind the other, at arrival or on the way out.
 - One parent travelling: carry a **consent letter and the child's birth certificate**.
 - Sole custody: carry the **custody or court order** and any consent needed from others with parental responsibility.
 - Other parent has died: if you have sole decision-making responsibility, Canadian guidance recommends a **copy of the death certificate**.

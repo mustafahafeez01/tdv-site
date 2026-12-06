@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/child-travel-consent-letter/
 
 ---
 
+Die Anforderungen unterscheiden sich erheblich je nach Land. **Ein Brief, der für ein Ziel funktioniert, kann anderswo nicht akzeptiert werden.**
+
 ## Wichtigste Erkenntnisse
 
-- Die Anforderungen unterscheiden sich erheblich je nach Land. **Ein Brief, der für ein Ziel funktioniert, kann anderswo nicht akzeptiert werden.**
 - Kanada **empfiehlt nachdrücklich, die Unterschrift von einem Notar bezeugen zu lassen**.
 - Ein solcher Brief enthält üblicherweise den vollständigen Namen des Kindes, Geburtsdatum, Passnummer, genaue Reisedaten, Ziele und Kontaktdaten des abwesenden Elternteils enthalten.
 - Häufige Ablehnungen resultieren aus fehlenden Informationen, mangelnder notarieller Beglaubigung oder veralteten Unterschriften.

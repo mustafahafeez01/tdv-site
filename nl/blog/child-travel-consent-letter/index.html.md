@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/child-travel-consent-letter/
 
 ---
 
+De eisen verschillen sterk per land. **Een brief die werkt voor de ene bestemming, wordt elders mogelijk niet geaccepteerd.**
+
 ## Belangrijkste punten
 
-- De eisen verschillen sterk per land. **Een brief die werkt voor de ene bestemming, wordt elders mogelijk niet geaccepteerd.**
 - Canada **raadt sterk aan dat een notaris getuige is van de ondertekening**.
 - Een brief bevat doorgaans de volledige naam van het kind, geboortedatum, paspoortnummer, exacte reisdata, bestemmingen en contactgegevens van de afwezige ouder.
 - Veelvoorkomende afwijzingen komen door ontbrekende informatie, geen notarisatie of verouderde handtekeningen.
