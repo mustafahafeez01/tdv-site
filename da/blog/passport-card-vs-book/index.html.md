@@ -1,5 +1,7 @@
 # Paskort eller pasbog fra USA: hvad har din familie brug for? | Travel Document Vault
 
+Source: https://traveldocumentvault.com/da/blog/passport-card-vs-book/
+
 ---
 
 **Flyrejser til udlandet kræver en pasbog.** Et amerikansk paskort er ikke gyldigt til internationale flyrejser.
@@ -10,7 +12,7 @@
 - **Krydstogtsregler kræver et særskilt tjek.** Et krydstogt, der vender tilbage til samme havn (closed-loop) og opfylder betingelserne, er omfattet af undtagelser ved indrejse til USA, men rederiet eller destinationen kan kræve en pasbog.
 - **Vælg for hver person og hver delstrækning.** Børn har særlige undtagelser. Paskopier erstatter ikke en pasbog eller et paskort; regler, der accepterer kopier af nærmere angivne beviser for statsborgerskab, er særskilte.
 
-![Lys akvarel af en forælder og et barn, der sammenligner en pasbog og et kort i pungstørrelse.](/blog/passport-card-vs-book/cover.jpg)
+![Lys akvarel af en forælder og et barn, der sammenligner en pasbog og et kort i pungstørrelse.](https://traveldocumentvault.com/blog/passport-card-vs-book/cover.jpg)
 
 Vælg ud fra den rejse, du faktisk skal på, inklusive hjemrejsen. En familie, der kører til Canada, står over for andre valg end en familie, der flyver oversøisk eller tager på krydstogt.
 
@@ -18,7 +20,7 @@ Vælg ud fra den rejse, du faktisk skal på, inklusive hjemrejsen. En familie, d
 
 Det [amerikanske udenrigsministeriums sammenligning](https://travel.state.gov/en/passports/apply/help/passport-card-vs-book.html) gør den vigtigste forskel tydelig: pasbøger kan bruges til internationale rejser med fly, over land og til søs, mens paskort har en mere begrænset rolle. Tabellen nedenfor omsætter denne forskel til familierejser. Den sidste kolonne forklarer de betingelser, som et simpelt ja eller nej ville overse.
 
-![Tre rejsetyper for amerikanske statsborgere: internationale flyrejser kræver en pasbog; begge dokumenter fungerer som ID til amerikanske indenrigsflyvninger; et paskort kan være gyldigt til godkendte ruter for genindrejse til USA over land eller til søs.](/blog/passport-card-vs-book/journey-guide-da.jpg)For amerikanske statsborgere. Sammenlign hver delstrækning af rejsen med den detaljerede tabel, herunder rutebegrænsninger, krydstogtsundtagelser og bestemmelser for børn.
+![Tre rejsetyper for amerikanske statsborgere: internationale flyrejser kræver en pasbog; begge dokumenter fungerer som ID til amerikanske indenrigsflyvninger; et paskort kan være gyldigt til godkendte ruter for genindrejse til USA over land eller til søs.](https://traveldocumentvault.com/blog/passport-card-vs-book/journey-guide-da.jpg)For amerikanske statsborgere. Sammenlign hver delstrækning af rejsen med den detaljerede tabel, herunder rutebegrænsninger, krydstogtsundtagelser og bestemmelser for børn.
 
 | Din rejse | Pasbog | Paskort | Hvad du skal tjekke |
 |---|---|---|---|
@@ -71,7 +73,7 @@ Tænk på en husstand, hvor den ene forælder jævnligt kører over den canadisk
 
 Tjek det amerikanske udenrigsministeriums gældende ansøgningsvejledning og gebyrer, før du søger. Gå især ikke ud fra, at et barns ansøgning følger fornyelsesprocessen for voksne; brug vejledningen for barnets alder og konkrete forhold.
 
-Hvis et barns dokument skal erstattes, gennemgår min guide til [amerikanske pasansøgninger for børn under 16 år](/da/blog/us-child-passport-renewal-under-16/) den særskilte proces. Når én forælder rejser med børn, er [guiden om samtykkeerklæring til børns rejser](/da/blog/child-travel-consent-letter/) en anden nyttig del af forberedelsen.
+Hvis et barns dokument skal erstattes, gennemgår min guide til [amerikanske pasansøgninger for børn under 16 år](https://traveldocumentvault.com/da/blog/us-child-passport-renewal-under-16/) den særskilte proces. Når én forælder rejser med børn, er [guiden om samtykkeerklæring til børns rejser](https://traveldocumentvault.com/da/blog/child-travel-consent-letter/) en anden nyttig del af forberedelsen.
 
 ## Lav en dokumentliste for hver rejsende
 
@@ -89,9 +91,9 @@ Når dokumenterne passer til ruten, så læg dem et sted, hvor du kan nå dem ve
 
 Det amerikanske udenrigsministerium anbefaler separate paskopier og et gemt foto på telefonen inden et krydstogt. Disse oplysninger kan hjælpe, hvis et dokument bliver væk; de erstatter ikke en fysisk pasbog eller et fysisk paskort ved rejse. Særlige undtagelser ved indrejse til USA kan særskilt acceptere kopier af bestemte statsborgerskabsdokumenter, hvilket er en anden regel end at rejse på en scanning af et pas.
 
-Hvis du bruger [Travel Document Vault](/da/) til dokumentoplysninger og udløbsdatoer, kan du have disse oplysninger ved siden af familiens liste. Medbring de fysiske dokumenter, din rejse kræver, og opbevar sikkerhedskopier adskilt fra dem.
+Hvis du bruger [Travel Document Vault](https://traveldocumentvault.com/da/) til dokumentoplysninger og udløbsdatoer, kan du have disse oplysninger ved siden af familiens liste. Medbring de fysiske dokumenter, din rejse kræver, og opbevar sikkerhedskopier adskilt fra dem.
 
-Vores guides om [digitale paskopier](/da/blog/digital-passport-copy-valid/) og [håndtering af familiens pas](/da/blog/family-passport-management/) gennemgår den del mere indgående. Til denne beslutning kan du starte med én opgave: skriv hver delstrækning af rejsen ned for hver person, og vælg derefter de dokumenter, der dækker den.
+Vores guides om [digitale paskopier](https://traveldocumentvault.com/da/blog/digital-passport-copy-valid/) og [håndtering af familiens pas](https://traveldocumentvault.com/da/blog/family-passport-management/) gennemgår den del mere indgående. Til denne beslutning kan du starte med én opgave: skriv hver delstrækning af rejsen ned for hver person, og vælg derefter de dokumenter, der dækker den.
 
 ## Ofte stillede spørgsmål
 
@@ -124,6 +126,6 @@ Officielle kilder
 
 ## Relaterede artikler
 
-[Familierejser7 min. læsetid · juli 2026Håndtering af familiens pas: opbevar flere pas sikkert](/da/blog/family-passport-management/)
+[Familierejser7 min. læsetid · juli 2026Håndtering af familiens pas: opbevar flere pas sikkert](https://traveldocumentvault.com/da/blog/family-passport-management/)
 
-[Pasregler3. november 2026Kan man forny et amerikansk børnepas? Nej, man søger på ny](/da/blog/us-child-passport-renewal-under-16/)
+[Pasregler3. november 2026Kan man forny et amerikansk børnepas? Nej, man søger på ny](https://traveldocumentvault.com/da/blog/us-child-passport-renewal-under-16/)

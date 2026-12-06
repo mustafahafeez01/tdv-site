@@ -1,5 +1,7 @@
 # Amerikaanse paspoortkaart vs. paspoortboekje: wat heeft uw gezin nodig? | Travel Document Vault
 
+Source: https://traveldocumentvault.com/nl/blog/passport-card-vs-book/
+
 ---
 
 **Naar het buitenland vliegen betekent een paspoortboekje meenemen.** Een Amerikaanse paspoortkaart is niet geldig voor internationale vluchten.
@@ -10,7 +12,7 @@
 - **Cruiseregels vragen om een afzonderlijke controle.** Voor een retourcruise die aan de voorwaarden voldoet, gelden uitzonderingen voor inreis in de VS, maar de rederij of bestemming kan toch een boekje vereisen.
 - **Kies per persoon en per traject.** Voor kinderen gelden specifieke uitzonderingen. Paspoortkopieën vervangen geen paspoortboekje of -kaart; regels die kopieën van specifieke bewijzen van staatsburgerschap toestaan, staan daar los van.
 
-![Lichte aquarel van een ouder en kind die een paspoortboekje en een kaart die in een portemonnee past vergelijken.](/blog/passport-card-vs-book/cover.jpg)
+![Lichte aquarel van een ouder en kind die een paspoortboekje en een kaart die in een portemonnee past vergelijken.](https://traveldocumentvault.com/blog/passport-card-vs-book/cover.jpg)
 
 Kies op basis van de reis die u daadwerkelijk gaat maken, inclusief de terugreis. Een gezin dat met de auto naar Canada rijdt, staat voor andere keuzes dan een gezin dat naar het buitenland vliegt of aan boord van een cruiseschip gaat.
 
@@ -18,7 +20,7 @@ Kies op basis van de reis die u daadwerkelijk gaat maken, inclusief de terugreis
 
 De [vergelijking van het Amerikaanse ministerie van Buitenlandse Zaken](https://travel.state.gov/en/passports/apply/help/passport-card-vs-book.html) maakt het belangrijkste onderscheid duidelijk: boekjes zijn geschikt voor internationale reizen per vliegtuig, over land en over zee; kaarten hebben een beperktere rol. De tabel hieronder past dat onderscheid toe op gezinsreizen. De laatste kolom licht de voorwaarden toe die bij een eenvoudig ja of nee buiten beeld blijven.
 
-![Drie soorten reizen voor Amerikaanse staatsburgers: voor internationale vluchten is een paspoortboekje nodig; voor binnenlandse vluchten in de VS werken beide documenten als identiteitsbewijs; een paspoortkaart kan geldig zijn voor in aanmerking komende terugkeerroutes naar de VS over land of zee.](/blog/passport-card-vs-book/journey-guide-nl.jpg)Voor Amerikaanse staatsburgers. Vergelijk elk traject van de reis met de gedetailleerde tabel, inclusief routebeperkingen, cruise-uitzonderingen en bepalingen voor kinderen.
+![Drie soorten reizen voor Amerikaanse staatsburgers: voor internationale vluchten is een paspoortboekje nodig; voor binnenlandse vluchten in de VS werken beide documenten als identiteitsbewijs; een paspoortkaart kan geldig zijn voor in aanmerking komende terugkeerroutes naar de VS over land of zee.](https://traveldocumentvault.com/blog/passport-card-vs-book/journey-guide-nl.jpg)Voor Amerikaanse staatsburgers. Vergelijk elk traject van de reis met de gedetailleerde tabel, inclusief routebeperkingen, cruise-uitzonderingen en bepalingen voor kinderen.
 
 | Uw reis | Paspoortboekje | Paspoortkaart | Waarop u moet letten |
 |---|---|---|---|
@@ -71,7 +73,7 @@ Denk aan een gezin waarin één ouder regelmatig met de auto de Canadese grens o
 
 Controleer de actuele aanvraagrichtlijnen en tarieven van het Amerikaanse ministerie van Buitenlandse Zaken voordat u een aanvraag indient. Ga er met name niet van uit dat de aanvraag voor een kind dezelfde verlengingsprocedure volgt als die voor een volwassene; gebruik de richtlijnen voor de leeftijd en situatie van dat kind.
 
-Als het document van een kind moet worden vervangen, legt mijn gids over [Amerikaanse paspoortaanvragen voor kinderen onder de 16 jaar](/nl/blog/us-child-passport-renewal-under-16/) die afzonderlijke procedure uit. Wanneer één ouder met kinderen reist, is de [gids voor een toestemmingsverklaring voor reizen met kinderen](/nl/blog/child-travel-consent-letter/) een ander nuttig onderdeel van de voorbereiding.
+Als het document van een kind moet worden vervangen, legt mijn gids over [Amerikaanse paspoortaanvragen voor kinderen onder de 16 jaar](https://traveldocumentvault.com/nl/blog/us-child-passport-renewal-under-16/) die afzonderlijke procedure uit. Wanneer één ouder met kinderen reist, is de [gids voor een toestemmingsverklaring voor reizen met kinderen](https://traveldocumentvault.com/nl/blog/child-travel-consent-letter/) een ander nuttig onderdeel van de voorbereiding.
 
 ## Maak per reiziger een documentenlijst
 
@@ -89,9 +91,9 @@ Zodra de documenten aansluiten op de route, legt u ze op een plek waar u er bij 
 
 Het Amerikaanse ministerie van Buitenlandse Zaken raadt voorafgaand aan een cruise aparte paspoortkopieën en een opgeslagen foto op uw telefoon aan. Die gegevens kunnen helpen als een document kwijtraakt, maar ze vervangen geen fysiek paspoortboekje of fysieke paspoortkaart om mee te reizen. Specifieke uitzonderingen voor inreis in de VS kunnen afzonderlijk kopieën van bepaalde documenten voor staatsburgerschap accepteren, wat een andere regel is dan reizen met een paspoortscan.
 
-Als u [Travel Document Vault](/nl/) gebruikt voor documentgegevens en vervaldatums, houd die gegevens dan naast de lijst van uw gezin. Neem de fysieke documenten mee die voor uw reis vereist zijn en bewaar reservekopieën apart.
+Als u [Travel Document Vault](https://traveldocumentvault.com/nl/) gebruikt voor documentgegevens en vervaldatums, houd die gegevens dan naast de lijst van uw gezin. Neem de fysieke documenten mee die voor uw reis vereist zijn en bewaar reservekopieën apart.
 
-Onze gidsen over [digitale paspoortkopieën](/nl/blog/digital-passport-copy-valid/) en [paspoortbeheer voor gezinnen](/nl/blog/family-passport-management/) gaan uitgebreider op dat onderdeel in. Begin voor deze keuze met één stap: schrijf voor elke persoon alle trajecten van de reis op en kies daarna de documenten die daarop aansluiten.
+Onze gidsen over [digitale paspoortkopieën](https://traveldocumentvault.com/nl/blog/digital-passport-copy-valid/) en [paspoortbeheer voor gezinnen](https://traveldocumentvault.com/nl/blog/family-passport-management/) gaan uitgebreider op dat onderdeel in. Begin voor deze keuze met één stap: schrijf voor elke persoon alle trajecten van de reis op en kies daarna de documenten die daarop aansluiten.
 
 ## Veelgestelde vragen
 
@@ -124,6 +126,6 @@ Officiële bronnen
 
 ## Gerelateerde artikelen
 
-[Reizen met het gezin7 min leestijd · juli 2026Paspoortbeheer voor gezinnen: meerdere paspoorten veilig bewaren](/nl/blog/family-passport-management/)
+[Reizen met het gezin7 min leestijd · juli 2026Paspoortbeheer voor gezinnen: meerdere paspoorten veilig bewaren](https://traveldocumentvault.com/nl/blog/family-passport-management/)
 
-[Paspoortregels3 november 2026Kunt u het Amerikaanse paspoort van een kind verlengen? Nee, u vraagt opnieuw aan](/nl/blog/us-child-passport-renewal-under-16/)
+[Paspoortregels3 november 2026Kunt u het Amerikaanse paspoort van een kind verlengen? Nee, u vraagt opnieuw aan](https://traveldocumentvault.com/nl/blog/us-child-passport-renewal-under-16/)

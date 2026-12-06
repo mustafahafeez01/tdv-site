@@ -1,5 +1,7 @@
 # U.S. Passport Card vs. Passport Book: Which Does Your Family Need? | Travel Document Vault
 
+Source: https://traveldocumentvault.com/blog/passport-card-vs-book/
+
 ---
 
 **Flying abroad means taking a passport book.** A US passport card is not valid for international flights.
@@ -10,19 +12,19 @@
 - **Cruise rules need a separate check.** A qualifying closed-loop cruise has US-entry exceptions, but the cruise line or destination may require a book.
 - **Choose for each person and each leg.** Children have specific exceptions. Passport copies do not replace a book or card; rules accepting copies of specified citizenship evidence are separate.
 
-![Pale watercolour of a parent and child comparing a passport booklet and a wallet-sized card.](/blog/passport-card-vs-book/cover.jpg)
+![Pale watercolour of a parent and child comparing a passport booklet and a wallet-sized card.](https://traveldocumentvault.com/blog/passport-card-vs-book/cover.jpg)
 
 Choose for the journey you are actually taking, including the way home. A family driving to Canada has different decisions to make from one flying overseas or boarding a cruise.
 
 Prefer to watch? My short video explains the book-or-card choice for US citizens. Read the full journey comparison below.
 
-![Watercolour video preview of a family at an airport with a symbolic passport book and card.](short-poster.jpg) Advertisement. The short version, in under a minute. Voices are AI-generated. The video plays from YouTube and loads only when you press play, at which point YouTube may set cookies.
+![Watercolour video preview of a family at an airport with a symbolic passport book and card.](https://traveldocumentvault.com/blog/passport-card-vs-book/short-poster.jpg) Advertisement. The short version, in under a minute. Voices are AI-generated. The video plays from YouTube and loads only when you press play, at which point YouTube may set cookies.
 
 ## Book or card: start with your journey
 
 The [US State Department's comparison](https://travel.state.gov/en/passports/apply/help/passport-card-vs-book.html) makes the main distinction clear: books support international air, land and sea travel; cards have a more limited role. The table below applies that distinction to family journeys. Its final column explains the conditions that a simple yes or no would miss.
 
-![For US citizens: international flights need a passport book; US domestic flights accept a book or card as ID; a card may cover eligible US land or sea returns. Check destination and carrier rules.](/blog/passport-card-vs-book/journey-guide.jpg)For US citizens. The table below gives the route limits, cruise exceptions and children's provisions. Open the illustration to read it at full size.
+![For US citizens: international flights need a passport book; US domestic flights accept a book or card as ID; a card may cover eligible US land or sea returns. Check destination and carrier rules.](https://traveldocumentvault.com/blog/passport-card-vs-book/journey-guide.jpg)For US citizens. The table below gives the route limits, cruise exceptions and children's provisions. Open the illustration to read it at full size.
 
 | Your journey | Passport book | Passport card | What to check |
 |---|---|---|---|
@@ -75,7 +77,7 @@ Consider a household where one parent regularly drives across the Canadian borde
 
 Check the State Department's current application guidance and fees before applying. In particular, do not assume a child's application follows an adult renewal process; use the guidance for that child's age and circumstances.
 
-If a child's document needs replacing, my guide to [US passport applications for children under 16](/blog/us-child-passport-renewal-under-16/) explains that separate task. When one parent is travelling with children, the [child travel consent letter guide](/blog/child-travel-consent-letter/) is another useful part of the preparation.
+If a child's document needs replacing, my guide to [US passport applications for children under 16](https://traveldocumentvault.com/blog/us-child-passport-renewal-under-16/) explains that separate task. When one parent is travelling with children, the [child travel consent letter guide](https://traveldocumentvault.com/blog/child-travel-consent-letter/) is another useful part of the preparation.
 
 ## Make a document list for each traveller
 
@@ -93,9 +95,9 @@ Once the documents match the route, put them where you can reach them at the rel
 
 The State Department recommends separate passport copies and a saved phone photo before a cruise. Those records can help if a document goes missing; they do not replace a physical passport book or card for travel. Specific US-entry exceptions can separately accept copies of certain citizenship documents, which is a different rule from travelling on a passport scan.
 
-If you use [Travel Document Vault](/) for document records and expiry dates, keep those records alongside your family's list. Carry the physical documents your journey requires, with backup copies kept separately.
+If you use [Travel Document Vault](https://traveldocumentvault.com/) for document records and expiry dates, keep those records alongside your family's list. Carry the physical documents your journey requires, with backup copies kept separately.
 
-My guides to [digital passport copies](/blog/digital-passport-copy-valid/) and [family passport management](/blog/family-passport-management/) cover that part in more detail. For this decision, start with one task: write down every leg of the trip for every person, then choose the documents that cover it.
+My guides to [digital passport copies](https://traveldocumentvault.com/blog/digital-passport-copy-valid/) and [family passport management](https://traveldocumentvault.com/blog/family-passport-management/) cover that part in more detail. For this decision, start with one task: write down every leg of the trip for every person, then choose the documents that cover it.
 
 ## Frequently Asked Questions
 
@@ -128,6 +130,6 @@ Official sources
 
 ## Related Articles
 
-[Family Travel7 min read · July 2026Family Passport Management: Store Multiple Passports Safely](/blog/family-passport-management/)
+[Family Travel7 min read · July 2026Family Passport Management: Store Multiple Passports Safely](https://traveldocumentvault.com/blog/family-passport-management/)
 
-[Passport RulesNovember 3, 2026Can You Renew a US Child's Passport? No, You Apply Again](/blog/us-child-passport-renewal-under-16/)
+[Passport RulesNovember 3, 2026Can You Renew a US Child's Passport? No, You Apply Again](https://traveldocumentvault.com/blog/us-child-passport-renewal-under-16/)

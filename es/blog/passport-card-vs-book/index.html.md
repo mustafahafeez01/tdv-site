@@ -1,5 +1,7 @@
 # Tarjeta de pasaporte frente a libreta de pasaporte de EE. UU.: ¿cuál necesita tu familia? | Travel Document Vault
 
+Source: https://traveldocumentvault.com/es/blog/passport-card-vs-book/
+
 ---
 
 **Volar al extranjero implica llevar una libreta de pasaporte.** La tarjeta de pasaporte estadounidense no es válida para vuelos internacionales.
@@ -10,7 +12,7 @@
 - **Las normas de los cruceros requieren una verificación aparte.** Un crucero de circuito cerrado que cumpla los requisitos tiene excepciones para entrar a Estados Unidos, pero la naviera o el destino pueden exigir una libreta.
 - **Elige para cada persona y cada tramo.** Los menores tienen excepciones específicas. Las copias del pasaporte no sustituyen a una libreta ni a una tarjeta; las normas que aceptan copias de determinados comprobantes de ciudadanía son aparte.
 
-![Acuarela suave de un padre o una madre y su hijo comparando una libreta de pasaporte y una tarjeta tamaño billetera.](/blog/passport-card-vs-book/cover.jpg)
+![Acuarela suave de un padre o una madre y su hijo comparando una libreta de pasaporte y una tarjeta tamaño billetera.](https://traveldocumentvault.com/blog/passport-card-vs-book/cover.jpg)
 
 Elige según el viaje que realmente vas a hacer, incluido el regreso a casa. Una familia que conduce hasta Canadá debe tomar decisiones distintas a una que vuela al extranjero o embarca en un crucero.
 
@@ -18,7 +20,7 @@ Elige según el viaje que realmente vas a hacer, incluido el regreso a casa. Una
 
 La [comparativa del Departamento de Estado de EE. UU.](https://travel.state.gov/en/passports/apply/help/passport-card-vs-book.html) deja clara la diferencia principal: las libretas sirven para viajes internacionales por aire, tierra y mar; las tarjetas tienen una función más limitada. La siguiente tabla aplica esa diferencia a los viajes en familia. Su última columna explica las condiciones que un simple sí o no pasaría por alto.
 
-![Tres tipos de viaje para ciudadanos estadounidenses: los vuelos internacionales requieren una libreta de pasaporte; cualquiera de los dos documentos sirve como identificación para vuelos nacionales en EE. UU.; una tarjeta de pasaporte puede ser válida para rutas elegibles de reingreso a EE. UU. por tierra o mar.](/blog/passport-card-vs-book/journey-guide-es.jpg)Para ciudadanos estadounidenses. Compara cada tramo del viaje con la tabla detallada, incluidos los límites de ruta, las excepciones para cruceros y las disposiciones para menores.
+![Tres tipos de viaje para ciudadanos estadounidenses: los vuelos internacionales requieren una libreta de pasaporte; cualquiera de los dos documentos sirve como identificación para vuelos nacionales en EE. UU.; una tarjeta de pasaporte puede ser válida para rutas elegibles de reingreso a EE. UU. por tierra o mar.](https://traveldocumentvault.com/blog/passport-card-vs-book/journey-guide-es.jpg)Para ciudadanos estadounidenses. Compara cada tramo del viaje con la tabla detallada, incluidos los límites de ruta, las excepciones para cruceros y las disposiciones para menores.
 
 | Tu viaje | Libreta de pasaporte | Tarjeta de pasaporte | Qué revisar |
 |---|---|---|---|
@@ -71,7 +73,7 @@ Piensa en un hogar donde uno de los padres cruza regularmente por carretera la f
 
 Consulta las instrucciones de solicitud y las tarifas vigentes del Departamento de Estado antes de iniciar el trámite. En particular, no des por hecho que la solicitud de un menor sigue el proceso de renovación de un adulto; usa la guía correspondiente a la edad y circunstancias de ese menor.
 
-Si hay que reemplazar el documento de un menor, mi guía sobre [solicitudes de pasaporte estadounidense para menores de 16 años](/es/blog/us-child-passport-renewal-under-16/) explica ese trámite aparte. Cuando uno de los padres viaja con sus hijos, la [guía sobre la carta de autorización de viaje para menores](/es/blog/child-travel-consent-letter/) es otra parte útil de la preparación.
+Si hay que reemplazar el documento de un menor, mi guía sobre [solicitudes de pasaporte estadounidense para menores de 16 años](https://traveldocumentvault.com/es/blog/us-child-passport-renewal-under-16/) explica ese trámite aparte. Cuando uno de los padres viaja con sus hijos, la [guía sobre la carta de autorización de viaje para menores](https://traveldocumentvault.com/es/blog/child-travel-consent-letter/) es otra parte útil de la preparación.
 
 ## Prepara una lista de documentos para cada viajero
 
@@ -89,9 +91,9 @@ Una vez que los documentos coincidan con la ruta, guárdalos donde puedas alcanz
 
 El Departamento de Estado recomienda llevar copias aparte del pasaporte y una foto guardada en el teléfono antes de un crucero. Esos registros pueden ayudar si se extravía un documento, pero no sustituyen a una libreta o tarjeta de pasaporte física para viajar. Algunas excepciones específicas de entrada a Estados Unidos pueden aceptar aparte copias de ciertos documentos de ciudadanía, lo cual es una norma distinta a viajar con un escaneo del pasaporte.
 
-Si usas [Travel Document Vault](/es/) para guardar los datos de tus documentos y sus fechas de vencimiento, mantén esa información junto con la lista de tu familia. Lleva los documentos físicos que exige tu viaje, con las copias de respaldo guardadas aparte.
+Si usas [Travel Document Vault](https://traveldocumentvault.com/es/) para guardar los datos de tus documentos y sus fechas de vencimiento, mantén esa información junto con la lista de tu familia. Lleva los documentos físicos que exige tu viaje, con las copias de respaldo guardadas aparte.
 
-Nuestras guías sobre [copias digitales del pasaporte](/es/blog/digital-passport-copy-valid/) y [gestión de pasaportes familiares](/es/blog/family-passport-management/) cubren esa parte con más detalle. Para esta decisión, empieza por una tarea: anota cada tramo del viaje para cada persona y luego elige los documentos que lo cubran.
+Nuestras guías sobre [copias digitales del pasaporte](https://traveldocumentvault.com/es/blog/digital-passport-copy-valid/) y [gestión de pasaportes familiares](https://traveldocumentvault.com/es/blog/family-passport-management/) cubren esa parte con más detalle. Para esta decisión, empieza por una tarea: anota cada tramo del viaje para cada persona y luego elige los documentos que lo cubran.
 
 ## Preguntas frecuentes
 
@@ -124,6 +126,6 @@ Fuentes oficiales
 
 ## Artículos relacionados
 
-[Viajes en familia7 min de lectura · julio de 2026Gestión de pasaportes familiares: cómo organizar varios pasaportes de forma segura](/es/blog/family-passport-management/)
+[Viajes en familia7 min de lectura · julio de 2026Gestión de pasaportes familiares: cómo organizar varios pasaportes de forma segura](https://traveldocumentvault.com/es/blog/family-passport-management/)
 
-[Normas de pasaportes3 de noviembre de 2026¿Se puede renovar el pasaporte estadounidense de un menor? No, hay que volver a solicitarlo](/es/blog/us-child-passport-renewal-under-16/)
+[Normas de pasaportes3 de noviembre de 2026¿Se puede renovar el pasaporte estadounidense de un menor? No, hay que volver a solicitarlo](https://traveldocumentvault.com/es/blog/us-child-passport-renewal-under-16/)

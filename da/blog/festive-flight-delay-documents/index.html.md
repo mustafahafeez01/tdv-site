@@ -2,6 +2,8 @@
 
 > Forsinket eller aflyst fly i højtiden? Se, hvad du skal gemme til et krav, og hvad du kan bede om ved gaten.
 
+Source: https://traveldocumentvault.com/da/blog/festive-flight-delay-documents/
+
 ---
 
 **Gem de vigtigste oplysninger, inden du tager hjemmefra.** Sørg for, at bookingreferencer, flynumre, passagerernes navne og forsikringens hjælpenummer kan læses på telefonen uden netforbindelse. Giv en kopi af forsikringsoplysningerne til en, du stoler på.
@@ -12,7 +14,7 @@
 - **Spørg flyselskabet om hjælp, før du bruger penge.** Hvis du betaler for mad eller hotel, mens du venter, så gem specificerede kvitteringer frem for kortboner med et samlet beløb. Gå aldrig ud fra, at du får pengene tilbage.
 - **Saml papirerne til flyselskabet og forsikringen ét sted.** Reglerne for ruten afgør, hvad flyselskabet kan være forpligtet til at yde. Dine forsikringsvilkår afgør, hvad forsikringen dækker. En klar tidslinje hjælper i begge tilfælde.
 
-![Lys akvarel af en forælder og et barn set bagfra ved et lufthavnsvindue med sne udenfor. De holder rejsepapirer med et bagagemærke formet som en guldstjerne.](/blog/festive-flight-delay-documents/cover.jpg)
+![Lys akvarel af en forælder og et barn set bagfra ved et lufthavnsvindue med sne udenfor. De holder rejsepapirer med et bagagemærke formet som en guldstjerne.](https://traveldocumentvault.com/blog/festive-flight-delay-documents/cover.jpg)
 
 Når en aflysning kommer midt i snacks og trætte børn, så gem de oprindelige flyoplysninger, før du booker om. Gem den første besked sammen med den nye rejseplan, så du kan vise, hvad der ændrede sig.
 
@@ -24,7 +26,7 @@ Gem de nødvendige papirer, inden du pakker. Det er nemmere at finde bookingrefe
 
 Saml de vigtigste oplysninger ét sted på telefonen, inden du pakker, så begge forældre kan finde dem uden signal. Start med den oprindelige bookingbekræftelse og bookingreferencen. Tilføj alle flynumre og passagernavne fra rejseplanen. Gem også rejseforsikringens policenummer, telefonnummeret til skadeanmeldelser og nummeret til flyselskabets kundeservice.
 
-I sine [råd om rejseforsikring](https://travel.gc.ca/travelling/documents/travel-insurance?wbdisable=true) anbefaler Global Affairs Canada at læse policens vilkår, tage forsikringsoplysningerne med og efterlade en kopi hos en ven eller et familiemedlem hjemme. Er du i tvivl om, hvorvidt du skal tage papirudgaver af policen med ud over de digitale filer? Det gennemgår vi i vores guide til [at udskrive og opbevare rejseforsikringspapirer](/da/blog/travel-insurance-documents/).
+I sine [råd om rejseforsikring](https://travel.gc.ca/travelling/documents/travel-insurance?wbdisable=true) anbefaler Global Affairs Canada at læse policens vilkår, tage forsikringsoplysningerne med og efterlade en kopi hos en ven eller et familiemedlem hjemme. Er du i tvivl om, hvorvidt du skal tage papirudgaver af policen med ud over de digitale filer? Det gennemgår vi i vores guide til [at udskrive og opbevare rejseforsikringspapirer](https://traveldocumentvault.com/da/blog/travel-insurance-documents/).
 
 Brug to minutter på at tjekke, om den anden voksne på turen også har gemt bookingreferencen og policenummeret på sin telefon. En ekstra kopi hjælper, hvis en telefon løber tør for strøm, eller I må gå hver til sit i terminalen. Så kan den ene også tage sig af børnene, mens den anden taler med personalet ved skranken.
 
@@ -97,7 +99,7 @@ Tjek reglerne for din rute og for det selskab, der opererer flyet. Officielle st
 
 Læs forsikringsvilkårene, inden du sender noget. Saml bookingreferencen, flyselskabets skriftlige bekræftelse, den nye rejseplan og de specificerede kvitteringer ét sted, så du hurtigt kan svare på opfølgende spørgsmål.
 
-Det hjælper også at få styr på familiens vigtigste rejsepapirer i god tid. I vores guider til [at holde styr på familiens pas](/da/blog/family-passport-management/) og [hvad digitale paskopier kan og ikke kan erstatte](/da/blog/digital-passport-copy-valid/) gennemgår vi, hvordan du kan opbevare de kopier adskilt fra rejsens kvitteringer. Ved gaten kan du gemme flyselskabets besked sammen med den oprindelige booking, mens begge er lette at finde.
+Det hjælper også at få styr på familiens vigtigste rejsepapirer i god tid. I vores guider til [at holde styr på familiens pas](https://traveldocumentvault.com/da/blog/family-passport-management/) og [hvad digitale paskopier kan og ikke kan erstatte](https://traveldocumentvault.com/da/blog/digital-passport-copy-valid/) gennemgår vi, hvordan du kan opbevare de kopier adskilt fra rejsens kvitteringer. Ved gaten kan du gemme flyselskabets besked sammen med den oprindelige booking, mens begge er lette at finde.
 
 ## Ofte stillede spørgsmål
 
@@ -131,6 +133,6 @@ Officielle kilder
 
 ## Relaterede artikler
 
-[Rejseforberedelse3. august 2026 · 9 min læsningRejseforsikringsdokumenter: Hvad skal du gemme før du tager af sted](/da/blog/travel-insurance-documents/)
+[Rejseforberedelse3. august 2026 · 9 min læsningRejseforsikringsdokumenter: Hvad skal du gemme før du tager af sted](https://traveldocumentvault.com/da/blog/travel-insurance-documents/)
 
-[Familierejser16. juli 2026 · 7 min læsningStyring af familiens pas – opbevar flere pas sikkert](/da/blog/family-passport-management/)
+[Familierejser16. juli 2026 · 7 min læsningStyring af familiens pas – opbevar flere pas sikkert](https://traveldocumentvault.com/da/blog/family-passport-management/)

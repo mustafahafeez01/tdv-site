@@ -1,5 +1,7 @@
 # Carta passaporto o libretto di passaporto statunitense: quale serve alla tua famiglia? | Travel Document Vault
 
+Source: https://traveldocumentvault.com/it/blog/passport-card-vs-book/
+
 ---
 
 **Volare all'estero significa portare il libretto di passaporto.** La carta passaporto statunitense non è valida per i voli internazionali.
@@ -10,7 +12,7 @@
 - **Le regole delle crociere richiedono un controllo separato.** Una crociera a circuito chiuso che soddisfa i requisiti previsti consente di beneficiare di eccezioni per l’ingresso negli Stati Uniti, ma la compagnia di crociera o la destinazione può richiedere il libretto.
 - **Scegli per ciascuna persona e per ciascuna tratta.** Per i minori esistono eccezioni specifiche. Le copie del passaporto non sostituiscono il libretto o la carta; le norme che accettano copie di specifiche prove di cittadinanza sono separate.
 
-![Acquerello tenue di un genitore e un bambino che confrontano un libretto di passaporto e una carta in formato tessera.](/blog/passport-card-vs-book/cover.jpg)
+![Acquerello tenue di un genitore e un bambino che confrontano un libretto di passaporto e una carta in formato tessera.](https://traveldocumentvault.com/blog/passport-card-vs-book/cover.jpg)
 
 Scegli in base al viaggio che stai davvero affrontando, compreso il ritorno a casa. Una famiglia che va in Canada in auto deve prendere decisioni diverse rispetto a una che vola all'estero o sale a bordo di una crociera.
 
@@ -18,7 +20,7 @@ Scegli in base al viaggio che stai davvero affrontando, compreso il ritorno a ca
 
 Il [confronto del Dipartimento di Stato statunitense](https://travel.state.gov/en/passports/apply/help/passport-card-vs-book.html) chiarisce la distinzione principale: i libretti valgono per i viaggi internazionali in aereo, via terra e via mare; le carte hanno un ruolo più limitato. La tabella seguente applica questa distinzione ai viaggi in famiglia. L'ultima colonna spiega le condizioni che un semplice sì o no non basterebbe a chiarire.
 
-![Tre tipi di viaggio per i cittadini statunitensi: i voli internazionali richiedono un libretto di passaporto; entrambi i documenti valgono come documento d'identità per i voli interni negli Stati Uniti; la carta passaporto può essere valida per le rotte idonee di rientro negli Stati Uniti via terra o via mare.](/blog/passport-card-vs-book/journey-guide-it.jpg)Per i cittadini statunitensi. Confronta ogni tratta del viaggio con la tabella dettagliata, compresi i limiti di rotta, le eccezioni per le crociere e le disposizioni per i minori.
+![Tre tipi di viaggio per i cittadini statunitensi: i voli internazionali richiedono un libretto di passaporto; entrambi i documenti valgono come documento d'identità per i voli interni negli Stati Uniti; la carta passaporto può essere valida per le rotte idonee di rientro negli Stati Uniti via terra o via mare.](https://traveldocumentvault.com/blog/passport-card-vs-book/journey-guide-it.jpg)Per i cittadini statunitensi. Confronta ogni tratta del viaggio con la tabella dettagliata, compresi i limiti di rotta, le eccezioni per le crociere e le disposizioni per i minori.
 
 | Il tuo viaggio | Libretto di passaporto | Carta passaporto | Cosa verificare |
 |---|---|---|---|
@@ -71,7 +73,7 @@ Immagina una famiglia in cui un genitore attraversa spesso in auto il confine ca
 
 Verifica le indicazioni e le tariffe aggiornate del Dipartimento di Stato prima di presentare domanda. In particolare, non dare per scontato che la richiesta per un minore segua la procedura di rinnovo per adulti: consulta le istruzioni previste per l'età e la situazione del minore.
 
-Se il documento di un minore va sostituito, la mia guida alle [domande di passaporto statunitense per minori di 16 anni](/it/blog/us-child-passport-renewal-under-16/) spiega questa procedura separata. Quando un solo genitore viaggia con minori, la [guida alla lettera di consenso per il viaggio dei minori](/it/blog/child-travel-consent-letter/) è un altro elemento utile nella preparazione.
+Se il documento di un minore va sostituito, la mia guida alle [domande di passaporto statunitense per minori di 16 anni](https://traveldocumentvault.com/it/blog/us-child-passport-renewal-under-16/) spiega questa procedura separata. Quando un solo genitore viaggia con minori, la [guida alla lettera di consenso per il viaggio dei minori](https://traveldocumentvault.com/it/blog/child-travel-consent-letter/) è un altro elemento utile nella preparazione.
 
 ## Prepara una lista dei documenti per ciascun viaggiatore
 
@@ -89,9 +91,9 @@ Quando i documenti corrispondono alla rotta, sistemali in un punto facilmente ac
 
 Il Dipartimento di Stato consiglia copie separate del passaporto e una foto salvata sul telefono prima di una crociera. Questi riferimenti possono aiutare se un documento viene smarrito, ma non sostituiscono un libretto o una carta passaporto fisici per viaggiare. Specifiche eccezioni per l'ingresso negli Stati Uniti possono accettare separatamente copie di determinati documenti di cittadinanza, ma si tratta di una norma diversa dal viaggiare con la scansione di un passaporto.
 
-Se usi [Travel Document Vault](/it/) per salvare i dati dei documenti e le date di scadenza, tieni queste annotazioni accanto alla lista della tua famiglia. Porta con te i documenti fisici richiesti dal viaggio, conservando le copie di riserva separatamente.
+Se usi [Travel Document Vault](https://traveldocumentvault.com/it/) per salvare i dati dei documenti e le date di scadenza, tieni queste annotazioni accanto alla lista della tua famiglia. Porta con te i documenti fisici richiesti dal viaggio, conservando le copie di riserva separatamente.
 
-Le nostre guide su [copie digitali del passaporto](/it/blog/digital-passport-copy-valid/) e [gestione dei passaporti in famiglia](/it/blog/family-passport-management/) approfondiscono questo aspetto. Per questa decisione, inizia da un solo compito: annota ogni tratta del viaggio per ciascuna persona, poi scegli i documenti che la coprono.
+Le nostre guide su [copie digitali del passaporto](https://traveldocumentvault.com/it/blog/digital-passport-copy-valid/) e [gestione dei passaporti in famiglia](https://traveldocumentvault.com/it/blog/family-passport-management/) approfondiscono questo aspetto. Per questa decisione, inizia da un solo compito: annota ogni tratta del viaggio per ciascuna persona, poi scegli i documenti che la coprono.
 
 ## Domande frequenti
 
@@ -124,6 +126,6 @@ Fonti ufficiali
 
 ## Articoli correlati
 
-[Viaggi in famiglia7 min di lettura · luglio 2026Gestione dei passaporti in famiglia: conservare più passaporti in modo sicuro](/it/blog/family-passport-management/)
+[Viaggi in famiglia7 min di lettura · luglio 2026Gestione dei passaporti in famiglia: conservare più passaporti in modo sicuro](https://traveldocumentvault.com/it/blog/family-passport-management/)
 
-[Regole sui passaporti3 novembre 2026Si può rinnovare il passaporto statunitense di un minore? No, occorre una nuova domanda](/it/blog/us-child-passport-renewal-under-16/)
+[Regole sui passaporti3 novembre 2026Si può rinnovare il passaporto statunitense di un minore? No, occorre una nuova domanda](https://traveldocumentvault.com/it/blog/us-child-passport-renewal-under-16/)

@@ -1,5 +1,7 @@
 # Cartão de passaporte vs. caderneta de passaporte dos EUA: de qual precisa a sua família? | Travel Document Vault
 
+Source: https://traveldocumentvault.com/pt/blog/passport-card-vs-book/
+
 ---
 
 **Voar para o estrangeiro implica levar uma caderneta de passaporte.** O cartão de passaporte dos EUA não é válido para voos internacionais.
@@ -10,7 +12,7 @@
 - **As regras dos cruzeiros exigem uma verificação à parte.** Um cruzeiro de circuito fechado elegível tem exceções para a entrada nos EUA, mas a companhia de cruzeiros ou o destino podem exigir uma caderneta.
 - **Escolha para cada pessoa e para cada troço.** As crianças têm exceções específicas. As cópias de passaporte não substituem a caderneta nem o cartão; as regras que aceitam cópias de comprovativos de cidadania específicos são distintas.
 
-![Aguarela em tons suaves de um progenitor e uma criança a comparar uma caderneta de passaporte e um cartão em formato de carteira.](/blog/passport-card-vs-book/cover.jpg)
+![Aguarela em tons suaves de um progenitor e uma criança a comparar uma caderneta de passaporte e um cartão em formato de carteira.](https://traveldocumentvault.com/blog/passport-card-vs-book/cover.jpg)
 
 Escolha consoante a viagem que vai efetivamente fazer, incluindo o regresso a casa. Uma família que vai de carro para o Canadá tem decisões diferentes das de uma família que voa para o estrangeiro ou embarca num cruzeiro.
 
@@ -18,7 +20,7 @@ Escolha consoante a viagem que vai efetivamente fazer, incluindo o regresso a ca
 
 A [comparação do Departamento de Estado dos EUA](https://travel.state.gov/en/passports/apply/help/passport-card-vs-book.html) torna clara a diferença principal: as cadernetas servem para viagens internacionais por via aérea, terrestre e marítima; os cartões têm um papel mais limitado. A tabela abaixo aplica essa distinção a viagens em família. A última coluna explica as condições que um simples sim ou não deixaria de fora.
 
-![Três tipos de viagem para cidadãos dos EUA: os voos internacionais exigem uma caderneta de passaporte; qualquer um dos documentos serve de identificação em voos domésticos nos EUA; o cartão de passaporte pode ser válido em rotas elegíveis de reentrada nos EUA por via terrestre ou marítima.](/blog/passport-card-vs-book/journey-guide-pt.jpg)Para cidadãos dos EUA. Compare cada troço da viagem com a tabela detalhada, incluindo os limites de rota, as exceções para cruzeiros e as disposições para crianças.
+![Três tipos de viagem para cidadãos dos EUA: os voos internacionais exigem uma caderneta de passaporte; qualquer um dos documentos serve de identificação em voos domésticos nos EUA; o cartão de passaporte pode ser válido em rotas elegíveis de reentrada nos EUA por via terrestre ou marítima.](https://traveldocumentvault.com/blog/passport-card-vs-book/journey-guide-pt.jpg)Para cidadãos dos EUA. Compare cada troço da viagem com a tabela detalhada, incluindo os limites de rota, as exceções para cruzeiros e as disposições para crianças.
 
 | A sua viagem | Caderneta de passaporte | Cartão de passaporte | O que verificar |
 |---|---|---|---|
@@ -71,7 +73,7 @@ Considere um agregado familiar em que um dos progenitores atravessa regularmente
 
 Consulte as orientações e taxas de pedido em vigor do Departamento de Estado antes de apresentar o pedido. Em particular, não presuma que o pedido de uma criança segue o processo de renovação de adulto; siga as orientações correspondentes à idade e às circunstâncias da criança.
 
-Se for necessário substituir o documento de uma criança, o meu guia sobre [pedidos de passaporte dos EUA para crianças com menos de 16 anos](/pt/blog/us-child-passport-renewal-under-16/) explica esse procedimento separado. Quando apenas um dos progenitores viaja com crianças, o [guia sobre a declaração de autorização de viagem para menores](/pt/blog/child-travel-consent-letter/) é outra parte útil da preparação.
+Se for necessário substituir o documento de uma criança, o meu guia sobre [pedidos de passaporte dos EUA para crianças com menos de 16 anos](https://traveldocumentvault.com/pt/blog/us-child-passport-renewal-under-16/) explica esse procedimento separado. Quando apenas um dos progenitores viaja com crianças, o [guia sobre a declaração de autorização de viagem para menores](https://traveldocumentvault.com/pt/blog/child-travel-consent-letter/) é outra parte útil da preparação.
 
 ## Faça uma lista de documentos para cada viajante
 
@@ -89,9 +91,9 @@ Assim que os documentos corresponderem ao itinerário, guarde-os num local acess
 
 O Departamento de Estado recomenda levar cópias separadas do passaporte e guardar uma fotografia no telemóvel antes de um cruzeiro. Esses registos podem ajudar caso um documento se perca, mas não substituem a caderneta nem o cartão de passaporte físicos para viajar. Exceções específicas de entrada nos EUA podem aceitar separadamente cópias de determinados documentos de cidadania, o que é uma regra distinta de viajar apenas com uma digitalização do passaporte.
 
-Se utilizar o [Travel Document Vault](/pt/) para registos de documentos e datas de validade, mantenha esses registos junto da lista da família. Leve os documentos físicos exigidos pela viagem, com cópias de segurança guardadas em separado.
+Se utilizar o [Travel Document Vault](https://traveldocumentvault.com/pt/) para registos de documentos e datas de validade, mantenha esses registos junto da lista da família. Leve os documentos físicos exigidos pela viagem, com cópias de segurança guardadas em separado.
 
-Os nossos guias sobre [cópias digitais de passaporte](/pt/blog/digital-passport-copy-valid/) e [gestão de passaportes familiares](/pt/blog/family-passport-management/) aprofundam essa parte. Para esta decisão, comece por uma tarefa: anote todos os troços da viagem para cada pessoa e escolha depois os documentos que os cobrem.
+Os nossos guias sobre [cópias digitais de passaporte](https://traveldocumentvault.com/pt/blog/digital-passport-copy-valid/) e [gestão de passaportes familiares](https://traveldocumentvault.com/pt/blog/family-passport-management/) aprofundam essa parte. Para esta decisão, comece por uma tarefa: anote todos os troços da viagem para cada pessoa e escolha depois os documentos que os cobrem.
 
 ## Perguntas frequentes
 
@@ -124,6 +126,6 @@ Fontes oficiais
 
 ## Artigos relacionados
 
-[Viagens em família7 min de leitura · julho de 2026Gestão de passaportes familiares: como guardar vários passaportes com segurança](/pt/blog/family-passport-management/)
+[Viagens em família7 min de leitura · julho de 2026Gestão de passaportes familiares: como guardar vários passaportes com segurança](https://traveldocumentvault.com/pt/blog/family-passport-management/)
 
-[Regras de passaporte3 de novembro de 2026É possível renovar o passaporte dos EUA de uma criança? Não, é necessário fazer um novo pedido](/pt/blog/us-child-passport-renewal-under-16/)
+[Regras de passaporte3 de novembro de 2026É possível renovar o passaporte dos EUA de uma criança? Não, é necessário fazer um novo pedido](https://traveldocumentvault.com/pt/blog/us-child-passport-renewal-under-16/)

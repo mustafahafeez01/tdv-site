@@ -2,6 +2,8 @@
 
 > ¿Vuelo retrasado o cancelado durante las fiestas? Descubre qué documentos guardar para reclamar y qué pedir a la aerolínea en la puerta de embarque.
 
+Source: https://traveldocumentvault.com/es/blog/festive-flight-delay-documents/
+
 ---
 
 **Guarda lo imprescindible antes de salir de casa.** Asegúrate de poder consultar sin conexión el localizador de la reserva, los números de vuelo, los nombres de los pasajeros y el teléfono de asistencia de tu seguro. Deja una copia de los datos del seguro a alguien de confianza.
@@ -12,7 +14,7 @@
 - **Pregunta a la aerolínea qué ayuda ofrece antes de gastar.** Si pagas comidas o alojamiento durante la espera, guarda los recibos detallados en lugar de quedarte solo con el comprobante de la tarjeta. No des por hecho que te reembolsarán.
 - **Reúne los documentos de la aerolínea y de la aseguradora.** Las normas aplicables a la ruta determinan qué puede corresponderte de la compañía, y las condiciones de la póliza rigen la reclamación al seguro. Una cronología clara te servirá en ambos casos.
 
-![Acuarela en tonos suaves de un adulto y un niño vistos de espaldas, frente a un ventanal de un aeropuerto nevado, con documentos de viaje y una etiqueta de equipaje en forma de estrella dorada.](/blog/festive-flight-delay-documents/cover.jpg)
+![Acuarela en tonos suaves de un adulto y un niño vistos de espaldas, frente a un ventanal de un aeropuerto nevado, con documentos de viaje y una etiqueta de equipaje en forma de estrella dorada.](https://traveldocumentvault.com/blog/festive-flight-delay-documents/cover.jpg)
 
 Si la cancelación de un vuelo te pilla entre meriendas y niños cansados, conserva los datos del vuelo original antes de buscar uno nuevo. Guarda juntos el primer aviso y el nuevo itinerario para poder mostrar qué cambió.
 
@@ -24,7 +26,7 @@ Guarda los documentos esenciales antes de hacer la maleta. Mejor buscar el local
 
 Reúne cuatro cosas en el móvil antes de hacer el equipaje para que cualquiera de los dos adultos pueda consultarlas sin cobertura. Empieza por la confirmación original y su localizador, y añade los números de vuelo y los nombres de los pasajeros del itinerario. Guarda también el número de la póliza y el contacto de siniestros, además del teléfono de atención al cliente de la aerolínea.
 
-Por su parte, [la guía de seguros de viaje de Global Affairs Canada](https://travel.gc.ca/travelling/documents/travel-insurance?wbdisable=true) recomienda leer las condiciones de la póliza, llevar los datos del seguro y dejar una copia a un amigo o familiar en casa. Si dudas si llevar una copia en papel además de los archivos digitales, nuestra guía sobre [cómo imprimir y guardar los documentos del seguro de viaje](/es/blog/travel-insurance-documents/) te ayuda a decidir.
+Por su parte, [la guía de seguros de viaje de Global Affairs Canada](https://travel.gc.ca/travelling/documents/travel-insurance?wbdisable=true) recomienda leer las condiciones de la póliza, llevar los datos del seguro y dejar una copia a un amigo o familiar en casa. Si dudas si llevar una copia en papel además de los archivos digitales, nuestra guía sobre [cómo imprimir y guardar los documentos del seguro de viaje](https://traveldocumentvault.com/es/blog/travel-insurance-documents/) te ayuda a decidir.
 
 Dedica dos minutos a comprobar que el otro adulto también tiene guardados en el móvil el localizador y el número de póliza. Tener dos copias ayuda si uno de los teléfonos se queda sin batería o si os separáis en la terminal. También viene bien si un adulto se queda con los niños y el otro espera en el mostrador.
 
@@ -97,7 +99,7 @@ Consulta las normas según la ruta y la compañía que opere el vuelo. Algunas f
 
 Antes de enviar nada, consulta las condiciones del seguro. Junta el localizador inicial, la confirmación escrita de la aerolínea, el nuevo itinerario y los recibos detallados para poder responder rápido si te piden aclaraciones.
 
-También ayuda organizar con antelación los documentos de viaje de la familia. Nuestras guías sobre [cómo organizar los pasaportes de la familia](/es/blog/family-passport-management/) y [qué pueden y qué no pueden sustituir las copias digitales del pasaporte](/es/blog/digital-passport-copy-valid/) explican cómo separar esas copias de los recibos del viaje. En la puerta, guarda el aviso de la aerolínea junto con la reserva original mientras aún te resulte fácil encontrar ambos.
+También ayuda organizar con antelación los documentos de viaje de la familia. Nuestras guías sobre [cómo organizar los pasaportes de la familia](https://traveldocumentvault.com/es/blog/family-passport-management/) y [qué pueden y qué no pueden sustituir las copias digitales del pasaporte](https://traveldocumentvault.com/es/blog/digital-passport-copy-valid/) explican cómo separar esas copias de los recibos del viaje. En la puerta, guarda el aviso de la aerolínea junto con la reserva original mientras aún te resulte fácil encontrar ambos.
 
 ## Preguntas frecuentes
 
@@ -131,6 +133,6 @@ Fuentes oficiales
 
 ## Artículos relacionados
 
-[Preparación de Viaje3 de agosto de 2026 · 9 min de lecturaDocumentos de Seguros de Viaje: Qué Guardar Antes de Partir](/es/blog/travel-insurance-documents/)
+[Preparación de Viaje3 de agosto de 2026 · 9 min de lecturaDocumentos de Seguros de Viaje: Qué Guardar Antes de Partir](https://traveldocumentvault.com/es/blog/travel-insurance-documents/)
 
-[Viajes en Familia16 de julio de 2026 · 7 min de lecturaGestión de Pasaportes Familiares: Guarda Múltiples Pasaportes de Forma Segura](/es/blog/family-passport-management/)
+[Viajes en Familia16 de julio de 2026 · 7 min de lecturaGestión de Pasaportes Familiares: Guarda Múltiples Pasaportes de Forma Segura](https://traveldocumentvault.com/es/blog/family-passport-management/)

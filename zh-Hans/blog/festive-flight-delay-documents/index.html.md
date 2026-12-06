@@ -2,6 +2,8 @@
 
 > 节日期间航班延误或取消？了解索赔时应保存哪些凭证，以及在登机口向航空公司询问什么。
 
+Source: https://traveldocumentvault.com/zh-Hans/blog/festive-flight-delay-documents/
+
 ---
 
 **出门前备好基本信息。** 把预订编号、航班号、乘客姓名和保险服务电话存到手机里，确保离线也能查看。另留一份保险资料给你信任的人。
@@ -12,7 +14,7 @@
 - **花钱前先问航空公司能提供什么协助。** 如果等待期间自费购买餐食或入住酒店，要留好明细收据，光留刷卡小票不够。也别以为这些费用一定能报销。
 - **把航空公司和保险公司的材料放在一起。** 航空公司的责任取决于航线适用的规则，保险理赔则取决于保单条款。把事情的经过按时间记清楚，两边都用得上。
 
-![一幅淡彩水彩画。家长和孩子背对画面，站在白雪覆盖的机场窗前，手里拿着带有金色星形行李牌的旅行证件册。](/blog/festive-flight-delay-documents/cover.jpg)
+![一幅淡彩水彩画。家长和孩子背对画面，站在白雪覆盖的机场窗前，手里拿着带有金色星形行李牌的旅行证件册。](https://traveldocumentvault.com/blog/festive-flight-delay-documents/cover.jpg)
 
 正忙着给孩子拿零食、哄他们歇一歇，手机上却弹出了航班取消通知？改签前先保存原航班信息，把第一条通知和新行程单放在一起，之后就能说清行程发生了什么变化。
 
@@ -24,7 +26,7 @@
 
 打包前，把四类关键信息集中存进手机，让两位家长在没有信号时也能查看。先保存原始预订确认及预订编号，再把行程中的每个航班号和乘客姓名存下来。最后记下旅行保险保单号、理赔服务电话和航空公司的客服电话。
 
-[加拿大全球事务部的旅行保险指南](https://travel.gc.ca/travelling/documents/travel-insurance?wbdisable=true)还建议阅读保单条款，随身携带保险资料，并留一份副本给家中的亲友。如果你在犹豫要不要在电子文件之外再带一份纸质保单，可以看看我们的[旅行保险文件打印和保存指南](/zh-Hans/blog/travel-insurance-documents/)。
+[加拿大全球事务部的旅行保险指南](https://travel.gc.ca/travelling/documents/travel-insurance?wbdisable=true)还建议阅读保单条款，随身携带保险资料，并留一份副本给家中的亲友。如果你在犹豫要不要在电子文件之外再带一份纸质保单，可以看看我们的[旅行保险文件打印和保存指南](https://traveldocumentvault.com/zh-Hans/blog/travel-insurance-documents/)。
 
 花两分钟确认同行的另一位成年人也把预订编号和保单号存进了手机。一部手机没电，或者你们在航站楼里分开行动时，第二份副本就派上用场了。一个人照看孩子、另一个人去柜台时，也不用来回递手机。
 
@@ -97,7 +99,7 @@
 
 提交申请前先看保单条款。将原始预订编号、航空公司的书面说明、新行程单和明细收据放在一起，对方需要补充资料时，你就能迅速回应。
 
-提前整理好全家的基本旅行文件也有帮助。我们的[家庭护照管理指南](/zh-Hans/blog/family-passport-management/)和[电子护照副本在什么情况下可以替代原件](/zh-Hans/blog/digital-passport-copy-valid/)，说明了怎样把备用证件资料和旅行收据分开保存。在登机口，趁两份材料都容易找到，把航空公司通知和原始预订确认一起保存。
+提前整理好全家的基本旅行文件也有帮助。我们的[家庭护照管理指南](https://traveldocumentvault.com/zh-Hans/blog/family-passport-management/)和[电子护照副本在什么情况下可以替代原件](https://traveldocumentvault.com/zh-Hans/blog/digital-passport-copy-valid/)，说明了怎样把备用证件资料和旅行收据分开保存。在登机口，趁两份材料都容易找到，把航空公司通知和原始预订确认一起保存。
 
 ## 常见问题
 
@@ -131,6 +133,6 @@
 
 ## 相关文章
 
-[旅行准备2026年8月3日 · 9 分钟阅读旅行保险文件：出发前该保存什么](/zh-Hans/blog/travel-insurance-documents/)
+[旅行准备2026年8月3日 · 9 分钟阅读旅行保险文件：出发前该保存什么](https://traveldocumentvault.com/zh-Hans/blog/travel-insurance-documents/)
 
-[家庭旅行2026年7月16日 · 7 分钟阅读家庭护照管理：安全存储多本护照](/zh-Hans/blog/family-passport-management/)
+[家庭旅行2026年7月16日 · 7 分钟阅读家庭护照管理：安全存储多本护照](https://traveldocumentvault.com/zh-Hans/blog/family-passport-management/)

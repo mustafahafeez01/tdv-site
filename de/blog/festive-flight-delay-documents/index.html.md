@@ -2,6 +2,8 @@
 
 > Flug über die Feiertage verspätet oder gestrichen? Erfahren Sie, welche Belege für einen Antrag wichtig sind und was Sie am Gate erfragen können.
 
+Source: https://traveldocumentvault.com/de/blog/festive-flight-delay-documents/
+
 ---
 
 **Speichern Sie die wichtigsten Angaben vor der Abreise.** Halten Sie Buchungsnummer, Flugnummern, Namen der Reisenden und die Servicenummer Ihrer Reiseversicherung offline auf dem Handy verfügbar. Hinterlegen Sie eine Kopie der Versicherungsdaten bei einer Vertrauensperson.
@@ -12,7 +14,7 @@
 - **Fragen Sie die Fluggesellschaft vor einer Ausgabe nach Unterstützung.** Wenn Sie während der Wartezeit für Essen oder ein Hotel bezahlen, heben Sie detaillierte Belege statt nur Kartenzahlungsbelege auf. Gehen Sie nicht davon aus, dass Sie das Geld zurückbekommen.
 - **Sammeln Sie die Unterlagen für die Airline und die Versicherung an einem Ort.** Ob die Fluggesellschaft Ihnen etwas schuldet, richtet sich nach den Vorschriften für die Strecke. Für die Versicherung zählt Ihre Police. Ein klarer Ablauf hilft bei beiden Anfragen.
 
-![Helles Aquarell mit einem Elternteil und einem Kind von hinten vor der Fensterfront eines verschneiten Flughafens. Zu sehen sind Reiseunterlagen und ein goldener, sternförmiger Gepäckanhänger.](/blog/festive-flight-delay-documents/cover.jpg)
+![Helles Aquarell mit einem Elternteil und einem Kind von hinten vor der Fensterfront eines verschneiten Flughafens. Zu sehen sind Reiseunterlagen und ein goldener, sternförmiger Gepäckanhänger.](https://traveldocumentvault.com/blog/festive-flight-delay-documents/cover.jpg)
 
 Wenn Ihr Flug ausfällt und Sie gerade Snacks verteilen und müde Kinder betreuen, sichern Sie die ursprünglichen Flugdaten vor der Umbuchung. Bewahren Sie die erste Mitteilung zusammen mit dem neuen Reiseplan auf. So können Sie später zeigen, was sich geändert hat.
 
@@ -24,7 +26,7 @@ Sichern Sie die wichtigsten Unterlagen, bevor Sie packen. Die Buchungsnummer suc
 
 Legen Sie vor dem Packen vier Dinge auf dem Handy ab, damit beide Elternteile auch ohne Netz darauf zugreifen können. Beginnen Sie mit der ursprünglichen Buchungsbestätigung und der Buchungsnummer. Ergänzen Sie alle Flugnummern und Namen auf dem Reiseplan, dann die Nummer Ihrer Reiseversicherung, die Kontaktdaten für Schadensfälle und die Telefonnummer des Kundenservice der Fluggesellschaft.
 
-[Das kanadische Außenministerium empfiehlt außerdem](https://travel.gc.ca/travelling/documents/travel-insurance?wbdisable=true), die Versicherungsbedingungen zu lesen, die Versicherungsdaten mitzunehmen und eine Kopie bei Freunden oder Verwandten zu hinterlegen. Ob ein Ausdruck zusätzlich zur digitalen Kopie sinnvoll ist, erklärt unser Ratgeber zum [Ausdrucken und Aufbewahren von Reiseversicherungsunterlagen](/de/blog/travel-insurance-documents/).
+[Das kanadische Außenministerium empfiehlt außerdem](https://travel.gc.ca/travelling/documents/travel-insurance?wbdisable=true), die Versicherungsbedingungen zu lesen, die Versicherungsdaten mitzunehmen und eine Kopie bei Freunden oder Verwandten zu hinterlegen. Ob ein Ausdruck zusätzlich zur digitalen Kopie sinnvoll ist, erklärt unser Ratgeber zum [Ausdrucken und Aufbewahren von Reiseversicherungsunterlagen](https://traveldocumentvault.com/de/blog/travel-insurance-documents/).
 
 Prüfen Sie in zwei Minuten, ob die andere erwachsene Begleitperson die Buchungs- und Versicherungsnummer ebenfalls gespeichert hat. Eine zweite Kopie hilft, wenn ein Akku leer ist oder Sie sich im Terminal aufteilen. Sie ist auch praktisch, wenn ein Elternteil mit den Kindern wartet und der andere zum Schalter geht.
 
@@ -97,7 +99,7 @@ Prüfen Sie, welche Vorschriften für Strecke und ausführende Fluggesellschaft 
 
 Lesen Sie vor dem Einreichen die Versicherungsbedingungen. Bündeln Sie die ursprüngliche Buchungsnummer, die schriftliche Bestätigung, den neuen Reiseplan und die Einzelbelege, damit Sie Rückfragen schnell beantworten können.
 
-Auch bei den wichtigsten Reiseunterlagen Ihrer Familie spart Vorbereitung Zeit. Unsere Ratgeber zur [Organisation von Familienpässen](/de/blog/family-passport-management/) und dazu, [was digitale Passkopien ersetzen können und was nicht](/de/blog/digital-passport-copy-valid/), erklären, wie Sie diese Kopien getrennt von den Reisebelegen aufbewahren. Am Gate sichern Sie die Mitteilung der Fluggesellschaft zusammen mit der Buchungsbestätigung, solange beides leicht zu finden ist.
+Auch bei den wichtigsten Reiseunterlagen Ihrer Familie spart Vorbereitung Zeit. Unsere Ratgeber zur [Organisation von Familienpässen](https://traveldocumentvault.com/de/blog/family-passport-management/) und dazu, [was digitale Passkopien ersetzen können und was nicht](https://traveldocumentvault.com/de/blog/digital-passport-copy-valid/), erklären, wie Sie diese Kopien getrennt von den Reisebelegen aufbewahren. Am Gate sichern Sie die Mitteilung der Fluggesellschaft zusammen mit der Buchungsbestätigung, solange beides leicht zu finden ist.
 
 ## Häufig gestellte Fragen
 
@@ -131,6 +133,6 @@ Offizielle Quellen
 
 ## Ähnliche Artikel
 
-[Reisevorbereitung3. August 2026 · 9 Min. LesedauerReiseversicherungsdokumente: Was Sie vor der Abreise speichern sollten](/de/blog/travel-insurance-documents/)
+[Reisevorbereitung3. August 2026 · 9 Min. LesedauerReiseversicherungsdokumente: Was Sie vor der Abreise speichern sollten](https://traveldocumentvault.com/de/blog/travel-insurance-documents/)
 
-[Familienreisen16. Juli 2026 · 7 Min. LesedauerFamilienpassverwaltung: Mehrere Reisepässe sicher speichern](/de/blog/family-passport-management/)
+[Familienreisen16. Juli 2026 · 7 Min. LesedauerFamilienpassverwaltung: Mehrere Reisepässe sicher speichern](https://traveldocumentvault.com/de/blog/family-passport-management/)

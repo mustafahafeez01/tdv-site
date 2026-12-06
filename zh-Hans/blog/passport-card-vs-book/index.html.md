@@ -1,5 +1,7 @@
 # 美国护照卡与护照本对比：您的家庭需要哪一种？ | Travel Document Vault
 
+Source: https://traveldocumentvault.com/zh-Hans/blog/passport-card-vs-book/
+
 ---
 
 **乘机出境必须携带护照本。** 美国护照卡不能用于国际航班。
@@ -10,7 +12,7 @@
 - **邮轮规则需要单独核实。** 符合条件的闭环邮轮适用美国入境例外规定，但邮轮公司或目的地仍可能要求持有护照本。
 - **按每位出行人和每段行程分别选择。** 儿童适用特定的例外规定。护照复印件不能替代护照本或护照卡；允许提交指定公民身份证明复印件的规则属于另行规定。
 
-![淡雅水彩插画：一位家长和孩子正在对比护照本与可放入钱包的卡片。](/blog/passport-card-vs-book/cover.jpg)
+![淡雅水彩插画：一位家长和孩子正在对比护照本与可放入钱包的卡片。](https://traveldocumentvault.com/blog/passport-card-vs-book/cover.jpg)
 
 请根据您实际计划的行程来选择证件，并且要把返程方式考虑在内。自驾前往加拿大的家庭，与乘机出国或搭乘邮轮的家庭，需要作出的证件决定截然不同。
 
@@ -18,7 +20,7 @@
 
 根据 [美国国务院的对比说明](https://travel.state.gov/en/passports/apply/help/passport-card-vs-book.html) ，两者的核心区别十分明确：护照本可用于国际航空、陆路及海路旅行，而护照卡的适用范围更为有限。下表将这一区别对应到具体的家庭行程中，最后一列则说明了简单回答“可以”或“不可以”所容易忽略的前提条件。
 
-![面向美国公民的三种行程类型：国际航班需要护照本；美国国内航班可使用护照本或护照卡作为身份证明；护照卡在符合条件的陆路或海路返回美国路线中可能适用。](/blog/passport-card-vs-book/journey-guide-zh-Hans.jpg)适用于美国公民。请结合详细对照表核对每一段行程，包括路线限制、邮轮例外规定及儿童适用条款。
+![面向美国公民的三种行程类型：国际航班需要护照本；美国国内航班可使用护照本或护照卡作为身份证明；护照卡在符合条件的陆路或海路返回美国路线中可能适用。](https://traveldocumentvault.com/blog/passport-card-vs-book/journey-guide-zh-Hans.jpg)适用于美国公民。请结合详细对照表核对每一段行程，包括路线限制、邮轮例外规定及儿童适用条款。
 
 | 您的行程 | 护照本 | 护照卡 | 核实要点 |
 |---|---|---|---|
@@ -71,7 +73,7 @@
 
 申请前请查阅美国国务院最新的申请指南与收费标准。尤其要注意，不要以为儿童证件可以沿用成人护照的续期流程；请严格按照孩子对应的年龄和具体情况查阅相关指南。
 
-如果孩子的证件需要更换，我们关于 [未满16岁的美国儿童护照申请](/zh-Hans/blog/us-child-passport-renewal-under-16/) 的指南详细说明了这项独立流程。如果仅由父母一方携带儿童出行，查阅 [儿童出行同意书指南](/zh-Hans/blog/child-travel-consent-letter/) 也是行前准备中很有帮助的一环。
+如果孩子的证件需要更换，我们关于 [未满16岁的美国儿童护照申请](https://traveldocumentvault.com/zh-Hans/blog/us-child-passport-renewal-under-16/) 的指南详细说明了这项独立流程。如果仅由父母一方携带儿童出行，查阅 [儿童出行同意书指南](https://traveldocumentvault.com/zh-Hans/blog/child-travel-consent-letter/) 也是行前准备中很有帮助的一环。
 
 ## 为每位出行人列一份证件清单
 
@@ -89,9 +91,9 @@
 
 美国国务院建议在搭乘邮轮前另行准备护照复印件，并在手机中保存照片。这些记录在证件遗失时能派上用场，但并不能替代实体护照本或护照卡用于出行。特定的美国入境例外规定可能会另行接受某些公民身份证明文件的复印件，但这与凭护照扫描件出行属于截然不同的规则。
 
-如果您使用 [Travel Document Vault](/zh-Hans/) 来保存证件记录和到期日期，请将这些记录与家庭出行清单配合使用。请随身携带行程所需的实体证件原件，并将备份复印件分开存放。
+如果您使用 [Travel Document Vault](https://traveldocumentvault.com/zh-Hans/) 来保存证件记录和到期日期，请将这些记录与家庭出行清单配合使用。请随身携带行程所需的实体证件原件，并将备份复印件分开存放。
 
-我们关于 [护照电子副本](/zh-Hans/blog/digital-passport-copy-valid/) 和 [家庭护照管理](/zh-Hans/blog/family-passport-management/) 的指南对此进行了更详细的介绍。针对这次证件选择，不妨先从一件事开始：写下每位出行人的每一段行程，再据此挑选能够覆盖全程的证件。
+我们关于 [护照电子副本](https://traveldocumentvault.com/zh-Hans/blog/digital-passport-copy-valid/) 和 [家庭护照管理](https://traveldocumentvault.com/zh-Hans/blog/family-passport-management/) 的指南对此进行了更详细的介绍。针对这次证件选择，不妨先从一件事开始：写下每位出行人的每一段行程，再据此挑选能够覆盖全程的证件。
 
 ## 常见问题
 
@@ -124,6 +126,6 @@
 
 ## 相关文章
 
-[家庭出行阅读约 7 分钟 · 2026年7月家庭护照管理：安全保管多本护照](/zh-Hans/blog/family-passport-management/)
+[家庭出行阅读约 7 分钟 · 2026年7月家庭护照管理：安全保管多本护照](https://traveldocumentvault.com/zh-Hans/blog/family-passport-management/)
 
-[护照规则2026年11月3日美国儿童护照可以续期吗？不可以，须重新申请](/zh-Hans/blog/us-child-passport-renewal-under-16/)
+[护照规则2026年11月3日美国儿童护照可以续期吗？不可以，须重新申请](https://traveldocumentvault.com/zh-Hans/blog/us-child-passport-renewal-under-16/)

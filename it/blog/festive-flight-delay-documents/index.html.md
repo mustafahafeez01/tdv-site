@@ -2,6 +2,8 @@
 
 > Volo in ritardo o cancellato durante le feste? Scopri quali prove conservare per una richiesta e cosa chiedere alla compagnia al gate.
 
+Source: https://traveldocumentvault.com/it/blog/festive-flight-delay-documents/
+
 ---
 
 **Salva l’essenziale prima di uscire di casa.** Assicurati di poter consultare senza connessione il codice di prenotazione, i numeri dei voli, i nomi dei passeggeri e il contatto dell’assistenza assicurativa. Lascia una copia dei dati dell’assicurazione a una persona di fiducia.
@@ -12,7 +14,7 @@
 - **Chiedi alla compagnia quale assistenza offre prima di spendere.** Se paghi un pasto o un albergo durante l’attesa, conserva le ricevute dettagliate anziché il solo scontrino della carta. Non dare per scontato il rimborso.
 - **Tieni insieme i documenti della compagnia e dell’assicurazione.** Le regole della tratta determinano quanto può spettarti dalla compagnia, mentre per l’assicurazione valgono le condizioni della polizza. Una cronologia chiara è utile in entrambi i casi.
 
-![Acquerello dai toni tenui con un adulto e un bambino di spalle davanti alla vetrata di un aeroporto innevato, con alcuni documenti di viaggio e una targhetta per bagagli a forma di stella dorata.](/blog/festive-flight-delay-documents/cover.jpg)
+![Acquerello dai toni tenui con un adulto e un bambino di spalle davanti alla vetrata di un aeroporto innevato, con alcuni documenti di viaggio e una targhetta per bagagli a forma di stella dorata.](https://traveldocumentvault.com/blog/festive-flight-delay-documents/cover.jpg)
 
 Se un volo viene cancellato mentre stai già pensando a merende e bambini stanchi, salva i dati del volo originale prima di occuparti di quello nuovo. Tieni insieme il primo avviso e il nuovo itinerario, così potrai mostrare cosa è cambiato.
 
@@ -24,7 +26,7 @@ Salva i documenti essenziali prima di fare la valigia. È meglio cercare il codi
 
 Prima di fare la valigia, raccogli quattro elementi sul telefono, così entrambi i genitori potranno consultarli anche senza rete. Parti dalla conferma originale e dal codice di prenotazione, poi aggiungi i numeri dei voli e i nomi dei passeggeri. Salva il numero della polizza, il contatto per i sinistri e quello dell’assistenza clienti della compagnia.
 
-[La guida all’assicurazione di viaggio di Global Affairs Canada](https://travel.gc.ca/travelling/documents/travel-insurance?wbdisable=true) consiglia inoltre di leggere le condizioni della polizza, portare con sé i dati assicurativi e lasciarne una copia a un amico o a un familiare. Se sei indeciso se portare anche una copia cartacea, la nostra guida su [come stampare e conservare i documenti dell’assicurazione di viaggio](/it/blog/travel-insurance-documents/) ti aiuta a scegliere.
+[La guida all’assicurazione di viaggio di Global Affairs Canada](https://travel.gc.ca/travelling/documents/travel-insurance?wbdisable=true) consiglia inoltre di leggere le condizioni della polizza, portare con sé i dati assicurativi e lasciarne una copia a un amico o a un familiare. Se sei indeciso se portare anche una copia cartacea, la nostra guida su [come stampare e conservare i documenti dell’assicurazione di viaggio](https://traveldocumentvault.com/it/blog/travel-insurance-documents/) ti aiuta a scegliere.
 
 Prenditi due minuti per controllare che anche l’altro adulto abbia salvato sul telefono il codice di prenotazione e il numero della polizza. Una seconda copia è utile se un telefono si scarica o se vi dividete in aeroporto. Fa comodo anche quando un genitore resta con i bambini e l’altro va al banco.
 
@@ -97,7 +99,7 @@ Controlla le regole per la tratta e per chi opera il volo. Tra le fonti ufficial
 
 Prima di inviare la richiesta, controlla le condizioni della polizza. Raccogli il codice di prenotazione originale, la conferma scritta, il nuovo itinerario e le ricevute dettagliate per rispondere rapidamente se ti chiedono chiarimenti.
 
-È utile preparare in anticipo anche i documenti di viaggio essenziali della famiglia. Le nostre guide su [come organizzare i passaporti della famiglia](/it/blog/family-passport-management/) e [quando puoi usare una copia digitale del passaporto](/it/blog/digital-passport-copy-valid/) spiegano come tenere quelle copie separate dalle ricevute del viaggio. Al gate, salva l’avviso della compagnia insieme alla prenotazione originale finché li trovi facilmente.
+È utile preparare in anticipo anche i documenti di viaggio essenziali della famiglia. Le nostre guide su [come organizzare i passaporti della famiglia](https://traveldocumentvault.com/it/blog/family-passport-management/) e [quando puoi usare una copia digitale del passaporto](https://traveldocumentvault.com/it/blog/digital-passport-copy-valid/) spiegano come tenere quelle copie separate dalle ricevute del viaggio. Al gate, salva l’avviso della compagnia insieme alla prenotazione originale finché li trovi facilmente.
 
 ## Domande frequenti
 
@@ -131,6 +133,6 @@ Fonti ufficiali
 
 ## Articoli correlati
 
-[Preparazione Viaggio3 agosto 2026 · 9 min di letturaDocumenti di Assicurazione di Viaggio: Cosa Salvare Prima di Partire](/it/blog/travel-insurance-documents/)
+[Preparazione Viaggio3 agosto 2026 · 9 min di letturaDocumenti di Assicurazione di Viaggio: Cosa Salvare Prima di Partire](https://traveldocumentvault.com/it/blog/travel-insurance-documents/)
 
-[Viaggi in Famiglia16 luglio 2026 · 7 min di letturaGestione dei Passaporti Familiari: Conservare Più Passaporti in Sicurezza](/it/blog/family-passport-management/)
+[Viaggi in Famiglia16 luglio 2026 · 7 min di letturaGestione dei Passaporti Familiari: Conservare Più Passaporti in Sicurezza](https://traveldocumentvault.com/it/blog/family-passport-management/)

@@ -1,5 +1,7 @@
 # Kartu paspor AS vs. buku paspor: Mana yang dibutuhkan keluarga Anda? | Travel Document Vault
 
+Source: https://traveldocumentvault.com/id/blog/passport-card-vs-book/
+
 ---
 
 **Terbang ke luar negeri berarti membawa buku paspor.** Kartu paspor AS tidak berlaku untuk penerbangan internasional.
@@ -10,7 +12,7 @@
 - **Aturan pelayaran perlu diperiksa secara terpisah.** Pelayaran rute tertutup (closed-loop) yang memenuhi syarat memiliki pengecualian masuk ke AS, tetapi perusahaan pelayaran atau negara tujuan dapat mewajibkan buku paspor.
 - **Pilih dokumen untuk setiap orang dan setiap segmen perjalanan.** Anak-anak memiliki pengecualian khusus. Salinan paspor tidak dapat menggantikan buku atau kartu paspor; aturan yang menerima salinan bukti kewarganegaraan tertentu merupakan ketentuan terpisah.
 
-![Ilustrasi cat air berwarna lembut yang menggambarkan seorang orang tua dan anak membandingkan buku paspor dengan kartu yang muat di dompet.](/blog/passport-card-vs-book/cover.jpg)
+![Ilustrasi cat air berwarna lembut yang menggambarkan seorang orang tua dan anak membandingkan buku paspor dengan kartu yang muat di dompet.](https://traveldocumentvault.com/blog/passport-card-vs-book/cover.jpg)
 
 Pilihlah dokumen sesuai perjalanan yang benar-benar akan Anda tempuh, termasuk perjalanan pulang. Keluarga yang berkendara ke Kanada menghadapi pilihan berbeda dibandingkan keluarga yang terbang ke luar negeri atau naik kapal pesiar.
 
@@ -18,7 +20,7 @@ Pilihlah dokumen sesuai perjalanan yang benar-benar akan Anda tempuh, termasuk p
 
 Halaman [perbandingan Departemen Luar Negeri AS](https://travel.state.gov/en/passports/apply/help/passport-card-vs-book.html) memperjelas perbedaan utamanya: buku paspor dapat digunakan untuk perjalanan internasional lewat udara, darat, dan laut; kartu paspor memiliki peran yang lebih terbatas. Tabel di bawah ini menerapkan perbedaan tersebut pada perjalanan keluarga. Kolom terakhirnya menjelaskan ketentuan yang tidak terjawab dengan sekadar ya atau tidak.
 
-![Tiga jenis perjalanan untuk warga negara AS: penerbangan internasional memerlukan buku paspor; kedua dokumen berlaku sebagai identitas untuk penerbangan domestik AS; kartu paspor mungkin berlaku untuk rute masuk kembali ke AS lewat darat atau laut yang memenuhi syarat.](/blog/passport-card-vs-book/journey-guide-id.jpg)Untuk warga negara AS. Bandingkan setiap segmen perjalanan dengan tabel terperinci, termasuk batasan rute, pengecualian pelayaran, dan ketentuan untuk anak-anak.
+![Tiga jenis perjalanan untuk warga negara AS: penerbangan internasional memerlukan buku paspor; kedua dokumen berlaku sebagai identitas untuk penerbangan domestik AS; kartu paspor mungkin berlaku untuk rute masuk kembali ke AS lewat darat atau laut yang memenuhi syarat.](https://traveldocumentvault.com/blog/passport-card-vs-book/journey-guide-id.jpg)Untuk warga negara AS. Bandingkan setiap segmen perjalanan dengan tabel terperinci, termasuk batasan rute, pengecualian pelayaran, dan ketentuan untuk anak-anak.
 
 | Perjalanan Anda | Buku paspor | Kartu paspor | Hal yang perlu diperiksa |
 |---|---|---|---|
@@ -71,7 +73,7 @@ Bayangkan sebuah keluarga di mana salah satu orang tua rutin berkendara melintas
 
 Periksa panduan pengajuan dan biaya terbaru dari Departemen Luar Negeri AS sebelum mengajukan permohonan. Khususnya, jangan menganggap pengajuan untuk anak mengikuti proses perpanjangan orang dewasa; gunakan panduan yang sesuai dengan usia dan kondisi anak tersebut.
 
-Jika dokumen anak perlu diganti, panduan saya tentang [pengajuan paspor AS untuk anak di bawah 16 tahun](/id/blog/us-child-passport-renewal-under-16/) menjelaskan proses terpisah tersebut. Jika hanya satu orang tua bepergian bersama anak, [panduan surat izin perjalanan anak](/id/blog/child-travel-consent-letter/) merupakan bagian persiapan lain yang bermanfaat.
+Jika dokumen anak perlu diganti, panduan saya tentang [pengajuan paspor AS untuk anak di bawah 16 tahun](https://traveldocumentvault.com/id/blog/us-child-passport-renewal-under-16/) menjelaskan proses terpisah tersebut. Jika hanya satu orang tua bepergian bersama anak, [panduan surat izin perjalanan anak](https://traveldocumentvault.com/id/blog/child-travel-consent-letter/) merupakan bagian persiapan lain yang bermanfaat.
 
 ## Buat daftar dokumen untuk setiap pelancong
 
@@ -89,9 +91,9 @@ Setelah dokumen sesuai dengan rute, simpan di tempat yang mudah dijangkau saat p
 
 Departemen Luar Negeri AS menyarankan menyiapkan salinan paspor terpisah dan foto yang disimpan di ponsel sebelum berlayar. Catatan tersebut dapat membantu jika dokumen hilang, tetapi tidak menggantikan buku paspor atau kartu paspor fisik untuk bepergian. Pengecualian masuk ke AS tertentu secara terpisah dapat menerima salinan dokumen kewarganegaraan tertentu, yang merupakan aturan berbeda dari bepergian hanya dengan pindaian paspor.
 
-Jika Anda menggunakan [Travel Document Vault](/id/) untuk catatan dokumen dan tanggal kedaluwarsa, simpan catatan tersebut berdampingan dengan daftar keluarga Anda. Bawa dokumen fisik yang diperlukan untuk perjalanan Anda, dengan salinan cadangan yang disimpan secara terpisah.
+Jika Anda menggunakan [Travel Document Vault](https://traveldocumentvault.com/id/) untuk catatan dokumen dan tanggal kedaluwarsa, simpan catatan tersebut berdampingan dengan daftar keluarga Anda. Bawa dokumen fisik yang diperlukan untuk perjalanan Anda, dengan salinan cadangan yang disimpan secara terpisah.
 
-Panduan saya mengenai [salinan digital paspor](/id/blog/digital-passport-copy-valid/) dan [pengelolaan paspor keluarga](/id/blog/family-passport-management/) membahas bagian tersebut secara lebih rinci. Untuk keputusan ini, mulailah dengan satu langkah: tuliskan setiap segmen perjalanan untuk setiap orang, lalu pilih dokumen yang mencakupnya.
+Panduan saya mengenai [salinan digital paspor](https://traveldocumentvault.com/id/blog/digital-passport-copy-valid/) dan [pengelolaan paspor keluarga](https://traveldocumentvault.com/id/blog/family-passport-management/) membahas bagian tersebut secara lebih rinci. Untuk keputusan ini, mulailah dengan satu langkah: tuliskan setiap segmen perjalanan untuk setiap orang, lalu pilih dokumen yang mencakupnya.
 
 ## Pertanyaan yang sering diajukan
 
@@ -124,6 +126,6 @@ Sumber resmi
 
 ## Artikel terkait
 
-[Perjalanan keluarga7 menit baca · Juli 2026Pengelolaan paspor keluarga: Menyimpan banyak paspor dengan aman](/id/blog/family-passport-management/)
+[Perjalanan keluarga7 menit baca · Juli 2026Pengelolaan paspor keluarga: Menyimpan banyak paspor dengan aman](https://traveldocumentvault.com/id/blog/family-passport-management/)
 
-[Aturan paspor3 November 2026Bisakah memperpanjang paspor anak AS? Tidak, Anda harus mengajukan baru](/id/blog/us-child-passport-renewal-under-16/)
+[Aturan paspor3 November 2026Bisakah memperpanjang paspor anak AS? Tidak, Anda harus mengajukan baru](https://traveldocumentvault.com/id/blog/us-child-passport-renewal-under-16/)

@@ -1,5 +1,7 @@
 # US-Reisepasskarte vs. Reisepassheft: Was braucht Ihre Familie? | Travel Document Vault
 
+Source: https://traveldocumentvault.com/de/blog/passport-card-vs-book/
+
 ---
 
 **Auslandsflüge erfordern ein Reisepassheft.** Eine US-Reisepasskarte ist für internationale Flüge nicht gültig.
@@ -10,7 +12,7 @@
 - **Kreuzfahrtregeln müssen gesondert geprüft werden.** Für eine berechtigte Closed-Loop-Kreuzfahrt gelten Ausnahmen bei der US-Einreise, doch die Reederei oder das Reiseziel kann ein Reisepassheft verlangen.
 - **Wählen Sie für jede Person und jede Teilstrecke einzeln.** Für Kinder gelten besondere Ausnahmen. Passkopien ersetzen weder ein Passheft noch eine Passkarte; Vorschriften, die Kopien bestimmter Staatsbürgerschaftsnachweise zulassen, sind davon getrennt.
 
-![Zartes Aquarell eines Elternteils und eines Kindes beim Vergleich eines Reisepasshefts und einer Karte im Scheckkartenformat.](/blog/passport-card-vs-book/cover.jpg)
+![Zartes Aquarell eines Elternteils und eines Kindes beim Vergleich eines Reisepasshefts und einer Karte im Scheckkartenformat.](https://traveldocumentvault.com/blog/passport-card-vs-book/cover.jpg)
 
 Wählen Sie anhand der Reise, die Sie tatsächlich antreten – einschließlich des Rückwegs. Eine Familie, die mit dem Auto nach Kanada fährt, steht vor anderen Entscheidungen als eine Familie, die ins Ausland fliegt oder eine Kreuzfahrt antritt.
 
@@ -18,7 +20,7 @@ Wählen Sie anhand der Reise, die Sie tatsächlich antreten – einschließlich 
 
 Der [Vergleich des US-Außenministeriums](https://travel.state.gov/en/passports/apply/help/passport-card-vs-book.html) macht den wesentlichen Unterschied deutlich: Reisepasshefte gelten für internationale Flug-, Land- und Seereisen; Reisepasskarten haben einen enger begrenzten Einsatzbereich. Die folgende Tabelle überträgt diese Unterscheidung auf Familienreisen. Die letzte Spalte erläutert die Bedingungen, die ein einfaches Ja oder Nein auslassen würde.
 
-![Drei Reisearten für US-Staatsbürger: Internationale Flüge erfordern ein Reisepassheft; für US-Inlandsflüge eignet sich jedes der beiden Dokumente als Ausweis; eine Reisepasskarte kann für berechtigte US-Wiedereinreiserouten auf dem Land- oder Seeweg gültig sein.](/blog/passport-card-vs-book/journey-guide-de.jpg)Für US-Staatsbürger. Vergleichen Sie jede Teilstrecke der Reise mit der ausführlichen Tabelle, einschließlich Routenbegrenzungen, Kreuzfahrtausnahmen und Bestimmungen für Kinder.
+![Drei Reisearten für US-Staatsbürger: Internationale Flüge erfordern ein Reisepassheft; für US-Inlandsflüge eignet sich jedes der beiden Dokumente als Ausweis; eine Reisepasskarte kann für berechtigte US-Wiedereinreiserouten auf dem Land- oder Seeweg gültig sein.](https://traveldocumentvault.com/blog/passport-card-vs-book/journey-guide-de.jpg)Für US-Staatsbürger. Vergleichen Sie jede Teilstrecke der Reise mit der ausführlichen Tabelle, einschließlich Routenbegrenzungen, Kreuzfahrtausnahmen und Bestimmungen für Kinder.
 
 | Ihre Reise | Reisepassheft | Reisepasskarte | Was Sie prüfen sollten |
 |---|---|---|---|
@@ -71,7 +73,7 @@ Denken Sie an einen Haushalt, in dem ein Elternteil regelmäßig mit dem Auto ü
 
 Prüfen Sie vor der Antragstellung die aktuellen Antragsrichtlinien und Gebühren des US-Außenministeriums. Gehen Sie insbesondere nicht davon aus, dass der Antrag für ein Kind dem Verlängerungsverfahren für Erwachsene folgt; richten Sie sich nach den Vorgaben für das Alter und die Umstände des jeweiligen Kindes.
 
-Wenn das Dokument eines Kindes ersetzt werden muss, erklärt mein Ratgeber zu [US-Reisepassanträgen für Kinder unter 16 Jahren](/de/blog/us-child-passport-renewal-under-16/) diesen gesonderten Ablauf. Wenn ein Elternteil mit Kindern reist, ist der [Ratgeber zur Reisevollmacht für Kinder](/de/blog/child-travel-consent-letter/) ein weiterer nützlicher Teil der Vorbereitung.
+Wenn das Dokument eines Kindes ersetzt werden muss, erklärt mein Ratgeber zu [US-Reisepassanträgen für Kinder unter 16 Jahren](https://traveldocumentvault.com/de/blog/us-child-passport-renewal-under-16/) diesen gesonderten Ablauf. Wenn ein Elternteil mit Kindern reist, ist der [Ratgeber zur Reisevollmacht für Kinder](https://traveldocumentvault.com/de/blog/child-travel-consent-letter/) ein weiterer nützlicher Teil der Vorbereitung.
 
 ## Erstellen Sie eine Dokumentenliste für jede reisende Person
 
@@ -89,9 +91,9 @@ Sobald die Dokumente zur Route passen, verstauen Sie sie so, dass Sie bei der je
 
 Das US-Außenministerium empfiehlt vor einer Kreuzfahrt getrennte Passkopien sowie ein auf dem Smartphone gespeichertes Foto. Solche Kopien können helfen, wenn ein Dokument verloren geht; sie ersetzen für die Reise jedoch weder ein physisches Reisepassheft noch eine physische Reisepasskarte. Bestimmte US-Einreiseausnahmen können gesondert Kopien bestimmter Staatsbürgerschaftsdokumente akzeptieren – das ist jedoch eine andere Regelung als das Reisen mit einem Pass-Scan.
 
-Wenn Sie [Travel Document Vault](/de/) für Dokumentendaten und Ablaufdaten nutzen, halten Sie diese Einträge neben der Liste Ihrer Familie bereit. Führen Sie die für Ihre Reise erforderlichen physischen Dokumente mit und bewahren Sie Sicherheitskopien getrennt davon auf.
+Wenn Sie [Travel Document Vault](https://traveldocumentvault.com/de/) für Dokumentendaten und Ablaufdaten nutzen, halten Sie diese Einträge neben der Liste Ihrer Familie bereit. Führen Sie die für Ihre Reise erforderlichen physischen Dokumente mit und bewahren Sie Sicherheitskopien getrennt davon auf.
 
-Unsere Ratgeber zu [digitalen Passkopien](/de/blog/digital-passport-copy-valid/) und [der Passverwaltung für Familien](/de/blog/family-passport-management/) behandeln diesen Teil ausführlicher. Beginnen Sie für diese Entscheidung mit einer Aufgabe: Notieren Sie jede Teilstrecke der Reise für jede Person und wählen Sie dann die Dokumente, die diese abdecken.
+Unsere Ratgeber zu [digitalen Passkopien](https://traveldocumentvault.com/de/blog/digital-passport-copy-valid/) und [der Passverwaltung für Familien](https://traveldocumentvault.com/de/blog/family-passport-management/) behandeln diesen Teil ausführlicher. Beginnen Sie für diese Entscheidung mit einer Aufgabe: Notieren Sie jede Teilstrecke der Reise für jede Person und wählen Sie dann die Dokumente, die diese abdecken.
 
 ## Häufig gestellte Fragen
 
@@ -124,6 +126,6 @@ Offizielle Quellen
 
 ## Ähnliche Artikel
 
-[Familienreisen7 Min. Lesezeit · Juli 2026Passverwaltung für Familien: Mehrere Reisepässe sicher aufbewahren](/de/blog/family-passport-management/)
+[Familienreisen7 Min. Lesezeit · Juli 2026Passverwaltung für Familien: Mehrere Reisepässe sicher aufbewahren](https://traveldocumentvault.com/de/blog/family-passport-management/)
 
-[Passregeln3. November 2026Kann man den US-Reisepass eines Kindes verlängern? Nein, Sie beantragen ihn neu](/de/blog/us-child-passport-renewal-under-16/)
+[Passregeln3. November 2026Kann man den US-Reisepass eines Kindes verlängern? Nein, Sie beantragen ihn neu](https://traveldocumentvault.com/de/blog/us-child-passport-renewal-under-16/)

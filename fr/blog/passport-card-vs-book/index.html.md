@@ -1,5 +1,7 @@
 # Carte de passeport ou livret de passeport américain : lequel faut-il à votre famille ? | Travel Document Vault
 
+Source: https://traveldocumentvault.com/fr/blog/passport-card-vs-book/
+
 ---
 
 **Prendre l’avion pour l’étranger impose un livret de passeport.** Une carte de passeport américaine n’est pas valable pour les vols internationaux.
@@ -10,7 +12,7 @@
 - **Les règles de croisière nécessitent une vérification séparée.** Une croisière en boucle fermée admissible bénéficie d’exceptions pour l’entrée aux États-Unis, mais la compagnie de croisière ou la destination peuvent exiger un livret.
 - **Choisissez pour chaque personne et chaque étape.** Les enfants bénéficient d’exceptions particulières. Les copies de passeport ne remplacent ni un livret ni une carte ; les règles acceptant des copies de certains justificatifs de citoyenneté sont distinctes.
 
-![Aquarelle pâle d’un parent et d’un enfant comparant un livret de passeport et une carte au format portefeuille.](/blog/passport-card-vs-book/cover.jpg)
+![Aquarelle pâle d’un parent et d’un enfant comparant un livret de passeport et une carte au format portefeuille.](https://traveldocumentvault.com/blog/passport-card-vs-book/cover.jpg)
 
 Choisissez en fonction du voyage que vous allez réellement effectuer, retour compris. Une famille qui se rend au Canada en voiture n’a pas les mêmes décisions à prendre qu’une famille qui prend l’avion vers l’étranger ou qui embarque pour une croisière.
 
@@ -18,7 +20,7 @@ Choisissez en fonction du voyage que vous allez réellement effectuer, retour co
 
 Le [comparatif du département d’État américain](https://travel.state.gov/en/passports/apply/help/passport-card-vs-book.html) établit clairement la distinction principale : les livrets couvrent les voyages internationaux par avion, par voie terrestre et par mer ; les cartes ont un rôle plus limité. Le tableau ci-dessous applique cette distinction aux trajets en famille. Sa dernière colonne précise les conditions qu’un simple oui ou non laisserait de côté.
 
-![Trois types de trajets pour les citoyens américains : les vols internationaux exigent un livret de passeport ; les deux documents servent de pièce d’identité pour les vols intérieurs aux États-Unis ; une carte de passeport peut être valable pour les trajets admissibles de retour aux États-Unis par voie terrestre ou maritime.](/blog/passport-card-vs-book/journey-guide-fr.jpg)Pour les citoyens américains. Comparez chaque étape du trajet avec le tableau détaillé, y compris les limites d’itinéraire, les exceptions liées aux croisières et les dispositions relatives aux enfants.
+![Trois types de trajets pour les citoyens américains : les vols internationaux exigent un livret de passeport ; les deux documents servent de pièce d’identité pour les vols intérieurs aux États-Unis ; une carte de passeport peut être valable pour les trajets admissibles de retour aux États-Unis par voie terrestre ou maritime.](https://traveldocumentvault.com/blog/passport-card-vs-book/journey-guide-fr.jpg)Pour les citoyens américains. Comparez chaque étape du trajet avec le tableau détaillé, y compris les limites d’itinéraire, les exceptions liées aux croisières et les dispositions relatives aux enfants.
 
 | Votre trajet | Livret de passeport | Carte de passeport | Points à vérifier |
 |---|---|---|---|
@@ -71,7 +73,7 @@ Prenons un foyer où l’un des parents traverse régulièrement la frontière c
 
 Consultez les consignes et les frais en vigueur du département d’État avant de déposer une demande. En particulier, ne partez pas du principe que la demande d’un enfant suit la procédure de renouvellement d’un adulte ; appliquez les consignes correspondant à l’âge et à la situation de cet enfant.
 
-Si le document d’un enfant doit être remplacé, mon guide sur [les demandes de passeport américain pour les enfants de moins de 16 ans](/fr/blog/us-child-passport-renewal-under-16/) explique cette démarche distincte. Lorsqu’un seul parent voyage avec des enfants, le [guide sur l’autorisation de voyage pour enfant](/fr/blog/child-travel-consent-letter/) constitue un autre élément utile de la préparation.
+Si le document d’un enfant doit être remplacé, mon guide sur [les demandes de passeport américain pour les enfants de moins de 16 ans](https://traveldocumentvault.com/fr/blog/us-child-passport-renewal-under-16/) explique cette démarche distincte. Lorsqu’un seul parent voyage avec des enfants, le [guide sur l’autorisation de voyage pour enfant](https://traveldocumentvault.com/fr/blog/child-travel-consent-letter/) constitue un autre élément utile de la préparation.
 
 ## Établissez une liste de documents pour chaque voyageur
 
@@ -89,9 +91,9 @@ Une fois les documents adaptés à l’itinéraire, rangez-les à portée de mai
 
 Le département d’État recommande d’emporter des copies de passeport séparées et une photo enregistrée sur le téléphone avant une croisière. Ces copies peuvent aider en cas de perte d’un document ; elles ne remplacent pas un livret ou une carte de passeport physique pour voyager. Certaines exceptions précises pour l’entrée aux États-Unis peuvent accepter séparément des copies de certains documents de citoyenneté, ce qui relève d’une règle différente de celle consistant à voyager avec un scan de passeport.
 
-Si vous utilisez [Travel Document Vault](/fr/) pour enregistrer vos fiches de documents et vos dates d’expiration, conservez ces informations en complément de la liste familiale. Emportez les documents physiques exigés pour votre trajet, avec des copies de secours rangées séparément.
+Si vous utilisez [Travel Document Vault](https://traveldocumentvault.com/fr/) pour enregistrer vos fiches de documents et vos dates d’expiration, conservez ces informations en complément de la liste familiale. Emportez les documents physiques exigés pour votre trajet, avec des copies de secours rangées séparément.
 
-Nos guides sur [les copies numériques de passeport](/fr/blog/digital-passport-copy-valid/) et [la gestion des passeports familiaux](/fr/blog/family-passport-management/) détaillent ce point. Pour cette décision, commencez par une seule tâche : notez chaque étape du voyage pour chaque personne, puis choisissez les documents qui la couvrent.
+Nos guides sur [les copies numériques de passeport](https://traveldocumentvault.com/fr/blog/digital-passport-copy-valid/) et [la gestion des passeports familiaux](https://traveldocumentvault.com/fr/blog/family-passport-management/) détaillent ce point. Pour cette décision, commencez par une seule tâche : notez chaque étape du voyage pour chaque personne, puis choisissez les documents qui la couvrent.
 
 ## Questions fréquentes
 
@@ -124,6 +126,6 @@ Sources officielles
 
 ## Articles associés
 
-[Voyage en famille7 min de lecture · juillet 2026Gestion des passeports familiaux : conserver plusieurs passeports en sécurité](/fr/blog/family-passport-management/)
+[Voyage en famille7 min de lecture · juillet 2026Gestion des passeports familiaux : conserver plusieurs passeports en sécurité](https://traveldocumentvault.com/fr/blog/family-passport-management/)
 
-[Règles de passeport3 novembre 2026Peut-on renouveler le passeport américain d’un enfant ? Non, il faut refaire une demande](/fr/blog/us-child-passport-renewal-under-16/)
+[Règles de passeport3 novembre 2026Peut-on renouveler le passeport américain d’un enfant ? Non, il faut refaire une demande](https://traveldocumentvault.com/fr/blog/us-child-passport-renewal-under-16/)

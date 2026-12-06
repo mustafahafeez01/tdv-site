@@ -2,6 +2,8 @@
 
 > Flight delayed or cancelled over the festive period? Save the paperwork you'll need for a claim and know what to ask for at the gate.
 
+Source: https://traveldocumentvault.com/blog/festive-flight-delay-documents/
+
 ---
 
 **Save the basics before you leave home.** Keep booking references, flight numbers, passenger names, and your insurance policy helpline readable offline on your phone, and leave a copy of your insurance information with someone you trust.
@@ -12,7 +14,7 @@
 - **Ask the airline about assistance before spending.** If you pay for meals or a hotel while waiting, keep itemised receipts rather than summary card slips, and never assume reimbursement is guaranteed.
 - **Keep airline and insurer paperwork together.** Route rules govern what a carrier may owe, while your policy wording governs an insurance claim, and a clear timeline can help with either request.
 
-![Pale watercolour of a parent and child seen from behind at a snowy airport window, holding travel booklets with a gold star luggage tag.](/blog/festive-flight-delay-documents/cover.jpg)
+![Pale watercolour of a parent and child seen from behind at a snowy airport window, holding travel booklets with a gold star luggage tag.](https://traveldocumentvault.com/blog/festive-flight-delay-documents/cover.jpg)
 
 When a cancellation lands while you are juggling snacks and tired children, save the original flight details before you move on to rebooking. Keep the first notice and the new itinerary together so you can show what changed.
 
@@ -24,7 +26,7 @@ Save the essential documents before you pack. The hallway is a better place to s
 
 Pull four core items into one place on your phone before you pack so either parent can reach them without a signal. Start with your original booking confirmation and its booking reference, then add every flight number and passenger name on the itinerary. Finish with your travel insurance policy number, the claims helpline, and the airline's customer-support number.
 
-Separately, [Global Affairs Canada's travel insurance guidance](https://travel.gc.ca/travelling/documents/travel-insurance?wbdisable=true) recommends reading the terms of your policy, carrying your insurance information with you, and leaving a copy with a friend or relative at home. If you are deciding whether to carry paper copies of your policy alongside digital files, our guide on [printing and storing travel insurance documents](/blog/travel-insurance-documents/) covers that decision in full.
+Separately, [Global Affairs Canada's travel insurance guidance](https://travel.gc.ca/travelling/documents/travel-insurance?wbdisable=true) recommends reading the terms of your policy, carrying your insurance information with you, and leaving a copy with a friend or relative at home. If you are deciding whether to carry paper copies of your policy alongside digital files, our guide on [printing and storing travel insurance documents](https://traveldocumentvault.com/blog/travel-insurance-documents/) covers that decision in full.
 
 Take two minutes to check that the other adult travelling with you also has the booking reference and policy number saved on their phone. A second copy helps if one phone runs out of charge or you split up at the terminal. It also helps if one parent is looking after the children while the other stands at the desk.
 
@@ -34,9 +36,9 @@ A booking confirmation in an inbox is easy to find at home. Try finding it once 
 
 The evening before you fly, switch on aeroplane mode and check that Wi-Fi is off. Open your itinerary and insurance details, then leave them saved somewhere you can find again.
 
-You can save a copy of your airline ticket and your travel insurance details in [Travel Document Vault](/features/) and check that they open offline before you leave home.
+You can save a copy of your airline ticket and your travel insurance details in [Travel Document Vault](https://traveldocumentvault.com/features/) and check that they open offline before you leave home.
 
-![An illustrated family in a snowy airport with a gold star luggage tag](/blog/festive-flight-delay-documents/short-poster.jpg) What to save if your flight is disrupted. The voices are AI-generated. YouTube loads only when you press play and may set cookies.
+![An illustrated family in a snowy airport with a gold star luggage tag](https://traveldocumentvault.com/blog/festive-flight-delay-documents/short-poster.jpg) What to save if your flight is disrupted. The voices are AI-generated. YouTube loads only when you press play and may set cookies.
 
 If a file refuses to open, download it to a local folder and try again. A printed summary sheet in your hand luggage works too. Name the folder after the trip so every new screenshot or receipt has somewhere to go.
 
@@ -101,7 +103,7 @@ Check the rules for where you are flying and who operates the flight. Official s
 
 Check your policy wording before you submit anything, and keep your original booking reference, written airline confirmation, replacement itinerary, and itemised receipts in one clean bundle so you can answer follow-up questions quickly.
 
-Keeping your family's core travel records organised ahead of time helps too. Our guides on [managing family passports](/blog/family-passport-management/) and [what digital passport copies can and cannot replace](/blog/digital-passport-copy-valid/) cover how to structure those backups separately from your trip receipts. At the gate, save the airline's notice with the original booking while both are easy to find.
+Keeping your family's core travel records organised ahead of time helps too. Our guides on [managing family passports](https://traveldocumentvault.com/blog/family-passport-management/) and [what digital passport copies can and cannot replace](https://traveldocumentvault.com/blog/digital-passport-copy-valid/) cover how to structure those backups separately from your trip receipts. At the gate, save the airline's notice with the original booking while both are easy to find.
 
 ## Frequently Asked Questions
 
@@ -135,6 +137,6 @@ Official sources
 
 ## Related Articles
 
-[Travel PrepAugust 3, 2026 · 9 min readDo You Need to Print Travel Insurance Documents?](/blog/travel-insurance-documents/)
+[Travel PrepAugust 3, 2026 · 9 min readDo You Need to Print Travel Insurance Documents?](https://traveldocumentvault.com/blog/travel-insurance-documents/)
 
-[Family TravelJuly 16, 2026 · 7 min readFamily Passport Management: Store Multiple Passports Safely](/blog/family-passport-management/)
+[Family TravelJuly 16, 2026 · 7 min readFamily Passport Management: Store Multiple Passports Safely](https://traveldocumentvault.com/blog/family-passport-management/)

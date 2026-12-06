@@ -2,6 +2,8 @@
 
 > Försenat eller inställt flyg under helgerna? Se vilka underlag du ska spara för ett ersättningskrav och vad du kan be om vid gaten.
 
+Source: https://traveldocumentvault.com/sv/blog/festive-flight-delay-documents/
+
 ---
 
 **Spara det viktigaste innan du åker hemifrån.** Se till att bokningsreferenser, flygnummer, passagerarnas namn och försäkringsbolagets hjälpnummer går att läsa i mobilen utan uppkoppling. Lämna en kopia av försäkringsuppgifterna till någon du litar på.
@@ -12,7 +14,7 @@
 - **Fråga flygbolaget vilken hjälp det erbjuder innan du betalar.** Betalar du för mat eller hotell under väntan, spara specificerade kvitton. Ett kortkvitto visar bara totalsumman. Räkna aldrig med att du får pengarna tillbaka.
 - **Samla underlagen till flygbolaget och försäkringsbolaget på samma ställe.** Reglerna för din flygresa avgör vad flygbolaget kan vara skyldigt att göra. Försäkringsvillkoren avgör vad din försäkring täcker. En tydlig tidslinje underlättar båda ärendena.
 
-![Ljus akvarell av en förälder och ett barn, sedda bakifrån vid ett flygplatsfönster med snö utanför. De håller resehandlingar med en guldstjärna som bagagebricka.](/blog/festive-flight-delay-documents/cover.jpg)
+![Ljus akvarell av en förälder och ett barn, sedda bakifrån vid ett flygplatsfönster med snö utanför. De håller resehandlingar med en guldstjärna som bagagebricka.](https://traveldocumentvault.com/blog/festive-flight-delay-documents/cover.jpg)
 
 När ett flyg ställs in mitt bland mellanmål och trötta barn, spara de ursprungliga flyguppgifterna innan du bokar om. Behåll det första meddelandet och den nya resplanen tillsammans så att du kan visa vad som ändrades.
 
@@ -24,7 +26,7 @@ Spara de viktigaste handlingarna innan du packar. Det är lättare att leta upp 
 
 Samla uppgifterna på ett ställe i mobilen innan du packar, så att båda föräldrarna kan komma åt dem utan täckning. Börja med den ursprungliga bokningsbekräftelsen och bokningsreferensen. Lägg sedan till alla flygnummer och passagerarnamn i resplanen. Spara också reseförsäkringens försäkringsnummer, telefonnumret för skadeärenden och numret till flygbolagets kundtjänst.
 
-I sina [råd om reseförsäkring](https://travel.gc.ca/travelling/documents/travel-insurance?wbdisable=true) rekommenderar Global Affairs Canada att du läser försäkringsvillkoren, tar med försäkringsuppgifterna och lämnar en kopia hemma hos en vän eller släkting. Undrar du om du behöver papperskopior utöver de digitala filerna? Vi går igenom det i vår guide till [att skriva ut och spara reseförsäkringshandlingar](/sv/blog/travel-insurance-documents/).
+I sina [råd om reseförsäkring](https://travel.gc.ca/travelling/documents/travel-insurance?wbdisable=true) rekommenderar Global Affairs Canada att du läser försäkringsvillkoren, tar med försäkringsuppgifterna och lämnar en kopia hemma hos en vän eller släkting. Undrar du om du behöver papperskopior utöver de digitala filerna? Vi går igenom det i vår guide till [att skriva ut och spara reseförsäkringshandlingar](https://traveldocumentvault.com/sv/blog/travel-insurance-documents/).
 
 Ägna två minuter åt att kontrollera att den andra vuxna på resan också har sparat bokningsreferensen och försäkringsnumret i sin mobil. En extra kopia är bra om en mobil laddar ur eller om ni behöver gå åt olika håll på terminalen. Då kan den ena ta hand om barnen medan den andra pratar med personalen vid disken.
 
@@ -97,7 +99,7 @@ Kontrollera vad som gäller för din flygresa och vilket flygbolag som utför de
 
 Läs försäkringsvillkoren innan du skickar in något. Samla bokningsreferensen, flygbolagets skriftliga bekräftelse, den nya resplanen och de specificerade kvittona så att du snabbt kan svara på eventuella följdfrågor.
 
-Det hjälper också att ordna familjens viktigaste resehandlingar i god tid. I guiderna om [att hålla ordning på familjens pass](/sv/blog/family-passport-management/) och [vad digitala passkopior kan och inte kan ersätta](/sv/blog/digital-passport-copy-valid/) kan du läsa om hur du sparar de kopiorna separat från resekvittona. Vid gaten, spara flygbolagets meddelande ihop med den ursprungliga bokningen medan båda är lätta att hitta.
+Det hjälper också att ordna familjens viktigaste resehandlingar i god tid. I guiderna om [att hålla ordning på familjens pass](https://traveldocumentvault.com/sv/blog/family-passport-management/) och [vad digitala passkopior kan och inte kan ersätta](https://traveldocumentvault.com/sv/blog/digital-passport-copy-valid/) kan du läsa om hur du sparar de kopiorna separat från resekvittona. Vid gaten, spara flygbolagets meddelande ihop med den ursprungliga bokningen medan båda är lätta att hitta.
 
 ## Vanliga frågor
 
@@ -131,6 +133,6 @@ Officiella källor
 
 ## Relaterade artiklar
 
-[Reseförberedelser3 augusti 2026 · 9 min läsningFörsäkringsdokument för resor: Vad du ska spara före avresa](/sv/blog/travel-insurance-documents/)
+[Reseförberedelser3 augusti 2026 · 9 min läsningFörsäkringsdokument för resor: Vad du ska spara före avresa](https://traveldocumentvault.com/sv/blog/travel-insurance-documents/)
 
-[Familjeresor16 juli 2026 · 7 min läsningFamiljepasshantering: Förvara flera familjepass på ett säkert sätt](/sv/blog/family-passport-management/)
+[Familjeresor16 juli 2026 · 7 min läsningFamiljepasshantering: Förvara flera familjepass på ett säkert sätt](https://traveldocumentvault.com/sv/blog/family-passport-management/)

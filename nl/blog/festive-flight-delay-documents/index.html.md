@@ -2,6 +2,8 @@
 
 > Vlucht vertraagd of geannuleerd rond de feestdagen? Lees welke bewijsstukken je nodig hebt voor een claim en wat je bij de gate kunt vragen.
 
+Source: https://traveldocumentvault.com/nl/blog/festive-flight-delay-documents/
+
 ---
 
 **Sla de belangrijkste gegevens op voordat je vertrekt.** Zorg dat je boekingscodes, vluchtnummers, namen van passagiers en het hulpnummer van je reisverzekeraar ook offline kunt lezen. Laat een kopie van je verzekeringsgegevens achter bij iemand die je vertrouwt.
@@ -12,7 +14,7 @@
 - **Vraag de luchtvaartmaatschappij om hulp voordat je geld uitgeeft.** Betaal je tijdens het wachten voor eten of een hotel? Bewaar gespecificeerde bonnetjes. Op een betaalbewijs van de kaartautomaat staat alleen het totaal. Ga er nooit van uit dat je de kosten terugkrijgt.
 - **Bewaar de stukken voor de luchtvaartmaatschappij en de verzekeraar bij elkaar.** De regels voor jouw vlucht bepalen wat de maatschappij eventueel moet bieden. Je polisvoorwaarden bepalen wat de verzekering dekt. Een duidelijk overzicht van wat er wanneer is gebeurd kan in beide gevallen helpen.
 
-![Lichte aquarel van een ouder en een kind, op de rug gezien bij een luchthavenraam met sneeuw buiten. Ze houden reisdocumenten vast met een bagagelabel in de vorm van een gouden ster.](/blog/festive-flight-delay-documents/cover.jpg)
+![Lichte aquarel van een ouder en een kind, op de rug gezien bij een luchthavenraam met sneeuw buiten. Ze houden reisdocumenten vast met een bagagelabel in de vorm van een gouden ster.](https://traveldocumentvault.com/blog/festive-flight-delay-documents/cover.jpg)
 
 Komt de annulering binnen terwijl je druk bent met tussendoortjes en vermoeide kinderen, bewaar dan de oorspronkelijke vluchtgegevens voordat je omboekt. Houd het eerste bericht en het nieuwe reisschema bij elkaar om te laten zien wat er veranderde.
 
@@ -24,7 +26,7 @@ Sla de belangrijkste documenten op voordat je inpakt. In de gang thuis vind je d
 
 Zet de belangrijkste gegevens bij elkaar op je telefoon voordat je inpakt, zodat beide ouders erbij kunnen, ook zonder bereik. Begin met de oorspronkelijke bevestiging en de boekingscode. Voeg de vluchtnummers en passagiersnamen uit het reisschema toe. Bewaar ook je polisnummer, het telefoonnummer voor schademeldingen en het nummer van de klantenservice van de luchtvaartmaatschappij.
 
-In het [advies over reisverzekeringen](https://travel.gc.ca/travelling/documents/travel-insurance?wbdisable=true) raadt Global Affairs Canada aan je polisvoorwaarden door te nemen, je verzekeringsgegevens mee te nemen en een kopie achter te laten bij een vriend of familielid. Twijfel je of je naast de digitale bestanden een papieren exemplaar moet meenemen? In onze gids over [het afdrukken en bewaren van reisverzekeringsdocumenten](/nl/blog/travel-insurance-documents/) lees je hoe je die keuze maakt.
+In het [advies over reisverzekeringen](https://travel.gc.ca/travelling/documents/travel-insurance?wbdisable=true) raadt Global Affairs Canada aan je polisvoorwaarden door te nemen, je verzekeringsgegevens mee te nemen en een kopie achter te laten bij een vriend of familielid. Twijfel je of je naast de digitale bestanden een papieren exemplaar moet meenemen? In onze gids over [het afdrukken en bewaren van reisverzekeringsdocumenten](https://traveldocumentvault.com/nl/blog/travel-insurance-documents/) lees je hoe je die keuze maakt.
 
 Neem twee minuten om te controleren of de andere volwassene op reis de boekingscode en het polisnummer ook heeft opgeslagen. Een extra kopie helpt als een telefoon leeg is of als jullie op de luchthaven even uit elkaar gaan. Ook handig als de een bij de kinderen blijft terwijl de ander aan de balie staat.
 
@@ -97,7 +99,7 @@ Controleer de regels voor jouw route en voor de maatschappij die de vlucht uitvo
 
 Lees je polis voordat je stukken indient. Bewaar de oorspronkelijke boekingscode, de schriftelijke bevestiging van de luchtvaartmaatschappij, het nieuwe reisschema en de gespecificeerde bonnen bij elkaar, zodat je snel kunt reageren op vervolgvragen.
 
-Het helpt ook om de belangrijkste reisdocumenten van het gezin op tijd te ordenen. In onze gidsen over [het beheren van paspoorten van het gezin](/nl/blog/family-passport-management/) en [wat je wel en niet met digitale paspoortkopieën kunt aantonen](/nl/blog/digital-passport-copy-valid/) lees je hoe je die kopieën apart bewaart van je reisbonnetjes. Sla bij de gate het bericht van de luchtvaartmaatschappij en de oorspronkelijke boeking samen op terwijl je beide nog makkelijk vindt.
+Het helpt ook om de belangrijkste reisdocumenten van het gezin op tijd te ordenen. In onze gidsen over [het beheren van paspoorten van het gezin](https://traveldocumentvault.com/nl/blog/family-passport-management/) en [wat je wel en niet met digitale paspoortkopieën kunt aantonen](https://traveldocumentvault.com/nl/blog/digital-passport-copy-valid/) lees je hoe je die kopieën apart bewaart van je reisbonnetjes. Sla bij de gate het bericht van de luchtvaartmaatschappij en de oorspronkelijke boeking samen op terwijl je beide nog makkelijk vindt.
 
 ## Veelgestelde vragen
 
@@ -131,6 +133,6 @@ Officiële bronnen
 
 ## Gerelateerde artikelen
 
-[Reisvoorbereiding3 augustus 2026 · 9 min leestijdVerzekeringsdocumenten voor reizen: Wat je moet opslaan voordat je vertrekt](/nl/blog/travel-insurance-documents/)
+[Reisvoorbereiding3 augustus 2026 · 9 min leestijdVerzekeringsdocumenten voor reizen: Wat je moet opslaan voordat je vertrekt](https://traveldocumentvault.com/nl/blog/travel-insurance-documents/)
 
-[Gezinsreizen16 juli 2026 · 7 min leestijdBeheer van familiepaspoorten: Bewaar meerdere paspoorten veilig](/nl/blog/family-passport-management/)
+[Gezinsreizen16 juli 2026 · 7 min leestijdBeheer van familiepaspoorten: Bewaar meerdere paspoorten veilig](https://traveldocumentvault.com/nl/blog/family-passport-management/)

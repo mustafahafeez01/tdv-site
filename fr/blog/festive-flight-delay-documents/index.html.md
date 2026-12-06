@@ -2,6 +2,8 @@
 
 > Vol retardé ou annulé pendant les fêtes ? Découvrez quels justificatifs garder pour une réclamation et quoi demander à la compagnie à la porte.
 
+Source: https://traveldocumentvault.com/fr/blog/festive-flight-delay-documents/
+
 ---
 
 **Enregistrez l’essentiel avant de quitter la maison.** Assurez-vous de pouvoir consulter hors ligne les références de réservation, les numéros de vol, les noms des passagers et le numéro d’assistance de votre assureur. Laissez aussi une copie des informations d’assurance à une personne de confiance.
@@ -12,7 +14,7 @@
 - **Demandez à la compagnie quelle aide elle propose avant de dépenser.** Si vous payez des repas ou un hôtel pendant l’attente, gardez les reçus détaillés plutôt que les seuls tickets de carte bancaire. Ne partez jamais du principe que vous serez remboursé.
 - **Regroupez les documents de la compagnie et de l’assureur.** Les règles applicables au trajet déterminent ce que la compagnie peut vous devoir, et les conditions du contrat régissent la demande auprès de l’assureur. Une chronologie claire est utile dans les deux cas.
 
-![Aquarelle aux tons pâles représentant un parent et son enfant de dos, devant une baie vitrée donnant sur un aéroport enneigé, avec des livrets de voyage et une étiquette de bagage en forme d’étoile dorée.](/blog/festive-flight-delay-documents/cover.jpg)
+![Aquarelle aux tons pâles représentant un parent et son enfant de dos, devant une baie vitrée donnant sur un aéroport enneigé, avec des livrets de voyage et une étiquette de bagage en forme d’étoile dorée.](https://traveldocumentvault.com/blog/festive-flight-delay-documents/cover.jpg)
 
 Si votre vol est annulé alors que vous jonglez avec le goûter et des enfants fatigués, sauvegardez les informations du vol initial avant de vous occuper du nouveau vol. Gardez ensemble la première notification et le nouvel itinéraire pour pouvoir montrer ce qui a changé.
 
@@ -24,7 +26,7 @@ Enregistrez vos documents essentiels avant de faire les valises. Mieux vaut retr
 
 Regroupez quatre éléments sur votre téléphone avant de faire vos bagages, pour que les deux parents puissent les consulter sans réseau. Enregistrez la confirmation initiale et sa référence, puis l’itinéraire avec tous les numéros de vol et les noms des passagers. Ajoutez le numéro de votre contrat d’assurance voyage et le contact du service des sinistres, ainsi que le numéro du service client de la compagnie.
 
-[Affaires mondiales Canada recommande également](https://travel.gc.ca/travelling/documents/travel-insurance?wbdisable=true) de lire les conditions de votre contrat, d’emporter les informations d’assurance et d’en laisser une copie à un proche. Vous hésitez à emporter une version papier en plus des fichiers numériques ? Notre guide explique [comment imprimer et conserver les documents d’assurance voyage](/fr/blog/travel-insurance-documents/).
+[Affaires mondiales Canada recommande également](https://travel.gc.ca/travelling/documents/travel-insurance?wbdisable=true) de lire les conditions de votre contrat, d’emporter les informations d’assurance et d’en laisser une copie à un proche. Vous hésitez à emporter une version papier en plus des fichiers numériques ? Notre guide explique [comment imprimer et conserver les documents d’assurance voyage](https://traveldocumentvault.com/fr/blog/travel-insurance-documents/).
 
 Prenez deux minutes pour vérifier que l’autre adulte qui voyage avec vous a également enregistré la référence de réservation et le numéro de contrat sur son téléphone. Une seconde copie est utile si un téléphone se décharge ou si vous vous séparez dans le terminal. Elle sert aussi si un parent garde les enfants pendant que l’autre fait la queue au comptoir.
 
@@ -97,7 +99,7 @@ Vérifiez les règles selon la destination et la compagnie qui assure le vol. Pa
 
 Avant d’envoyer quoi que ce soit, vérifiez les conditions de votre contrat. Regroupez la référence initiale, la confirmation écrite de la compagnie, le nouvel itinéraire et les reçus détaillés pour pouvoir répondre rapidement aux demandes de précisions.
 
-Organiser à l’avance les documents de voyage essentiels de la famille est aussi utile. Nos guides sur [la gestion des passeports de la famille](/fr/blog/family-passport-management/) et [ce que les copies numériques de passeport peuvent ou non remplacer](/fr/blog/digital-passport-copy-valid/) expliquent comment séparer ces copies des reçus de voyage. À la porte d’embarquement, enregistrez la notification de la compagnie avec la réservation initiale tant que vous retrouvez les deux facilement.
+Organiser à l’avance les documents de voyage essentiels de la famille est aussi utile. Nos guides sur [la gestion des passeports de la famille](https://traveldocumentvault.com/fr/blog/family-passport-management/) et [ce que les copies numériques de passeport peuvent ou non remplacer](https://traveldocumentvault.com/fr/blog/digital-passport-copy-valid/) expliquent comment séparer ces copies des reçus de voyage. À la porte d’embarquement, enregistrez la notification de la compagnie avec la réservation initiale tant que vous retrouvez les deux facilement.
 
 ## Questions fréquentes
 
@@ -131,6 +133,6 @@ Sources officielles
 
 ## Articles associés
 
-[Préparation de voyage3 août 2026 · 9 min de lectureDocuments d'assurance voyage : ce qu'il faut sauvegarder avant de partir](/fr/blog/travel-insurance-documents/)
+[Préparation de voyage3 août 2026 · 9 min de lectureDocuments d'assurance voyage : ce qu'il faut sauvegarder avant de partir](https://traveldocumentvault.com/fr/blog/travel-insurance-documents/)
 
-[Voyages en famille16 juillet 2026 · 7 min de lectureGestion des passeports familiaux : stocker plusieurs passeports en toute sécurité](/fr/blog/family-passport-management/)
+[Voyages en famille16 juillet 2026 · 7 min de lectureGestion des passeports familiaux : stocker plusieurs passeports en toute sécurité](https://traveldocumentvault.com/fr/blog/family-passport-management/)

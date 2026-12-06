@@ -2,6 +2,8 @@
 
 > Penerbangan tertunda atau dibatalkan saat liburan akhir tahun? Ketahui bukti yang perlu disimpan untuk klaim dan apa yang perlu ditanyakan di gate.
 
+Source: https://traveldocumentvault.com/id/blog/festive-flight-delay-documents/
+
 ---
 
 **Simpan informasi penting sebelum meninggalkan rumah.** Pastikan kode pemesanan, nomor penerbangan, nama penumpang, dan nomor layanan asuransi bisa dibuka di ponsel tanpa internet. Titipkan salinan informasi asuransi kepada orang yang Anda percayai.
@@ -12,7 +14,7 @@
 - **Tanyakan bantuan yang tersedia kepada maskapai sebelum mengeluarkan uang.** Jika Anda membayar makanan atau hotel selama menunggu, simpan kuitansi terperinci, bukan sekadar struk pembayaran kartu. Jangan berasumsi biaya Anda pasti diganti.
 - **Simpan dokumen maskapai dan asuransi di satu tempat.** Kewajiban maskapai bergantung pada aturan yang berlaku untuk rute Anda, sedangkan klaim asuransi mengikuti ketentuan polis. Kronologi yang jelas membantu dalam kedua proses.
 
-![Ilustrasi cat air bernuansa lembut yang memperlihatkan orang tua dan anak dari belakang di depan jendela bandara bersalju. Mereka membawa dokumen perjalanan dengan label bagasi berbentuk bintang emas.](/blog/festive-flight-delay-documents/cover.jpg)
+![Ilustrasi cat air bernuansa lembut yang memperlihatkan orang tua dan anak dari belakang di depan jendela bandara bersalju. Mereka membawa dokumen perjalanan dengan label bagasi berbentuk bintang emas.](https://traveldocumentvault.com/blog/festive-flight-delay-documents/cover.jpg)
 
 Jika kabar pembatalan datang saat Anda sedang membagikan camilan dan menemani anak yang lelah, simpan detail penerbangan awal sebelum mengganti jadwal. Satukan pemberitahuan pertama dan jadwal perjalanan yang baru agar Anda bisa menunjukkan apa yang berubah.
 
@@ -24,7 +26,7 @@ Simpan dokumen penting sebelum berkemas. Mencari kode pemesanan di rumah lebih m
 
 Kumpulkan empat jenis informasi di satu tempat di ponsel sebelum berkemas agar kedua orang tua bisa mengaksesnya tanpa sinyal. Mulai dari konfirmasi dan kode pemesanan awal, lalu simpan semua nomor penerbangan dan nama penumpang dalam jadwal perjalanan. Tambahkan nomor polis asuransi perjalanan dan nomor layanan klaim, serta nomor layanan pelanggan maskapai.
 
-[Panduan asuransi perjalanan Global Affairs Canada](https://travel.gc.ca/travelling/documents/travel-insurance?wbdisable=true) juga menyarankan agar Anda membaca ketentuan polis, membawa informasi asuransi, dan menitipkan salinannya kepada teman atau kerabat di rumah. Jika sedang mempertimbangkan untuk membawa dokumen cetak selain versi digital, lihat panduan kami tentang [mencetak dan menyimpan dokumen asuransi perjalanan](/id/blog/travel-insurance-documents/).
+[Panduan asuransi perjalanan Global Affairs Canada](https://travel.gc.ca/travelling/documents/travel-insurance?wbdisable=true) juga menyarankan agar Anda membaca ketentuan polis, membawa informasi asuransi, dan menitipkan salinannya kepada teman atau kerabat di rumah. Jika sedang mempertimbangkan untuk membawa dokumen cetak selain versi digital, lihat panduan kami tentang [mencetak dan menyimpan dokumen asuransi perjalanan](https://traveldocumentvault.com/id/blog/travel-insurance-documents/).
 
 Luangkan dua menit untuk memastikan orang dewasa lain yang ikut bepergian juga menyimpan kode pemesanan dan nomor polis di ponselnya. Salinan kedua berguna jika baterai salah satu ponsel habis atau Anda terpisah di terminal. Ini juga membantu ketika satu orang tua menjaga anak dan yang lain mengurus penerbangan di konter.
 
@@ -97,7 +99,7 @@ Periksa aturan berdasarkan rute perjalanan dan maskapai yang mengoperasikan pene
 
 Baca polis sebelum mengirimkan klaim. Satukan kode pemesanan awal, konfirmasi tertulis maskapai, jadwal pengganti, dan kuitansi terperinci agar Anda cepat menjawab jika diminta keterangan tambahan.
 
-Menata dokumen perjalanan keluarga sejak awal juga membantu. Panduan kami tentang [mengelola paspor keluarga](/id/blog/family-passport-management/) dan [kapan salinan digital paspor bisa dan tidak bisa digunakan](/id/blog/digital-passport-copy-valid/) menjelaskan cara memisahkan cadangan dokumen dari kuitansi perjalanan. Saat di gerbang, simpan pemberitahuan maskapai bersama pemesanan awal selagi keduanya mudah ditemukan.
+Menata dokumen perjalanan keluarga sejak awal juga membantu. Panduan kami tentang [mengelola paspor keluarga](https://traveldocumentvault.com/id/blog/family-passport-management/) dan [kapan salinan digital paspor bisa dan tidak bisa digunakan](https://traveldocumentvault.com/id/blog/digital-passport-copy-valid/) menjelaskan cara memisahkan cadangan dokumen dari kuitansi perjalanan. Saat di gerbang, simpan pemberitahuan maskapai bersama pemesanan awal selagi keduanya mudah ditemukan.
 
 ## Pertanyaan umum
 
@@ -131,6 +133,6 @@ Sumber resmi
 
 ## Artikel terkait
 
-[Persiapan Perjalanan3 Agustus 2026 · 9 menit bacaDokumen Asuransi Perjalanan: Apa yang Harus Disimpan Sebelum Anda Pergi](/id/blog/travel-insurance-documents/)
+[Persiapan Perjalanan3 Agustus 2026 · 9 menit bacaDokumen Asuransi Perjalanan: Apa yang Harus Disimpan Sebelum Anda Pergi](https://traveldocumentvault.com/id/blog/travel-insurance-documents/)
 
-[Perjalanan Keluarga16 Juli 2026 · 7 mnt bacaManajemen Paspor Keluarga: Simpan Banyak Paspor dengan Aman](/id/blog/family-passport-management/)
+[Perjalanan Keluarga16 Juli 2026 · 7 mnt bacaManajemen Paspor Keluarga: Simpan Banyak Paspor dengan Aman](https://traveldocumentvault.com/id/blog/family-passport-management/)

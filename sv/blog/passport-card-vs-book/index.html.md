@@ -1,5 +1,7 @@
 # Amerikanskt passkort eller passbok: vad behöver din familj? | Travel Document Vault
 
+Source: https://traveldocumentvault.com/sv/blog/passport-card-vs-book/
+
 ---
 
 **Att flyga utomlands kräver en passbok.** Ett amerikanskt passkort är inte giltigt för internationella flygningar.
@@ -10,7 +12,7 @@
 - **Kryssningsregler kräver en separat kontroll.** En kryssning som återvänder till samma hamn (closed-loop) och uppfyller villkoren omfattas av undantag för inresa till USA, men rederiet eller resmålet kan kräva en passbok.
 - **Välj för varje person och varje delsträcka.** Barn har särskilda undantag. Passkopior ersätter inte en passbok eller ett passkort; regler som godtar kopior av specificerade medborgarskapsbevis är separata.
 
-![Ljus akvarell av en förälder och ett barn som jämför en passbok och ett kort i plånboksformat.](/blog/passport-card-vs-book/cover.jpg)
+![Ljus akvarell av en förälder och ett barn som jämför en passbok och ett kort i plånboksformat.](https://traveldocumentvault.com/blog/passport-card-vs-book/cover.jpg)
 
 Välj utifrån den resa ni faktiskt ska göra, inklusive hemresan. En familj som kör bil till Kanada står inför andra beslut än en familj som flyger utomlands eller åker på kryssning.
 
@@ -18,7 +20,7 @@ Välj utifrån den resa ni faktiskt ska göra, inklusive hemresan. En familj som
 
 I [USA:s utrikesdepartements jämförelse](https://travel.state.gov/en/passports/apply/help/passport-card-vs-book.html) framgår huvudskillnaden tydligt: passböcker gäller för internationella resor med flyg, landvägen och sjövägen, medan passkort har en mer begränsad roll. Tabellen nedan tillämpar den skillnaden på familjeresor. Den sista kolumnen förklarar villkoren som ett enkelt ja eller nej skulle missa.
 
-![Tre restyper för amerikanska medborgare: internationella flygningar kräver en passbok; båda handlingarna fungerar som legitimation för inrikesflyg i USA; ett passkort kan vara giltigt för godkända rutter vid återresa till USA land- eller sjövägen.](/blog/passport-card-vs-book/journey-guide-sv.jpg)För amerikanska medborgare. Jämför varje delsträcka av resan med den detaljerade tabellen, inklusive ruttbegränsningar, kryssningsundantag och bestämmelser för barn.
+![Tre restyper för amerikanska medborgare: internationella flygningar kräver en passbok; båda handlingarna fungerar som legitimation för inrikesflyg i USA; ett passkort kan vara giltigt för godkända rutter vid återresa till USA land- eller sjövägen.](https://traveldocumentvault.com/blog/passport-card-vs-book/journey-guide-sv.jpg)För amerikanska medborgare. Jämför varje delsträcka av resan med den detaljerade tabellen, inklusive ruttbegränsningar, kryssningsundantag och bestämmelser för barn.
 
 | Din resa | Passbok | Passkort | Att kontrollera |
 |---|---|---|---|
@@ -71,7 +73,7 @@ Tänk på ett hushåll där en förälder regelbundet kör bil över den kanaden
 
 Kontrollera USA:s utrikesdepartements aktuella ansökningsvägledning och avgifter innan du ansöker. Anta särskilt inte att ett barns ansökan följer förnyelseprocessen för vuxna; använd vägledningen för barnets ålder och situation.
 
-Om ett barns handling behöver ersättas förklarar min guide om [amerikanska passansökningar för barn under 16 år](/sv/blog/us-child-passport-renewal-under-16/) den separata processen. När en förälder reser med barn är vår [guide om resemedgivande för barn](/sv/blog/child-travel-consent-letter/) en annan användbar del av förberedelserna.
+Om ett barns handling behöver ersättas förklarar min guide om [amerikanska passansökningar för barn under 16 år](https://traveldocumentvault.com/sv/blog/us-child-passport-renewal-under-16/) den separata processen. När en förälder reser med barn är vår [guide om resemedgivande för barn](https://traveldocumentvault.com/sv/blog/child-travel-consent-letter/) en annan användbar del av förberedelserna.
 
 ## Gör en dokumentlista för varje resenär
 
@@ -89,9 +91,9 @@ När handlingarna stämmer överens med resrutten lägger du dem där du kommer 
 
 USA:s utrikesdepartement rekommenderar separata passkopior och ett sparat foto i mobilen inför en kryssning. Sådana uppgifter kan vara till hjälp om en handling försvinner; de ersätter inte en fysisk passbok eller ett fysiskt passkort vid resa. Särskilda undantag för inresa till USA kan separat godta kopior av vissa medborgarskapshandlingar, vilket är en annan regel än att resa på en skannad passkopia.
 
-Om du använder [Travel Document Vault](/sv/) för dokumentuppgifter och utgångsdatum bör du ha de uppgifterna vid sidan av familjens lista. Ta med de fysiska handlingar som resan kräver och förvara reservkopior separat.
+Om du använder [Travel Document Vault](https://traveldocumentvault.com/sv/) för dokumentuppgifter och utgångsdatum bör du ha de uppgifterna vid sidan av familjens lista. Ta med de fysiska handlingar som resan kräver och förvara reservkopior separat.
 
-Våra guider om [digitala passkopior](/sv/blog/digital-passport-copy-valid/) och [hantering av familjens pass](/sv/blog/family-passport-management/) tar upp den delen mer i detalj. För det här valet kan du börja med en enda uppgift: skriv ner varje delsträcka av resan för varje person och välj sedan de handlingar som täcker den.
+Våra guider om [digitala passkopior](https://traveldocumentvault.com/sv/blog/digital-passport-copy-valid/) och [hantering av familjens pass](https://traveldocumentvault.com/sv/blog/family-passport-management/) tar upp den delen mer i detalj. För det här valet kan du börja med en enda uppgift: skriv ner varje delsträcka av resan för varje person och välj sedan de handlingar som täcker den.
 
 ## Vanliga frågor
 
@@ -124,6 +126,6 @@ Officiella källor
 
 ## Relaterade artiklar
 
-[Familjeresor7 min läsning · juli 2026Hantering av familjens pass: så förvarar du flera pass säkert](/sv/blog/family-passport-management/)
+[Familjeresor7 min läsning · juli 2026Hantering av familjens pass: så förvarar du flera pass säkert](https://traveldocumentvault.com/sv/blog/family-passport-management/)
 
-[Passregler3 november 2026Kan man förnya ett amerikanskt barnpass? Nej, du ansöker på nytt](/sv/blog/us-child-passport-renewal-under-16/)
+[Passregler3 november 2026Kan man förnya ett amerikanskt barnpass? Nej, du ansöker på nytt](https://traveldocumentvault.com/sv/blog/us-child-passport-renewal-under-16/)
