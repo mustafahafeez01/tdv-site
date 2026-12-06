@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/how-long-is-esta-valid/
 
 ---
 
+**An ESTA is typically valid for two years from approval, or until your passport expires**, whichever comes first.
+
 ## Key Takeaways
 
-- **An ESTA is typically valid for two years from approval, or until your passport expires**, whichever comes first.
 - It only needs to be valid on the day you arrive in the US, and each visit is limited to 90 days or less.
 - It can't be extended, but you can reapply at any time. A new application replaces the old one.
 - A new passport, a new name, a new citizenship or a changed eligibility answer means applying again.

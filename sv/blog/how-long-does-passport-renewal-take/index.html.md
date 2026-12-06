@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/how-long-does-passport-renewal-t
 
 ---
 
+Hur lång tid en förnyelse tar beror på ditt land, din situation och årstiden du ansöker i – det finns ingen enskild siffra som förblir korrekt särskilt länge, så vi har medvetet utelämnat en sådan siffra ur den här guiden.
+
 ## Viktiga punkter
 
-- Hur lång tid en förnyelse tar beror på ditt land, din situation och årstiden du ansöker i – det finns ingen enskild siffra som förblir korrekt särskilt länge, så vi har medvetet utelämnat en sådan siffra ur den här guiden.
 - Standardhandläggning och snabbare tjänster har olika tidsramar. Vilka snabbare alternativ som finns beror på var du ansöker och vilken tjänst du uppfyller kraven för.
 - Ett fåtal situationer bromsar processen tillförlitligt: ett namnbyte, ett första vuxenpass, en ansökan för ett barn, ett förlorat eller skadat pass, extra säkerhetskontroller, högsäsong och att ansöka från utlandet.
 - Det säkraste tillvägagångssättet är att ansöka så snart passets kvarvarande giltighet börjar kännas snålt tilltagen, och räkna bakåt från ditt faktiska resedatum i stället för att gissa.

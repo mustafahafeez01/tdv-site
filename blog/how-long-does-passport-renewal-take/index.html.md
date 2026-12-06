@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/how-long-does-passport-renewal-take
 
 ---
 
+How long renewal takes depends on your country, your situation, and the season you apply in - there's no single figure that stays accurate for long, so I've deliberately left one out of this guide.
+
 ## Key Takeaways
 
-- How long renewal takes depends on your country, your situation, and the season you apply in - there's no single figure that stays accurate for long, so I've deliberately left one out of this guide.
 - Standard processing and faster services have different timetables. Faster routes depend on where you apply and which service you qualify for.
 - A handful of situations reliably slow things down: a name change, a first adult passport, a child's application, a lost or damaged passport, extra security checks, peak season, and applying from abroad.
 - The safest approach is to apply the moment your passport's remaining validity starts to look tight, working backwards from your actual travel date rather than guessing.

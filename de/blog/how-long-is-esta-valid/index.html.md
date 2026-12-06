@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/how-long-is-esta-valid/
 
 ---
 
+**Ein ESTA ist in der Regel zwei Jahre ab der Genehmigung gültig, oder bis der Pass abläuft**, je nachdem, was früher eintritt.
+
 ## Wichtigste Erkenntnisse
 
-- **Ein ESTA ist in der Regel zwei Jahre ab der Genehmigung gültig, oder bis der Pass abläuft**, je nachdem, was früher eintritt.
 - Es muss nur am Tag der Einreise in die USA gültig sein, und jeder Aufenthalt ist auf 90 Tage oder weniger begrenzt.
 - Es kann nicht verlängert werden, aber Sie können jederzeit ein neues beantragen. Der neue Antrag ersetzt den alten.
 - Ein neuer Pass, ein neuer Name, eine neue Staatsangehörigkeit oder eine geänderte Antwort bei den Zulassungsfragen bedeuten, dass Sie neu beantragen müssen.

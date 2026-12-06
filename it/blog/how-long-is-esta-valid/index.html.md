@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/how-long-is-esta-valid/
 
 ---
 
+**Un ESTA è generalmente valido per due anni dall'approvazione, o fino alla scadenza del passaporto**, a seconda di cosa avviene prima.
+
 ## Punti chiave
 
-- **Un ESTA è generalmente valido per due anni dall'approvazione, o fino alla scadenza del passaporto**, a seconda di cosa avviene prima.
 - Deve essere valido solo il giorno in cui arrivi negli Stati Uniti, e ogni soggiorno è limitato a 90 giorni o meno.
 - Non può essere prorogato, ma puoi richiederne uno nuovo in qualsiasi momento. La nuova domanda sostituisce quella precedente.
 - Un nuovo passaporto, un nuovo nome, una nuova cittadinanza o una risposta di idoneità cambiata significano doverlo richiedere di nuovo.

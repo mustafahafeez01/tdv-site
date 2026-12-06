@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/passport-photo-at-home/
 
 ---
 
+Gebruik een effen, lichte achtergrond in de kleur die je instantie voorschrijft, een neutrale gezichtsuitdrukking, en ogen open en recht vooruit kijkend, met uitzonderingen voor jonge kinderen
+
 ## Belangrijkste punten
 
-- Gebruik een effen, lichte achtergrond in de kleur die je instantie voorschrijft, een neutrale gezichtsuitdrukking, en ogen open en recht vooruit kijkend, met uitzonderingen voor jonge kinderen
 - De afmetingen verschillen per land en worden strikt gehandhaafd, dus neem de maten over van je eigen paspoortinstantie in plaats van een samenvatting
 - Natuurlijk raamlicht werkt het best – vermijd harde schaduwen en gebruik geen cameraflits
 - Veel instanties, waaronder de Britse, vragen je geen bril te dragen tenzij het niet anders kan – controleer de actuele eisen

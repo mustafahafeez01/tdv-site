@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/how-long-does-passport-renewal-t
 
 ---
 
+Berapa lama perpanjangan berlangsung bergantung pada negara Anda, situasi Anda, dan musim saat Anda mengajukan — tidak ada satu angka pun yang tetap akurat cukup lama, jadi kami sengaja tidak mencantumkannya dalam panduan ini.
+
 ## Poin Penting
 
-- Berapa lama perpanjangan berlangsung bergantung pada negara Anda, situasi Anda, dan musim saat Anda mengajukan — tidak ada satu angka pun yang tetap akurat cukup lama, jadi kami sengaja tidak mencantumkannya dalam panduan ini.
 - Pemrosesan standar dan layanan yang lebih cepat memiliki waktu penyelesaian yang berbeda. Jalur yang lebih cepat bergantung pada tempat Anda mengajukan dan apakah Anda memenuhi syarat untuk layanan tersebut.
 - Ada sejumlah situasi yang secara konsisten memperlambat prosesnya: perubahan nama, paspor dewasa pertama, permohonan untuk anak, paspor hilang atau rusak, pemeriksaan tambahan, musim puncak, dan pengajuan dari luar negeri.
 - Pendekatan paling aman adalah mengajukan begitu masa berlaku paspor Anda mulai terasa mepet, dengan menghitung mundur dari tanggal keberangkatan sebenarnya, bukan menebak-nebak.

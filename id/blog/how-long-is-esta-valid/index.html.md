@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/how-long-is-esta-valid/
 
 ---
 
+**ESTA biasanya berlaku selama dua tahun dari persetujuan, atau sampai paspor Anda kedaluwarsa**, mana yang lebih dulu.
+
 ## Poin Penting
 
-- **ESTA biasanya berlaku selama dua tahun dari persetujuan, atau sampai paspor Anda kedaluwarsa**, mana yang lebih dulu.
 - ESTA hanya perlu berlaku pada hari Anda tiba di AS, dan setiap kunjungan dibatasi 90 hari atau kurang.
 - ESTA tidak bisa diperpanjang, tapi Anda bisa mengajukan lagi kapan saja. Permohonan baru menggantikan yang lama.
 - Paspor baru, nama baru, kewarganegaraan baru, atau jawaban kelayakan yang berubah berarti harus mengajukan lagi.

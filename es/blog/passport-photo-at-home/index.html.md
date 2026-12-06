@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/passport-photo-at-home/
 
 ---
 
+Usa un fondo claro y uniforme en el tono que exija tu autoridad, expresión neutral, y ojos abiertos mirando directamente a la cámara, con excepciones para niños pequeños
+
 ## Conclusiones Principales
 
-- Usa un fondo claro y uniforme en el tono que exija tu autoridad, expresión neutral, y ojos abiertos mirando directamente a la cámara, con excepciones para niños pequeños
 - Los requisitos de tamaño difieren según el país y se aplican estrictamente. Algunos especifican milímetros, otros pulgadas. Toma las medidas exactas de tu autoridad de pasaportes en lugar de cualquier resumen
 - La luz natural de una ventana funciona mejor, evita sombras duras y no uses flash de cámara
 - Muchas autoridades, incluida la del Reino Unido, piden no llevar gafas salvo que sea estrictamente necesario; verifica los requisitos actuales

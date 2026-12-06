@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/how-long-does-passport-renewal-t
 
 ---
 
+Hoe lang een verlenging duurt hangt af van je land, je situatie en het seizoen waarin je aanvraagt – er bestaat geen enkel getal dat lang accuraat blijft, dus we hebben er bewust een weggelaten uit deze gids.
+
 ## Belangrijkste punten
 
-- Hoe lang een verlenging duurt hangt af van je land, je situatie en het seizoen waarin je aanvraagt – er bestaat geen enkel getal dat lang accuraat blijft, dus we hebben er bewust een weggelaten uit deze gids.
 - Standaardverwerking en snellere diensten hebben verschillende doorlooptijden. Snellere routes hangen af van waar je aanvraagt en voor welke dienst je in aanmerking komt.
 - Een handvol situaties vertraagt de aanvraag betrouwbaar: een naamswijziging, een eerste volwassen paspoort, een aanvraag voor een kind, een verloren of beschadigd paspoort, extra controles, hoogseizoen en aanvragen vanuit het buitenland.
 - De veiligste aanpak is aanvragen zodra de resterende geldigheid van je paspoort krap begint te worden, en terugrekenen vanaf je werkelijke reisdatum in plaats van te gokken.

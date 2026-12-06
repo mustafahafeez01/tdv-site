@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/how-long-is-esta-valid/
 
 ---
 
+**Une ESTA est généralement valable deux ans à partir de son approbation, ou jusqu'à l'expiration du passeport**, selon ce qui arrive en premier.
+
 ## Points clés à retenir
 
-- **Une ESTA est généralement valable deux ans à partir de son approbation, ou jusqu'à l'expiration du passeport**, selon ce qui arrive en premier.
 - Elle ne doit être valable que le jour de votre arrivée aux États-Unis, et chaque séjour est limité à 90 jours maximum.
 - Elle ne peut pas être prolongée, mais vous pouvez refaire une demande à tout moment. La nouvelle demande remplace l'ancienne.
 - Un nouveau passeport, un nouveau nom, une nouvelle nationalité ou une réponse d'éligibilité modifiée signifient refaire une demande.

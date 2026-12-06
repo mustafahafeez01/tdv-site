@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/passport-photo-at-home/
 
 ---
 
+Utilisez un arrière-plan clair et uni dans la teinte demandée par votre autorité, une expression neutre, les yeux ouverts et regardant droit devant, avec des exceptions pour les jeunes enfants
+
 ## Points clés à retenir
 
-- Utilisez un arrière-plan clair et uni dans la teinte demandée par votre autorité, une expression neutre, les yeux ouverts et regardant droit devant, avec des exceptions pour les jeunes enfants
 - Les exigences de taille varient selon le pays et elles sont appliquées strictement. Certaines autorités spécifient les millimètres, d'autres les pouces. Prenez les mesures exactes auprès de votre propre autorité de passeport plutôt que d'un résumé tiers
 - La lumière naturelle d'une fenêtre fonctionne mieux — évitez les ombres dures et n'utilisez pas le flash
 - De nombreuses autorités, dont celle du Royaume-Uni, demandent de ne pas porter de lunettes sauf nécessité — vérifiez les exigences actuelles

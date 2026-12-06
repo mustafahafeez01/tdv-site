@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/passport-photo-at-home/
 
 ---
 
+Gunakan latar belakang polos berwarna terang sesuai ketentuan otoritas Anda, ekspresi netral, dan mata terbuka menatap lurus ke depan, dengan pengecualian untuk anak kecil
+
 ## Poin Penting
 
-- Gunakan latar belakang polos berwarna terang sesuai ketentuan otoritas Anda, ekspresi netral, dan mata terbuka menatap lurus ke depan, dengan pengecualian untuk anak kecil
 - Persyaratan ukuran berbeda tiap negara dan diterapkan secara ketat, jadi ambil ukurannya dari otoritas paspor negara Anda sendiri, bukan dari ringkasan mana pun
 - Cahaya jendela alami paling baik, hindari bayangan tajam dan jangan gunakan lampu kilat kamera
 - GOV.UK meminta pemohon di Inggris untuk tidak memakai kacamata kecuali benar-benar diperlukan; Pemerintah Kanada mengizinkannya jika mata Anda terlihat jelas tanpa kilau pada lensa, periksa persyaratan terbaru

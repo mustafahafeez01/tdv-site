@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/how-long-does-passport-renewal-t
 
 ---
 
+Le temps nécessaire pour le renouvellement d'un passeport dépend de votre pays, de votre situation et de la période de l'année où vous présentez votre demande — il n'existe pas de chiffre unique qui reste exact longtemps, nous en omettons donc délibérément dans ce guide.
+
 ## Points clés à retenir
 
-- Le temps nécessaire pour le renouvellement d'un passeport dépend de votre pays, de votre situation et de la période de l'année où vous présentez votre demande — il n'existe pas de chiffre unique qui reste exact longtemps, nous en omettons donc délibérément dans ce guide.
 - Le traitement standard et les services plus rapides ont des délais différents. Les voies plus rapides dépendent du lieu de la demande et du service auquel vous êtes admissible.
 - Une poignée de situations ralentissent systématiquement le traitement : un changement de nom, un premier passeport adulte, une demande pour un enfant, un passeport perdu ou endommagé, des vérifications de sécurité supplémentaires, la haute saison et une demande depuis l'étranger.
 - L'approche la plus sûre est de présenter votre demande dès que la validité restante de votre passeport commence à se resserrer, en calculant à rebours à partir de votre date de voyage réelle plutôt qu'en devinant.

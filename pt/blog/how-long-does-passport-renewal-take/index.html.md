@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/pt/blog/how-long-does-passport-renewal-t
 
 ---
 
+O tempo de renovação de passaporte depende do seu país, da sua situação e da época do ano em que se candidata — não existe um número único que se mantenha exato por muito tempo, por isso omitimos deliberadamente um neste guia.
+
 ## Pontos-chave
 
-- O tempo de renovação de passaporte depende do seu país, da sua situação e da época do ano em que se candidata — não existe um número único que se mantenha exato por muito tempo, por isso omitimos deliberadamente um neste guia.
 - O processamento padrão e os serviços mais rápidos têm prazos diferentes. As vias mais rápidas dependem de onde apresenta o pedido e do serviço para o qual é elegível.
 - Um punhado de situações atrasa de forma fiável o processo: uma mudança de nome, um primeiro passaporte de adulto, uma candidatura para uma criança, um passaporte perdido ou danificado, verificações de segurança extra, a época de pico e candidatar-se do estrangeiro.
 - A abordagem mais segura é candidatar-se assim que a validade restante do seu passaporte começar a ficar apertada, calculando para trás a partir da sua data de viagem real em vez de adivinhar.

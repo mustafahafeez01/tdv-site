@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/how-long-is-esta-valid/
 
 ---
 
+**Ett ESTA gäller vanligtvis i två år från godkännandet, eller tills passet går ut**, beroende på vad som inträffar först.
+
 ## Viktiga punkter
 
-- **Ett ESTA gäller vanligtvis i två år från godkännandet, eller tills passet går ut**, beroende på vad som inträffar först.
 - Det behöver bara vara giltigt den dag du anländer till USA, och varje besök är begränsat till högst 90 dagar.
 - Det går inte att förlänga, men du kan ansöka igen när som helst. En ny ansökan ersätter den gamla.
 - Ett nytt pass, ett nytt namn, ett nytt medborgarskap eller ett ändrat behörighetssvar innebär att du måste ansöka igen.

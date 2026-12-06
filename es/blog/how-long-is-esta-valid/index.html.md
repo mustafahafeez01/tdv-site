@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/how-long-is-esta-valid/
 
 ---
 
+**Una ESTA suele ser válida durante dos años desde su aprobación, o hasta que caduca el pasaporte**, lo que ocurra antes.
+
 ## Puntos clave
 
-- **Una ESTA suele ser válida durante dos años desde su aprobación, o hasta que caduca el pasaporte**, lo que ocurra antes.
 - Solo tiene que ser válida el día en que llegas a Estados Unidos, y cada visita está limitada a 90 días o menos.
 - No se puede prorrogar, pero puedes volver a solicitarla en cualquier momento. La nueva solicitud sustituye a la anterior.
 - Un pasaporte nuevo, un nombre nuevo, una nacionalidad nueva o una respuesta de elegibilidad distinta significan volver a solicitarla.

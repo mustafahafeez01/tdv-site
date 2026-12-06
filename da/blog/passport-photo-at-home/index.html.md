@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/passport-photo-at-home/
 
 ---
 
+Brug en ensfarvet, lys baggrund i den nuance, din myndighed kræver, neutralt udtryk, og øjnene åbne og rettet lige frem, med undtagelser for små børn
+
 ## Vigtigste punkter
 
-- Brug en ensfarvet, lys baggrund i den nuance, din myndighed kræver, neutralt udtryk, og øjnene åbne og rettet lige frem, med undtagelser for små børn
 - Størrelseskravene er forskellige fra land til land og håndhæves strengt, så tag målene fra din egen pasmyndighed i stedet for fra en opsummering
 - Naturligt vinduslys fungerer bedst – undgå hårde skygger, og brug ikke kamerablitz
 - Mange myndigheder, heriblandt Storbritanniens, beder dig om ikke at have briller på, medmindre det er nødvendigt – tjek de aktuelle krav

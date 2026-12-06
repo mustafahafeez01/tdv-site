@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/passport-photo-at-home/
 
 ---
 
+Använd en enfärgad, ljus bakgrund i den nyans din myndighet begär, neutralt ansiktsuttryck och ögonen öppna och riktade rakt fram, med undantag för små barn
+
 ## Viktiga punkter
 
-- Använd en enfärgad, ljus bakgrund i den nyans din myndighet begär, neutralt ansiktsuttryck och ögonen öppna och riktade rakt fram, med undantag för små barn
 - Storlekskraven skiljer sig mellan länder och tillämpas strikt, så ta måtten från din egen passmyndighet i stället för från en sammanfattning
 - Naturligt fönsterljus fungerar bäst – undvik hårda skuggor och använd inte kamerans blixt
 - För svenska pass är vanliga glasögon tillåtna, men inte mörka glas eller reflexer – andra länders regler varierar mer än man kan tro, så kontrollera kraven om du ansöker utomlands

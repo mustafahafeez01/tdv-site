@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/passport-photo-at-home/
 
 ---
 
+Use a plain, light background in your authority's required shade, neutral expression, and eyes open and looking straight ahead, with exceptions for young children
+
 ## Key Takeaways
 
-- Use a plain, light background in your authority's required shade, neutral expression, and eyes open and looking straight ahead, with exceptions for young children
 - Size requirements differ from country to country and are enforced strictly, so take the measurements from your own passport authority rather than any summary
 - Natural window light works best - avoid harsh shadows and avoid using camera flash
 - Many authorities, including the UK's, ask you not to wear glasses unless you have to - check current requirements

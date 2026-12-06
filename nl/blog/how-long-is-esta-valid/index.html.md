@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/how-long-is-esta-valid/
 
 ---
 
+**Een ESTA is doorgaans twee jaar geldig vanaf goedkeuring, of tot je paspoort verloopt**, wat het eerst komt.
+
 ## Belangrijkste punten
 
-- **Een ESTA is doorgaans twee jaar geldig vanaf goedkeuring, of tot je paspoort verloopt**, wat het eerst komt.
 - Hij moet alleen geldig zijn op de dag dat je in de VS aankomt, en elk bezoek is beperkt tot maximaal 90 dagen.
 - Hij kan niet worden verlengd, maar je kunt op elk moment opnieuw aanvragen. Een nieuwe aanvraag vervangt de oude.
 - Een nieuw paspoort, een nieuwe naam, een nieuwe nationaliteit of een gewijzigd antwoord op een geschiktheidsvraag betekent dat je opnieuw moet aanvragen.

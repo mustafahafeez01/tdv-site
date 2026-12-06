@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/passport-photo-at-home/
 
 ---
 
+Verwenden Sie einen einfarbigen, hellen Hintergrund in dem von Ihrer Behörde verlangten Farbton. Schauen Sie mit neutralem Ausdruck und offenen Augen geradeaus – für kleine Kinder gelten Ausnahmen
+
 ## Wichtigste Erkenntnisse
 
-- Verwenden Sie einen einfarbigen, hellen Hintergrund in dem von Ihrer Behörde verlangten Farbton. Schauen Sie mit neutralem Ausdruck und offenen Augen geradeaus – für kleine Kinder gelten Ausnahmen
 - Größenanforderungen unterscheiden sich von Land zu Land und werden streng durchgesetzt. Einige Behörden geben Millimeter an, andere Zoll. Entnehmen Sie die genauen Messwerte Ihrer eigenen Passbehörde anstelle einer Zusammenfassung
 - Natürliches Fensterlich funktioniert am besten – vermeiden Sie harte Schatten und vermeiden Sie Kamerablitz
 - Viele Behörden, darunter die britische, bitten Sie, keine Brille zu tragen, außer es ist nötig – überprüfen Sie aktuelle Anforderungen

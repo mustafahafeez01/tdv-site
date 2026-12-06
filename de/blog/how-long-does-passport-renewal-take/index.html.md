@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/how-long-does-passport-renewal-t
 
 ---
 
+Wie lange eine Reisepasserneuerung dauert, hängt von Ihrem Land, Ihrer Situation und der Jahreszeit ab, in der Sie beantragen – es gibt keine einzelne Zahl, die lange zuverlässig bleibt, deshalb nennen wir in diesem Leitfaden bewusst keine.
+
 ## Wichtigste Erkenntnisse
 
-- Wie lange eine Reisepasserneuerung dauert, hängt von Ihrem Land, Ihrer Situation und der Jahreszeit ab, in der Sie beantragen – es gibt keine einzelne Zahl, die lange zuverlässig bleibt, deshalb nennen wir in diesem Leitfaden bewusst keine.
 - Für die reguläre Bearbeitung und schnellere Dienste gelten unterschiedliche Bearbeitungszeiten. Welche schnelleren Verfahren verfügbar sind, hängt davon ab, wo Sie den Antrag stellen und welche Voraussetzungen Sie erfüllen.
 - Eine Handvoll Situationen verlangsamt die Bearbeitung zuverlässig: ein Namenswechsel, ein erster Erwachsenen-Reisepass, ein Antrag für ein Kind, ein verlorener oder beschädigter Reisepass, zusätzliche Sicherheitsprüfungen, Spitzenzeiten und ein Antrag aus dem Ausland.
 - Der sicherste Ansatz: Beantragen Sie, sobald die verbleibende Gültigkeit Ihres Reisepasses knapp wird, rückwärts gerechnet von Ihrem tatsächlichen Reisedatum, statt zu raten.
