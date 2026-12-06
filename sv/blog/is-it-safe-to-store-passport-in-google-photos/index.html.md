@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/is-it-safe-to-store-passport-in-
 
 ---
 
+Att spara en passkopia i Google Foto innebär att din identitetshandling ligger på Googles servrar, bearbetas av deras system och skyddas enbart av din kontosäkerhet.
+
 ## Viktiga punkter
 
-- Att spara en passkopia i Google Foto innebär att din identitetshandling ligger på Googles servrar, bearbetas av deras system och skyddas enbart av din kontosäkerhet.
 - Ett komprometterat Google-konto – via nätfiske, återanvänt lösenord eller ett intrång hos tredje part – lämnar ut alla handlingar i Google Foto, passet inräknat.
 - Googles integritetspolicy säger att automatiserade system används för att analysera ditt innehåll för att tillhandahålla och förbättra tjänsterna, och en passkopia lagras som vilket annat foto som helst.
 - Det finns bättre alternativ: krypterade lösenordshanterare, krypterade appar på enheten eller molnlagring med klientsidig kryptering – inget av dem dumpar passet i ett vanligt fotobibliotek.

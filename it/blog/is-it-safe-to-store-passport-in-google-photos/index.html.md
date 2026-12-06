@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/is-it-safe-to-store-passport-in-
 
 ---
 
+Se tieni una scansione del passaporto in Google Photos, il documento sta sui server di Google, viene elaborato dai suoi sistemi ed è protetto solo dalla sicurezza del tuo account.
+
 ## Punti Chiave
 
-- Se tieni una scansione del passaporto in Google Photos, il documento sta sui server di Google, viene elaborato dai suoi sistemi ed è protetto solo dalla sicurezza del tuo account.
 - Se qualcuno si prende il tuo account Google, per phishing, password riutilizzata o violazione di terzi, ha accesso a tutto ciò che c'è in Google Photos. Passaporto compreso.
 - La politica sulla privacy di Google dichiara che usa sistemi automatizzati per analizzare i contenuti e fornire e migliorare i servizi. Una scansione del passaporto viene conservata come qualsiasi altra foto.
 - Esistono opzioni migliori: gestori di password crittografati, app crittografate sul dispositivo o archiviazione cloud crittografata lato client. Nessuna di queste tiene il passaporto in una libreria foto generica.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/is-it-safe-to-store-passport-in-
 
 ---
 
+At gemme en passcanning i Google Fotos betyder, at dit identitetsdokument ligger på Googles servere, bliver behandlet af deres systemer og kun beskyttet af den sikkerhed, din Google-konto tilfældigvis har.
+
 ## Vigtigste punkter
 
-- At gemme en passcanning i Google Fotos betyder, at dit identitetsdokument ligger på Googles servere, bliver behandlet af deres systemer og kun beskyttet af den sikkerhed, din Google-konto tilfældigvis har.
 - En kompromitteret Google-konto – via phishing, et genbrugt kodeord eller et databrud et andet sted – udleverer alt indhold i Google Fotos, dit pas inklusive.
 - Googles privatlivspolitik siger, at automatiserede systemer analyserer dit indhold for at levere og forbedre tjenesterne, og en passcanning gemmes som ethvert andet foto.
 - Der findes bedre alternativer: krypterede kodeordshåndteringer, krypterede apps på enheden eller cloud-lagring med klientsidig kryptering – ingen af dem smider dit pas ind i et almindeligt fotobibliotek.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/is-it-safe-to-store-passport-in-
 
 ---
 
+Stocker un scan de passeport dans Google Photos signifie que votre document d'identité vit sur les serveurs de Google, traité par leurs systèmes et gardé uniquement par la sécurité de votre compte.
+
 ## Points clés
 
-- Stocker un scan de passeport dans Google Photos signifie que votre document d'identité vit sur les serveurs de Google, traité par leurs systèmes et gardé uniquement par la sécurité de votre compte.
 - Un compte Google compromis — via l'hameçonnage, la réutilisation de mot de passe ou une violation tiers — donne accès à tous les documents dans Google Photos. Y compris votre passeport.
 - La politique de confidentialité de Google indique que ses systèmes automatisés analysent votre contenu pour fournir et améliorer ses services. Un scan de passeport est stocké comme toute autre photo.
 - De meilleures options existent : gestionnaires de mots de passe chiffrés, applications chiffrées sur l'appareil ou stockage cloud chiffré côté client — aucun d'entre eux ne met votre passeport dans une bibliothèque de photos générale.

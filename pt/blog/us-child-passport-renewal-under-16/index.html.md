@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/pt/blog/us-child-passport-renewal-under-
 
 ---
 
+Um passaporte dos EUA emitido a uma criança antes dos 16 anos **não pode ser renovado** - pede-se um novo em vez disso.
+
 ## Pontos-chave
 
-- Um passaporte dos EUA emitido a uma criança antes dos 16 anos **não pode ser renovado** - pede-se um novo em vez disso.
 - O processo é **igual ao do primeiro pedido de passaporte**: em pessoa, com ambos os pais a participar.
 - O passaporte de uma criança é **válido por cinco anos**, por isso começaria o próximo pedido cerca de nove meses antes de expirar.
 - Ambos os pais têm de participar, a menos que um dê **consentimento escrito com reconhecimento notarial** ou haja prova de autoridade exclusiva.

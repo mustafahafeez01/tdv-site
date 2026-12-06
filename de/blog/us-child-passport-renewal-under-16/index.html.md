@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/us-child-passport-renewal-under-
 
 ---
 
+Ein US-Kinderreisepass, der vor dem 16. Geburtstag ausgestellt wurde, **kann nicht verlängert werden** - Sie beantragen stattdessen einen neuen.
+
 ## Wichtigste Erkenntnisse
 
-- Ein US-Kinderreisepass, der vor dem 16. Geburtstag ausgestellt wurde, **kann nicht verlängert werden** - Sie beantragen stattdessen einen neuen.
 - Der Ablauf ist **derselbe wie beim ersten Passantrag**: persönlich, mit beiden Eltern.
 - Ein Kinderreisepass ist **fünf Jahre gültig**, daher würden wir den nächsten Antrag etwa neun Monate vor Ablauf starten.
 - Beide Eltern müssen teilnehmen, außer einer gibt eine **notariell beglaubigte schriftliche Zustimmung** oder es gibt einen Nachweis der alleinigen Befugnis.

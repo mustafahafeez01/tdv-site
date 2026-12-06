@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/us-child-passport-renewal-under-
 
 ---
 
+Un passeport d'enfant américain délivré avant 16 ans **ne peut pas être renouvelé** - il faut en demander un nouveau.
+
 ## Points clés à retenir
 
-- Un passeport d'enfant américain délivré avant 16 ans **ne peut pas être renouvelé** - il faut en demander un nouveau.
 - La démarche est **la même que pour la première demande de passeport** : en personne, avec les deux parents.
 - Un passeport d'enfant est **valable cinq ans**, donc je commencerais la demande suivante environ neuf mois avant son expiration.
 - Les deux parents doivent participer, sauf si l'un donne son **consentement écrit notarié** ou en cas de preuve d'autorité exclusive.

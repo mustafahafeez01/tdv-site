@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/is-it-safe-to-store-passport-in-
 
 ---
 
+Een paspoortscan bewaren in Google Foto's betekent dat je identiteitsdocument op Google's servers staat, door hun systemen wordt verwerkt en alleen beschermd wordt door de beveiliging die je Google-account toevallig heeft.
+
 ## Belangrijkste punten
 
-- Een paspoortscan bewaren in Google Foto's betekent dat je identiteitsdocument op Google's servers staat, door hun systemen wordt verwerkt en alleen beschermd wordt door de beveiliging die je Google-account toevallig heeft.
 - Een gecompromitteerd Google-account – via phishing, een hergebruikt wachtwoord of een datalek elders – geeft alles in Google Foto's prijs, je paspoort inbegrepen.
 - Volgens Googles privacybeleid gebruikt het bedrijf geautomatiseerde systemen om je inhoud te analyseren en zijn diensten te leveren en verbeteren. Een paspoortscan wordt net als elke andere foto opgeslagen.
 - Er zijn betere opties: versleutelde wachtwoordmanagers, versleutelde apps op je toestel, of cloudopslag met encryptie aan de clientzijde – geen daarvan dumpt je paspoort in een algemene fotobibliotheek.

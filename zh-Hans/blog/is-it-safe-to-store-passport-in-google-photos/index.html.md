@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/is-it-safe-to-store-passpor
 
 ---
 
+在 Google Photos 中存储护照扫描件意味着您的身份证件存储在 Google 的服务器上，由其系统处理，仅受您的账户安全保护。
+
 ## 关键要点
 
-- 在 Google Photos 中存储护照扫描件意味着您的身份证件存储在 Google 的服务器上，由其系统处理，仅受您的账户安全保护。
 - Google 账户被盗——通过网络钓鱼、密码重用或第三方泄露——会暴露 Google Photos 中的每个文件。包括您的护照。
 - Google 的隐私政策称，它会使用自动化系统分析您的内容，以提供和改进其服务，而护照扫描件和其他照片一样存储。
 - 存在更好的选择：加密密码管理器、设备端加密应用或客户端加密云存储——都不会将您的护照转储到通用照片库中。

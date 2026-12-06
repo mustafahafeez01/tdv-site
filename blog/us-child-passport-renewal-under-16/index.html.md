@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/us-child-passport-renewal-under-16/
 
 ---
 
+A US child's passport issued before age 16 **cannot be renewed** - you apply for a new one instead.
+
 ## Key Takeaways
 
-- A US child's passport issued before age 16 **cannot be renewed** - you apply for a new one instead.
 - The process is **the same as the first passport application**: in person, with both parents taking part.
 - A child's passport is **valid for five years**, so I'd start the next application about nine months before it expires.
 - Both parents must take part unless one gives **notarised written consent** or there's proof of sole authority.

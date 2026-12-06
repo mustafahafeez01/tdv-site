@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/pt/blog/is-it-safe-to-store-passport-in-
 
 ---
 
+Guardar uma fotografia de passaporte no Google Photos significa que o seu documento de identidade vive nos servidores do Google, processado pelos seus sistemas, e protegido apenas pela segurança da sua conta.
+
 ## Pontos-Chave
 
-- Guardar uma fotografia de passaporte no Google Photos significa que o seu documento de identidade vive nos servidores do Google, processado pelos seus sistemas, e protegido apenas pela segurança da sua conta.
 - Uma conta do Google comprometida — através de phishing, reutilização de palavra-passe, ou uma violação de terceiros — fornece acesso a todos os documentos no Google Photos. Incluindo o seu passaporte.
 - A política de privacidade do Google diz que utiliza sistemas automatizados para analisar o conteúdo e prestar e melhorar os seus serviços; uma digitalização de passaporte é guardada como qualquer outra fotografia.
 - Existem melhores opções: gestores de palavras-passe encriptados, aplicações encriptadas no dispositivo, ou armazenamento na nuvem encriptado do lado do cliente — nenhum dos quais coloca o seu passaporte numa biblioteca de fotos geral.

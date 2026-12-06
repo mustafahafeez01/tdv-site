@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/is-it-safe-to-store-passport-in-
 
 ---
 
+Menyimpan pindaian paspor di Google Foto berarti dokumen identitas Anda berada di server Google, diproses oleh sistem mereka, dan hanya dilindungi oleh keamanan yang kebetulan dimiliki akun Google Anda.
+
 ## Poin Penting
 
-- Menyimpan pindaian paspor di Google Foto berarti dokumen identitas Anda berada di server Google, diproses oleh sistem mereka, dan hanya dilindungi oleh keamanan yang kebetulan dimiliki akun Google Anda.
 - Akun Google yang diretas — lewat phishing, kata sandi yang dipakai ulang, atau kebocoran data di tempat lain — menyerahkan semua yang ada di Google Foto, termasuk paspor Anda.
 - Kebijakan privasi Google menyatakan sistem otomatis digunakan untuk menganalisis konten Anda demi menyediakan dan meningkatkan layanan, dan pindaian paspor disimpan seperti foto lainnya.
 - Ada opsi yang lebih baik: pengelola kata sandi terenkripsi, aplikasi terenkripsi di perangkat, atau penyimpanan cloud dengan enkripsi sisi klien — tak satu pun dari opsi ini membuang paspor Anda ke perpustakaan foto umum.

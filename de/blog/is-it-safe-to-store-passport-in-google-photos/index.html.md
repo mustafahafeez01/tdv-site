@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/is-it-safe-to-store-passport-in-
 
 ---
 
+Das Speichern eines Reisepass-Scans in Google Photos bedeutet, dass sich Ihr Identitätsdokument auf Googles Servern befindet, von deren Systemen verarbeitet wird und nur durch Ihre Kontosicherheit geschützt ist.
+
 ## Wichtige Erkenntnisse
 
-- Das Speichern eines Reisepass-Scans in Google Photos bedeutet, dass sich Ihr Identitätsdokument auf Googles Servern befindet, von deren Systemen verarbeitet wird und nur durch Ihre Kontosicherheit geschützt ist.
 - Ein kompromittiertes Google-Konto – durch Phishing, Passwortwiederverwendung oder eine Datenpanne bei Drittanbietern – ermöglicht Zugriff auf alle Dokumente in Google Photos. Auch Ihren Reisepass.
 - Laut Googles Datenschutzrichtlinie analysieren automatisierte Systeme Ihre Inhalte, um Dienste bereitzustellen und zu verbessern. Ein Passscan wird wie jedes andere Foto gespeichert.
 - Bessere Optionen gibt es: verschlüsselte Passwort-Manager, lokal verschlüsselte Apps oder clientseitig verschlüsselter Cloud-Speicher – keiner davon speichert Ihren Reisepass in einer allgemeinen Fotobibliothek.

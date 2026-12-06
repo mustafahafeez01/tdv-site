@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/us-child-passport-renewal-under-
 
 ---
 
+Ett amerikanskt barnpass utfärdat före 16 år **kan inte förnyas** - du ansöker om ett nytt istället.
+
 ## Viktiga punkter
 
-- Ett amerikanskt barnpass utfärdat före 16 år **kan inte förnyas** - du ansöker om ett nytt istället.
 - Processen är **samma som den första passansökan**: personligen, där båda föräldrarna deltar.
 - Ett barnpass är **giltigt i fem år**, så jag skulle påbörja nästa ansökan omkring nio månader innan det går ut.
 - Båda föräldrarna måste delta, om inte en ger **skriftligt samtycke med bevittnad underskrift** eller det finns bevis på ensam vårdnad.

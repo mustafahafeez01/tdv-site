@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/us-child-passport-renewal-under-
 
 ---
 
+Il passaporto USA di un minore rilasciato prima dei 16 anni **non può essere rinnovato**: devi fare domanda per uno nuovo.
+
 ## Punti chiave
 
-- Il passaporto USA di un minore rilasciato prima dei 16 anni **non può essere rinnovato**: devi fare domanda per uno nuovo.
 - Il processo è **lo stesso della prima domanda di passaporto**: di persona, con entrambi i genitori coinvolti.
 - Il passaporto di un minore è **valido cinque anni**, quindi inizierei la domanda successiva circa nove mesi prima della scadenza.
 - Entrambi i genitori devono partecipare, a meno che uno non fornisca **un consenso scritto autenticato** o ci sia prova di autorità esclusiva.

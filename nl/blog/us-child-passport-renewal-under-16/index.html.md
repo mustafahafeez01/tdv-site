@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/us-child-passport-renewal-under-
 
 ---
 
+Een Amerikaans kinderpaspoort dat vóór de 16e is afgegeven, **kan niet worden verlengd** - je vraagt in plaats daarvan een nieuw paspoort aan.
+
 ## Belangrijkste punten
 
-- Een Amerikaans kinderpaspoort dat vóór de 16e is afgegeven, **kan niet worden verlengd** - je vraagt in plaats daarvan een nieuw paspoort aan.
 - Het proces is **hetzelfde als de eerste paspoortaanvraag**: persoonlijk, met beide ouders erbij.
 - Een kinderpaspoort is **vijf jaar geldig**, dus ik zou ongeveer negen maanden voor het verloopt met de volgende aanvraag beginnen.
 - Beide ouders moeten deelnemen, tenzij een van hen **notarieel verklaarde schriftelijke toestemming** geeft of er bewijs van exclusief gezag is.

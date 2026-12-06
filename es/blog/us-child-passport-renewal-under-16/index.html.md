@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/us-child-passport-renewal-under-
 
 ---
 
+El pasaporte de un menor estadounidense emitido antes de los 16 años **no se puede renovar**: hay que solicitar uno nuevo.
+
 ## Puntos clave
 
-- El pasaporte de un menor estadounidense emitido antes de los 16 años **no se puede renovar**: hay que solicitar uno nuevo.
 - El proceso es **igual que la primera solicitud de pasaporte**: en persona, con ambos progenitores presentes.
 - El pasaporte de un menor es **válido durante cinco años**, así que empezaría la siguiente solicitud unos nueve meses antes de que caduque.
 - Deben participar ambos progenitores, salvo que uno presente un **consentimiento escrito notariado** o haya prueba de autoridad exclusiva.

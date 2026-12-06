@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/us-child-passport-renewal-under-
 
 ---
 
+Paspor anak AS yang diterbitkan sebelum usia 16 tahun **tidak bisa diperpanjang** - Anda mengajukan paspor baru sebagai gantinya.
+
 ## Poin Penting
 
-- Paspor anak AS yang diterbitkan sebelum usia 16 tahun **tidak bisa diperpanjang** - Anda mengajukan paspor baru sebagai gantinya.
 - Prosesnya **sama seperti pengajuan paspor pertama**: secara langsung, dengan kedua orang tua ikut serta.
 - Paspor anak **berlaku lima tahun**, jadi saya akan memulai pengajuan berikutnya sekitar sembilan bulan sebelum habis masa berlakunya.
 - Kedua orang tua harus ikut serta, kecuali salah satu memberikan **surat persetujuan tertulis yang dinotariskan** atau ada bukti hak asuh tunggal.

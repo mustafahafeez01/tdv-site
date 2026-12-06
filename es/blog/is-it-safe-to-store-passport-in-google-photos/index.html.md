@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/is-it-safe-to-store-passport-in-
 
 ---
 
+Almacenar una foto del pasaporte en Google Photos significa que tu documento de identidad vive en los servidores de Google, se procesa por sus sistemas, y está protegido solo por tu seguridad de cuenta.
+
 ## Puntos clave
 
-- Almacenar una foto del pasaporte en Google Photos significa que tu documento de identidad vive en los servidores de Google, se procesa por sus sistemas, y está protegido solo por tu seguridad de cuenta.
 - Una cuenta de Google comprometida —a través de phishing, reutilización de contraseña o un incumplimiento de terceros— da acceso a cada documento en Google Photos. Incluyendo tu pasaporte.
 - La política de privacidad de Google indica que utiliza sistemas automatizados para analizar tu contenido y ofrecer y mejorar sus servicios, y un escaneo del pasaporte se almacena como cualquier otra foto.
 - Existen mejores opciones: gestores de contraseñas cifrados, aplicaciones cifradas en el dispositivo, o almacenamiento en la nube cifrado del lado del cliente —ninguno de los cuales pone tu pasaporte en una biblioteca de fotos general.

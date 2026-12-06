@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/us-child-passport-renewal-under-
 
 ---
 
+Et amerikansk barnepas udstedt før 16 år **kan ikke fornys** - du søger i stedet om et nyt.
+
 ## Vigtigste punkter
 
-- Et amerikansk barnepas udstedt før 16 år **kan ikke fornys** - du søger i stedet om et nyt.
 - Processen er **den samme som den første pasansøgning**: personligt, hvor begge forældre deltager.
 - Et barnepas er **gyldigt i fem år**, så jeg ville starte den næste ansøgning omkring ni måneder, før det udløber.
 - Begge forældre skal deltage, medmindre en giver **skriftligt samtykke med notarpåtegning**, eller der er bevis for eneforældremyndighed.
