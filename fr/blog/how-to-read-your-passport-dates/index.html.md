@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/fr/blog/how-to-read-your-passport-dates/
 
 ---
 
-![Croquis dessiné à la main d'un parent et d'un enfant vus de dos devant une fenêtre lumineuse de terminal, le parent tenant un passeport ouvert à hauteur de poitrine, sa page intérieure captant une chaude lueur dorée](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
+**Les règles d'entrée se comptent à rebours à partir de la date d'expiration**. La confondre avec la date de délivrance est l'erreur de formulaire la plus fréquente qui soit.
 
 ## Points clés à retenir
 
-- **Les règles d'entrée se comptent à rebours à partir de la date d'expiration**. La confondre avec la date de délivrance est l'erreur de formulaire la plus fréquente qui soit.
 - « Date d'expédition » est la traduction littérale de **fecha de expedición** et **data de expedição**. Cela veut dire date de délivrance, et cela n'a rien à voir avec un voyage.
 - La date de délivrance n'est pas un détail sans importance. **Les pays Schengen vérifient qu'un passeport hors UE a été délivré moins de 10 ans avant votre arrivée**, un test que certains anciens carnets échouent tout en affichant encore des mois de validité.
 - **Le pays émetteur détermine quelle ambassade peut vous aider** si le passeport disparaît, et ce n'est pas toujours le pays où vous vivez.
 - Renouveler vous donne un **nouveau numéro de passeport**. Visas, réservations et profils de compagnies aériennes liés à l'ancien ne se mettent pas à jour d'eux-mêmes.
+
+![Croquis dessiné à la main d'un parent et d'un enfant vus de dos devant une fenêtre lumineuse de terminal, le parent tenant un passeport ouvert à hauteur de poitrine, sa page intérieure captant une chaude lueur dorée](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
 
 Deux dates figurent l'une au-dessus de l'autre sur la page de données d'un passeport, imprimées dans une mise en forme identique, et aucune n'est clairement étiquetée en français. Les demandes d'entrée, les formulaires des compagnies aériennes et les portails de visa réclament chacun l'une d'elles en particulier. Laquelle dépend de ce que l'on est en train de remplir.
 

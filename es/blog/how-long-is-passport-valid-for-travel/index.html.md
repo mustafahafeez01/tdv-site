@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/es/blog/how-long-is-passport-valid-for-t
 
 ---
 
-![Un pasaporte premium único de pie sobre un fondo azul marino real, con portada crema y bordes de página dorados estampados](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
+**Los nuevos pasaportes ordinarios del Reino Unido para adultos suelen tener una validez de 10 años**. Los pasaportes de niños típicamente expiran después de 5 años.
 
 ## Puntos Clave
 
-- **Los nuevos pasaportes ordinarios del Reino Unido para adultos suelen tener una validez de 10 años**. Los pasaportes de niños típicamente expiran después de 5 años.
 - Tu pasaporte no tiene que estar vencido para que te rechacen. **Pueden denegarte el embarque o la entrada** si la validez restante no cumple el requisito de tu destino.
 - Destinos populares como Tailandia, Vietnam e Indonesia suelen exigir **al menos 6 meses de validez desde el día de llegada** a los titulares de pasaportes británicos, mientras que los países Schengen cuentan desde la salida prevista. Comprueba las normas de cada destino.
 - Los pasaportes de niños expiran más rápido que los de los padres —**verifica cada pasaporte en tu grupo individualmente** antes de reservar, no solo el tuyo.
 - El umbral práctico de renovación es **12 meses de validez restante**, no la fecha de vencimiento en sí.
+
+![Un pasaporte premium único de pie sobre un fondo azul marino real, con portada crema y bordes de página dorados estampados](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
 Siete meses restantes en tu pasaporte suena como mucho. Reservas los vuelos, verificas la asignación de equipaje, empiezas a buscar hoteles. Luego llegas al mostrador de check-in para tu vuelo a Bangkok y el agente se detiene. [Tailandia requiere](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) que tu pasaporte sea válido durante al menos 6 meses en el día que llegas. Te faltan dos semanas. No embarcarás.
 

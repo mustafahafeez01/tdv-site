@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/es/blog/schengen-90-days-auto-tracked-ee
 
 ---
 
-![Un pasaporte color crema abierto en una página en blanco con un delicado arco dorado de pequeños puntos curvando a través de ella como días contados, sobre un fondo azul marino real](https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/cover.jpg)
+**El EES sustituye el sellado habitual del pasaporte en las estancias cortas sujetas al sistema.** Desde el 10 de abril de 2026 registra las entradas y salidas, una imagen facial y cuatro huellas de los viajeros exentos de visado a partir de los 12 años.
 
 ## Puntos Clave
 
-- **El EES sustituye el sellado habitual del pasaporte en las estancias cortas sujetas al sistema.** Desde el 10 de abril de 2026 registra las entradas y salidas, una imagen facial y cuatro huellas de los viajeros exentos de visado a partir de los 12 años.
 - **El EES puede detectar excesos de estancia.** Las consecuencias dependen del país y de las circunstancias. Pueden incluir una sanción o una prohibición de entrada.
 - **La consulta del EES se basa en las estancias registradas.** También admite fechas futuras. Conserva tus propias fechas por si faltan datos.
 - La **calculadora oficial de estancias cortas** tiene modos de comprobación y planificación. Introduce tus fechas. Si tu visado permite menos de 90 días, respeta la duración indicada en el visado.
 - Las familias manejan **una ventana separada por persona**. Ahí es donde el rastreo de límite de días en una aplicación gana su lugar.
+
+![Un pasaporte color crema abierto en una página en blanco con un delicado arco dorado de pequeños puntos curvando a través de ella como días contados, sobre un fondo azul marino real](https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/cover.jpg)
 
 Desde el 10 de abril de 2026, el Sistema de Entradas y Salidas (EES) de la UE está [plenamente operativo](https://home-affairs.ec.europa.eu/news/entryexit-system-will-become-fully-operational-10-april-2026-2026-03-30_en) en las fronteras exteriores de Schengen. El registro digital sustituye el sellado habitual del pasaporte de los viajeros sujetos al sistema.
 

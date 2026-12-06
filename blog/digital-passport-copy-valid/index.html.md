@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/blog/digital-passport-copy-valid/
 
 ---
 
-![A passport beside a faint duplicate of itself on a royal navy background with a small gold check mark, suggesting a valid digital copy](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
+Don't assume digital passport copies are accepted for **hotel check-in, flight bookings, or car rental reservations**. They aren't travel documents for borders or airline boarding.
 
 ## Key Takeaways
 
-- Don't assume digital passport copies are accepted for **hotel check-in, flight bookings, or car rental reservations**. They aren't travel documents for borders or airline boarding.
 - For international travel you will **generally need the original passport** at borders and for airline boarding. Some routes accept a national ID card instead ([EU citizens travelling within the EU](https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm), for example), but never a copy.
 - Digital copies have **no legal standing as travel documents**. They are supporting documentation only.
 - Visa applications ask for **specific formats**. Some want certified copies, others ([India's e-visa](https://indianvisaonline.gov.in/evisa/tvoa.html), for example) take a clear scan of the photo page. India's e-visa guidance says an upload may be rejected if it is unclear or does not meet the required specifications. Check the embassy website first.
 - If your passport is lost abroad, a **copy of your photo page can help** your embassy confirm your details when you apply for a replacement.
+
+![A passport beside a faint duplicate of itself on a royal navy background with a small gold check mark, suggesting a valid digital copy](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
 
 Carry the original passport your trip requires. Keep a clear scan or photo of the identification page as a backup.
 

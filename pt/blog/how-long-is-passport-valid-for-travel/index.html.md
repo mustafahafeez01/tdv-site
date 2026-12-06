@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/pt/blog/how-long-is-passport-valid-for-t
 
 ---
 
-![Um passaporte premium isolado em posição vertical sobre um fundo azul real, capa creme com um globo em relevo e bordas das páginas em ouro](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
+**Os novos passaportes comuns do Reino Unido para adultos são geralmente válidos por 10 anos**. Os passaportes de crianças normalmente expiram após 5 anos.
 
 ## Pontos-Chave
 
-- **Os novos passaportes comuns do Reino Unido para adultos são geralmente válidos por 10 anos**. Os passaportes de crianças normalmente expiram após 5 anos.
 - O seu passaporte não precisa estar expirado para ser rejeitado. **Pode ser-lhe recusado o embarque ou a entrada** quando a validade restante fica aquém do requisito do destino.
 - Destinos populares, incluindo Tailândia, Vietname e Indonésia, geralmente requerem **pelo menos 6 meses de validade no dia em que chega** para titulares de passaporte britânico — e os países Schengen contam a partir do dia em que planeia sair, por isso verifique cada destino.
 - Os passaportes de crianças expiram mais rápido do que os dos pais — **verifique o passaporte de cada membro do grupo individualmente** antes de marcar, não apenas o seu.
 - O limiar prático de renovação é **12 meses de validade restante**, não a data de expiração em si.
+
+![Um passaporte premium isolado em posição vertical sobre um fundo azul real, capa creme com um globo em relevo e bordas das páginas em ouro](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
 Sete meses no seu passaporte parece bastante tempo. Marca os voos, verifica a bagagem permitida, começa a procurar hotéis. Depois chega ao balcão de check-in para o seu voo para Bangkok e o agente pausa. [A Tailândia requer](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) que o seu passaporte seja válido durante pelo menos 6 meses no dia em que chega. Está duas semanas aquém. Não vai embarcar.
 

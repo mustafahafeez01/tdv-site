@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/fr/blog/schengen-90-days-auto-tracked-ee
 
 ---
 
-![Un passeport crème ouvert sur une page vierge avec un fin arc doré de petits points se courbant à travers comme des jours comptés, sur un fond bleu marine royal](https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/cover.jpg)
+**L’EES remplace le tampon de routine pour les courts séjours concernés.** Depuis le 10 avril 2026, il enregistre les entrées et sorties, une image du visage et quatre empreintes pour les voyageurs dispensés de visa âgés d’au moins 12 ans.
 
 ## Points clés
 
-- **L’EES remplace le tampon de routine pour les courts séjours concernés.** Depuis le 10 avril 2026, il enregistre les entrées et sorties, une image du visage et quatre empreintes pour les voyageurs dispensés de visa âgés d’au moins 12 ans.
 - **L’EES peut détecter les dépassements de séjour.** Les conséquences dépendent du pays et de la situation. Une sanction ou une interdiction d’entrée est possible.
 - **Le contrôle EES s’appuie sur les séjours enregistrés.** L’outil accepte aussi des dates futures. Gardez vos propres relevés en cas de données incomplètes.
 - Le **calculateur officiel de court séjour** propose des modes de vérification et de planification. Saisissez vos dates. Si votre visa de court séjour prévoit moins de 90 jours, respectez la durée inscrite sur le visa.
 - Les familles jonglent avec **une fenêtre séparée par personne**. C'est là que le suivi des limites de jours dans une application trouve sa place.
+
+![Un passeport crème ouvert sur une page vierge avec un fin arc doré de petits points se courbant à travers comme des jours comptés, sur un fond bleu marine royal](https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/cover.jpg)
 
 Depuis le 10 avril 2026, le système d’entrée/sortie de l’UE (EES) est [pleinement opérationnel](https://home-affairs.ec.europa.eu/news/entryexit-system-will-become-fully-operational-10-april-2026-2026-03-30_en) aux frontières extérieures de l’espace Schengen. Pour les voyageurs concernés, il remplace le tampon de routine par un enregistrement numérique.
 

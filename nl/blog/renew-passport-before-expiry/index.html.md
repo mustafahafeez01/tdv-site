@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/nl/blog/renew-passport-before-expiry/
 
 ---
 
-![Handgetekende schets van een ouder en twee kinderen van achteren gezien bij een zonnig raam thuis, de ouder met een paspoort en een envelop in de hand, de paspoortrand uitgelicht in goud](https://traveldocumentvault.com/blog/renew-passport-before-expiry/cover.jpg)
+**Ja, je kunt vroeg verlengen.** HM Passport Office stelt geen vroegste datum, USAGov noemt geen wachttijd, en Canada vraagt alleen om een reden als je meer dan een jaar van tevoren aanvraagt.
 
 ## Belangrijkste punten
 
-- **Ja, je kunt vroeg verlengen.** HM Passport Office stelt geen vroegste datum, USAGov noemt geen wachttijd, en Canada vraagt alleen om een reden als je meer dan een jaar van tevoren aanvraagt.
 - In het VK betekent vroeg verlengen **dat je de maanden die je nog had, teruggeeft**. Die worden sinds oktober 2018 niet meer toegevoegd aan nieuwe paspoorten.
 - Je oude paspoort wordt **geannuleerd als onderdeel van de verlenging**, en bij Canada's online route zodra je de aanvraag doet.
 - Het nieuwe paspoort heeft **een nieuw nummer**, dus een Amerikaanse ESTA, een Britse ETA en elke boeking die aan het oude gekoppeld is, moet gecontroleerd worden, en een visum in het oude paspoort betekent dat je beide moet meenemen.
 - Onze mening: **begin met plannen bij 12 maanden, vraag aan bij negen**, in een periode van weken zonder geboekte reis.
+
+![Handgetekende schets van een ouder en twee kinderen van achteren gezien bij een zonnig raam thuis, de ouder met een paspoort en een envelop in de hand, de paspoortrand uitgelicht in goud](https://traveldocumentvault.com/blog/renew-passport-before-expiry/cover.jpg)
 
 Ja, en je hebt geen speciale reden nodig. Een paspoort kan verlengd worden terwijl het nog een jaar of langer geldig is, en mensen die vroeg verlengen, wensen zelden dat ze hadden gewacht. Wat je eerst moet weten, is wat er verandert zodra je dat doet. Je geeft onbenutte maanden terug, je oude paspoort stopt met werken vanaf een vastgesteld moment in plaats van wanneer het nieuwe aankomt, en een nieuw nummer volgt je naar elke boeking en elke reistoestemming.
 

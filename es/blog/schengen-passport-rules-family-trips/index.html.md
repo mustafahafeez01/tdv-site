@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/es/blog/schengen-passport-rules-family-t
 
 ---
 
-![Un pasaporte de adulto crema junto a un pasaporte infantil visiblemente más pequeño, conectados por una única línea delgada de oro, sobre un fondo azul marino real](https://traveldocumentvault.com/blog/schengen-passport-rules-family-trips/cover.jpg)
+Estas reglas se aplican a visitantes de fuera de la UE en estancias cortas, como las familias británicas de vacaciones. Schengen generalmente exige **3 meses de validez después de la fecha en que te vas**, más un pasaporte emitido en los últimos 10 años —no es la "regla de 6 meses".
 
 ## Lo Más Importante
 
-- Estas reglas se aplican a visitantes de fuera de la UE en estancias cortas, como las familias británicas de vacaciones. Schengen generalmente exige **3 meses de validez después de la fecha en que te vas**, más un pasaporte emitido en los últimos 10 años —no es la "regla de 6 meses".
 - **Los pasaportes infantiles británicos caducan en 5 años**, por lo que los pasaportes de una familia se desfasan y la caducidad más temprana decide el viaje.
 - Los **pasaportes británicos pre-octubre de 2018 con meses adicionales** pueden no pasar la prueba de emisión de 10 años incluso mientras el folleto sigue luciendo válido.
 - Por lo general, las aerolíneas comprueban los pasaportes contra **la base de datos Timatic de IATA** en el check-in, y un pasaporte que no pase puede dejar en tierra a toda la familia.
 - **Audita cada pasaporte el día que reservas**, no la semana que vuelas. Cinco minutos en el momento de la reserva es todo lo que necesitas.
+
+![Un pasaporte de adulto crema junto a un pasaporte infantil visiblemente más pequeño, conectados por una única línea delgada de oro, sobre un fondo azul marino real](https://traveldocumentvault.com/blog/schengen-passport-rules-family-trips/cover.jpg)
 
 Reservar un viaje familiar a Europa generalmente comienza de la misma manera: verificas tu propio pasaporte, ves años de validez restante, y presionas confirmar. La trampa llega semanas después, cuando alguien finalmente abre el cajón y descubre que un pasaporte infantil británico —con una validez menor que la de un pasaporte británico de adulto— caduca antes de lo que nadie pensaba. Nadie envía a los padres una carta de advertencia sobre esto. El mostrador de check-in entrega las noticias en su lugar.
 

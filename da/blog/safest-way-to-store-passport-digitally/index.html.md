@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/da/blog/safest-way-to-store-passport-dig
 
 ---
 
-![Et pas, der hviler trygt i en minimalistisk guldramme formet som et pengeskab, på en kongeblå baggrund, som symbol på den sikreste måde at opbevare det på](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
+**iCloud Photos (med Avanceret databeskyttelse)** giver ende-til-ende-kryptering, men kobler stadig dine paskopier til din Apple-ID-konto.
 
 ## Vigtigste punkter
 
-- **iCloud Photos (med Avanceret databeskyttelse)** giver ende-til-ende-kryptering, men kobler stadig dine paskopier til din Apple-ID-konto.
 - **Google Photos** beskrives ikke af Google som ende-til-ende-krypteret og indekserer dit indhold, hvilket gør det mindre velegnet til følsomme identitetsdokumenter.
 - **Dedikerede krypterede apps** gemmer pasdata lokalt på enheden med AES-256-kryptering, kræver hverken konto eller cloud-upload, og virker offline. Det er den mest sikre løsning.
 - Hver metode indebærer afvejninger mellem bekvemmelighed og sikkerhed, som du bør forstå, før du vælger.
 - Den sikreste metode afhænger af din personlige risikotolerance, men en digital kopi af dit pas fortjener den samme omhu som originalen.
+
+![Et pas, der hviler trygt i en minimalistisk guldramme formet som et pengeskab, på en kongeblå baggrund, som symbol på den sikreste måde at opbevare det på](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
 
 Gem paskopien krypteret et sted, hvor du kan åbne den uden internet. Sørg for, at du kan gendanne kopien, hvis du mister telefonen.
 

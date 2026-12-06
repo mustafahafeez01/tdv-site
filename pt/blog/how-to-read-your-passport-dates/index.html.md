@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/pt/blog/how-to-read-your-passport-dates/
 
 ---
 
-![Desenho à mão de um pai e um filho vistos de costas junto a uma janela luminosa do terminal, o pai a segurar um passaporte aberto à altura do peito, com a página interior a captar um brilho dourado quente](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
+**As regras de entrada contam para trás a partir da data de validade**. Confundi-la com a data de emissão é o erro mais comum ao preencher formulários.
 
 ## Pontos-Chave
 
-- **As regras de entrada contam para trás a partir da data de validade**. Confundi-la com a data de emissão é o erro mais comum ao preencher formulários.
 - Em formulários em inglês, «date of expedition» é a tradução literal de **fecha de expedición** (espanhol) e **data de expedição** (português). Significa data de emissão, e não tem nada a ver com uma viagem.
 - A data de emissão não é decoração. **Os países do Espaço Schengen verificam se um passaporte não pertencente à UE foi emitido há menos de 10 anos antes da chegada**, um requisito que alguns passaportes mais antigos não cumprem, apesar de ainda mostrarem meses de validade.
 - **O país emissor decide a que embaixada pode recorrer** se o passaporte desaparecer, e nem sempre é o país onde vive.
 - Renovar dá-lhe um **número de passaporte novo**. Vistos, reservas e perfis de companhias aéreas associados ao antigo não se atualizam sozinhos.
+
+![Desenho à mão de um pai e um filho vistos de costas junto a uma janela luminosa do terminal, o pai a segurar um passaporte aberto à altura do peito, com a página interior a captar um brilho dourado quente](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
 
 Duas datas surgem uma por cima da outra na página de dados de um passaporte, impressas com formatação idêntica, e nenhuma está claramente identificada. Os pedidos de entrada, os formulários das companhias aéreas e os portais de vistos pedem cada um uma delas em concreto. Qual delas depende do que está a ser preenchido.
 

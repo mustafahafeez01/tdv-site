@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/fr/blog/what-documents-to-carry-when-tra
 
 ---
 
-![Une main plaçant une lettre pliée crème avec un bord doré sur une pile soignée de documents de voyage crème, sur un fond bleu marine royal](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
+La plupart des voyageurs oublient les **lettres de consentement** pour enfants, les preuves de vaccination, les confirmations d'hébergement et la preuve de voyage ultérieur — les documents d'appui que les agents d'immigration vérifient à la porte.
 
 ## Points clés à retenir
 
-- La plupart des voyageurs oublient les **lettres de consentement** pour enfants, les preuves de vaccination, les confirmations d'hébergement et la preuve de voyage ultérieur — les documents d'appui que les agents d'immigration vérifient à la porte.
 - Conservez les originaux : passeport, visas, cartes d'embarquement et lettres de consentement. Stockez les sauvegardes numériques séparément sur votre téléphone — chiffrées et hors ligne.
 - Les numéros de police d'assurance voyage, les numéros de téléphone de l'assureur et les détails de couverture doivent figurer à la fois sous forme physique et dans une sauvegarde numérique hors ligne accessible sans internet.
 - De nombreux pays attendent une **lettre de consentement** pour un enfant voyageant avec un seul parent. Sans cela, vous risquez de vous voir refuser l'embarquement.
 - Les copies numériques hors ligne stockées séparément des documents physiques sont votre meilleure protection si votre sac se perd ou se fait voler à l'étranger.
+
+![Une main plaçant une lettre pliée crème avec un bord doré sur une pile soignée de documents de voyage crème, sur un fond bleu marine royal](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
 
 Les voyageurs découvrent souvent qu'ils ont oublié des lettres de consentement, des certificats de vaccination, des confirmations d'hébergement et la preuve de voyage ultérieur uniquement lorsqu'ils arrivent à l'aéroport — des documents qui semblent moins importants qu'un passeport mais qui comptent tout autant.
 

@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/pt/blog/digital-passport-copy-valid/
 
 ---
 
-![Um passaporte ao lado de um duplicado esbatido num fundo azul-marinho real com uma pequena marca de verificação em ouro, sugerindo uma cópia digital válida](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
+Não parta do princípio de que as cópias digitais de passaporte são aceites para **check-in do hotel, reservas de voos ou aluguer de automóvel**. Não são documentos de viagem para atravessar fronteiras ou embarcar num avião.
 
 ## Pontos-Chave
 
-- Não parta do princípio de que as cópias digitais de passaporte são aceites para **check-in do hotel, reservas de voos ou aluguer de automóvel**. Não são documentos de viagem para atravessar fronteiras ou embarcar num avião.
 - Para viagens internacionais, **geralmente precisa do passaporte original** nas fronteiras e no embarque. Alguns percursos aceitam um cartão de identidade nacional (por exemplo, [cidadãos da UE a viajar dentro da UE](https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm)), mas nunca uma cópia.
 - As cópias digitais **não têm validade legal como documentos de viagem**. São apenas documentação de apoio.
 - As candidaturas de visto exigem **formatos específicos**. Algumas pedem cópias certificadas, outras (como o [visto eletrónico da Índia](https://indianvisaonline.gov.in/evisa/tvoa.html)) aceitam uma digitalização nítida da página de identificação. As orientações para o visto eletrónico da Índia indicam que um ficheiro enviado pode ser recusado se não estiver nítido ou não cumprir as especificações exigidas. Consulte primeiro o site da embaixada.
 - Se perder o passaporte no estrangeiro, uma **cópia da página de identificação pode ajudar** a embaixada a confirmar os seus dados quando pedir uma substituição.
+
+![Um passaporte ao lado de um duplicado esbatido num fundo azul-marinho real com uma pequena marca de verificação em ouro, sugerindo uma cópia digital válida](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
 
 Leve o passaporte original exigido para a sua viagem. Guarde uma digitalização ou uma fotografia nítida da página de identificação como cópia de segurança.
 

@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/nl/blog/passport-expiry-6-month-rule/
 
 ---
 
-![Eén paspoort op een diepblauwe achtergrond met een vage gouden boog eromheen, die de resterende geldigheidsduur suggereert](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/cover.jpg)
+De **6 maanden-paspoortregel** houdt in dat je paspoort nog zes maanden geldig moet zijn wanneer je reist. De meeste landen rekenen dit vanaf je aankomstdag, en sommige vanaf je vertrekdag, dus rekenen vanaf je vertrekdatum is de veiligste gewoonte: dat voldoet aan beide.
 
 ## Belangrijkste punten
 
-- De **6 maanden-paspoortregel** houdt in dat je paspoort nog zes maanden geldig moet zijn wanneer je reist. De meeste landen rekenen dit vanaf je aankomstdag, en sommige vanaf je vertrekdag, dus rekenen vanaf je vertrekdatum is de veiligste gewoonte: dat voldoet aan beide.
 - Veel landen in Azië en Afrika hanteren deze regel – waaronder populaire bestemmingen als Thailand, Indonesië, Vietnam en India. Europa en de meeste Engelstalige landen doen dat over het algemeen niet.
 - Luchtvaartmaatschappijen kunnen en weigeren je aan boord te laten als je paspoort tekortschiet – zelfs als het bestemmingsland je zelf wel had toegelaten.
 - De regel wordt inconsistent toegepast: hetzelfde land kan de regel voor sommige paspoorthouders laten vervallen en voor anderen wel toepassen, afhankelijk van bilaterale overeenkomsten.
 - De veiligste aanpak is je paspoort te vernieuwen zodra de geldigheid onder de 12 maanden komt, zodat je altijd een comfortabele marge hebt.
+
+![Eén paspoort op een diepblauwe achtergrond met een vage gouden boog eromheen, die de resterende geldigheidsduur suggereert](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/cover.jpg)
 
 De grensbeambte keek naar het paspoort van mijn dochter, aarzelde, en keek toen op. "Je weet dat dit over zeven maanden verloopt, hè? Sommige landen laten je niet binnen met minder dan zes maanden geldigheid." We kwamen ermee weg – net. Maar dat moment bleef me bij, want ik had het paspoort voor het boeken gecontroleerd, en zeven maanden had ruim voldoende geleken. Ik was de 6 maanden-paspoortregel volledig vergeten.
 

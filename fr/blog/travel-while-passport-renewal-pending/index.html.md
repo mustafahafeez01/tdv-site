@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/fr/blog/travel-while-passport-renewal-pe
 
 ---
 
-![Deux passeports côte à côte sur un fond bleu marine royal reliés par une fine ligne dorée, l'un ancien et l'autre nouveau](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/cover.jpg)
+Voyager pendant le renouvellement dépend de la démarche suivie, du lieu où vous déposez votre demande et de la validité de votre passeport, qui doit aussi rester en votre possession.
 
 ## Éléments clés
 
-- Voyager pendant le renouvellement dépend de la démarche suivie, du lieu où vous déposez votre demande et de la validité de votre passeport, qui doit aussi rester en votre possession.
 - **États-Unis :** Le renouvellement par courrier implique d'envoyer votre passeport actuel avec la demande. Les voyages intérieurs sont autorisés. Les voyages internationaux nécessitent que votre passeport renouvelé arrive en premier.
 - **Royaume-Uni :** Les demandes par courrier et les demandes classiques en ligne nécessitent généralement d'envoyer votre ancien passeport à HM Passport Office. Une demande numérique ne vous permet pas de continuer à voyager avec ce passeport. Attendez de recevoir le nouveau avant de réserver un voyage.
 - **Australie et Canada :** Les exigences dépendent du lieu et du mode de dépôt de votre demande. Certaines démarches australiennes à l'étranger permettent de continuer à utiliser un passeport valide. Pour les demandes canadiennes sur formulaire papier déposées hors du Canada et des États-Unis, les consignes prévoient généralement de fournir l'original s'il est encore valide. Renseignez-vous auprès du service des passeports concerné.
 - Si votre voyage est urgent, demandez à votre service des passeports quelles options sont accessibles dans votre situation. Un voyage international nécessite généralement un passeport valide ou un autre document de voyage accepté pour votre itinéraire.
+
+![Deux passeports côte à côte sur un fond bleu marine royal reliés par une fine ligne dorée, l'un ancien et l'autre nouveau](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/cover.jpg)
 
 Voyager pendant le renouvellement peut être possible si votre passeport reste valide et en votre possession. La réponse dépend de la démarche suivie et du lieu où vous déposez votre demande. Au Royaume-Uni, le renouvellement en ligne ne constitue pas une exception permettant de continuer à voyager avec l'ancien passeport.
 

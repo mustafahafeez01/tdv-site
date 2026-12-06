@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/it/blog/digital-passport-copy-valid/
 
 ---
 
-![Un passaporto accanto a una copia tenue di se stesso su uno sfondo blu navy reale con un piccolo segno di spunta in oro, che suggerisce una copia digitale valida](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
+Non dare per scontato che le copie digitali del passaporto siano accettate per **il check-in dell'hotel, le prenotazioni di voli o le prenotazioni di auto a noleggio**. Non sono documenti di viaggio per le frontiere o l'imbarco aereo.
 
 ## Punti Chiave
 
-- Non dare per scontato che le copie digitali del passaporto siano accettate per **il check-in dell'hotel, le prenotazioni di voli o le prenotazioni di auto a noleggio**. Non sono documenti di viaggio per le frontiere o l'imbarco aereo.
 - Per i viaggi internazionali **generalmente serve il passaporto originale** alla frontiera e all’imbarco aereo. Alcune tratte ammettono una carta d’identità nazionale (ad esempio [per i cittadini UE che viaggiano nell’UE](https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm)), ma mai una copia.
 - Le copie digitali **non hanno valore legale come documenti di viaggio**. Sono solo documentazione di supporto.
 - Le domande di visto richiedono **formati specifici**. Alcune richiedono copie certificate; altre, ad esempio quella per il [visto elettronico indiano](https://indianvisaonline.gov.in/evisa/tvoa.html), accettano una scansione nitida della pagina con la foto. Le istruzioni per il visto elettronico indiano indicano che un file caricato può essere rifiutato se non è nitido o non rispetta le specifiche richieste. Controlla prima il sito web dell'ambasciata.
 - Se perdi il passaporto all'estero, una **copia della pagina con la foto può aiutare** la tua ambasciata a confermare i tuoi dati quando chiedi un documento sostitutivo.
+
+![Un passaporto accanto a una copia tenue di se stesso su uno sfondo blu navy reale con un piccolo segno di spunta in oro, che suggerisce una copia digitale valida](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
 
 Porta con te il passaporto originale richiesto per il viaggio. Tieni una scansione o una foto nitida della pagina con i dati personali come copia di riserva.
 

@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/es/blog/visa-vs-passport/
 
 ---
 
-![madre e hija pequeña en un mostrador de frontera del aeropuerto al amanecer, una libreta de pasaporte dorada y una hoja de visa estampada sobre el mostrador](https://traveldocumentvault.com/blog/visa-vs-passport/cover.jpg)
+**El pasaporte acredita tu identidad y nacionalidad**. Normalmente lo emite el país del que eres nacional.
 
 ## Conclusiones Principales
 
-- **El pasaporte acredita tu identidad y nacionalidad**. Normalmente lo emite el país del que eres nacional.
 - **Una visa suele permitirte viajar y solicitar la entrada**; la decisión final la toma el agente de fronteras.
 - Necesitas **un pasaporte para la mayoría de los viajes internacionales**. Comprueba si tu viaje también requiere una visa, una autorización de viaje u otros documentos justificativos.
 - Los requisitos de visa **varían según tu nacionalidad y destino**, así que verifica siempre los requisitos antes de viajar.
 - **Realizar un seguimiento de las fechas de vencimiento de las visas por separado de tu pasaporte** te ayuda a prevenir interrupciones en los viajes.
+
+![madre e hija pequeña en un mostrador de frontera del aeropuerto al amanecer, una libreta de pasaporte dorada y una hoja de visa estampada sobre el mostrador](https://traveldocumentvault.com/blog/visa-vs-passport/cover.jpg)
 
 Tu pasaporte acredita tu identidad y nacionalidad. Una visa suele permitirte viajar y solicitar la entrada con un propósito determinado; la decisión final la toma el agente de fronteras. Que necesites una depende de tu viaje. Quienes viajan al extranjero por primera vez suelen pensar que un documento sustituye al otro y descubren el error al facturar o en la frontera, cuando ya no hay tiempo para resolverlo. Comprueba qué necesitas antes de reservar.
 

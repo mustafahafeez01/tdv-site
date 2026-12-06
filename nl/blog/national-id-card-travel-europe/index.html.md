@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/national-id-card-travel-europe/
 
 ---
 
+Vraagt je boekingsformulier om een EER-identiteitskaart? Het gaat om de nationale identiteitskaart die een land van de Europese Economische Ruimte aan zijn eigen burgers afgeeft.
+
 ## Belangrijkste punten
 
-- Vraagt je boekingsformulier om een EER-identiteitskaart? Het gaat om de nationale identiteitskaart die een land van de Europese Economische Ruimte aan zijn eigen burgers afgeeft.
 - EU-burgers kunnen met een geldige nationale identiteitskaart of paspoort reizen binnen de EU en naar IJsland, Liechtenstein, Noorwegen en Zwitserland. Controleer de geldigheid ook voor de terugreis. Elk kind heeft een eigen document nodig.
 - Voor de meeste bezoeken aan het Verenigd Koninkrijk heb je een paspoort nodig. Een Ierse paspoortkaart wordt ook geaccepteerd. Bepaalde houders van een identiteitskaart vallen onder een uitzondering, bijvoorbeeld vanwege hun settled of pre-settled status.
 - Een beschadigde, vervaagde of door water beschadigde identiteitskaart kan aan de grens vragen oproepen of worden geweigerd, ook als hij nog niet is verlopen. Wij zouden een versleten kaart voor vertrek vervangen.

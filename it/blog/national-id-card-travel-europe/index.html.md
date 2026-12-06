@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/national-id-card-travel-europe/
 
 ---
 
+Il modulo di prenotazione ti chiede una carta d’identità SEE? Indica la carta d’identità nazionale che un Paese dello Spazio economico europeo rilascia ai propri cittadini.
+
 ## Punti chiave
 
-- Il modulo di prenotazione ti chiede una carta d’identità SEE? Indica la carta d’identità nazionale che un Paese dello Spazio economico europeo rilascia ai propri cittadini.
 - Se hai la cittadinanza di un Paese UE, puoi viaggiare nell’UE e in Islanda, Liechtenstein, Norvegia e Svizzera con una carta d’identità nazionale o un passaporto validi. Controlla la validità anche al ritorno. I minori devono avere il proprio documento.
 - Per la maggior parte delle visite nel Regno Unito serve il passaporto. È accettata anche la carta passaporto irlandese. Alcuni titolari di carta nazionale rientrano nelle eccezioni, per esempio chi ha diritto in virtù del settled o pre-settled status.
 - Una carta danneggiata, sbiadita o rovinata dall'acqua può essere messa in discussione o rifiutata alla frontiera anche se non è scaduta, quindi noi sostituiremmo una carta usurata prima di viaggiare.

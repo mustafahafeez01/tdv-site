@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/it/blog/schengen-passport-rules-family-t
 
 ---
 
-![Un passaporto color crema per adulti accanto a un passaporto per bambini notevolmente più piccolo, collegati da un'unica linea d'oro sottile, su uno sfondo blu navy](https://traveldocumentvault.com/blog/schengen-passport-rules-family-trips/cover.jpg)
+Queste regole valgono per i visitatori extra UE in soggiorno breve, come le famiglie britanniche in vacanza. Schengen richiede generalmente **3 mesi di validità oltre la data di partenza**, più un passaporto rilasciato negli ultimi 10 anni — non è la "regola dei 6 mesi".
 
 ## Punti chiave
 
-- Queste regole valgono per i visitatori extra UE in soggiorno breve, come le famiglie britanniche in vacanza. Schengen richiede generalmente **3 mesi di validità oltre la data di partenza**, più un passaporto rilasciato negli ultimi 10 anni — non è la "regola dei 6 mesi".
 - **I passaporti britannici per bambini scadono in 5 anni**, quindi i passaporti di una famiglia non scadono più insieme e la scadenza più vicina decide il viaggio.
 - I **passaporti britannici pre-ottobre 2018 con mesi bonus** possono non superare il test dei 10 anni dal rilascio, anche se il libretto sembra ancora valido.
 - Le compagnie aeree generalmente verificano i passaporti rispetto al **database Timatic dell'IATA** al check-in, e un passaporto non valido può bloccare la famiglia.
 - **Controlla ogni passaporto il giorno della prenotazione**, non la settimana del volo. Bastano cinque minuti al momento della prenotazione.
+
+![Un passaporto color crema per adulti accanto a un passaporto per bambini notevolmente più piccolo, collegati da un'unica linea d'oro sottile, su uno sfondo blu navy](https://traveldocumentvault.com/blog/schengen-passport-rules-family-trips/cover.jpg)
 
 Prenotare un viaggio in famiglia in Europa di solito inizia allo stesso modo: controlli il tuo passaporto, vedi anni di validità residua e confermi. Il problema arriva settimane dopo, quando finalmente apri il cassetto e scopri che il passaporto britannico di un bambino — rilasciato con una durata più breve di quello britannico per adulti — scade prima di quanto pensasse chiunque. Nessuno manda ai genitori una lettera di avviso. La brutta notizia te la dà il banco del check-in.
 

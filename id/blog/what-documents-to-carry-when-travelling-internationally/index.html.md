@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/id/blog/what-documents-to-carry-when-tra
 
 ---
 
-![Tangan meletakkan surat krem terlipat bertepi emas di atas tumpukan rapi dokumen perjalanan berwarna krem, dengan latar belakang biru laut tua](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
+Kebanyakan pelancong melupakan **surat izin** perjalanan anak, bukti vaksinasi, konfirmasi akomodasi, dan bukti perjalanan lanjutan, dokumen pendukung yang diperiksa petugas imigrasi di gerbang.
 
 ## Poin Penting
 
-- Kebanyakan pelancong melupakan **surat izin** perjalanan anak, bukti vaksinasi, konfirmasi akomodasi, dan bukti perjalanan lanjutan, dokumen pendukung yang diperiksa petugas imigrasi di gerbang.
 - Bawa dokumen asli: paspor, visa, boarding pass, dan surat izin. Simpan cadangan digital terpisah di ponsel Anda, terenkripsi dan offline.
 - Nomor polis asuransi perjalanan, nomor telepon penerbit, dan detail cakupan sebaiknya ada baik dalam bentuk fisik maupun cadangan digital offline yang bisa diakses tanpa internet.
 - Banyak negara mengharapkan **surat izin** untuk anak yang bepergian dengan satu orang tua. Tanpa itu, Anda berisiko ditolak naik pesawat.
 - Salinan digital offline yang disimpan terpisah dari dokumen fisik adalah perlindungan terbaik Anda jika tas hilang atau dicuri di luar negeri.
+
+![Tangan meletakkan surat krem terlipat bertepi emas di atas tumpukan rapi dokumen perjalanan berwarna krem, dengan latar belakang biru laut tua](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
 
 Pelancong sering baru menyadari mereka melewatkan surat izin, sertifikat vaksinasi, konfirmasi akomodasi, dan bukti perjalanan lanjutan saat sudah sampai di bandara, dokumen yang terasa kurang penting dibanding paspor tapi sama pentingnya.
 

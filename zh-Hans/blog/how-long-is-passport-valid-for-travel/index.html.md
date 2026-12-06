@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/how-long-is-passport-valid-
 
 ---
 
-![单本优质护照直立放在皇家海军蓝背景上，米色封面带有浮雕地球和镀金书页](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
+**许多成人护照有效期最长为10年**，从签发之日起。儿童护照通常在5年后过期。
 
 ## 关键要点
 
-- **许多成人护照有效期最长为10年**，从签发之日起。儿童护照通常在5年后过期。
 - 护照不需要过期才会被拒绝入境。**当剩余有效期不符合目的地要求时，您可能被拒绝登机或入境**。
 - 泰国、越南和印度尼西亚等热门目的地通常要求英国护照持有人**抵达当日护照至少有效6个月**，而申根国家从您计划离境之日起计算，因此请检查每个目的地。
 - 儿童护照比父母的护照更早过期，**在预订前请单独检查您所在团体中每本护照**，而不仅仅是您自己的。
 - 实际续期的门槛是**剩余有效期12个月**，而不是过期日期本身。
+
+![单本优质护照直立放在皇家海军蓝背景上，米色封面带有浮雕地球和镀金书页](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
 护照上还剩七个月听起来足够了。您预订航班，检查行李限额，开始查看酒店。然后您到达前往曼谷航班的值机柜台，代理人停顿了一下。[泰国要求](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements)您的护照在抵达之日起至少有效6个月。您差两周。您无法登机。
 

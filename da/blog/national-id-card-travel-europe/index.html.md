@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/national-id-card-travel-europe/
 
 ---
 
+Spørger din booking efter et nationalt EØS-id-kort? Det betyder det nationale identitetskort, som et land i Det Europæiske Økonomiske Samarbejdsområde udsteder til sine egne statsborgere.
+
 ## Vigtigste punkter
 
-- Spørger din booking efter et nationalt EØS-id-kort? Det betyder det nationale identitetskort, som et land i Det Europæiske Økonomiske Samarbejdsområde udsteder til sine egne statsborgere.
 - EU-borgere kan rejse med gyldigt nationalt id-kort eller pas inden for EU og til Island, Liechtenstein, Norge og Schweiz. Tjek også gyldigheden på hjemrejsen. Børn skal have deres eget rejsedokument.
 - Til de fleste besøg i Storbritannien skal du bruge pas. Et irsk paskort accepteres også. Der er undtagelser for visse indehavere af nationale id-kort, blandt andet nogle personer med settled eller pre-settled status.
 - Et beskadiget, falmet eller vandskadet kort kan give anledning til spørgsmål eller blive afvist ved grænsen, selv hvis det ikke er udløbet, så vi ville forny et slidt kort før rejsen.

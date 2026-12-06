@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/de/blog/how-to-read-your-passport-dates/
 
 ---
 
-![Handgezeichnete Skizze eines Elternteils und eines Kindes von hinten vor einem hellen Terminalfenster, der Elternteil hält einen geöffneten Reisepass in Brusthöhe, dessen Innenseite ein warmes goldenes Leuchten einfängt](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
+**Einreisebestimmungen zählen rückwärts vom Ablaufdatum**. Es mit dem Ausstellungsdatum zu verwechseln ist der häufigste Fehler beim Ausfüllen von Formularen.
 
 ## Wichtigste Erkenntnisse
 
-- **Einreisebestimmungen zählen rückwärts vom Ablaufdatum**. Es mit dem Ausstellungsdatum zu verwechseln ist der häufigste Fehler beim Ausfüllen von Formularen.
 - „Date of expedition“ ist eine wörtliche Übersetzung von **fecha de expedición** und **data de expedição**. Es bedeutet Ausstellungsdatum und hat nichts mit einer Reise zu tun.
 - Das Ausstellungsdatum ist kein bedeutungsloses Detail. **Schengen-Länder prüfen bei Reisepässen aus Nicht-EU-Ländern, ob die Ausstellung weniger als 10 Jahre vor der Einreise liegt** – ein Test, den manche älteren Pässe nicht bestehen, obwohl sie noch Monate an Gültigkeit zeigen.
 - **Das ausstellende Land entscheidet, welche Botschaft Ihnen hilft**, falls der Reisepass verloren geht, und das ist nicht immer das Land, in dem Sie leben.
 - Bei einer Verlängerung erhalten Sie eine **neue Passnummer**. Visa, Buchungen und Profile bei Fluggesellschaften, die an die alte Nummer gebunden sind, aktualisieren sich nicht von selbst.
+
+![Handgezeichnete Skizze eines Elternteils und eines Kindes von hinten vor einem hellen Terminalfenster, der Elternteil hält einen geöffneten Reisepass in Brusthöhe, dessen Innenseite ein warmes goldenes Leuchten einfängt](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
 
 Zwei Daten stehen auf der Datenseite eines Passes untereinander, in identischer Formatierung gedruckt, und keines ist eindeutig beschriftet. Einreiseanträge, Formulare von Fluggesellschaften und Visumportale verlangen jeweils ein ganz bestimmtes davon. Welches, hängt davon ab, was gerade ausgefüllt wird.
 

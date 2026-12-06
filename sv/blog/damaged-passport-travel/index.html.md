@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/damaged-passport-travel/
 
 ---
 
+**Allt slitage är inte skada.** Ett skrynkligt omslag är inget problem. Vattenskador, rivna sidor eller suddiga säkerhetsdetaljer är det.
+
 ## Viktiga punkter
 
-- **Allt slitage är inte skada.** Ett skrynkligt omslag är inget problem. Vattenskador, rivna sidor eller suddiga säkerhetsdetaljer är det.
 - Flygbolag nekar ombordstigning om de tror att **ett pass är skadat** – de ansvarar för att ha släppt ombord en ogiltig handling och väljer därför att vara försiktiga.
 - Upptäcker du skadan **dagar eller veckor före** resan hinner du med en akut förnyelse. Dagen innan är det en kris.
 - Blir du nekad vid gaten, **fråga din ambassad om ett nödresedokument**.

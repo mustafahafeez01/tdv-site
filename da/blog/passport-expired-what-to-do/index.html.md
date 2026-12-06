@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/passport-expired-what-to-do/
 
 ---
 
+Der findes to forskellige situationer: at opdage, at dit pas er udløbet **hjemme før en rejse**, og at opdage det **i lufthavnen**. Trinnene er forskellige for hver situation.
+
 ## Vigtigste punkter
 
-- Der findes to forskellige situationer: at opdage, at dit pas er udløbet **hjemme før en rejse**, og at opdage det **i lufthavnen**. Trinnene er forskellige for hver situation.
 - Du kan som regel ikke flyve internationalt med et udløbet pas.
 - I Storbritannien findes en hurtig Premium-service til pas ved reelle nødsituationer – kan bookes på gov.uk. I USA kan du tjekke travel.state.gov for muligheder ved hastende rejser.
 - I lufthavnen: kontakt flyselskabet først – spørg, om de kan ombooke dig uden ombookningsgebyr.

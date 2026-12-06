@@ -6,16 +6,17 @@ Source: https://traveldocumentvault.com/blog/passport-expired-what-to-do/
 
 ---
 
-![A single passport lying flat on a royal navy background with a soft gold arrow curving forward, suggesting the clear next step](https://traveldocumentvault.com/blog/passport-expired-what-to-do/cover.jpg)
+There are two distinct scenarios: discovering your passport is expired **at home before a trip**, and discovering it **at the airport**. The steps are different for each.
 
 ## Key Takeaways
 
-- There are two distinct scenarios: discovering your passport is expired **at home before a trip**, and discovering it **at the airport**. The steps are different for each.
 - You generally cannot fly internationally on an expired passport.
 - In the UK, an expedited Premium passport service exists for genuine emergencies - bookable at gov.uk. In the US, check travel.state.gov for urgent travel options.
 - At the airport, contact your airline first - ask whether they can rebook you without a change fee.
 - The fix going forward is a 12-month expiry reminder, not a 6-month one. That gives you enough time to renew on standard processing.
 - Expiry is not the only passport problem that gets travellers turned away. Damage, name mismatches, missing signatures, and insufficient remaining validity at your destination all cause the same result.
+
+![A single passport lying flat on a royal navy background with a soft gold arrow curving forward, suggesting the clear next step](https://traveldocumentvault.com/blog/passport-expired-what-to-do/cover.jpg)
 
 Discovering your passport is expired is one of those moments where time suddenly becomes very real. Whether you spotted it three months before a trip or you're standing at the airport check-in desk as you read this, what happens next depends entirely on which situation you're in.
 

@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/es/blog/travel-expired-passport-uk/
 
 ---
 
-![Un único pasaporte color crema tendido y cerrado sobre un fondo azul marino oscuro, listo para ser verificado antes de viajar](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
+**Norma absoluta:** No se permite viajar internacionalmente con un pasaporte expirado. Las aerolíneas y el control de fronteras te rechazarán.
 
 ## Puntos clave
 
-- **Norma absoluta:** No se permite viajar internacionalmente con un pasaporte expirado. Las aerolíneas y el control de fronteras te rechazarán.
 - **Excepciones nacionales:** De Reino Unido a Irlanda pueden aceptar documentos de identidad con foto alternativos; consulta con tu aerolínea primero.
 - **Renovación de emergencia:** HM Passport Office ofrece un servicio 1 Day Premium solo para renovaciones de adultos: la cita más próxima es 2 días después de solicitarlo, y el nuevo pasaporte está listo para recoger 4 horas después de la cita.
 - **Seguro de viaje:** Las aseguradoras a menudo rechazan las reclamaciones cuando se viajó sin documentos válidos, así que revisa el texto de tu póliza.
 - **Si estás en el extranjero:** Contacta a la embajada o consulado británico más cercano para obtener un documento de viaje de emergencia.
+
+![Un único pasaporte color crema tendido y cerrado sobre un fondo azul marino oscuro, listo para ser verificado antes de viajar](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
 
 Que un pasaporte que caduca antes de la fecha de regreso cause un problema depende por completo de adónde va el viaje. Algunos países solo piden que sea válido el día de la entrada. Muchos exigen tres o seis meses más allá.
 

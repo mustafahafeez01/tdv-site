@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/es/blog/what-documents-to-carry-when-tra
 
 ---
 
-![Una mano colocando una carta de crema doblada con un borde dorado en una pila ordenada de documentos de viaje de crema, sobre un fondo azul marino oscuro](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
+La mayoría de viajeros olvidan **cartas de consentimiento** infantil, prueba de vacunación, confirmaciones de alojamiento y prueba de viaje posterior —los documentos de apoyo que los oficiales de inmigración verifican en la puerta.
 
 ## Puntos Clave
 
-- La mayoría de viajeros olvidan **cartas de consentimiento** infantil, prueba de vacunación, confirmaciones de alojamiento y prueba de viaje posterior —los documentos de apoyo que los oficiales de inmigración verifican en la puerta.
 - Lleva originales: pasaporte, visas, pases de abordar y cartas de consentimiento. Guarda copias de seguridad digitales por separado en tu teléfono —cifrado y sin conexión.
 - Los números de póliza de seguro de viaje, números de teléfono del emisor y detalles de cobertura pertenecen tanto en forma física como en una copia de seguridad digital sin conexión accesible sin internet.
 - Muchos países esperan una **carta de consentimiento** para un niño viajando con un solo padre. Sin una, arriesgas ser negado embarque.
 - Las copias digitales sin conexión guardadas por separado de los documentos físicos son tu mejor protección si tu bolsa se pierde o roba en el extranjero.
+
+![Una mano colocando una carta de crema doblada con un borde dorado en una pila ordenada de documentos de viaje de crema, sobre un fondo azul marino oscuro](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
 
 Los viajeros frecuentemente descubren que han pasado por alto cartas de consentimiento, certificados de vacunación, confirmaciones de alojamiento y prueba de viaje posterior solo cuando llegan al aeropuerto —documentos que se sienten menos importantes que un pasaporte pero importan exactamente igual.
 

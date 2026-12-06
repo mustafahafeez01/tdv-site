@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/passport-expired-what-to-do/
 
 ---
 
+Er zijn twee verschillende situaties: ontdekken dat je paspoort verlopen is **thuis, voor een reis**, en het ontdekken **op het vliegveld**. De stappen verschillen per situatie.
+
 ## Belangrijkste punten
 
-- Er zijn twee verschillende situaties: ontdekken dat je paspoort verlopen is **thuis, voor een reis**, en het ontdekken **op het vliegveld**. De stappen verschillen per situatie.
 - Je kunt doorgaans niet internationaal vliegen met een verlopen paspoort.
 - In het Verenigd Koninkrijk bestaat een versnelde Premium-paspoortservice voor oprechte noodgevallen, te boeken via gov.uk. Kijk voor de Verenigde Staten op travel.state.gov voor opties bij spoedreizen.
 - Op het vliegveld: neem eerst contact op met je luchtvaartmaatschappij – vraag of ze je zonder omboekingskosten kunnen omboeken.

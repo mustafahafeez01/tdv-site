@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/da/blog/how-to-read-your-passport-dates/
 
 ---
 
-![Håndtegnet skitse af en forælder og et barn set bagfra ved et oplyst terminalvindue, forælderen holder et åbent pas i brysthøjde, hvor den indre side fanger et varmt gyldent skær](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
+Indrejseregler tæller baglæns fra **udløbsdatoen**. At forveksle den med udstedelsesdatoen er den mest almindelige fejl, når man udfylder en blanket.
 
 ## Vigtigste punkter
 
-- Indrejseregler tæller baglæns fra **udløbsdatoen**. At forveksle den med udstedelsesdatoen er den mest almindelige fejl, når man udfylder en blanket.
 - "Date of expedition" er en bogstavelig oversættelse af **fecha de expedición** og **data de expedição**. Det betyder udstedelsesdato og har intet med en rejse at gøre.
 - Udstedelsesdatoen er ikke pynt. **Schengenlande kontrollerer, at et pas uden for EU er udstedt mindre end 10 år før din ankomst**, hvilket nogle ældre pas ikke består, selvom de stadig viser flere måneders gyldighed.
 - **Udstedelseslandet afgør, hvilken ambassade der hjælper dig**, hvis passet forsvinder, og det er ikke altid landet, du bor i.
 - En fornyelse giver dig et **nyt pasnummer**. Visa, bookinger og flyselskabsprofiler knyttet til det gamle nummer opdaterer ikke sig selv.
+
+![Håndtegnet skitse af en forælder og et barn set bagfra ved et oplyst terminalvindue, forælderen holder et åbent pas i brysthøjde, hvor den indre side fanger et varmt gyldent skær](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
 
 To datoer står over hinanden på passets datasider, trykt i samme format, og ingen af dem er tydeligt mærket. Indrejseansøgninger, flyselskabernes formularer og visumportaler beder hver især om et bestemt af dem. Hvilket afhænger af, hvad der udfyldes.
 

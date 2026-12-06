@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/pt/blog/damaged-passport-travel/
 
 ---
 
+**Nem todo o desgaste é dano.** Uma capa vincada não é problema. Danos causados pela água, páginas rasgadas ou elementos de segurança esborratados, sim.
+
 ## Pontos-Chave
 
-- **Nem todo o desgaste é dano.** Uma capa vincada não é problema. Danos causados pela água, páginas rasgadas ou elementos de segurança esborratados, sim.
 - As companhias aéreas recusam o embarque se **considerarem que um passaporte está danificado** — são responsabilizadas por embarcar um documento inválido e preferem pecar por excesso de cautela.
 - Detetar danos **dias ou semanas antes** da viagem dá-lhe tempo para uma renovação de emergência. No dia anterior, já é uma crise.
 - Se for impedido de embarcar no portão, **pergunte à sua embaixada sobre um documento de viagem de emergência**.

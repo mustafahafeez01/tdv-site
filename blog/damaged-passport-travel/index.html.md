@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/damaged-passport-travel/
 
 ---
 
+**Not all wear is damage.** A creased cover is fine. Water damage, torn pages, or smudged security features are not.
+
 ## Key Takeaways
 
-- **Not all wear is damage.** A creased cover is fine. Water damage, torn pages, or smudged security features are not.
 - Airlines refuse boarding if **they think a passport is damaged** - they are liable for boarding an invalid document and will err on the side of caution.
 - Spotting damage **days or weeks before** your trip gives you time for emergency renewal. The day before is a crisis.
 - If you are turned away at the gate, **ask your embassy about an emergency travel document**.

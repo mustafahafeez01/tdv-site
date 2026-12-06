@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/id/blog/how-long-is-passport-valid-for-t
 
 ---
 
-![Satu paspor premium berdiri tegak dengan latar belakang biru laut, sampul krem dengan gambar timbul bola dunia dan tepi halaman berwarna emas](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
+**Paspor standar Inggris yang baru diterbitkan untuk orang dewasa umumnya berlaku 10 tahun**. Paspor anak biasanya berlaku 5 tahun.
 
 ## Poin Penting
 
-- **Paspor standar Inggris yang baru diterbitkan untuk orang dewasa umumnya berlaku 10 tahun**. Paspor anak biasanya berlaku 5 tahun.
 - Paspor Anda tidak perlu kedaluwarsa untuk membuat Anda ditolak naik pesawat. **Anda bisa ditolak naik pesawat atau masuk ke negara tujuan** ketika sisa masa berlaku paspornya tidak memenuhi persyaratan destinasi tujuan.
 - Destinasi populer seperti Thailand, Vietnam, dan Indonesia umumnya mensyaratkan **minimal 6 bulan masa berlaku pada hari kedatangan Anda** bagi pemegang paspor Inggris, dan negara-negara Schengen menghitung dari hari Anda berencana meninggalkan wilayahnya, jadi periksa setiap destinasi.
 - Paspor anak kedaluwarsa lebih cepat daripada paspor orang tua, **periksa setiap paspor dalam rombongan Anda satu per satu** sebelum memesan, bukan hanya paspor Anda sendiri.
 - Ambang batas praktis untuk perpanjangan adalah **sisa masa berlaku 12 bulan**, bukan tanggal kedaluwarsa itu sendiri.
+
+![Satu paspor premium berdiri tegak dengan latar belakang biru laut, sampul krem dengan gambar timbul bola dunia dan tepi halaman berwarna emas](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
 Sisa masa berlaku paspor tujuh bulan terdengar cukup lama. Anda memesan tiket pesawat, memeriksa bagasi, mulai mencari hotel. Lalu Anda tiba di meja check-in untuk penerbangan ke Bangkok, dan petugas terdiam sejenak: [Thailand mensyaratkan](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) paspor Anda berlaku minimal 6 bulan pada hari kedatangan, dan masa berlaku Anda kurang dua minggu. Anda tidak bisa naik pesawat.
 

@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/blog/schengen-passport-rules-family-trip
 
 ---
 
-![An adult cream passport beside a visibly smaller child passport, linked by a single thin gold line, on a royal navy background](https://traveldocumentvault.com/blog/schengen-passport-rules-family-trips/cover.jpg)
+These rules apply to non-EU visitors on short stays, such as UK families on holiday. Schengen generally requires **3 months of validity beyond the date you leave**, plus a passport issued within the last 10 years - it is not the "6-month rule".
 
 ## Key Takeaways
 
-- These rules apply to non-EU visitors on short stays, such as UK families on holiday. Schengen generally requires **3 months of validity beyond the date you leave**, plus a passport issued within the last 10 years - it is not the "6-month rule".
 - **UK children's passports expire in 5 years**, so a family's passports fall out of sync and the earliest expiry decides the trip.
 - Pre-October-2018 **UK passports with bonus months** can fail the 10-year issuance test even while the booklet still looks valid.
 - Airlines generally check passports against **IATA's Timatic database** at check-in, and one failed passport can ground the family.
 - **Audit every passport the day you book**, not the week you fly. Five minutes at booking time is the whole fix.
+
+![An adult cream passport beside a visibly smaller child passport, linked by a single thin gold line, on a royal navy background](https://traveldocumentvault.com/blog/schengen-passport-rules-family-trips/cover.jpg)
 
 Booking a family trip to Europe usually starts the same way: you check your own passport, see years of validity left, and hit confirm. The catch arrives weeks later, when someone finally opens the drawer and finds that a UK child's passport, issued on a shorter clock than a UK adult's, runs out sooner than anyone thought. Nobody sends parents a warning letter about this. The check-in desk delivers the news instead.
 

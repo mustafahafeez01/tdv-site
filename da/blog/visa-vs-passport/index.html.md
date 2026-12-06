@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/da/blog/visa-vs-passport/
 
 ---
 
-![mor og datter ved en grænseskranke i lufthavnen i det tidlige morgenlys, et guldfarvet pas og et stemplet visumark liggende på disken](https://traveldocumentvault.com/blog/visa-vs-passport/cover.jpg)
+**Et pas viser, hvem du er, og din nationalitet**. Det udstedes som regel af dit nationalitetsland.
 
 ## Vigtigste punkter
 
-- **Et pas viser, hvem du er, og din nationalitet**. Det udstedes som regel af dit nationalitetsland.
 - **Et visum giver dig som regel mulighed for at rejse og anmode om indrejse**. Grænsemyndighederne træffer den endelige afgørelse.
 - Du skal bruge **et pas til de fleste internationale rejser**. Tjek, om rejsen også kræver visum, rejsetilladelse eller anden dokumentation.
 - Visumkrav **varierer efter nationalitet og destination**, så tjek altid kravene, før du rejser.
 - **Hold styr på visummets udløbsdato adskilt fra dit pas'** – det er med til at forhindre rejseforstyrrelser.
+
+![mor og datter ved en grænseskranke i lufthavnen i det tidlige morgenlys, et guldfarvet pas og et stemplet visumark liggende på disken](https://traveldocumentvault.com/blog/visa-vs-passport/cover.jpg)
 
 Dit pas viser, hvem du er, og din nationalitet. Et visum giver dig som regel mulighed for at rejse og anmode om indrejse til et bestemt formål, men grænsemyndighederne træffer den endelige afgørelse. Om du skal bruge visum, afhænger af din rejse. Førstegangsrejsende går ofte ud fra, at det ene dokument dækker det andet, og opdager først fejlen ved check-in eller grænsen, når der ikke er tid til at få det ordnet. Tjek begge dele, før du booker.
 

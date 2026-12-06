@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/damaged-passport-travel/
 
 ---
 
+**Non tutta l'usura è un danno.** Una copertina piegata va bene. I danni da acqua, le pagine strappate o gli elementi di sicurezza sbavati no.
+
 ## Punti Chiave
 
-- **Non tutta l'usura è un danno.** Una copertina piegata va bene. I danni da acqua, le pagine strappate o gli elementi di sicurezza sbavati no.
 - Le compagnie aeree rifiutano l'imbarco se pensano che **un passaporto sia danneggiato** — sono responsabili se fanno salire a bordo un documento non valido e preferiscono agire con cautela.
 - Notare un danno **giorni o settimane prima** del viaggio ti dà il tempo per un rinnovo d'emergenza. Il giorno prima è una crisi.
 - Se ti respingono al gate, **chiedi alla tua ambasciata un documento di viaggio d'emergenza**

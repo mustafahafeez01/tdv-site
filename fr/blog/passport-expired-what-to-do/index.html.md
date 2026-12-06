@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/passport-expired-what-to-do/
 
 ---
 
+Il y a deux scénarios distincts : découvrir que votre passeport est expiré **à la maison avant un voyage**, et le découvrir **à l'aéroport**. Les étapes sont différentes pour chaque cas.
+
 ## Points clés à retenir
 
-- Il y a deux scénarios distincts : découvrir que votre passeport est expiré **à la maison avant un voyage**, et le découvrir **à l'aéroport**. Les étapes sont différentes pour chaque cas.
 - Vous ne pouvez généralement pas prendre un vol international avec un passeport expiré.
 - Au Royaume-Uni, un service de passeport Premium accéléré existe pour les urgences authentiques — réservable sur gov.uk. Aux États-Unis, consultez travel.state.gov pour les possibilités de voyage urgent.
 - À l'aéroport, contactez d'abord votre compagnie aérienne — demandez si elle peut vous replacer sur un autre vol sans frais de modification.

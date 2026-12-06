@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/sv/blog/how-long-is-passport-valid-for-t
 
 ---
 
-![Ett enda premiumpass som står upprätt mot en kunglig marinblå bakgrund, med krämfärgat omslag, en präglad jordglob och guldkantade sidor](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
+**Nya brittiska standardpass för vuxna gäller i regel i 10 år**. Barnpass går vanligtvis ut efter 5 år.
 
 ## Sammanfattning
 
-- **Nya brittiska standardpass för vuxna gäller i regel i 10 år**. Barnpass går vanligtvis ut efter 5 år.
 - Ditt pass behöver inte ha gått ut för att du ska bli avvisad. **Du kan nekas ombordstigning eller inresa** när den återstående giltigheten inte uppfyller resmålets krav.
 - Populära destinationer som Thailand, Vietnam och Indonesien kräver generellt för innehavare av brittiska pass **minst 6 månaders giltighet den dag du anländer** – och Schengenländer räknar från ditt planerade avresedatum, så kontrollera varje destination.
 - Barns pass går ut snabbare än föräldrarnas – **kontrollera varje pass i sällskapet individuellt** innan du bokar, inte bara ditt eget.
 - Den praktiska förnyelsegränsen är **12 månaders återstående giltighet**, inte själva utgångsdatumet.
+
+![Ett enda premiumpass som står upprätt mot en kunglig marinblå bakgrund, med krämfärgat omslag, en präglad jordglob och guldkantade sidor](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
 Sju månader kvar på passet låter som gott om tid. Du bokar flygen, kollar bagagevikten, börjar titta på hotell. Sedan kommer du till incheckningsdisken för flyget till Bangkok och personalen tvekar: [Thailand kräver](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) att ditt pass är giltigt i minst 6 månader den dag du anländer, och du saknar två veckor. Du får inte gå ombord.
 

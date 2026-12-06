@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/pt/blog/travel-expired-passport-uk/
 
 ---
 
-![Um único passaporte creme deitado plano e fechado num fundo azul marinho, pronto para ser verificado antes de viajar](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
+**Regra absoluta:** Nenhuma viagem internacional com um passaporte expirado. Companhias aéreas e controlo de fronteiras recusarão.
 
 ## Pontos-Chave
 
-- **Regra absoluta:** Nenhuma viagem internacional com um passaporte expirado. Companhias aéreas e controlo de fronteiras recusarão.
 - **Exceções domésticas:** Reino Unido para Irlanda pode aceitar documentos de identidade alternativos com fotografia; contacte primeiro a sua companhia aérea.
 - **Renovação de emergência:** O HM Passport Office oferece um serviço 1 Day Premium apenas para renovações de adultos: a marcação mais próxima é 2 dias depois do pedido, e o novo passaporte fica pronto para recolha 4 horas depois da marcação. Consulte a taxa atual em gov.uk antes de reservar.
 - **Seguro de viagem:** As seguradoras recusam frequentemente pedidos de reembolso quando viaja sem documentos válidos, por isso consulte as condições da sua apólice.
 - **Se estiver no estrangeiro:** Contacte a embaixada ou consulado britânico mais próximo para obter um documento de viagem de emergência.
+
+![Um único passaporte creme deitado plano e fechado num fundo azul marinho, pronto para ser verificado antes de viajar](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
 
 Se um passaporte que caduca antes da data de regresso causa problemas depende inteiramente do destino da viagem. Alguns países pedem apenas que seja válido no dia da entrada. Muitos exigem três ou seis meses para além disso.
 

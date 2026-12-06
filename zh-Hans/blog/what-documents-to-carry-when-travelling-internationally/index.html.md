@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/what-documents-to-carry-whe
 
 ---
 
-![一只手将折叠的带金色边缘的奶油色信件放在整齐堆放的奶油色旅行文件上，背景是皇家海军蓝色](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
+大多数旅客会忘记儿童旅行**同意信**、疫苗接种证明、住宿确认和继续旅行证明——这些是移民官员在登机口检查的辅助文件。
 
 ## 关键要点
 
-- 大多数旅客会忘记儿童旅行**同意信**、疫苗接种证明、住宿确认和继续旅行证明——这些是移民官员在登机口检查的辅助文件。
 - 携带原件：护照、签证、登机牌和同意信。将数字备份分开存储在您的手机上——加密且离线。
 - 旅行保险保单编号、发行公司电话号码和保险范围详情既需要物理形式存在，也需要在您的手机上离线数字备份，且可在没有互联网的情况下访问。
 - 许多国家要求儿童与单亲同行时提供**同意信**。没有这封信，您可能会被拒绝登机。
 - 分开存储的离线数字副本是您的最佳保护，以防您的行李在国外丢失或被盗。
+
+![一只手将折叠的带金色边缘的奶油色信件放在整齐堆放的奶油色旅行文件上，背景是皇家海军蓝色](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
 
 旅客通常只有在到达机场办理登机手续时才会发现他们遗漏了同意信、疫苗接种证书、住宿确认和继续旅行证明——这些文件不如护照那么重要，但同样重要。
 

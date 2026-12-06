@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/de/blog/travel-while-passport-renewal-pe
 
 ---
 
-![Zwei Pässe nebeneinander auf dunkelblauem Hintergrund, ein älterer und ein neuer, verbunden durch eine feine goldene Linie](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/cover.jpg)
+Ob Sie während der Erneuerung reisen können, hängt vom Antragsverfahren, vom Ort der Antragstellung und davon ab, ob Ihr Pass gültig und in Ihrem Besitz bleibt.
 
 ## Wichtigste Erkenntnisse
 
-- Ob Sie während der Erneuerung reisen können, hängt vom Antragsverfahren, vom Ort der Antragstellung und davon ab, ob Ihr Pass gültig und in Ihrem Besitz bleibt.
 - **Vereinigte Staaten:** Bei einer Erneuerung per Post schicken Sie Ihren aktuellen Pass mit dem Antrag ein. Inlandsreisen sind in Ordnung. Für internationale Reisen benötigen Sie Ihren erneuerten Pass zuerst.
 - **Vereinigtes Königreich:** Bei postalischen und regulären Online-Anträgen müssen Sie Ihren alten Pass in der Regel an das HM Passport Office senden. Ein digitaler Antrag erlaubt Ihnen nicht, damit weiterzureisen. Buchen Sie erst, wenn Ihr neuer Pass angekommen ist.
 - **Australien und Kanada:** Die Anforderungen hängen davon ab, wo und wie Sie den Antrag stellen. Bei manchen australischen Erneuerungsverfahren im Ausland können Sie einen gültigen Pass weiter nutzen. Nach den kanadischen Vorgaben für Papieranträge von außerhalb Kanadas und der USA muss ein noch gültiger Pass in der Regel im Original eingereicht werden. Fragen Sie bei der zuständigen Passbehörde nach.
 - Wenn Sie dringend reisen müssen, fragen Sie Ihre Passbehörde, welche Möglichkeiten Ihnen offenstehen. Für internationale Reisen benötigen Sie in der Regel einen gültigen Pass oder ein anderes Reisedokument, das für Ihre Route akzeptiert wird.
+
+![Zwei Pässe nebeneinander auf dunkelblauem Hintergrund, ein älterer und ein neuer, verbunden durch eine feine goldene Linie](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/cover.jpg)
 
 Eine Reise während der Passerneuerung kann möglich sein, wenn Ihr Pass gültig und in Ihrem Besitz bleibt. Entscheidend sind das Erneuerungsverfahren und der Ort der Antragstellung. Ein Online-Antrag im Vereinigten Königreich ist keine Ausnahme, die Ihnen erlaubt, mit dem alten Pass weiterzureisen.
 

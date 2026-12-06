@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/passport-expired-what-to-do/
 
 ---
 
+Hay dos escenarios distintos: descubrir que tu pasaporte está caducado **en casa antes de un viaje**, y descubrirlo **en el aeropuerto**. Los pasos son diferentes para cada uno.
+
 ## Puntos Clave
 
-- Hay dos escenarios distintos: descubrir que tu pasaporte está caducado **en casa antes de un viaje**, y descubrirlo **en el aeropuerto**. Los pasos son diferentes para cada uno.
 - Por lo general, no puedes volar al extranjero con un pasaporte caducado.
 - En el Reino Unido, existe un servicio de pasaporte Premium acelerado para emergencias genuinas —reservable en gov.uk. En Estados Unidos, consulta las opciones para viajes urgentes en travel.state.gov.
 - En el aeropuerto, contacta primero a tu aerolínea —pregunta si pueden cambiarte el vuelo sin cobrar una tarifa de cambio.

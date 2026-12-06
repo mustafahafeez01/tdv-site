@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/nl/blog/safest-way-to-store-passport-dig
 
 ---
 
-![Een paspoort dat veilig rust in een minimalistisch gouden kluisframe, tegen een koningsblauwe achtergrond, als symbool voor de veiligste manier om het te bewaren](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
+**iCloud Photos (met Geavanceerde gegevensbescherming)** biedt end-to-end versleuteling, maar koppelt je paspoortkopieën nog steeds aan je Apple ID-account.
 
 ## Belangrijkste punten
 
-- **iCloud Photos (met Geavanceerde gegevensbescherming)** biedt end-to-end versleuteling, maar koppelt je paspoortkopieën nog steeds aan je Apple ID-account.
 - **Google Photos** wordt door Google niet als end-to-end versleuteld beschreven en indexeert je inhoud, waardoor het minder geschikt is voor gevoelige identiteitsdocumenten.
 - **Speciale versleutelde apps** bewaren paspoortgegevens op het toestel met AES-256-versleuteling, vereisen geen account of cloud-upload, en werken offline. Dit is de veiligste optie.
 - Elke aanpak brengt afwegingen tussen gemak en veiligheid met zich mee die je moet begrijpen voordat je kiest.
 - De veiligste methode hangt af van je persoonlijke risicotolerantie, maar een digitale kopie van je paspoort verdient dezelfde zorg als het origineel.
+
+![Een paspoort dat veilig rust in een minimalistisch gouden kluisframe, tegen een koningsblauwe achtergrond, als symbool voor de veiligste manier om het te bewaren](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
 
 Bewaar de paspoortkopie op een versleutelde plek waar u die ook offline kunt openen. Zorg dat u de kopie kunt terughalen als u uw telefoon kwijtraakt.
 

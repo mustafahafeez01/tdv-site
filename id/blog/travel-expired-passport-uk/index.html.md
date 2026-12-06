@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/id/blog/travel-expired-passport-uk/
 
 ---
 
-![Sebuah paspor berwarna krem yang tergeletak rata dan tertutup di atas latar belakang biru laut, siap diperiksa sebelum bepergian](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
+**Aturan mutlak:** Tidak ada perjalanan internasional dengan paspor yang sudah kedaluwarsa. Maskapai dan petugas imigrasi akan menolak Anda.
 
 ## Poin Penting
 
-- **Aturan mutlak:** Tidak ada perjalanan internasional dengan paspor yang sudah kedaluwarsa. Maskapai dan petugas imigrasi akan menolak Anda.
 - **Pengecualian domestik:** Inggris ke Irlandia mungkin menerima identitas berfoto alternatif; hubungi maskapai Anda terlebih dahulu.
 - **Perpanjangan darurat:** His Majesty's Passport Office menjalankan layanan 1 Day Premium khusus untuk perpanjangan dewasa: janji temu paling cepat tersedia 2 hari setelah Anda mengajukan, dan paspor baru siap diambil 4 jam setelah janji temu tersebut. Periksa biaya terkini di gov.uk sebelum memesan.
 - **Asuransi perjalanan:** Perusahaan asuransi sering menolak klaim jika Anda bepergian tanpa dokumen yang sah, jadi periksa isi polis Anda.
 - **Jika berada di luar negeri:** Hubungi kedutaan besar atau konsulat Inggris terdekat untuk mendapatkan dokumen perjalanan darurat.
+
+![Sebuah paspor berwarna krem yang tergeletak rata dan tertutup di atas latar belakang biru laut, siap diperiksa sebelum bepergian](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
 
 Apakah paspor yang habis masa berlakunya sebelum tanggal kepulangan menjadi masalah sepenuhnya bergantung pada tujuan perjalanan. Sebagian negara hanya meminta paspor masih berlaku pada hari masuk. Banyak negara lain meminta tambahan tiga atau enam bulan.
 

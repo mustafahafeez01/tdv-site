@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/damaged-passport-travel/
 
 ---
 
+**No todo el desgaste es daño.** Una portada arrugada no es problema. El daño por agua, las páginas rotas o las medidas de seguridad borrosas sí lo son.
+
 ## Conclusiones Principales
 
-- **No todo el desgaste es daño.** Una portada arrugada no es problema. El daño por agua, las páginas rotas o las medidas de seguridad borrosas sí lo son.
 - Las aerolíneas deniegan el embarque si **consideran que un pasaporte está dañado** —son responsables si embarcan un documento inválido, así que optan por la prudencia.
 - Detectar el daño **días o semanas antes** de tu viaje te da tiempo para una renovación de emergencia. El día antes es una crisis.
 - Si te rechazan en la puerta, **pregunta a tu embajada por un documento de viaje de emergencia**.

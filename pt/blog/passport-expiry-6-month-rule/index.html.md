@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/pt/blog/passport-expiry-6-month-rule/
 
 ---
 
-![Um único passaporte num fundo azul-marinho escuro com um arco dourado suave curvado à sua volta, sugerindo o tempo restante na sua validade](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/cover.jpg)
+A **regra dos 6 meses de validade do passaporte** significa que o seu passaporte precisa de seis meses de validade quando viaja. A maioria dos países conta isto a partir do dia em que chega, e alguns a partir do dia em que parte, por isso contar a partir da sua data de partida é o hábito mais seguro: satisfaz ambos.
 
 ## Pontos-chave
 
-- A **regra dos 6 meses de validade do passaporte** significa que o seu passaporte precisa de seis meses de validade quando viaja. A maioria dos países conta isto a partir do dia em que chega, e alguns a partir do dia em que parte, por isso contar a partir da sua data de partida é o hábito mais seguro: satisfaz ambos.
 - Muitos países na Ásia e em África aplicam esta regra — incluindo destinos populares como Tailândia, Indonésia, Vietname e Índia. Europa e a maioria dos países de língua inglesa geralmente não o fazem.
 - As companhias aéreas podem e recusam o embarque se o seu passaporte ficar aquém — mesmo que o país de destino o tivesse deixado entrar.
 - A regra é aplicada de forma inconsistente: o mesmo país pode dispensá-la para alguns titulares de passaporte e aplicá-la a outros com base em acordos bilaterais.
 - A abordagem mais segura é renovar quando descer abaixo de 12 meses de validade, para que sempre tenha uma margem confortável.
+
+![Um único passaporte num fundo azul-marinho escuro com um arco dourado suave curvado à sua volta, sugerindo o tempo restante na sua validade](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/cover.jpg)
 
 O funcionário de imigração olhou para o passaporte da minha filha, fez uma pausa, e depois levantou o olhar. "Sabe que isto expira em sete meses, certo? Alguns países não o deixam entrar com menos de seis meses de validade." Estávamos bem — por pouco. Mas esse momento ficou comigo, porque tinha verificado o passaporte antes de fazer a reserva e sete meses pareciam-me muito. Tinha-me esquecido completamente da regra dos 6 meses de validade do passaporte.
 

@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/de/blog/passport-expiry-6-month-rule/
 
 ---
 
-![Ein einzelner Reisepass auf dunkelblauem Hintergrund mit einem sanften goldenen Bogen, der die verbleibende Gültigkeit andeutet](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/cover.jpg)
+Die **Sechsmonats-Reisepass-Regel** bedeutet, dass Ihr Reisepass bei Reiseantritt noch sechs Monate Gültigkeit haben muss. Die meisten Länder rechnen das ab dem Tag Ihrer Ankunft, einige ab dem Tag Ihrer Abreise, weshalb es die sicherste Gewohnheit ist, ab Ihrem Abreisedatum zu rechnen: Das erfüllt beides.
 
 ## Wichtigste Erkenntnisse
 
-- Die **Sechsmonats-Reisepass-Regel** bedeutet, dass Ihr Reisepass bei Reiseantritt noch sechs Monate Gültigkeit haben muss. Die meisten Länder rechnen das ab dem Tag Ihrer Ankunft, einige ab dem Tag Ihrer Abreise, weshalb es die sicherste Gewohnheit ist, ab Ihrem Abreisedatum zu rechnen: Das erfüllt beides.
 - Viele Länder in Asien und Afrika setzen diese Regel durch – einschließlich beliebter Ziele wie Thailand, Indonesien, Vietnam und Indien. Europa und die meisten englischsprachigen Länder tun dies im Allgemeinen nicht.
 - Airlines können und lehnen das Boarding ab, wenn Ihr Reisepass nicht ausreicht – selbst wenn das Zielland Sie durchgelassen hätte.
 - Die Regel wird inkonsistent angewendet: Ein Land kann sie für einige Passinhaberinnen oder -inhaber verzeihen und für andere aufgrund von bilateralen Vereinbarungen durchsetzen.
 - Der sicherste Weg besteht darin, zu erneuern, wenn Sie unter 12 Monaten Gültigkeit fallen, damit Sie immer ein angenehmen Puffer haben.
+
+![Ein einzelner Reisepass auf dunkelblauem Hintergrund mit einem sanften goldenen Bogen, der die verbleibende Gültigkeit andeutet](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/cover.jpg)
 
 Der Beamte am Grenzschalter schaute sich den Reisepass meiner Tochter an, machte eine Pause und sah mich dann an. "Sie wissen, dass dieser in sieben Monaten abläuft, nicht wahr? Einige Länder lassen Sie mit weniger als sechs Monaten Gültigkeit nicht ein." Wir waren in Ordnung – knapp. Aber dieser Moment blieb mir im Gedächtnis, weil ich den Reisepass vor der Buchung überprüft hatte und sieben Monate mir wie viel Zeit vorgekommen waren. Ich hatte die Sechsmonats-Reisepass-Regel völlig vergessen.
 

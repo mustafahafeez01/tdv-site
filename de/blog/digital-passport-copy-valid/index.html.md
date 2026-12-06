@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/de/blog/digital-passport-copy-valid/
 
 ---
 
-![Ein Reisepass neben einer schwachen Kopie von sich selbst auf einem königlich blauen Hintergrund mit einem kleinen goldenen Häkchen, das eine gültige digitale Kopie andeutet](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
+Gehen Sie nicht davon aus, dass digitale Reisepasskopien für **Hotel-Check-in, Flugbuchungen oder Mietwagenbuchungen** akzeptiert werden. An Grenzen oder beim Boarding gelten sie nicht als Reisedokumente.
 
 ## Wichtige Erkenntnisse
 
-- Gehen Sie nicht davon aus, dass digitale Reisepasskopien für **Hotel-Check-in, Flugbuchungen oder Mietwagenbuchungen** akzeptiert werden. An Grenzen oder beim Boarding gelten sie nicht als Reisedokumente.
 - Für internationale Reisen benötigen Sie an Grenzen und beim Boarding in der Regel den **Originalreisepass**. Auf manchen Strecken genügt stattdessen ein Personalausweis, etwa [für EU-Bürger innerhalb der EU](https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm) – eine Kopie genügt nie.
 - Digitale Kopien haben **keine rechtliche Geltung als Reisedokumente**. Sie dienen nur als Begleitdokumentation.
 - Visaanträge verlangen **bestimmte Formate**: Manche verlangen beglaubigte Kopien, andere – etwa beim [indischen E-Visum](https://indianvisaonline.gov.in/evisa/tvoa.html) – einen klaren Scan der Fotoseite. Laut den Hinweisen zum indischen E-Visum kann eine hochgeladene Datei abgelehnt werden, wenn sie unscharf ist oder nicht den Vorgaben entspricht. Überprüfen Sie zuerst die Botschaftswebseite.
 - Wenn Ihr Reisepass im Ausland verloren geht, kann eine **Kopie der Fotoseite** Ihrer Botschaft helfen, Ihre Angaben beim Antrag auf Ersatz zu bestätigen.
+
+![Ein Reisepass neben einer schwachen Kopie von sich selbst auf einem königlich blauen Hintergrund mit einem kleinen goldenen Häkchen, das eine gültige digitale Kopie andeutet](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
 
 Nehmen Sie den Originalreisepass mit, den Sie für Ihre Reise benötigen. Bewahren Sie zur Sicherheit einen gut lesbaren Scan oder ein Foto der Datenseite auf.
 

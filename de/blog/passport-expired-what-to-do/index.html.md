@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/passport-expired-what-to-do/
 
 ---
 
+Es gibt zwei unterschiedliche Szenarien: Sie stellen fest, dass Ihr Reisepass zu Hause abgelaufen ist, oder Sie stellen es am Flughafen fest. Die Schritte unterscheiden sich für beide.
+
 ## Wichtige Erkenntnisse
 
-- Es gibt zwei unterschiedliche Szenarien: Sie stellen fest, dass Ihr Reisepass zu Hause abgelaufen ist, oder Sie stellen es am Flughafen fest. Die Schritte unterscheiden sich für beide.
 - Mit einem abgelaufenen Reisepass können Sie in der Regel nicht international fliegen.
 - Im Vereinigten Königreich gibt es einen beschleunigten Premium-Reisepass-Service für echte Notfälle – buchbar auf gov.uk. Für dringende Reisen in den USA prüfen Sie die Möglichkeiten auf travel.state.gov.
 - Am Flughafen wenden Sie sich zunächst an Ihre Airline – fragen Sie, ob eine Umbuchung ohne Änderungsgebühr möglich ist.

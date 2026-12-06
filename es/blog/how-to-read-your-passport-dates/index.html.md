@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/es/blog/how-to-read-your-passport-dates/
 
 ---
 
-![Boceto dibujado a mano de un padre y un hijo vistos de espaldas frente a una ventana luminosa de una terminal, el padre sosteniendo un pasaporte abierto a la altura del pecho, con su página interior captando un cálido brillo dorado](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
+**Las normas de entrada cuentan hacia atrás desde la fecha de caducidad**. Confundirla con la fecha de expedición es el error más común al rellenar formularios.
 
 ## Conclusiones Principales
 
-- **Las normas de entrada cuentan hacia atrás desde la fecha de caducidad**. Confundirla con la fecha de expedición es el error más común al rellenar formularios.
 - **«Fecha de expedición»** es el término correcto en español para la fecha de emisión. Traducido de forma literal, se convierte en el confuso **"date of expedition"** en inglés, que no tiene nada que ver con un viaje.
 - La fecha de expedición no es un dato decorativo. **Los países Schengen comprueban que un pasaporte no comunitario se haya expedido menos de 10 años antes de tu llegada**, una prueba que algunos carnés más antiguos no superan aunque todavía muestren meses de validez.
 - **El país emisor decide qué embajada puede ayudarte** si el pasaporte se pierde, y no siempre es el país en el que vives.
 - Renovar te da un pasaporte con un **número nuevo**. Los visados, reservas y perfiles de aerolínea vinculados al anterior no se actualizan solos.
+
+![Boceto dibujado a mano de un padre y un hijo vistos de espaldas frente a una ventana luminosa de una terminal, el padre sosteniendo un pasaporte abierto a la altura del pecho, con su página interior captando un cálido brillo dorado](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
 
 Dos fechas aparecen una encima de la otra en la página de datos de un pasaporte, impresas con el mismo formato, y ninguna está claramente etiquetada en español. Las solicitudes de entrada, los formularios de las aerolíneas y los portales de visado piden cada uno una en concreto. Cuál de ellas depende de lo que se esté rellenando.
 

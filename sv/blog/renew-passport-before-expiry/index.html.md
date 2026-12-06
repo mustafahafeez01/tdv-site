@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/sv/blog/renew-passport-before-expiry/
 
 ---
 
-![Handritad skiss av en förälder och två barn sedda bakifrån vid ett solbelyst fönster hemma, föräldern håller i ett pass och ett kuvert, passets kant markerad i guld](https://traveldocumentvault.com/blog/renew-passport-before-expiry/cover.jpg)
+**Ja, du kan förnya i förtid.** HM Passport Office anger inget tidigaste datum och USAGov nämner ingen väntetid, och Kanada frågar bara efter en anledning om du ansöker mer än ett år i förväg.
 
 ## Viktiga punkter
 
-- **Ja, du kan förnya i förtid.** HM Passport Office anger inget tidigaste datum och USAGov nämner ingen väntetid, och Kanada frågar bara efter en anledning om du ansöker mer än ett år i förväg.
 - I Storbritannien innebär tidig förnyelse att du **lämnar tillbaka de månader du har kvar**. De har inte lagts till nya pass sedan oktober 2018.
 - Ditt gamla pass **makuleras som en del av förnyelsen**, och i Kanadas onlinetjänst så snart du ansöker.
 - Det nya passet har **ett nytt nummer**, så ett amerikanskt ESTA, ett brittiskt ETA och alla bokningar kopplade till det gamla behöver kontrolleras, och ett visum i det gamla passet innebär att du bär med dig båda.
 - Vår uppfattning: **börja planera vid 12 månader, ansök senast vid nio**, under veckor utan bokad resa.
+
+![Handritad skiss av en förälder och två barn sedda bakifrån vid ett solbelyst fönster hemma, föräldern håller i ett pass och ett kuvert, passets kant markerad i guld](https://traveldocumentvault.com/blog/renew-passport-before-expiry/cover.jpg)
 
 Ja, och du behöver ingen särskild anledning. Ett pass kan förnyas medan det fortfarande har ett år eller mer kvar, och de som förnyar i förtid önskar sällan att de hade väntat. Det första som är värt att veta är vad som förändras när du gör det. Du lämnar tillbaka alla oanvända månader, ditt gamla pass slutar fungera från en bestämd tidpunkt snarare än när det nya anländer, och ett nytt nummer följer med dig in i varje bokning och resetillstånd.
 

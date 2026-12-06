@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/da/blog/how-long-is-passport-valid-for-t
 
 ---
 
-![Et enkelt luksuspas, der står oprejst på en kongeblå baggrund, med cremefarvet omslag, en præget globus og guldkantede sider](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
+**Mange voksenpas er gyldige i op til 10 år** fra udstedelsesdatoen. Børnepas udløber typisk efter 5 år.
 
 ## Det vigtigste
 
-- **Mange voksenpas er gyldige i op til 10 år** fra udstedelsesdatoen. Børnepas udløber typisk efter 5 år.
 - Dit pas behøver ikke være udløbet, for at du bliver afvist ved boarding. **Du kan blive afvist ved boarding eller indrejse**, når din resterende gyldighed er kortere end destinationens krav.
 - Populære destinationer som Thailand, Vietnam og Indonesien kræver generelt **mindst 6 måneders gyldighed den dag, du ankommer** for britiske pasindehavere – og Schengenlande tæller fra den dag, du planlægger at rejse ud, så tjek hver destination.
 - Børns pas udløber hurtigere end forældrenes – **tjek hvert pas i selskabet individuelt**, før du booker, ikke kun dit eget.
 - Den praktiske grænse for fornyelse er **12 måneders resterende gyldighed**, ikke selve udløbsdatoen.
+
+![Et enkelt luksuspas, der står oprejst på en kongeblå baggrund, med cremefarvet omslag, en præget globus og guldkantede sider](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
 Syv måneders gyldighed tilbage på passet lyder som rigeligt. Du booker flyene, tjekker bagagegrænsen, begynder at kigge på hoteller. Så kommer du til check-in til flyet til Bangkok, og medarbejderen tøver: [Thailand kræver](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements), at dit pas er gyldigt i mindst 6 måneder den dag, du ankommer, og du mangler to uger. Du kommer ikke med.
 

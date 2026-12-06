@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/sv/blog/travel-expired-passport-uk/
 
 ---
 
-![Ett enda krämfärgat pass som ligger platt och stängt mot en marinblå bakgrund, redo att kontrolleras före resan](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
+**Absolut regel:** Ingen internationell resa med ett utgånget pass. Flygbolag och gränskontroll nekar dig.
 
 ## Viktiga punkter
 
-- **Absolut regel:** Ingen internationell resa med ett utgånget pass. Flygbolag och gränskontroll nekar dig.
 - **Inhemska undantag:** Storbritannien till Irland kan acceptera alternativ foto-legitimation; kontakta ditt flygbolag först.
 - **Nödförnyelse:** His Majesty's Passport Office erbjuder en 1 Day Premium-tjänst, endast för förnyelser av vuxnas pass: tidigaste tiden är två dagar efter ansökan, och det nya passet är klart för avhämtning fyra timmar senare.
 - **Reseförsäkring:** Försäkringsbolag avslår ofta ersättningsanspråk när du har rest utan giltiga handlingar, så kontrollera dina försäkringsvillkor.
 - **Om du är utomlands:** Kontakta närmaste brittiska ambassad eller konsulat för ett nödresedokument.
+
+![Ett enda krämfärgat pass som ligger platt och stängt mot en marinblå bakgrund, redo att kontrolleras före resan](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
 
 Om ett pass som går ut före hemresedatumet blir ett problem beror helt på vart resan går. Vissa länder kräver bara att det är giltigt på inresedagen. Många kräver tre eller sex månader därutöver.
 

@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/sv/blog/schengen-90-days-auto-tracked-ee
 
 ---
 
-![Ett krämfärgat pass uppslaget på en blank sida med en fin gyllene båge av små prickar som räknade dagar, mot en marinblå bakgrund](https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/cover.jpg)
+**EES ersätter den vanliga passtämpeln för kortare vistelser som omfattas av systemet.** Sedan den 10 april 2026 registreras in- och utresor och en ansiktsbild. Visumfria resenärer från 12 års ålder lämnar också fyra fingeravtryck.
 
 ## Viktiga punkter
 
-- **EES ersätter den vanliga passtämpeln för kortare vistelser som omfattas av systemet.** Sedan den 10 april 2026 registreras in- och utresor och en ansiktsbild. Visumfria resenärer från 12 års ålder lämnar också fyra fingeravtryck.
 - **EES kan upptäcka att någon har stannat för länge.** Följderna beror på land och omständigheter och kan omfatta påföljder eller ett inreseförbud.
 - **EES-kontrollen utgår från registrerade vistelser.** Du kan också ange framtida resedatum. Spara dina egna datum om uppgifter saknas.
 - EU:s **officiella kalkylator för kortare vistelser** har lägen för kontroll och planering. Du anger datumen själv. Följ tiden som står på ditt visum om det tillåter färre än 90 dagar.
 - Familjer måste hantera **ett separat fönster per person**. Det är där dagräkning i en app verkligen gör nytta.
+
+![Ett krämfärgat pass uppslaget på en blank sida med en fin gyllene båge av små prickar som räknade dagar, mot en marinblå bakgrund](https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/cover.jpg)
 
 Sedan den 10 april 2026 är EU:s in- och utresesystem EES [i full drift](https://home-affairs.ec.europa.eu/news/entryexit-system-will-become-fully-operational-10-april-2026-2026-03-30_en) vid Schengenområdets yttre gränser. För resenärer som omfattas ersätts vanliga pass-stämplar av digital registrering.
 

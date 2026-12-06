@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/pt/blog/safest-way-to-store-passport-dig
 
 ---
 
-![Um passaporte guardado de forma segura dentro de um minimalista moldura de cofre dourado num fundo azul-marinho, sugerindo a forma mais segura de o guardar](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
+**iCloud Photos (com Advanced Data Protection)** oferece encriptação de ponta a ponta mas ainda liga as suas cópias de passaporte à sua conta Apple ID.
 
 ## Pontos Principais
 
-- **iCloud Photos (com Advanced Data Protection)** oferece encriptação de ponta a ponta mas ainda liga as suas cópias de passaporte à sua conta Apple ID.
 - **Google Photos** não é descrito pelo Google como encriptado de ponta a ponta e indexa o seu conteúdo, tornando-o menos adequado para documentos de identidade sensíveis.
 - **Aplicações encriptadas dedicadas** armazenam dados de passaporte no dispositivo com encriptação AES-256, não requerem conta ou envio para a cloud, e funcionam offline. Esta é a opção mais segura.
 - Cada abordagem envolve compensações entre conveniência e segurança que deve compreender antes de escolher.
 - O método mais seguro depende da sua tolerância de risco pessoal, mas uma cópia digital do seu passaporte merece o mesmo cuidado que o original.
+
+![Um passaporte guardado de forma segura dentro de um minimalista moldura de cofre dourado num fundo azul-marinho, sugerindo a forma mais segura de o guardar](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
 
 Guarde a cópia do passaporte num local cifrado a que possa aceder sem internet. Certifique-se de que a consegue recuperar se perder o telemóvel.
 

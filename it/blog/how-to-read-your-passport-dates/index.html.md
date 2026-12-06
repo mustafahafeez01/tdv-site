@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/it/blog/how-to-read-your-passport-dates/
 
 ---
 
-![Schizzo disegnato a mano di un genitore e un bambino visti di spalle davanti a una finestra luminosa del terminal, il genitore che tiene un passaporto aperto all'altezza del petto, con la pagina interna che cattura un caldo bagliore dorato](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
+**Le regole d'ingresso si contano a ritroso dalla data di scadenza**. Confonderla con la data di rilascio è l'errore più comune quando compili un modulo.
 
 ## Punti Chiave
 
-- **Le regole d'ingresso si contano a ritroso dalla data di scadenza**. Confonderla con la data di rilascio è l'errore più comune quando compili un modulo.
 - Nei moduli in inglese, «date of expedition» è la traduzione letterale di **fecha de expedición** (spagnolo) e **data de expedição** (portoghese). Vuol dire data di rilascio e con il viaggio non c'entra nulla.
 - La data di rilascio non è un dettaglio decorativo. **I paesi Schengen verificano che un passaporto non UE sia stato rilasciato meno di 10 anni prima dell'arrivo**. Alcuni passaporti più vecchi non rispettano questo requisito, anche se mostrano ancora mesi di validità.
 - **Il paese di rilascio decide a quale ambasciata rivolgerti** se perdi il passaporto, e non sempre è il paese in cui vivi.
 - Rinnovare ti dà un **nuovo numero di passaporto**. Visti, prenotazioni e profili delle compagnie aeree legati al vecchio numero non si aggiornano da soli.
+
+![Schizzo disegnato a mano di un genitore e un bambino visti di spalle davanti a una finestra luminosa del terminal, il genitore che tiene un passaporto aperto all'altezza del petto, con la pagina interna che cattura un caldo bagliore dorato](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
 
 Sulla pagina dei dati del passaporto ci sono due date, una sopra l'altra, stampate nello stesso modo e senza un'etichetta chiara. Le domande di ingresso, i moduli delle compagnie aeree e i portali per i visti ne chiedono una in particolare. Quale, dipende da cosa stai compilando.
 

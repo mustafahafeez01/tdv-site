@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/damaged-passport-travel/
 
 ---
 
+**Niet elke slijtageplek is schade.** Een gekreukte kaft is prima. Waterschade, gescheurde pagina's of vervaagde beveiligingskenmerken zijn dat niet.
+
 ## Belangrijkste punten
 
-- **Niet elke slijtageplek is schade.** Een gekreukte kaft is prima. Waterschade, gescheurde pagina's of vervaagde beveiligingskenmerken zijn dat niet.
 - Luchtvaartmaatschappijen weigeren instappen als **ze denken dat een paspoort beschadigd is** – ze zijn aansprakelijk voor het vervoeren van een ongeldig document en kiezen daarom liever voor zekerheid.
 - Schade ontdekken **dagen of weken van tevoren** geeft je tijd voor een spoedvernieuwing. De dag ervoor is een crisis.
 - Word je bij de gate geweigerd, **vraag je ambassade dan naar een nooddocument**.

@@ -6,16 +6,17 @@ Source: https://traveldocumentvault.com/blog/best-passport-organizer-app/
 
 ---
 
-![A slim cream document folio holding neatly filed passports behind gold divider tabs, on a royal navy background](https://traveldocumentvault.com/blog/best-passport-organizer-app/cover.jpg)
+The best passport organizer app stores data **on-device**, not on a server, so your passport scans stay with you, not with a company.
 
 ## Key Takeaways
 
-- The best passport organizer app stores data **on-device**, not on a server, so your passport scans stay with you, not with a company.
 - Expiry reminders for multiple travellers are the most valuable feature for families; look for per-person customisation.
 - Apps requiring an account or cloud upload introduce unnecessary risk for sensitive identity documents.
 - Offline access matters most when you need the app: at borders, in transit, or after losing your SIM.
 - A good passport organizer app should be genuinely useful without an internet connection and without requiring trust in a third party.
 - Compare your passport organiser options
+
+![A slim cream document folio holding neatly filed passports behind gold divider tabs, on a royal navy background](https://traveldocumentvault.com/blog/best-passport-organizer-app/cover.jpg)
 
 A family of four travelling internationally has a quiet logistics problem most people don't think about until something goes wrong: four passports, potentially multiple visas, travel insurance documents, and the nagging uncertainty of whether everything is still valid. A passport organizer app is meant to solve this. But the category ranges from genuinely useful to outright irresponsible with your data. The App Store descriptions rarely make it obvious which is which.
 

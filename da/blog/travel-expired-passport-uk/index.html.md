@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/da/blog/travel-expired-passport-uk/
 
 ---
 
-![Et enkelt cremefarvet pas, der ligger fladt og lukket på en marineblå baggrund, klar til at blive tjekket før rejsen](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
+**Absolut regel:** Ingen international rejse med et udløbet pas. Flyselskaber og grænsekontrol vil afvise dig.
 
 ## Vigtigste punkter
 
-- **Absolut regel:** Ingen international rejse med et udløbet pas. Flyselskaber og grænsekontrol vil afvise dig.
 - **Indenrigske undtagelser:** Storbritannien til Irland kan acceptere alternativ foto-legitimation; kontakt dit flyselskab først.
 - **Nødfornyelse:** HM Passport Office kører en 1 Day Premium-tjeneste for voksenfornyelser: tidligste tid er 2 dage efter du ansøger, og det nye pas er klar til afhentning 4 timer efter. Tjek det aktuelle gebyr på gov.uk, før du booker.
 - **Rejseforsikring:** Forsikringsselskaber afviser ofte erstatningskrav, hvis du rejste uden gyldige dokumenter, så tjek din polices ordlyd.
 - **Hvis du er i udlandet:** Kontakt nærmeste britiske ambassade eller konsulat for at få et nødrejsedokument.
+
+![Et enkelt cremefarvet pas, der ligger fladt og lukket på en marineblå baggrund, klar til at blive tjekket før rejsen](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
 
 Om et pas, der udløber før hjemrejsedatoen, bliver et problem, afhænger helt af, hvor rejsen går hen. Nogle lande kræver kun, at det er gyldigt på indrejsedagen. Mange kræver tre eller seks måneder derudover.
 

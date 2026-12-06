@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/es/blog/digital-passport-copy-valid/
 
 ---
 
-![Un pasaporte junto a un duplicado tenue de sí mismo en un fondo azul marino real con una pequeña marca de verificación en oro, sugiriendo una copia digital válida](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
+No des por hecho que se aceptan copias digitales del pasaporte para **check-in en hotel, reservas de vuelo o reservas de alquiler de coches**. No son documentos de viaje para cruzar fronteras ni para embarcar en el avión.
 
 ## Puntos Clave
 
-- No des por hecho que se aceptan copias digitales del pasaporte para **check-in en hotel, reservas de vuelo o reservas de alquiler de coches**. No son documentos de viaje para cruzar fronteras ni para embarcar en el avión.
 - Para viajar al extranjero, **por lo general necesitas el pasaporte original** en las fronteras y al embarcar. Algunas rutas aceptan un documento nacional de identidad —por ejemplo, para [ciudadanos de la UE que viajan dentro de la UE](https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm)—, pero nunca una copia.
 - Las copias digitales **no tienen validez legal como documentos de viaje**. Son solo documentación complementaria.
 - Las solicitudes de visa piden **formatos específicos**. Algunas requieren copias certificadas; otras —como [el visado electrónico de la India](https://indianvisaonline.gov.in/evisa/tvoa.html)— aceptan un escaneo nítido de la página de datos. Las instrucciones del visado electrónico de la India indican que un archivo puede ser rechazado si no es nítido o no cumple las especificaciones exigidas. Consulta primero el sitio web de la embajada.
 - Si tu pasaporte se pierde en el extranjero, una **copia de la página de datos puede ayudar** a tu embajada a confirmar tus datos cuando solicites un reemplazo.
+
+![Un pasaporte junto a un duplicado tenue de sí mismo en un fondo azul marino real con una pequeña marca de verificación en oro, sugiriendo una copia digital válida](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
 
 Lleva el pasaporte original que necesites para el viaje. Guarda como respaldo un escaneo o una foto nítida de la página de identificación.
 

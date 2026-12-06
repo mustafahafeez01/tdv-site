@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/damaged-passport-travel/
 
 ---
 
+**Nicht jede Abnutzung ist ein Schaden.** Ein geknickter Einband ist unproblematisch. Wasserschäden, eingerissene Seiten oder verschmierte Sicherheitsmerkmale sind es nicht.
+
 ## Wichtigste Erkenntnisse
 
-- **Nicht jede Abnutzung ist ein Schaden.** Ein geknickter Einband ist unproblematisch. Wasserschäden, eingerissene Seiten oder verschmierte Sicherheitsmerkmale sind es nicht.
 - Fluggesellschaften verweigern die Beförderung, wenn **sie einen Pass für beschädigt halten** – sie haften, wenn sie ein ungültiges Dokument befördern, und gehen daher lieber auf Nummer sicher.
 - Wer den Schaden **Tage oder Wochen vorher** entdeckt, hat Zeit für eine Eilerneuerung. Am Tag davor wird es zur Krise.
 - Werden Sie am Gate abgewiesen, **fragen Sie Ihre Botschaft nach einem Notreisedokument**.

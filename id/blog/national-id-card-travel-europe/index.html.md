@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/national-id-card-travel-europe/
 
 ---
 
+Formulir pemesanan meminta kartu identitas EEA? Itu adalah kartu identitas nasional yang diterbitkan negara di Wilayah Ekonomi Eropa untuk warganya sendiri.
+
 ## Poin Penting
 
-- Formulir pemesanan meminta kartu identitas EEA? Itu adalah kartu identitas nasional yang diterbitkan negara di Wilayah Ekonomi Eropa untuk warganya sendiri.
 - Warga negara Uni Eropa dapat bepergian di dalam Uni Eropa dan ke Islandia, Liechtenstein, Norwegia, dan Swiss dengan kartu identitas nasional atau paspor yang masih berlaku. Cek masa berlakunya untuk perjalanan pulang juga. Setiap anak perlu dokumennya sendiri.
 - Untuk sebagian besar kunjungan ke Inggris Raya, Anda perlu paspor. Kartu paspor Irlandia juga diterima. Pengecualian berlaku bagi pemegang kartu tertentu, antara lain yang memenuhi syarat dengan status settled atau pre-settled.
 - Kartu ID yang rusak, pudar, atau terkena air mungkin dipertanyakan atau ditolak di perbatasan meskipun belum kedaluwarsa, jadi kami menyarankan mengganti kartu yang aus sebelum bepergian.

@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/ja/blog/safest-way-to-store-passport-dig
 
 ---
 
-![パスポートは最小限の金のボルトフレーム内に安全に収まっており、ロイヤルネイビーの背景に対して安全に保管する方法を示唆しています](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
+**iCloud Photos（Advanced Data Protection付き）** はエンドツーエンド暗号化を提供しますが、パスポートコピーは依然としてApple IDアカウントにリンクされています。
 
 ## 重要なポイント
 
-- **iCloud Photos（Advanced Data Protection付き）** はエンドツーエンド暗号化を提供しますが、パスポートコピーは依然としてApple IDアカウントにリンクされています。
 - **Google Photos** はGoogleがエンドツーエンド暗号化と説明しておらず、コンテンツをインデックスするため、機密身分証明書には適していません。
 - **専用暗号化アプリ** はパスポートデータをAES-256暗号化でデバイス上に保存し、アカウントやクラウドアップロードが不要で、オフラインで動作します。これが最も安全なオプションです。
 - それぞれのアプローチは便利さとセキュリティの間のトレードオフを含んでいます。選択する前に理解する必要があります。
 - 最も安全な方法は個人的なリスク許容度によって異なりますが、パスポートのデジタルコピーにも原本と同じ注意を払う価値があります。
+
+![パスポートは最小限の金のボルトフレーム内に安全に収まっており、ロイヤルネイビーの背景に対して安全に保管する方法を示唆しています](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
 
 パスポートのコピーは、暗号化されていてオフラインでも開ける場所に保存しましょう。スマートフォンをなくしても復元できるようにしておいてください。
 

@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/pt/blog/schengen-90-days-auto-tracked-ee
 
 ---
 
-![Um passaporte cor de creme aberto numa página em branco com um fino arco dourado de pequenos pontos a curvar-se como dias contados, sobre um fundo azul-marinho](https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/cover.jpg)
+**O EES substitui o carimbo de rotina nas estadias de curta duração abrangidas pelo sistema.** Desde 10 de abril de 2026, regista entradas, saídas e uma imagem facial, bem como quatro impressões digitais para viajantes isentos de visto a partir dos 12 anos.
 
 ## Pontos Principais
 
-- **O EES substitui o carimbo de rotina nas estadias de curta duração abrangidas pelo sistema.** Desde 10 de abril de 2026, regista entradas, saídas e uma imagem facial, bem como quatro impressões digitais para viajantes isentos de visto a partir dos 12 anos.
 - **O EES pode detetar estadias além do prazo.** As consequências dependem do país e das circunstâncias e podem incluir sanções ou uma proibição de entrada.
 - **A consulta do EES baseia-se nas estadias registadas.** A ferramenta também aceita datas futuras. Guarde o seu próprio registo de viagens caso faltem dados.
 - A **calculadora oficial de estadias de curta duração** tem modos de verificação e planeamento. Introduza as datas. Se o visto autorizar menos de 90 dias, respeite a duração indicada no visto.
 - As famílias têm de lidar com **uma janela separada por pessoa**. É aí que o acompanhamento de limites de dias numa aplicação se torna importante.
+
+![Um passaporte cor de creme aberto numa página em branco com um fino arco dourado de pequenos pontos a curvar-se como dias contados, sobre um fundo azul-marinho](https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/cover.jpg)
 
 Desde 10 de abril de 2026, o Sistema de Entrada/Saída (EES) da UE está [plenamente operacional](https://home-affairs.ec.europa.eu/news/entryexit-system-will-become-fully-operational-10-april-2026-2026-03-30_en) nas fronteiras externas de Schengen. Para os viajantes abrangidos, o registo digital substitui o carimbo de rotina no passaporte.
 

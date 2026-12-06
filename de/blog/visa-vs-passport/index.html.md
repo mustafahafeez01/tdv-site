@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/de/blog/visa-vs-passport/
 
 ---
 
-![Mutter und junges Mädchen an einem Grenzschalter des Flughafens bei Sonnenaufgang, ein goldenes Passbuch und gestempeltes Visumblatt auf dem Schalter](https://traveldocumentvault.com/blog/visa-vs-passport/cover.jpg)
+**Ein Reisepass weist Ihre Identität und Nationalität aus**. In der Regel stellt ihn das Land aus, dessen Nationalität Sie besitzen.
 
 ## Wichtigste Erkenntnisse
 
-- **Ein Reisepass weist Ihre Identität und Nationalität aus**. In der Regel stellt ihn das Land aus, dessen Nationalität Sie besitzen.
 - **Ein Visum ermöglicht in der Regel die Reise und das Ersuchen um Einreise**. Die endgültige Entscheidung trifft die Grenzbeamtin oder der Grenzbeamte.
 - Für die meisten internationalen Reisen brauchen Sie **einen Reisepass**. Prüfen Sie, ob Sie zusätzlich ein Visum, eine Reisegenehmigung oder weitere Nachweise benötigen.
 - Die Visabestimmungen **unterscheiden sich je nach Nationalität und Bestimmungsland**, überprüfen Sie daher immer die Anforderungen vor einer Reise.
 - **Die Ablaufdaten von Visa separat von Ihrem Reisepass zu verfolgen** hilft, Reiseunterbrechungen zu vermeiden.
+
+![Mutter und junges Mädchen an einem Grenzschalter des Flughafens bei Sonnenaufgang, ein goldenes Passbuch und gestempeltes Visumblatt auf dem Schalter](https://traveldocumentvault.com/blog/visa-vs-passport/cover.jpg)
 
 Ihr Reisepass weist Ihre Identität und Nationalität aus. Mit einem Visum können Sie in der Regel reisen und an der Grenze für einen bestimmten Zweck um Einreise ersuchen; die endgültige Entscheidung trifft die Grenzbeamtin oder der Grenzbeamte. Ob Sie ein Visum benötigen, hängt von Ihrer Reise ab. Gerade vor der ersten Auslandsreise liegt die Annahme nahe, ein Dokument ersetze das andere. Prüfen Sie deshalb vor der Buchung, welche Dokumente Sie brauchen, denn beim Check-in oder an der Grenze bleibt oft keine Zeit mehr, fehlende Unterlagen zu beschaffen.
 

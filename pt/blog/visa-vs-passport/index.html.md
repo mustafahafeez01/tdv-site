@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/pt/blog/visa-vs-passport/
 
 ---
 
-![mãe e filha pequena no balcão de fronteira do aeroporto ao amanhecer, um livreto de passaporte dourado e uma folha de visto carimbada sobre o balcão](https://traveldocumentvault.com/blog/visa-vs-passport/cover.jpg)
+**Um passaporte identifica-o e indica a sua nacionalidade**. É geralmente emitido pelo país de que é nacional.
 
 ## Pontos-Chave
 
-- **Um passaporte identifica-o e indica a sua nacionalidade**. É geralmente emitido pelo país de que é nacional.
 - **Um visto permite-lhe, em geral, viajar e pedir entrada**, cabendo a decisão final ao agente de fronteira.
 - Precisa de **passaporte para a maioria das viagens internacionais**. Verifique se a viagem exige também visto, autorização de viagem ou documentos comprovativos.
 - Os requisitos de visto **variam consoante a nacionalidade e o destino**, portanto verifique sempre os requisitos antes de viajar.
 - **Acompanhar as datas de expiração de visto separadamente do seu passaporte** ajuda a evitar perturbações de viagem.
+
+![mãe e filha pequena no balcão de fronteira do aeroporto ao amanhecer, um livreto de passaporte dourado e uma folha de visto carimbada sobre o balcão](https://traveldocumentvault.com/blog/visa-vs-passport/cover.jpg)
 
 O seu passaporte identifica-o e indica a sua nacionalidade. Um visto permite-lhe, em geral, viajar e pedir entrada para um fim específico, cabendo a decisão final ao agente de fronteira. A necessidade de visto depende da viagem. Quem viaja pela primeira vez assume muitas vezes que um documento dispensa o outro e só descobre o contrário no check-in ou na fronteira, quando já não há tempo para resolver o problema. Verifique os dois antes de reservar.
 

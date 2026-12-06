@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/id/blog/travel-while-passport-renewal-pe
 
 ---
 
-![Dua paspor berdampingan dengan latar biru laut, terhubung oleh garis emas tipis, satu lama dan satu baru](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/cover.jpg)
+Kemungkinan bepergian saat perpanjangan paspor bergantung pada cara dan tempat pengajuan, serta apakah paspor masih berlaku dan ada di tangan Anda.
 
 ## Poin Penting
 
-- Kemungkinan bepergian saat perpanjangan paspor bergantung pada cara dan tempat pengajuan, serta apakah paspor masih berlaku dan ada di tangan Anda.
 - **Amerika Serikat:** Perpanjangan lewat pos berarti Anda mengirimkan paspor saat ini bersama permohonan. Perjalanan domestik tidak masalah. Perjalanan internasional membutuhkan paspor baru yang sudah tiba.
 - **Inggris:** Perpanjangan lewat pos maupun layanan daring standar umumnya mengharuskan Anda mengirimkan paspor lama ke HM Passport Office. Mengajukan secara digital tidak berarti Anda bisa terus bepergian dengan paspor itu. Tunggu sampai paspor baru tiba sebelum memesan perjalanan.
 - **Australia dan Kanada:** Persyaratannya bergantung pada tempat dan cara pengajuan. Sebagian layanan perpanjangan Australia di luar negeri mengizinkan penggunaan paspor yang masih berlaku selama pemrosesan. Panduan Kanada untuk perpanjangan dengan formulir kertas dari luar Kanada dan Amerika Serikat umumnya mewajibkan penyerahan paspor asli yang masih berlaku. Konfirmasikan dengan kantor paspor terkait.
 - Jika perjalanan mendesak, tanyakan kepada kantor paspor opsi apa yang bisa Anda gunakan sesuai persyaratan. Perjalanan internasional umumnya memerlukan paspor yang masih berlaku atau dokumen perjalanan lain yang diterima untuk rute Anda.
+
+![Dua paspor berdampingan dengan latar biru laut, terhubung oleh garis emas tipis, satu lama dan satu baru](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/cover.jpg)
 
 Bepergian saat perpanjangan paspor masih diproses mungkin bisa dilakukan jika paspor masih berlaku dan ada di tangan Anda. Jawabannya bergantung pada metode perpanjangan dan tempat pengajuan. Perpanjangan daring di Inggris tidak memberikan pengecualian yang memungkinkan Anda terus bepergian dengan paspor lama.
 

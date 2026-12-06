@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/id/blog/digital-passport-copy-valid/
 
 ---
 
-![Sebuah paspor di samping duplikat samarnya dengan latar belakang biru laut dan tanda centang emas kecil, menyiratkan salinan digital yang sah](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
+Jangan berasumsi salinan digital paspor diterima untuk **check-in hotel, pemesanan penerbangan, atau pemesanan sewa mobil**. Salinan bukan dokumen perjalanan untuk melintasi perbatasan atau naik pesawat.
 
 ## Poin Penting
 
-- Jangan berasumsi salinan digital paspor diterima untuk **check-in hotel, pemesanan penerbangan, atau pemesanan sewa mobil**. Salinan bukan dokumen perjalanan untuk melintasi perbatasan atau naik pesawat.
 - Untuk perjalanan internasional, Anda **umumnya memerlukan paspor asli** di perbatasan dan saat naik pesawat. Beberapa rute menerima kartu identitas nasional sebagai gantinya (misalnya [warga UE yang bepergian di dalam UE](https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm)), tetapi tidak pernah salinannya.
 - Salinan digital **tidak memiliki status hukum sebagai dokumen perjalanan**. Salinan hanya berfungsi sebagai dokumen pendukung.
 - Permohonan visa meminta **format khusus**. Sebagian meminta salinan yang dilegalisasi, sementara yang lain (misalnya [e-visa India](https://indianvisaonline.gov.in/evisa/tvoa.html)) menerima pindaian halaman foto yang jelas. Panduan e-visa India menyebutkan bahwa unggahan dapat ditolak jika tidak jelas atau tidak sesuai spesifikasi yang diminta. Periksa dulu situs web kedutaan.
 - Jika paspor Anda hilang di luar negeri, **salinan halaman foto dapat membantu** kedutaan memastikan data Anda saat mengajukan penggantian.
+
+![Sebuah paspor di samping duplikat samarnya dengan latar belakang biru laut dan tanda centang emas kecil, menyiratkan salinan digital yang sah](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
 
 Bawa paspor asli yang diperlukan untuk perjalanan Anda. Simpan hasil pindai atau foto yang jelas dari halaman identitas sebagai cadangan.
 

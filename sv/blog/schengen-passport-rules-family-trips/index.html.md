@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/sv/blog/schengen-passport-rules-family-t
 
 ---
 
-![Ett vuxenpass i krämfärg bredvid ett synligt mindre barnpass, sammanlänkade med en tunn guldlinje, mot en kunglig marinblå bakgrund](https://traveldocumentvault.com/blog/schengen-passport-rules-family-trips/cover.jpg)
+De här reglerna gäller besökare från länder utanför EU på korta vistelser, till exempel brittiska familjer på semester. Schengen kräver i regel **3 månaders giltighet efter det datum du lämnar området**, plus ett pass utfärdat inom de senaste 10 åren – det är inte "6-månadersregeln".
 
 ## Viktiga punkter
 
-- De här reglerna gäller besökare från länder utanför EU på korta vistelser, till exempel brittiska familjer på semester. Schengen kräver i regel **3 månaders giltighet efter det datum du lämnar området**, plus ett pass utfärdat inom de senaste 10 åren – det är inte "6-månadersregeln".
 - **Brittiska barnpass går ut efter 5 år**, så en familjs pass hamnar i otakt med varandra, och det tidigaste utgångsdatumet avgör resan.
 - Brittiska pass utfärdade före oktober 2018 **med extra bonusmånader** kan misslyckas med 10-årstestet även om häftet fortfarande ser giltigt ut.
 - Flygbolag kontrollerar i regel passen mot **IATA:s Timatic-databas** vid incheckningen, och ett underkänt pass kan stoppa hela familjen.
 - **Granska varje pass samma dag du bokar**, inte veckan du reser. Fem minuter vid bokningstillfället är hela lösningen.
+
+![Ett vuxenpass i krämfärg bredvid ett synligt mindre barnpass, sammanlänkade med en tunn guldlinje, mot en kunglig marinblå bakgrund](https://traveldocumentvault.com/blog/schengen-passport-rules-family-trips/cover.jpg)
 
 Att boka en familjeresa till Europa börjar oftast på samma sätt: du kollar ditt eget pass, ser att det finns flera års giltighet kvar, och bekräftar bokningen. Fällan kommer veckor senare, när någon äntligen öppnar lådan och upptäcker att ett brittiskt barnpass – som gäller kortare tid än ett brittiskt vuxenpass – går ut tidigare än någon trodde. Ingen skickar föräldrar ett varningsbrev om det här. Incheckningsdisken levererar nyheten i stället.
 

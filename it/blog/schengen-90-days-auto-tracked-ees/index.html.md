@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/it/blog/schengen-90-days-auto-tracked-ee
 
 ---
 
-![Un passaporto color crema aperto su una pagina in bianco con un fine arco dorato di piccoli puntini che si curva attraverso come giorni contati, su uno sfondo blu navy reale](https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/cover.jpg)
+**L’EES sostituisce il timbro di routine per i soggiorni brevi soggetti al sistema.** Dal 10 aprile 2026 registra ingressi, uscite e un’immagine del volto. Per i viaggiatori esenti da visto a partire dai 12 anni registra anche quattro impronte digitali.
 
 ## Punti Salienti
 
-- **L’EES sostituisce il timbro di routine per i soggiorni brevi soggetti al sistema.** Dal 10 aprile 2026 registra ingressi, uscite e un’immagine del volto. Per i viaggiatori esenti da visto a partire dai 12 anni registra anche quattro impronte digitali.
 - **L’EES può rilevare i soggiorni oltre il limite.** Le conseguenze dipendono dal Paese e dalle circostanze e possono includere sanzioni o un divieto d’ingresso.
 - **La verifica EES usa i soggiorni registrati.** Lo strumento accetta anche date future. Conserva le tue date di viaggio nel caso in cui manchino dati.
 - Il **calcolatore ufficiale per soggiorni di breve durata** ha una modalità di verifica e una di pianificazione. Inserisci le tue date. Se il visto consente meno di 90 giorni, rispetta la durata indicata sul visto.
 - Le famiglie gestiscono **una finestra separata per persona**. È qui che il tracciamento dei limiti di giorni in un'app merita il suo posto.
+
+![Un passaporto color crema aperto su una pagina in bianco con un fine arco dorato di piccoli puntini che si curva attraverso come giorni contati, su uno sfondo blu navy reale](https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/cover.jpg)
 
 Dal 10 aprile 2026 il sistema di ingressi e uscite dell’UE (EES) è [pienamente operativo](https://home-affairs.ec.europa.eu/news/entryexit-system-will-become-fully-operational-10-april-2026-2026-03-30_en) alle frontiere esterne di Schengen. Per i viaggiatori interessati, la registrazione digitale sostituisce il timbro di routine sul passaporto.
 

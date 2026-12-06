@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/id/blog/passport-expiry-6-month-rule/
 
 ---
 
-![Sebuah paspor tunggal dengan latar belakang biru navy pekat dan lengkungan emas samar di sekelilingnya, menggambarkan sisa waktu masa berlakunya](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/cover.jpg)
+**Aturan paspor 6 bulan** berarti paspor Anda perlu memiliki sisa masa berlaku enam bulan saat Anda bepergian. Sebagian besar negara menghitungnya dari hari Anda tiba, dan sebagian dari hari Anda berangkat, sehingga menghitung dari tanggal keberangkatan Anda adalah kebiasaan paling aman: memenuhi keduanya.
 
 ## Poin Penting
 
-- **Aturan paspor 6 bulan** berarti paspor Anda perlu memiliki sisa masa berlaku enam bulan saat Anda bepergian. Sebagian besar negara menghitungnya dari hari Anda tiba, dan sebagian dari hari Anda berangkat, sehingga menghitung dari tanggal keberangkatan Anda adalah kebiasaan paling aman: memenuhi keduanya.
 - Banyak negara di Asia dan Afrika menerapkan aturan ini, termasuk destinasi populer seperti Thailand, Indonesia, Vietnam, dan India. Eropa dan sebagian besar negara berbahasa Inggris umumnya tidak.
 - Maskapai bisa dan memang menolak penumpang naik pesawat jika paspornya tidak memenuhi syarat, bahkan jika negara tujuan sebenarnya akan meloloskan Anda.
 - Aturan ini diterapkan secara tidak konsisten: negara yang sama bisa membebaskan sebagian pemegang paspor dan menerapkannya ketat pada yang lain, tergantung perjanjian bilateral.
 - Langkah paling aman adalah memperbarui paspor begitu masa berlakunya turun di bawah 12 bulan, sehingga Anda selalu punya jarak aman yang nyaman.
+
+![Sebuah paspor tunggal dengan latar belakang biru navy pekat dan lengkungan emas samar di sekelilingnya, menggambarkan sisa waktu masa berlakunya](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/cover.jpg)
 
 Petugas imigrasi melihat paspor putri saya, terdiam sejenak, lalu mendongak. "Anda tahu ini akan kedaluwarsa dalam tujuh bulan, kan? Beberapa negara tidak akan mengizinkan Anda masuk dengan masa berlaku kurang dari enam bulan." Kami lolos, nyaris. Tapi momen itu terus terngiang, karena saya sudah memeriksa paspor sebelum memesan tiket, dan tujuh bulan terasa lebih dari cukup. Saya benar-benar lupa soal aturan paspor 6 bulan.
 

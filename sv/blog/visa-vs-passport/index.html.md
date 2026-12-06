@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/sv/blog/visa-vs-passport/
 
 ---
 
-![mamma och ung dotter vid en gränskontrolldisk i gryningsljus på flygplatsen, ett guldfärgat passhäfte och ett stämplat visumblad ligger på disken](https://traveldocumentvault.com/blog/visa-vs-passport/cover.jpg)
+**Ett pass visar vem du är och din nationalitet**. Det utfärdas vanligtvis av ditt nationalitetsland.
 
 ## Viktiga punkter
 
-- **Ett pass visar vem du är och din nationalitet**. Det utfärdas vanligtvis av ditt nationalitetsland.
 - **Ett visum låter dig i regel resa till ett resmål och begära inresa**. Det slutliga beslutet fattas vid gränskontrollen.
 - Du behöver **pass för de flesta internationella resor**. Kontrollera om resan också kräver visum, resetillstånd eller andra styrkande handlingar.
 - Visumkraven **varierar beroende på nationalitet och resmål**, så kontrollera alltid kraven innan du reser.
 - **Att hålla koll på visumets utgångsdatum separat från passet** hjälper dig att undvika reseavbrott.
+
+![mamma och ung dotter vid en gränskontrolldisk i gryningsljus på flygplatsen, ett guldfärgat passhäfte och ett stämplat visumblad ligger på disken](https://traveldocumentvault.com/blog/visa-vs-passport/cover.jpg)
 
 Ditt pass visar vem du är och din nationalitet. Ett visum låter dig i regel resa till ett resmål och begära inresa för ett bestämt syfte, men det slutliga beslutet fattas vid gränskontrollen. Om du behöver visum beror på din resa. Förstagångsresenärer antar ofta att den ena handlingen ersätter den andra och upptäcker misstaget först vid incheckningen eller gränsen, när det inte längre finns tid att reda ut det. Kontrollera båda innan du bokar.
 

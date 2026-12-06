@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/national-id-card-travel-europe/
 
 ---
 
+**An EEA national ID card is the national identity card an EEA country issues to its own citizens.** A residence permit, driving licence or bank card does not count.
+
 ## Key Takeaways
 
-- **An EEA national ID card is the national identity card an EEA country issues to its own citizens.** A residence permit, driving licence or bank card does not count.
 - If you are an EU citizen, you can generally use a valid national ID card for trips within the EU and to Iceland, Liechtenstein, Norway and Switzerland. **Check that it is valid for each leg of your trip.**
 - **UK trips have different rules.** Most visitors need a passport. GOV.UK lists the exceptions, including Irish passport cards and eligible national ID card holders.
 - A damaged, faded, or water-damaged ID card may be questioned or refused at the border even if it hasn't expired, so we'd replace a worn card before travelling.

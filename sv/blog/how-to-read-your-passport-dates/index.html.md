@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/sv/blog/how-to-read-your-passport-dates/
 
 ---
 
-![Handritad skiss av en förälder och ett barn sedda bakifrån vid ett upplyst terminalfönster, föräldern håller ett öppet pass i brösthöjd där insidan fångar en varm guldglöd](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
+Inresor räknar bakåt från **sista giltighetsdagen**. Att blanda ihop det med utfärdandedatumet är det vanligaste misstaget när man fyller i blanketter.
 
 ## Viktiga punkter
 
-- Inresor räknar bakåt från **sista giltighetsdagen**. Att blanda ihop det med utfärdandedatumet är det vanligaste misstaget när man fyller i blanketter.
 - "Date of expedition" är en bokstavlig översättning av **fecha de expedición** och **data de expedição**. Det betyder utfärdandedatum, och det har inget med en resa att göra.
 - Utfärdandedatumet är ingen detalj. **Schengenländer kontrollerar att ett pass utanför EU utfärdades mindre än 10 år innan du anländer**, vilket vissa äldre pass inte klarar trots att de fortfarande visar flera månaders giltighet.
 - **Utfärdandelandet avgör vilken ambassad som hjälper dig** om passet försvinner, och det är inte alltid landet du bor i.
 - En förnyelse ger dig ett **nytt passnummer**. Visum, bokningar och flygbolagsprofiler kopplade till det gamla numret uppdateras inte av sig själva.
+
+![Handritad skiss av en förälder och ett barn sedda bakifrån vid ett upplyst terminalfönster, föräldern håller ett öppet pass i brösthöjd där insidan fångar en varm guldglöd](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
 
 Två datum står ovanför varandra på passets datasida, tryckta i identiskt format, och inget av dem är tydligt märkt. Inreseansökningar, flygbolagens formulär och visumportaler vill vart och ett ha ett bestämt av dem. Vilket beror på vad som fylls i.
 

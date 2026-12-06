@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/da/blog/schengen-passport-rules-family-t
 
 ---
 
-![Et cremefarvet voksenpas ved siden af et tydeligt mindre børnepas, forbundet af en tynd guldlinje, på en kongeblå baggrund](https://traveldocumentvault.com/blog/schengen-passport-rules-family-trips/cover.jpg)
+Disse regler gælder for besøgende fra lande uden for EU på korte ophold, f.eks. britiske familier på ferie. Schengen kræver generelt **3 måneders gyldighed efter den dato, du forlader** området, plus et pas udstedt inden for de seneste 10 år – det er ikke "6-månedersreglen".
 
 ## Vigtigste punkter
 
-- Disse regler gælder for besøgende fra lande uden for EU på korte ophold, f.eks. britiske familier på ferie. Schengen kræver generelt **3 måneders gyldighed efter den dato, du forlader** området, plus et pas udstedt inden for de seneste 10 år – det er ikke "6-månedersreglen".
 - **Britiske børnepas udløber efter 5 år**, så en families pas kommer ud af trit med hinanden, og den tidligste udløbsdato afgør turen.
 - Britiske pas udstedt før oktober 2018 **med bonusmåneder** kan dumpe 10-årstesten, selvom hæftet stadig ser gyldigt ud.
 - Flyselskaber tjekker generelt pas mod **IATA's Timatic-database** ved indtjekning, og ét underkendt pas kan sætte hele familien fast.
 - **Gennemgå alle pas den dag, du booker**, ikke ugen, du rejser. Fem minutter ved bookingen er hele løsningen.
+
+![Et cremefarvet voksenpas ved siden af et tydeligt mindre børnepas, forbundet af en tynd guldlinje, på en kongeblå baggrund](https://traveldocumentvault.com/blog/schengen-passport-rules-family-trips/cover.jpg)
 
 At booke en familietur til Europa starter som regel på samme måde: du tjekker dit eget pas, ser flere års gyldighed tilbage, og bekræfter bookingen. Fælden kommer uger senere, når nogen endelig åbner skuffen og opdager, at et britisk børnepas – med kortere gyldighed end et britisk voksenpas – udløber tidligere, end nogen troede. Ingen sender forældre et advarselsbrev om det her. Check-in-skranken leverer i stedet nyheden.
 

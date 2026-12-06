@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/pt/blog/what-documents-to-carry-when-tra
 
 ---
 
-![Uma mão coloca uma carta dobrável creme com bordo dourado numa pilha bem organizada de documentos de viagem creme, sobre um fundo azul marinho real](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
+A maioria dos viajantes esquece cartas de **consentimento** para menores, comprovante de vacinação, confirmações de alojamento e comprovante de viagem continuada — os documentos de apoio que os funcionários de imigração verificam na porta.
 
 ## Pontos-Chave
 
-- A maioria dos viajantes esquece cartas de **consentimento** para menores, comprovante de vacinação, confirmações de alojamento e comprovante de viagem continuada — os documentos de apoio que os funcionários de imigração verificam na porta.
 - Transporte originais: passaporte, vistos, cartões de embarque e cartas de consentimento. Guarde cópias de segurança digitais separadamente no seu telemóvel — encriptadas e desligadas.
 - Números de apólice de seguro de viagem, números de telefone do emitente e detalhes de cobertura devem estar tanto em formato físico como numa cópia de segurança digital desligada acessível sem internet.
 - Muitos países esperam uma **carta de consentimento** para uma criança viajando com um progenitor. Sem uma, corre o risco de lhe ser recusado o embarque.
 - Cópias de segurança digitais desligadas guardadas separadamente dos documentos físicos são a sua melhor proteção se a sua mala for perdida ou roubada no estrangeiro.
+
+![Uma mão coloca uma carta dobrável creme com bordo dourado numa pilha bem organizada de documentos de viagem creme, sobre um fundo azul marinho real](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
 
 Os viajantes frequentemente descobrem que esqueceram cartas de consentimento, certificados de vacinação, confirmações de alojamento e comprovante de viagem continuada apenas quando chegam ao aeroporto — documentos que parecem menos importantes que um passaporte mas que são igualmente importantes.
 

@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/es/blog/renew-passport-before-expiry/
 
 ---
 
-![Dibujo a mano de un padre y dos hijos vistos de espaldas junto a una ventana soleada en casa, el padre sujetando un pasaporte y un sobre, con el borde del pasaporte resaltado en dorado](https://traveldocumentvault.com/blog/renew-passport-before-expiry/cover.jpg)
+**Sí, puedes renovar con antelación.** HM Passport Office no fija una fecha mínima, USAGov no indica ningún plazo de espera, y Canadá solo pide un motivo si solicitas la renovación con más de un año de antelación.
 
 ## Puntos clave
 
-- **Sí, puedes renovar con antelación.** HM Passport Office no fija una fecha mínima, USAGov no indica ningún plazo de espera, y Canadá solo pide un motivo si solicitas la renovación con más de un año de antelación.
 - En el Reino Unido, **renovar con antelación significa devolver los meses que te quedaban**. No se añaden a los pasaportes nuevos desde octubre de 2018.
 - Tu pasaporte antiguo **queda cancelado como parte de la renovación**, y en la vía en línea de Canadá, en el momento en que lo solicitas.
 - El pasaporte nuevo tiene **un número distinto**, así que conviene revisar el ESTA estadounidense, la ETA del Reino Unido y cualquier reserva vinculada al antiguo, y si lleva un visado, tendrás que llevar los dos pasaportes.
 - Nuestra opinión: **empieza a planificar a los 12 meses y solicita la renovación a los nueve**, en unas semanas sin ningún viaje reservado.
+
+![Dibujo a mano de un padre y dos hijos vistos de espaldas junto a una ventana soleada en casa, el padre sujetando un pasaporte y un sobre, con el borde del pasaporte resaltado en dorado](https://traveldocumentvault.com/blog/renew-passport-before-expiry/cover.jpg)
 
 Sí, y no necesitas un motivo especial. Un pasaporte puede renovarse aunque todavía le quede un año o más de validez, y quienes renuevan con antelación rara vez desean haber esperado. Lo primero que conviene saber es qué cambia al hacerlo. Devuelves los meses que no has usado, tu pasaporte antiguo deja de ser válido a partir de un momento concreto y no cuando llega el nuevo, y un número distinto te acompaña en cada reserva y cada permiso de viaje.
 

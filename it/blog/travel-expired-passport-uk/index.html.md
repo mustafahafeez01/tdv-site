@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/it/blog/travel-expired-passport-uk/
 
 ---
 
-![Un singolo passaporto color crema sdraiato e chiuso su uno sfondo blu navy, pronto per essere controllato prima del viaggio](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
+**Regola assoluta:** Nessun viaggio internazionale con un passaporto scaduto: compagnie aeree e controllo di frontiera non lo accettano.
 
 ## Punti salienti
 
-- **Regola assoluta:** Nessun viaggio internazionale con un passaporto scaduto: compagnie aeree e controllo di frontiera non lo accettano.
 - **Eccezioni nazionali:** I collegamenti dal Regno Unito verso l'Irlanda possono accettare un altro documento d'identità con fotografia: contatta prima la tua compagnia aerea.
 - **Rinnovo d'emergenza:** HM Passport Office offre un servizio 1 Day Premium riservato ai rinnovi per adulti: il primo appuntamento disponibile è 2 giorni dopo la richiesta, e il nuovo passaporto è pronto per il ritiro 4 ore dopo l'appuntamento.
 - **Assicurazione di viaggio:** Gli assicuratori spesso rifiutano le richieste di rimborso se hai viaggiato senza documenti validi: controlla le condizioni della tua polizza.
 - **Se all'estero:** Contatta l'ambasciata o il consolato britannico più vicino per un documento di viaggio d'emergenza.
+
+![Un singolo passaporto color crema sdraiato e chiuso su uno sfondo blu navy, pronto per essere controllato prima del viaggio](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
 
 Se un passaporto che scade prima della data di rientro crea un problema dipende interamente da dove sei diretto. Alcuni paesi chiedono solo che sia valido il giorno dell'ingresso. Molti ne chiedono tre o sei mesi oltre.
 

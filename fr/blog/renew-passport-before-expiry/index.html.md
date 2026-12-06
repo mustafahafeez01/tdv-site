@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/fr/blog/renew-passport-before-expiry/
 
 ---
 
-![Croquis dessiné à la main d'un parent et de deux enfants vus de dos devant une fenêtre ensoleillée à la maison, le parent tenant un passeport et une enveloppe, le bord du passeport rehaussé d'or](https://traveldocumentvault.com/blog/renew-passport-before-expiry/cover.jpg)
+**Oui, vous pouvez renouveler à l'avance.** HM Passport Office ne fixe pas de date minimale, USAGov ne mentionne aucun délai d'attente, et le Canada ne demande une explication que si vous faites la demande plus d'un an avant l'expiration.
 
 ## Points clés à retenir
 
-- **Oui, vous pouvez renouveler à l'avance.** HM Passport Office ne fixe pas de date minimale, USAGov ne mentionne aucun délai d'attente, et le Canada ne demande une explication que si vous faites la demande plus d'un an avant l'expiration.
 - Au Royaume-Uni, **renouveler à l'avance signifie renoncer aux mois restants**. Ils ne sont plus ajoutés aux nouveaux passeports depuis octobre 2018.
 - Votre ancien passeport est **annulé dans le cadre du renouvellement**, et sur la voie en ligne du Canada, dès que vous déposez votre demande.
 - Le nouveau passeport porte **un nouveau numéro**, donc un ESTA américain, un ETA britannique et toute réservation liée à l'ancien doivent être vérifiés, et un visa dans l'ancien passeport signifie emporter les deux.
 - Notre avis : **commencez à planifier à 12 mois, déposez la demande avant 9 mois**, pendant des semaines sans voyage prévu.
+
+![Croquis dessiné à la main d'un parent et de deux enfants vus de dos devant une fenêtre ensoleillée à la maison, le parent tenant un passeport et une enveloppe, le bord du passeport rehaussé d'or](https://traveldocumentvault.com/blog/renew-passport-before-expiry/cover.jpg)
 
 Oui, et vous n'avez pas besoin d'une raison particulière. Un passeport peut être renouvelé alors qu'il lui reste encore un an ou plus de validité, et ceux qui renouvellent à l'avance regrettent rarement de ne pas avoir attendu. Ce qui vaut la peine de savoir d'abord, c'est ce qui change une fois que vous le faites. Vous rendez les mois non utilisés, votre ancien passeport cesse de fonctionner à partir d'une date précise plutôt qu'à l'arrivée du nouveau, et un nouveau numéro vous suit dans chaque réservation et chaque autorisation de voyage.
 

@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/da/blog/travel-while-passport-renewal-pe
 
 ---
 
-![To pas side om side på en kongeblå baggrund, forbundet af en tynd guldlinje, et ældre og et nyt](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/cover.jpg)
+Muligheden for at rejse under fornyelsen afhænger af, hvordan og hvor du ansøger, og om passet stadig er gyldigt og i din besiddelse.
 
 ## Vigtigste punkter
 
-- Muligheden for at rejse under fornyelsen afhænger af, hvordan og hvor du ansøger, og om passet stadig er gyldigt og i din besiddelse.
 - **USA:** Fornyelse med post betyder, at du sender dit nuværende pas ind sammen med ansøgningen. Indenrigsrejser er uproblematiske. Udenrigsrejser kræver, at dit fornyede pas er ankommet.
 - **Storbritannien:** Ved fornyelse med post og almindelig onlinefornyelse skal du som regel sende dit gamle pas til HM Passport Office. En digital ansøgning giver dig ikke mulighed for fortsat at rejse på det. Vent med at booke rejser, til dit nye pas er ankommet.
 - **Australien og Canada:** Kravene afhænger af, hvor og hvordan du ansøger. Ved visse australske pasfornyelser i udlandet kan du fortsat bruge et gyldigt pas. Canadas vejledning om fornyelse på papir fra lande uden for Canada og USA kræver som regel det originale pas, hvis det stadig er gyldigt. Spørg den relevante pasmyndighed.
 - Hvis du har akut behov for at rejse, så spørg din pasmyndighed, hvilke muligheder du opfylder betingelserne for. Udenrigsrejser kræver som regel et gyldigt pas eller et andet rejsedokument, der accepteres på din rute.
+
+![To pas side om side på en kongeblå baggrund, forbundet af en tynd guldlinje, et ældre og et nyt](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/cover.jpg)
 
 Det kan være muligt at rejse, mens en pasfornyelse er i gang, hvis passet stadig er gyldigt og i din besiddelse. Svaret afhænger af, hvordan du fornyer passet, og hvor du ansøger. Onlinefornyelse i Storbritannien er ikke en undtagelse, der giver dig mulighed for fortsat at rejse på det gamle pas.
 

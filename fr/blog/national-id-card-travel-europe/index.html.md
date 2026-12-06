@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/national-id-card-travel-europe/
 
 ---
 
+Votre formulaire demande une carte d’identité de l’EEE ? Il s’agit de la carte d’identité nationale qu’un pays de l’Espace économique européen délivre à ses citoyens.
+
 ## Points clés à retenir
 
-- Votre formulaire demande une carte d’identité de l’EEE ? Il s’agit de la carte d’identité nationale qu’un pays de l’Espace économique européen délivre à ses citoyens.
 - Si vous êtes citoyen de l’UE, vous pouvez voyager avec une carte d’identité nationale ou un passeport en cours de validité dans l’UE ainsi qu’en Islande, au Liechtenstein, en Norvège et en Suisse. Vérifiez la validité au retour. Chaque enfant doit avoir son propre document.
 - Pour la plupart des séjours au Royaume-Uni, il faut un passeport. La carte-passeport irlandaise est aussi acceptée. Certains titulaires de cartes d’identité, notamment les personnes éligibles ayant le statut de résident permanent ou provisoire, peuvent bénéficier d’une exception.
 - Une carte endommagée, décolorée ou abîmée par l'eau peut susciter des questions ou être refusée à la frontière même si elle n'a pas expiré : nous remplacerions une carte usée avant de voyager.

@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/pt/blog/schengen-passport-rules-family-t
 
 ---
 
-![Um passaporte adulto creme ao lado de um passaporte de criança visivelmente mais pequeno, ligados por uma linha fina dourada, em fundo azul-marinho](https://traveldocumentvault.com/blog/schengen-passport-rules-family-trips/cover.jpg)
+Estas regras aplicam-se a visitantes de fora da UE em estadias curtas, como famílias britânicas de férias. Schengen exige, em geral, **3 meses de validade além da data em que sai**, mais um passaporte emitido há menos de 10 anos — não é a "regra dos 6 meses".
 
 ## Pontos-Chave
 
-- Estas regras aplicam-se a visitantes de fora da UE em estadias curtas, como famílias britânicas de férias. Schengen exige, em geral, **3 meses de validade além da data em que sai**, mais um passaporte emitido há menos de 10 anos — não é a "regra dos 6 meses".
 - **Os passaportes de crianças do Reino Unido expiram em 5 anos**, pelo que os passaportes de uma família ficam dessincronizados e a data de validade mais próxima define a viagem.
 - Os **passaportes britânicos pré-outubro de 2018 com meses bónus** podem falhar o teste de emissão há menos de 10 anos, mesmo enquanto o livreto ainda se vê válido.
 - As companhias aéreas geralmente verificam os passaportes na **base de dados Timatic da IATA** no check-in, e um passaporte que não cumpra os requisitos pode impedir toda a família de viajar.
 - **Audit cada passaporte no dia em que marca**, não na semana em que voa. Cinco minutos no momento da reserva é toda a correção.
+
+![Um passaporte adulto creme ao lado de um passaporte de criança visivelmente mais pequeno, ligados por uma linha fina dourada, em fundo azul-marinho](https://traveldocumentvault.com/blog/schengen-passport-rules-family-trips/cover.jpg)
 
 Marcar uma viagem de família para a Europa geralmente começa da mesma forma: verifica o seu próprio passaporte, vê anos de validade restante, e confirma. O problema chega semanas depois, quando alguém finalmente abre a gaveta e encontra um passaporte de criança do Reino Unido — emitido com uma validade mais curta do que o de um adulto do Reino Unido — que expira mais cedo do que se esperava. Ninguém envia uma carta de aviso aos pais sobre isto. O balcão de check-in entrega a notícia.
 

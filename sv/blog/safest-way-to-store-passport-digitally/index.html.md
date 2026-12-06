@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/sv/blog/safest-way-to-store-passport-dig
 
 ---
 
-![Ett pass som vilar tryggt i en minimalistisk guldram i form av ett kassaskåp, mot en kunglig marinblå bakgrund, som symboliserar det säkraste sättet att spara det](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
+**iCloud Photos (med Avancerat dataskydd)** erbjuder totalsträckskryptering men kopplar ändå dina passkopior till ditt Apple-ID.
 
 ## Viktiga punkter
 
-- **iCloud Photos (med Avancerat dataskydd)** erbjuder totalsträckskryptering men kopplar ändå dina passkopior till ditt Apple-ID.
 - **Google Photos** beskrivs inte av Google som totalsträckskrypterat och indexerar ditt innehåll, vilket gör tjänsten mindre lämplig för känsliga identitetshandlingar.
 - **Dedikerade krypterade appar** lagrar passuppgifter på enheten med AES-256-kryptering, kräver varken konto eller molnuppladdning, och fungerar offline. Det är det säkraste alternativet.
 - Varje metod innebär avvägningar mellan bekvämlighet och säkerhet som du bör förstå innan du väljer.
 - Den säkraste metoden beror på din personliga risktolerans, men en digital kopia av ditt pass förtjänar samma omsorg som originalet.
+
+![Ett pass som vilar tryggt i en minimalistisk guldram i form av ett kassaskåp, mot en kunglig marinblå bakgrund, som symboliserar det säkraste sättet att spara det](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
 
 Spara passkopian krypterat på ett ställe där du kan öppna den utan uppkoppling. Se till att du kan få tillbaka kopian om du tappar bort mobilen.
 

@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/nl/blog/schengen-90-days-auto-tracked-ee
 
 ---
 
-![Een crèmekleurig paspoort opengeslagen op een blanco pagina met een fijne gouden boog van kleine stippen die geteld ogen als dagen, op een koningsblauwe achtergrond](https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/cover.jpg)
+**Voor kort verblijf dat onder EES valt, vervangt het systeem de gebruikelijke paspoortstempel.** Sinds 10 april 2026 registreert het in- en uitreis en een gezichtsopname. Visumvrije reizigers vanaf 12 jaar geven ook vier vingerafdrukken af.
 
 ## Belangrijkste punten
 
-- **Voor kort verblijf dat onder EES valt, vervangt het systeem de gebruikelijke paspoortstempel.** Sinds 10 april 2026 registreert het in- en uitreis en een gezichtsopname. Visumvrije reizigers vanaf 12 jaar geven ook vier vingerafdrukken af.
 - **EES kan overschrijding van de verblijfsduur herkennen.** De gevolgen hangen af van het land en de omstandigheden, met mogelijke sancties of een inreisverbod.
 - **De EES-controle gebruikt geregistreerde verblijven.** Je kunt ook toekomstige reisdata invoeren. Bewaar je eigen reisdata voor het geval gegevens ontbreken.
 - De **officiële calculator voor kort verblijf** kan controleren en plannen. Je voert de data zelf in. Als je visum minder dan 90 dagen toestaat, volg je de duur op het visum.
 - Gezinnen hebben te maken met **een apart venster per persoon**. Precies daar bewijst dagteller-tracking in een app zijn waarde.
+
+![Een crèmekleurig paspoort opengeslagen op een blanco pagina met een fijne gouden boog van kleine stippen die geteld ogen als dagen, op een koningsblauwe achtergrond](https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/cover.jpg)
 
 Het EU-inreis-uitreissysteem EES is sinds 10 april 2026 [volledig operationeel](https://home-affairs.ec.europa.eu/news/entryexit-system-will-become-fully-operational-10-april-2026-2026-03-30_en) aan de buitengrenzen van het Schengengebied. Bij reizigers die eronder vallen, vervangt digitale registratie de gewone paspoortstempel.
 

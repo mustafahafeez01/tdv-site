@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/da/blog/what-documents-to-carry-when-tra
 
 ---
 
-![En hånd der lægger et foldet cremefarvet brev med guldkant oven på en pæn stak cremefarvede rejsedokumenter, på en kongeblå baggrund](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
+De fleste rejsende glemmer **samtykkebreve** til børns rejse, vaccinationsbevis, indkvarteringsbekræftelser og bevis på videre rejse – de støttedokumenter grænsemyndighederne tjekker ved gaten.
 
 ## Vigtigste punkter
 
-- De fleste rejsende glemmer **samtykkebreve** til børns rejse, vaccinationsbevis, indkvarteringsbekræftelser og bevis på videre rejse – de støttedokumenter grænsemyndighederne tjekker ved gaten.
 - Hav originalerne på jer: pas, visa, boardingpas og samtykkebreve. Opbevar digitale backups separat på telefonen – krypteret og offline.
 - Rejseforsikringens policenumre, forsikringsselskabets telefonnumre og dækningsdetaljer hører hjemme både i fysisk form og i en offline digital backup, der er tilgængelig uden internet.
 - Mange lande forventer et **samtykkebrev**, når et barn rejser med én forælder. Uden det risikerer I nægtet ombordstigning.
 - Offline digitale kopier, opbevaret adskilt fra de fysiske dokumenter, er jeres bedste beskyttelse, hvis tasken mistes eller stjæles i udlandet.
+
+![En hånd der lægger et foldet cremefarvet brev med guldkant oven på en pæn stak cremefarvede rejsedokumenter, på en kongeblå baggrund](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
 
 Rejsende opdager ofte først, at de har overset samtykkebreve, vaccinationsattester, indkvarteringsbekræftelser og bevis på videre rejse, når de når lufthavnen – dokumenter, der føles mindre vigtige end et pas, men som betyder lige så meget.
 

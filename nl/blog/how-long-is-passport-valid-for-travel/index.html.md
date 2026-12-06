@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/nl/blog/how-long-is-passport-valid-for-t
 
 ---
 
-![Eén premium paspoort dat rechtop staat tegen een koningsblauwe achtergrond, met een crèmekleurige kaft, een reliëf van een wereldbol en gouden paginaranden](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
+**Nieuwe reguliere Britse paspoorten voor volwassenen zijn doorgaans 10 jaar geldig.** Paspoorten van kinderen verlopen doorgaans na 5 jaar.
 
 ## Belangrijkste punten
 
-- **Nieuwe reguliere Britse paspoorten voor volwassenen zijn doorgaans 10 jaar geldig.** Paspoorten van kinderen verlopen doorgaans na 5 jaar.
 - Je paspoort hoeft niet verlopen te zijn om geweigerd te worden. **Je kunt worden geweigerd bij het instappen of bij binnenkomst** wanneer de resterende geldigheid niet voldoet aan de eisen van je bestemming.
 - Populaire bestemmingen zoals Thailand, Vietnam en Indonesië vereisen voor Britse paspoorthouders doorgaans **minstens 6 maanden geldigheid op de dag van aankomst** – en Schengenlanden tellen vanaf de dag waarop je van plan bent te vertrekken, dus controleer elke bestemming afzonderlijk.
 - Paspoorten van kinderen verlopen sneller dan die van ouders – **controleer elk paspoort in het gezelschap afzonderlijk** voordat je boekt, niet alleen je eigen paspoort.
 - De praktische verlengingsgrens is **12 maanden resterende geldigheid**, niet de vervaldatum zelf.
+
+![Eén premium paspoort dat rechtop staat tegen een koningsblauwe achtergrond, met een crèmekleurige kaft, een reliëf van een wereldbol en gouden paginaranden](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
 Zeven maanden geldigheid over op je paspoort klinkt als ruim voldoende. Je boekt de vluchten, checkt de bagagevrijstelling, begint naar hotels te kijken. Dan sta je bij de incheckbalie voor je vlucht naar Bangkok en aarzelt de medewerker: [Thailand vereist](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) dat je paspoort minstens 6 maanden geldig is op de dag van aankomst, en je komt twee weken tekort. Je mag niet instappen.
 

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/national-id-card-travel-europe/
 
 ---
 
+¿Tu formulario de reserva pide un documento de identidad del EEE? Se refiere al documento nacional de identidad que un país del Espacio Económico Europeo expide a sus ciudadanos.
+
 ## Puntos clave
 
-- ¿Tu formulario de reserva pide un documento de identidad del EEE? Se refiere al documento nacional de identidad que un país del Espacio Económico Europeo expide a sus ciudadanos.
 - Si tienes nacionalidad de un país de la UE, puedes viajar por la UE y a Islandia, Liechtenstein, Noruega y Suiza con un documento nacional de identidad o un pasaporte en vigor. Comprueba también la fecha de vuelta. Cada menor necesita su propio documento.
 - Para la mayoría de las visitas al Reino Unido hace falta un pasaporte. También se admite la tarjeta de pasaporte irlandesa. Hay excepciones para algunos titulares de documentos de identidad, como quienes reúnen los requisitos por su estatus de asentado o preasentado.
 - Un documento de identidad dañado, desteñido o con daños por agua puede ser cuestionado o rechazado en la frontera aunque no haya caducado, así que renovaríamos un documento desgastado antes de viajar.

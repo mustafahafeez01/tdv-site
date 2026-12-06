@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/es/blog/passport-expiry-6-month-rule/
 
 ---
 
-![Un único pasaporte en un fondo azul marino profundo con un arco de oro tenue curvándose alrededor, sugiriendo el tiempo restante en su validez](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/cover.jpg)
+La **regla de los 6 meses del vencimiento del pasaporte** significa que tu pasaporte necesita seis meses de validez cuando viajas. La mayoría de los países lo cuentan desde el día que llegas, y algunos desde el día que sales, así que contar desde tu fecha de salida es el hábito más seguro: cumple con ambos.
 
 ## Puntos Clave
 
-- La **regla de los 6 meses del vencimiento del pasaporte** significa que tu pasaporte necesita seis meses de validez cuando viajas. La mayoría de los países lo cuentan desde el día que llegas, y algunos desde el día que sales, así que contar desde tu fecha de salida es el hábito más seguro: cumple con ambos.
 - Muchos países en Asia y África aplican esta regla —incluyendo destinos populares como Tailandia, Indonesia, Vietnam e India. Europa y la mayoría de países de habla inglesa generalmente no lo hacen.
 - Las aerolíneas pueden y niegan el embarque si tu pasaporte no es suficiente —incluso si el país de destino te hubiera dejado entrar.
 - La regla se aplica inconsistentemente: el mismo país puede renunciar a ella para algunos titulares de pasaporte y aplicarla para otros en función de acuerdos bilaterales.
 - La opción más segura es renovar cuando caigas por debajo de 12 meses de validez, para que siempre tengas un margen cómodo.
+
+![Un único pasaporte en un fondo azul marino profundo con un arco de oro tenue curvándose alrededor, sugiriendo el tiempo restante en su validez](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/cover.jpg)
 
 Seis meses de validez restante en tu pasaporte normalmente no son suficientes para un país que aplica la regla de los 6 meses, porque los seis meses se cuentan desde el día que llegas, o en algunos países desde el día que sales, no desde hoy. [Tailandia](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements), por ejemplo, exige una fecha de caducidad de al menos seis meses después de tu llegada. Para los destinos que solo piden que el pasaporte sea válido durante tu estancia, o para el área Schengen, que pide tres meses después del día que sales, seis meses de validez restante normalmente te dejarán entrar.
 

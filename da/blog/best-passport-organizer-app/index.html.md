@@ -6,16 +6,17 @@ Source: https://traveldocumentvault.com/da/blog/best-passport-organizer-app/
 
 ---
 
-![En slank cremefarvet dokumentmappe med pænt arkiverede pas bag guldfarvede skilleblade, på en kongeblå baggrund](https://traveldocumentvault.com/blog/best-passport-organizer-app/cover.jpg)
+Den bedste app til opbevaring af pas gemmer data **lokalt på enheden** – ikke på en server – så dine passcanninger bliver hos dig, ikke hos en virksomhed.
 
 ## Vigtigste punkter
 
-- Den bedste app til opbevaring af pas gemmer data **lokalt på enheden** – ikke på en server – så dine passcanninger bliver hos dig, ikke hos en virksomhed.
 - Udløbspåmindelser for flere rejsende er den mest værdifulde funktion for familier; se efter mulighed for at tilpasse pr. person.
 - Apps, der kræver en konto eller cloud-upload, introducerer unødvendig risiko for følsomme identitetsdokumenter.
 - Offline-adgang betyder mest, netop når du har brug for appen: ved grænsen, undervejs på rejsen, eller efter du har mistet dit SIM-kort.
 - En god app til opbevaring af pas bør være reelt brugbar uden internetforbindelse og uden at kræve tillid til en tredjepart.
 - Sammenlign løsninger til dine pas
+
+![En slank cremefarvet dokumentmappe med pænt arkiverede pas bag guldfarvede skilleblade, på en kongeblå baggrund](https://traveldocumentvault.com/blog/best-passport-organizer-app/cover.jpg)
 
 En familie på fire, der rejser internationalt, har et stille logistikproblem, de fleste ikke tænker på, før noget går galt: fire pas, muligvis flere visa, rejseforsikringsdokumenter, og den nagende usikkerhed om, hvorvidt alt stadig er gyldigt. En app til opbevaring af pas skal løse netop det. Men kategorien spænder fra apps, der er reelt nyttige, til apps, der håndterer dine data direkte uansvarligt. Beskrivelserne i App Store gør det sjældent tydeligt, hvilken der er hvilken.
 

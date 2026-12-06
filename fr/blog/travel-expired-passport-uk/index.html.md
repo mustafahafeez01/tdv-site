@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/fr/blog/travel-expired-passport-uk/
 
 ---
 
-![Un seul passeport crème fermé, posé à plat sur un fond bleu marine royal, prêt à être vérifié avant le voyage](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
+**Règle absolue :** Pas de voyages internationaux avec un passeport expiré. Les compagnies aériennes et le contrôle aux frontières vous refuseront.
 
 ## Points clés
 
-- **Règle absolue :** Pas de voyages internationaux avec un passeport expiré. Les compagnies aériennes et le contrôle aux frontières vous refuseront.
 - **Exceptions nationales :** Royaume-Uni vers l'Irlande peut accepter une pièce d'identité avec photo alternative. Contactez d'abord votre compagnie aérienne.
 - **Renouvellement d'urgence :** HM Passport Office propose un service 1 Day Premium réservé aux renouvellements pour adultes : le premier rendez-vous disponible est 2 jours après la demande, et le passeport est prêt à récupérer 4 heures après le rendez-vous. Consultez les frais actuels sur gov.uk avant de réserver.
 - **Assurance voyage :** Les assureurs refusent souvent les réclamations lorsque vous avez voyagé sans documents valides : vérifiez le libellé de votre police.
 - **Si vous êtes à l'étranger :** Contactez l'ambassade ou le consulat britannique le plus proche pour un document de voyage d'urgence.
+
+![Un seul passeport crème fermé, posé à plat sur un fond bleu marine royal, prêt à être vérifié avant le voyage](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
 
 Qu'un passeport expirant avant la date de retour pose problème dépend entièrement de la destination du voyage. Certains pays demandent seulement qu'il soit valable le jour de l'entrée. Beaucoup en exigent trois ou six mois au-delà.
 

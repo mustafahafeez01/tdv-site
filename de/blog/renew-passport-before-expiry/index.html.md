@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/de/blog/renew-passport-before-expiry/
 
 ---
 
-![Handgezeichnete Skizze eines Elternteils mit zwei Kindern, von hinten an einem sonnigen Fenster zu Hause gesehen, der Elternteil hält einen Pass und einen Umschlag, die Passkante golden hervorgehoben](https://traveldocumentvault.com/blog/renew-passport-before-expiry/cover.jpg)
+**Ja, Sie können vorzeitig erneuern.** Das HM Passport Office legt kein frühestes Datum fest, USAGov nennt keine Wartezeit, und Kanada fragt nur nach einem Grund, wenn Sie mehr als ein Jahr vorher beantragen.
 
 ## Wichtigste Erkenntnisse
 
-- **Ja, Sie können vorzeitig erneuern.** Das HM Passport Office legt kein frühestes Datum fest, USAGov nennt keine Wartezeit, und Kanada fragt nur nach einem Grund, wenn Sie mehr als ein Jahr vorher beantragen.
 - Im Vereinigten Königreich bedeutet eine vorzeitige Erneuerung, **die verbleibenden Monate abzugeben**. Sie werden seit Oktober 2018 nicht mehr auf neue Pässe übertragen.
 - Ihr alter Pass wird **im Rahmen der Erneuerung entwertet**, und bei Kanadas Online-Verfahren bereits mit der Antragstellung.
 - Der neue Pass hat **eine neue Nummer**, daher müssen ein US-ESTA, eine UK-ETA und alle an den alten Pass gebundenen Buchungen überprüft werden, und ein Visum im alten Pass bedeutet, beide mitzuführen.
 - Unsere Einschätzung: **ab 12 Monaten mit der Planung beginnen, spätestens bei neun Monaten beantragen**, in einer ruhigen Phase ohne gebuchte Reise.
+
+![Handgezeichnete Skizze eines Elternteils mit zwei Kindern, von hinten an einem sonnigen Fenster zu Hause gesehen, der Elternteil hält einen Pass und einen Umschlag, die Passkante golden hervorgehoben](https://traveldocumentvault.com/blog/renew-passport-before-expiry/cover.jpg)
 
 Ja, und Sie brauchen keinen besonderen Grund. Ein Reisepass lässt sich erneuern, solange er noch ein Jahr oder mehr Gültigkeit hat, und wer früh erneuert, bereut das selten. Zuerst lohnt es sich zu wissen, was sich dabei ändert. Sie geben alle ungenutzten Monate zurück, Ihr alter Pass verliert seine Gültigkeit zu einem festen Zeitpunkt statt erst, wenn der neue ankommt, und eine neue Nummer begleitet Sie fortan in jede Buchung und jede Reisegenehmigung.
 

@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/blog/renew-passport-before-expiry/
 
 ---
 
-![Hand-drawn sketch of a parent and two children seen from behind at a sunlit window at home, the parent holding a passport and an envelope, the passport edge picked out in gold](https://traveldocumentvault.com/blog/renew-passport-before-expiry/cover.jpg)
+**Yes, you can renew early.** HM Passport Office sets no earliest date, USAGov lists no waiting period, and Canada only asks for a reason if you apply more than a year ahead.
 
 ## Key Takeaways
 
-- **Yes, you can renew early.** HM Passport Office sets no earliest date, USAGov lists no waiting period, and Canada only asks for a reason if you apply more than a year ahead.
 - In the UK, **renewing early means giving back the months you have left**. They haven't been added to new passports since October 2018.
 - Your old passport is **cancelled as part of the renewal**, and on Canada's online route, as soon as you apply.
 - The new passport has **a new number**, so a US ESTA, a UK ETA and any bookings tied to the old one need checking, and a visa in the old passport means carrying both.
 - Our view: **start planning at 12 months, apply by nine**, in a stretch of weeks with no trip booked.
+
+![Hand-drawn sketch of a parent and two children seen from behind at a sunlit window at home, the parent holding a passport and an envelope, the passport edge picked out in gold](https://traveldocumentvault.com/blog/renew-passport-before-expiry/cover.jpg)
 
 Yes, and you don't need a special reason. A passport can be renewed while it still has a year or more on it, and the people who renew early rarely wish they'd waited. What's worth knowing first is what changes once you do. You hand back any unused months, your old passport stops working from a set point rather than when the new one arrives, and a new number follows you into every booking and travel permit.
 

@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/da/blog/passport-expiry-6-month-rule/
 
 ---
 
-![Et enkelt pas på en dyb marineblå baggrund med en svag guldfarvet bue, der bøjer sig omkring det, som antyder tiden tilbage af dets gyldighed](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/cover.jpg)
+**6-måneders-reglen for pas** betyder, at dit pas skal have seks måneders gyldighed tilbage, når du rejser. De fleste lande regner det fra den dag, du ankommer, og nogle fra den dag, du rejser hjem, så at regne fra din afrejsedato er den sikreste vane: den opfylder begge.
 
 ## Vigtigste punkter
 
-- **6-måneders-reglen for pas** betyder, at dit pas skal have seks måneders gyldighed tilbage, når du rejser. De fleste lande regner det fra den dag, du ankommer, og nogle fra den dag, du rejser hjem, så at regne fra din afrejsedato er den sikreste vane: den opfylder begge.
 - Mange lande i Asien og Afrika håndhæver reglen – herunder populære rejsemål som Thailand, Indonesien, Vietnam og Indien. Europa og de fleste engelsktalende lande gør det generelt ikke.
 - Flyselskaber kan og vil nægte ombordstigning, hvis dit pas ikke slår til – selv hvis destinationslandet i sig selv ville have lukket dig ind.
 - Reglen anvendes inkonsekvent: det samme land kan give dispensation for nogle pasindehavere og håndhæve den for andre, afhængigt af bilaterale aftaler.
 - Det sikreste er at forny passet, så snart gyldigheden kommer under 12 måneder, så du altid har en behagelig margin.
+
+![Et enkelt pas på en dyb marineblå baggrund med en svag guldfarvet bue, der bøjer sig omkring det, som antyder tiden tilbage af dets gyldighed](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/cover.jpg)
 
 Grænsebetjenten kiggede på min datters pas, tøvede, og kiggede så op. "Du er klar over, det udløber om syv måneder, ikke? Nogle lande lukker dig ikke ind med mindre end seks måneders gyldighed." Vi slap igennem – lige akkurat. Men det øjeblik hængte ved mig, for jeg havde tjekket passet før booking, og syv måneder havde føltes som rigeligt. Jeg havde helt glemt 6-måneders-reglen for pas.
 

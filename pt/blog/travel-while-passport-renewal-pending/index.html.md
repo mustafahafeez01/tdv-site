@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/pt/blog/travel-while-passport-renewal-pe
 
 ---
 
-![Dois passaportes lado a lado num fundo azul-marinho real ligados por uma linha dourada suave, um mais antigo e outro novo](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/cover.jpg)
+Viajar durante a renovação depende do tipo de pedido, do local onde o apresenta e de o passaporte continuar válido e na sua posse.
 
 ## Principais Pontos
 
-- Viajar durante a renovação depende do tipo de pedido, do local onde o apresenta e de o passaporte continuar válido e na sua posse.
 - **Estados Unidos:** A renovação por correio exige que envie o passaporte atual com o pedido. As viagens domésticas são aceitáveis. As viagens internacionais requerem que o seu passaporte renovado chegue primeiro.
 - **Reino Unido:** As renovações por correio e as renovações normais pela Internet geralmente exigem que envie o passaporte antigo ao HM Passport Office. Apresentar o pedido por via digital não lhe permite continuar a viajar com ele. Espere até receber o novo passaporte antes de reservar viagens.
 - **Austrália e Canadá:** Os requisitos dependem de onde e como apresenta o pedido. Algumas renovações australianas no estrangeiro permitem continuar a usar um passaporte válido. As instruções canadianas para renovações em papel apresentadas fora do Canadá e dos Estados Unidos geralmente exigem o original ainda válido. Confirme junto do serviço de passaportes competente.
 - Se a viagem for urgente, pergunte ao serviço de passaportes quais as opções a que pode recorrer. As viagens internacionais geralmente exigem um passaporte válido ou outro documento de viagem aceite para o seu itinerário.
+
+![Dois passaportes lado a lado num fundo azul-marinho real ligados por uma linha dourada suave, um mais antigo e outro novo](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/cover.jpg)
 
 Pode ser possível viajar durante a renovação se o passaporte continuar válido e na sua posse. A resposta depende do método de renovação e do local onde apresenta o pedido. A renovação pela Internet no Reino Unido não constitui uma exceção que lhe permita continuar a viajar com o passaporte antigo.
 

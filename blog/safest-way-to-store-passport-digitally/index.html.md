@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/blog/safest-way-to-store-passport-digita
 
 ---
 
-![A passport nestled securely within a minimal gold vault frame on a royal navy background, suggesting the safest way to store it](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
+**iCloud Photos (with Advanced Data Protection)** offers end-to-end encryption but still links your passport copies to your Apple ID account.
 
 ## Key Takeaways
 
-- **iCloud Photos (with Advanced Data Protection)** offers end-to-end encryption but still links your passport copies to your Apple ID account.
 - **Google Photos** isn't described by Google as end-to-end encrypted and indexes your content, making it less suitable for sensitive identity documents.
 - **Dedicated encrypted apps** store passport data on-device with AES-256 encryption, require no account or cloud upload, and work offline. This is the most secure option.
 - Each approach involves trade-offs between convenience and security that you should understand before choosing.
 - The safest method depends on your personal risk tolerance, but a digital copy of your passport deserves the same care as the original.
+
+![A passport nestled securely within a minimal gold vault frame on a royal navy background, suggesting the safest way to store it](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
 
 Store your passport copy somewhere encrypted that you can open offline. Make sure you have a way to recover it if you lose your phone.
 

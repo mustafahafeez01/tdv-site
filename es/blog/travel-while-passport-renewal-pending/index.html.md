@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/es/blog/travel-while-passport-renewal-pe
 
 ---
 
-![Dos pasaportes uno al lado del otro sobre un fondo azul marino, conectados por una suave línea dorada, uno antiguo y otro nuevo](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/cover.jpg)
+Viajar durante la renovación depende del tipo de trámite, de dónde presentes la solicitud y de que tu pasaporte siga siendo válido y esté en tu poder.
 
 ## Puntos clave
 
-- Viajar durante la renovación depende del tipo de trámite, de dónde presentes la solicitud y de que tu pasaporte siga siendo válido y esté en tu poder.
 - **Estados Unidos:** La renovación por correo implica enviar tu pasaporte actual junto con la solicitud. Los viajes nacionales están bien. Los viajes internacionales requieren que tu nuevo pasaporte llegue primero.
 - **Reino Unido:** Las renovaciones por correo y en línea por la vía ordinaria generalmente exigen enviar el pasaporte antiguo a HM Passport Office. Hacer el trámite por vía digital no te permite seguir viajando con él. Espera a recibir el nuevo antes de reservar un viaje.
 - **Australia y Canadá:** Los requisitos dependen de dónde y cómo presentes la solicitud. Algunas renovaciones australianas tramitadas en el extranjero permiten seguir usando un pasaporte válido. Las instrucciones canadienses para renovar en papel desde fuera de Canadá y Estados Unidos generalmente exigen presentar el original si aún es válido. Consulta con la oficina de pasaportes correspondiente.
 - Si necesitas viajar con urgencia, pregunta a tu oficina de pasaportes qué opciones tienes según tu situación. Los viajes internacionales generalmente requieren un pasaporte válido u otro documento de viaje aceptado para tu ruta.
+
+![Dos pasaportes uno al lado del otro sobre un fondo azul marino, conectados por una suave línea dorada, uno antiguo y otro nuevo](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/cover.jpg)
 
 Puede ser posible viajar durante la renovación si tu pasaporte sigue siendo válido y está en tu poder. La respuesta depende del método de renovación y de dónde presentes la solicitud. La renovación en línea del Reino Unido no supone una excepción que te permita seguir viajando con el pasaporte antiguo.
 

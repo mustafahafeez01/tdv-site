@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/de/blog/schengen-90-days-auto-tracked-ee
 
 ---
 
-![Ein aufgeschlagener cremefarbener Reisepass auf einer leeren Seite mit einem feinen goldfarbenen Bogen aus kleinen Punkten, der wie gezählte Tage über die Seite verläuft, auf marinebauem Hintergrund](https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/cover.jpg)
+**Bei erfassten Kurzaufenthalten ersetzt das EES den routinemäßigen Passstempel.** Seit dem 10. April 2026 erfasst es Ein- und Ausreisen, ein Gesichtsbild und bei visumbefreiten Reisenden ab 12 Jahren vier Fingerabdrücke.
 
 ## Wichtigste Erkenntnisse
 
-- **Bei erfassten Kurzaufenthalten ersetzt das EES den routinemäßigen Passstempel.** Seit dem 10. April 2026 erfasst es Ein- und Ausreisen, ein Gesichtsbild und bei visumbefreiten Reisenden ab 12 Jahren vier Fingerabdrücke.
 - **Das EES kann Überschreitungen der Aufenthaltsdauer erkennen.** Die Folgen hängen vom Land und den Umständen ab. Möglich sind Sanktionen oder ein Einreiseverbot.
 - **Die EES-Abfrage beruht auf gespeicherten Aufenthalten.** Sie nimmt auch künftige Reisedaten an. Führen Sie eigene Aufzeichnungen, falls Daten fehlen.
 - Der **offizielle Kurzaufenthaltsrechner** bietet einen Prüf- und einen Planungsmodus. Geben Sie Ihre Reisedaten ein. Erlaubt Ihr Kurzaufenthaltsvisum weniger als 90 Tage, ist die darin angegebene Dauer maßgeblich.
 - Familien verwalten **ein separates Fenster pro Person.** Hier kommt eine Tracking-App zur Hilfe.
+
+![Ein aufgeschlagener cremefarbener Reisepass auf einer leeren Seite mit einem feinen goldfarbenen Bogen aus kleinen Punkten, der wie gezählte Tage über die Seite verläuft, auf marinebauem Hintergrund](https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/cover.jpg)
 
 Seit dem 10. April 2026 ist das Einreise-/Ausreisesystem der EU (EES) an den Schengen-Außengrenzen [vollständig in Betrieb](https://home-affairs.ec.europa.eu/news/entryexit-system-will-become-fully-operational-10-april-2026-2026-03-30_en). Für erfasste Reisende ersetzt eine digitale Aufzeichnung den routinemäßigen Passstempel.
 

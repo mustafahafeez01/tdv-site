@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/it/blog/what-documents-to-carry-when-tra
 
 ---
 
-![Una mano che posiziona una lettera piegata color crema con un bordo dorato su un ordinato stack di documenti di viaggio color crema, su uno sfondo blu navy reale](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
+Quasi tutti dimenticano le **lettere di consenso** per i bambini, i certificati di vaccinazione, le conferme di alloggio e la prova di viaggio in avanti: i documenti di supporto che gli ufficiali dell'immigrazione controllano al gate.
 
 ## Punti Chiave
 
-- Quasi tutti dimenticano le **lettere di consenso** per i bambini, i certificati di vaccinazione, le conferme di alloggio e la prova di viaggio in avanti: i documenti di supporto che gli ufficiali dell'immigrazione controllano al gate.
 - Porta con te gli originali: passaporto, visti, carte d'imbarco e lettere di consenso. Tieni le copie di backup digitali a parte, sul telefono, crittografate e offline.
 - Numero della polizza di viaggio, telefono della compagnia e dettagli di copertura devono stare sia su carta sia in un backup digitale offline, che si apre anche senza internet.
 - Molti paesi chiedono una **lettera di consenso** per un bambino che viaggia con un solo genitore. Senza, rischi che non lo facciano imbarcare.
 - Se all'estero perdi la borsa o te la rubano, la protezione migliore sono le copie digitali offline, tenute separate dai documenti fisici.
+
+![Una mano che posiziona una lettera piegata color crema con un bordo dorato su un ordinato stack di documenti di viaggio color crema, su uno sfondo blu navy reale](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
 
 Lettere di consenso, certificati di vaccinazione, conferme di alloggio, prova di viaggio in avanti: spesso ci si accorge di averli trascurati solo all'aeroporto. Sembrano meno importanti del passaporto, ma contano altrettanto.
 

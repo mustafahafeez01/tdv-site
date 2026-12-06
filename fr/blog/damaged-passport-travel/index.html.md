@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/damaged-passport-travel/
 
 ---
 
+**Toute usure n'est pas un dommage.** Une couverture pliée ne pose pas de problème. Des dégâts des eaux, des pages déchirées ou des dispositifs de sécurité maculés, si.
+
 ## Points clés à retenir
 
-- **Toute usure n'est pas un dommage.** Une couverture pliée ne pose pas de problème. Des dégâts des eaux, des pages déchirées ou des dispositifs de sécurité maculés, si.
 - Les compagnies aériennes refusent l'embarquement dès qu'**elles pensent qu'un passeport est endommagé** — elles sont responsables si elles font embarquer un document invalide et préfèrent rester prudentes.
 - Repérer un dommage **plusieurs jours ou semaines avant** votre voyage vous laisse le temps d'un renouvellement d'urgence. La veille, c'est la crise.
 - Si l'on vous refuse l'embarquement, **renseignez-vous auprès de votre ambassade sur un document de voyage d'urgence**.

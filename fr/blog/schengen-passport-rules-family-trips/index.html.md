@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/fr/blog/schengen-passport-rules-family-t
 
 ---
 
-![Un passeport adulte crème à côté d'un passeport d'enfant visiblement plus petit, reliés par une fine ligne dorée, sur un fond bleu marine royal](https://traveldocumentvault.com/blog/schengen-passport-rules-family-trips/cover.jpg)
+Ces règles concernent les visiteurs hors UE en court séjour, comme les familles britanniques en vacances. Schengen exige généralement **3 mois de validité au-delà de la date de départ**, plus un passeport délivré au cours des 10 dernières années — ce n'est pas la « règle des 6 mois ».
 
 ## Points clés
 
-- Ces règles concernent les visiteurs hors UE en court séjour, comme les familles britanniques en vacances. Schengen exige généralement **3 mois de validité au-delà de la date de départ**, plus un passeport délivré au cours des 10 dernières années — ce n'est pas la « règle des 6 mois ».
 - **Les passeports des enfants britanniques expirent au bout de 5 ans**, donc les passeports d'une famille se désynchronisent et la date la plus proche décide du voyage.
 - Les **passeports britanniques antérieurs à octobre 2018 avec mois supplémentaires** peuvent échouer au test de délivrance de 10 ans même si le livret semble toujours valide.
 - Les compagnies aériennes vérifient généralement les passeports à l'aide de **la base de données Timatic de l'IATA** à l'enregistrement, et un seul passeport non conforme peut immobiliser la famille.
 - **Auditez chaque passeport le jour de la réservation**, pas la semaine du vol. Cinq minutes au moment de la réservation, c'est tout ce qu'il faut.
+
+![Un passeport adulte crème à côté d'un passeport d'enfant visiblement plus petit, reliés par une fine ligne dorée, sur un fond bleu marine royal](https://traveldocumentvault.com/blog/schengen-passport-rules-family-trips/cover.jpg)
 
 Réserver un voyage en famille en Europe commence généralement de la même façon : vous vérifiez votre propre passeport, voyez qu'il vous reste des années de validité, et vous confirmez. Le problème arrive quelques semaines plus tard, quand quelqu'un ouvre enfin le tiroir et découvre que le passeport d'un enfant britannique — valable moins longtemps que celui d'un adulte britannique — expire plus tôt que prévu. Personne n'envoie une lettre d'avertissement aux parents à ce sujet. Le comptoir d'enregistrement livre la nouvelle à la place.
 

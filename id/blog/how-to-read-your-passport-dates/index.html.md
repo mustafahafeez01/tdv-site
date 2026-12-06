@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/id/blog/how-to-read-your-passport-dates/
 
 ---
 
-![Sketsa gambar tangan seorang orang tua dan anak dilihat dari belakang di jendela terminal yang terang, orang tua memegang paspor terbuka setinggi dada dengan halaman dalamnya memantulkan cahaya keemasan yang hangat](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
+**Aturan masuk dihitung mundur dari tanggal kedaluwarsa**. Menyalahartikannya sebagai tanggal penerbitan adalah kesalahan paling umum saat mengisi formulir.
 
 ## Poin Penting
 
-- **Aturan masuk dihitung mundur dari tanggal kedaluwarsa**. Menyalahartikannya sebagai tanggal penerbitan adalah kesalahan paling umum saat mengisi formulir.
 - 'Date of expedition' adalah terjemahan harfiah dari **fecha de expedición** dan **data de expedição**. Artinya tanggal penerbitan, dan tidak ada hubungannya dengan perjalanan.
 - Tanggal penerbitan bukan sekadar hiasan. **Negara-negara Schengen memeriksa apakah paspor non-UE diterbitkan kurang dari 10 tahun sebelum kedatangan Anda**, dan beberapa paspor lama gagal memenuhi syarat ini meskipun masa berlakunya masih tersisa beberapa bulan.
 - **Negara penerbit menentukan kedutaan mana yang membantu Anda** jika paspor hilang, dan itu tidak selalu negara tempat Anda tinggal.
 - Memperpanjang paspor memberi Anda **nomor paspor baru**. Visa, pemesanan, dan profil maskapai yang terkait dengan nomor lama tidak diperbarui dengan sendirinya.
+
+![Sketsa gambar tangan seorang orang tua dan anak dilihat dari belakang di jendela terminal yang terang, orang tua memegang paspor terbuka setinggi dada dengan halaman dalamnya memantulkan cahaya keemasan yang hangat](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
 
 Dua tanggal tercetak berurutan ke bawah pada halaman data paspor dengan format yang sama persis, dan tidak satu pun diberi keterangan yang jelas. Permohonan masuk, formulir maskapai, dan portal visa masing-masing meminta salah satu tanggal tertentu. Yang mana, tergantung pada apa yang sedang diisi.
 

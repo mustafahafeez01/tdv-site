@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/es/blog/safest-way-to-store-passport-dig
 
 ---
 
-![Un pasaporte anidado de forma segura dentro de un marco de bóveda de oro mínimo sobre un fondo azul marino, sugiriendo la forma más segura de almacenarlo](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
+**iCloud Photos (con Advanced Data Protection)** ofrece cifrado de extremo a extremo pero sigue vinculando tus copias de pasaporte a tu cuenta de Apple ID.
 
 ## Puntos Clave
 
-- **iCloud Photos (con Advanced Data Protection)** ofrece cifrado de extremo a extremo pero sigue vinculando tus copias de pasaporte a tu cuenta de Apple ID.
 - **Google Photos** no está descrito por Google como cifrado de extremo a extremo e indexa tu contenido, lo que lo hace menos adecuado para documentos de identidad sensibles.
 - **Las aplicaciones cifradas dedicadas** almacenan datos de pasaporte en el dispositivo con cifrado AES-256, no requieren cuenta ni carga a la nube y funcionan sin conexión. Esta es la opción más segura.
 - Cada enfoque implica compromisos entre comodidad y seguridad que deberías entender antes de elegir.
 - El método más seguro depende de tu tolerancia personal al riesgo, pero una copia digital de tu pasaporte merece el mismo cuidado que el original.
+
+![Un pasaporte anidado de forma segura dentro de un marco de bóveda de oro mínimo sobre un fondo azul marino, sugiriendo la forma más segura de almacenarlo](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
 
 Guarda la copia del pasaporte en un espacio cifrado al que puedas acceder sin conexión. Asegúrate de poder recuperarla si pierdes el móvil.
 

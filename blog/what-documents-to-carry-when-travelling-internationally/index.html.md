@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/blog/what-documents-to-carry-when-travel
 
 ---
 
-![A hand placing a folded cream letter with a gold edge onto a neat stack of cream travel documents, on a royal navy background](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
+Most travellers forget child travel **consent letters**, vaccination proof, accommodation confirmations, and proof of onward travel - the supporting documents that immigration officers check at the gate.
 
 ## Key Takeaways
 
-- Most travellers forget child travel **consent letters**, vaccination proof, accommodation confirmations, and proof of onward travel - the supporting documents that immigration officers check at the gate.
 - Carry originals: passport, visas, boarding passes, and consent letters. Store digital backups separately on your phone - encrypted and offline.
 - Travel insurance policy numbers, issuer phone numbers, and coverage details belong both in physical form and in an offline digital backup accessible without internet.
 - Many countries expect a **consent letter** for a child travelling with one parent. Without one, you risk being denied boarding.
 - Offline digital copies stored separately from physical documents are your best protection if your bag is lost or stolen abroad.
+
+![A hand placing a folded cream letter with a gold edge onto a neat stack of cream travel documents, on a royal navy background](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
 
 Travellers often discover they've overlooked consent letters, vaccination certificates, accommodation confirmations, and proof of onward travel only when they reach the airport, where these documents turn out to matter just as much as the passport in their pocket.
 

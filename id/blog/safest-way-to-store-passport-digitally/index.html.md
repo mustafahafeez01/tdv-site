@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/id/blog/safest-way-to-store-passport-dig
 
 ---
 
-![Sebuah paspor yang tersimpan aman dalam bingkai brankas emas minimalis dengan latar belakang biru laut, melambangkan cara paling aman untuk menyimpannya](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
+**iCloud Photos (dengan Perlindungan Data Lanjutan)** menawarkan enkripsi ujung ke ujung, tetapi tetap menghubungkan salinan paspor Anda ke akun Apple ID Anda.
 
 ## Poin Penting
 
-- **iCloud Photos (dengan Perlindungan Data Lanjutan)** menawarkan enkripsi ujung ke ujung, tetapi tetap menghubungkan salinan paspor Anda ke akun Apple ID Anda.
 - **Google Photos** tidak dijelaskan oleh Google sebagai layanan terenkripsi ujung ke ujung dan mengindeks konten Anda, sehingga kurang cocok untuk dokumen identitas yang sensitif.
 - **Aplikasi terenkripsi khusus** menyimpan data paspor di perangkat dengan enkripsi AES-256, tidak memerlukan akun atau unggahan ke cloud, dan bekerja secara luring. Ini adalah opsi paling aman.
 - Setiap pendekatan melibatkan kompromi antara kenyamanan dan keamanan yang perlu Anda pahami sebelum memilih.
 - Metode paling aman bergantung pada toleransi risiko pribadi Anda, tetapi salinan digital paspor Anda layak dijaga sama cermatnya dengan aslinya.
+
+![Sebuah paspor yang tersimpan aman dalam bingkai brankas emas minimalis dengan latar belakang biru laut, melambangkan cara paling aman untuk menyimpannya](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
 
 Simpan salinan paspor di tempat terenkripsi yang bisa dibuka tanpa internet. Pastikan salinannya bisa dipulihkan jika ponsel Anda hilang.
 

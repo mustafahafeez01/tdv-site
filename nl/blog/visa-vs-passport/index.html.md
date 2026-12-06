@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/nl/blog/visa-vs-passport/
 
 ---
 
-![moeder en jonge dochter bij een grensbalie in het ochtendlicht op het vliegveld, een gouden paspoortboekje en een gestempeld visumblad op de balie](https://traveldocumentvault.com/blog/visa-vs-passport/cover.jpg)
+**Een paspoort laat zien wie je bent en welke nationaliteit je hebt**. Het wordt doorgaans uitgegeven door het land waarvan je de nationaliteit hebt.
 
 ## Belangrijkste punten
 
-- **Een paspoort laat zien wie je bent en welke nationaliteit je hebt**. Het wordt doorgaans uitgegeven door het land waarvan je de nationaliteit hebt.
 - **Met een visum mag je doorgaans reizen en om toegang vragen**. De grensbeambte neemt de uiteindelijke beslissing.
 - Voor de meeste internationale reizen heb je **een paspoort nodig**. Controleer of je voor jouw reis ook een visum, reistoestemming of aanvullende documenten nodig hebt.
 - Visumvereisten **verschillen per nationaliteit en bestemming**, dus controleer de vereisten altijd voordat je vertrekt.
 - **De vervaldatum van je visum apart bijhouden van je paspoort** helpt reisonderbrekingen te voorkomen.
+
+![moeder en jonge dochter bij een grensbalie in het ochtendlicht op het vliegveld, een gouden paspoortboekje en een gestempeld visumblad op de balie](https://traveldocumentvault.com/blog/visa-vs-passport/cover.jpg)
 
 Je paspoort laat zien wie je bent en welke nationaliteit je hebt. Met een visum mag je doorgaans reizen en voor een bepaald doel om toegang vragen. De grensbeambte neemt de uiteindelijke beslissing. Of je een visum nodig hebt, hangt af van je reis. Wie voor het eerst internationaal reist, denkt vaak dat het ene document het andere vervangt en ontdekt pas bij het inchecken of aan de grens dat dit niet zo is, wanneer er geen tijd meer is om het op te lossen. Controleer beide voordat je boekt, niet pas bij het inchecken.
 

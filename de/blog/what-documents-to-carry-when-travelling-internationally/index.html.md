@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/de/blog/what-documents-to-carry-when-tra
 
 ---
 
-![Eine Hand legt einen gefalteten cremefarbenen Brief mit goldenem Rand auf einen ordentlichen Stapel von cremefarbenen Reisedokumenten auf blauem Untergrund](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
+Die meisten Reisenden vergessen Zustimmungsschreiben für Kinder, Impfnachweise, Unterkunftsbestätigungen und Nachweise über die Weiterreise – Begleitdokumente, die Einwanderungsbeamte am Schalter überprüfen.
 
 ## Wichtigste Erkenntnisse
 
-- Die meisten Reisenden vergessen Zustimmungsschreiben für Kinder, Impfnachweise, Unterkunftsbestätigungen und Nachweise über die Weiterreise – Begleitdokumente, die Einwanderungsbeamte am Schalter überprüfen.
 - Mitnehmen sollten Sie: Reisepass, Visa, Bordkarten und Zustimmungsschreiben. Speichern Sie digitale Kopien separat auf Ihrem Telefon – verschlüsselt und offline.
 - Reiseversicherungspolicennummern, Nummern der Versicherer und Versicherungsdetails sollten sowohl in physischer Form als auch in einer offline digitalen Sicherung vorhanden sein, auf die Sie ohne Internet zugreifen können.
 - Viele Länder erwarten ein **Zustimmungsschreiben** für ein Kind, das mit nur einem Elternteil reist. Ohne dieses riskieren Sie, dass Sie nicht einsteigen dürfen.
 - Offline digitale Kopien, die separat von physischen Dokumenten aufbewahrt werden, sind Ihr bester Schutz, wenn Ihr Gepäck im Ausland verloren geht oder gestohlen wird.
+
+![Eine Hand legt einen gefalteten cremefarbenen Brief mit goldenem Rand auf einen ordentlichen Stapel von cremefarbenen Reisedokumenten auf blauem Untergrund](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
 
 Reisende stellen oft erst am Flughafen fest, dass sie Zustimmungsschreiben, Impfzertifikate, Unterkunftsbestätigungen und Nachweise über die Rückreise übersehen haben – Dokumente, die weniger dringend wirken als ein Reisepass, aber genauso wichtig sind.
 

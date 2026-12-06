@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/ko/blog/digital-passport-copy-valid/
 
 ---
 
-![여권 옆에 왕실 해군 배경에 여권의 희미한 중복이 있고 작은 금색 확인 표시가 있어 유효한 디지털 사본을 시사합니다](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
+디지털 여권 사본이 **호텔 체크인, 항공편 예약, 자동차 렌탈 예약**에 허용된다고 단정하지 마십시오. 국경 통과나 항공사 탑승에 쓸 수 있는 여행 서류는 아닙니다.
 
 ## 핵심 요약
 
-- 디지털 여권 사본이 **호텔 체크인, 항공편 예약, 자동차 렌탈 예약**에 허용된다고 단정하지 마십시오. 국경 통과나 항공사 탑승에 쓸 수 있는 여행 서류는 아닙니다.
 - **국제 여행에서는 일반적으로 원본 여권이 필요합니다:** 국경 통과와 항공사 탑승 시 제시합니다. [EU 시민의 EU 내 여행](https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm)처럼 국가 신분증을 인정하는 경로도 있지만, 사본으로 대신할 수는 없습니다.
 - 디지털 사본은 **법적 여행 서류가 아닙니다**. 보조 서류일 뿐입니다.
 - 비자 신청에는 **특정 형식**이 요구됩니다. 인증 사본을 요구하는 경우도 있고, [인도 전자비자](https://indianvisaonline.gov.in/evisa/tvoa.html)처럼 사진 페이지의 선명한 스캔본을 받는 경우도 있습니다. 인도 전자비자 안내에 따르면 업로드한 파일이 선명하지 않거나 요구 규격에 맞지 않으면 거절될 수 있습니다. 먼저 대사관 웹사이트를 확인하십시오.
 - 여권을 해외에서 분실했다면, **사진 페이지 사본은 재발급 신청 시 대사관이 본인 정보를 확인하는 데 도움**이 될 수 있습니다.
+
+![여권 옆에 왕실 해군 배경에 여권의 희미한 중복이 있고 작은 금색 확인 표시가 있어 유효한 디지털 사본을 시사합니다](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
 
 여행에 필요한 여권 원본을 지참하세요. 신원 정보가 있는 면을 선명하게 스캔하거나 촬영해 예비 사본을 보관하세요.
 

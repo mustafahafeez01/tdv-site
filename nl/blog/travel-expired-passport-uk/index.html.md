@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/nl/blog/travel-expired-passport-uk/
 
 ---
 
-![Eén crèmekleurig paspoort dat plat en gesloten op een marineblauwe achtergrond ligt, klaar om gecontroleerd te worden voor de reis](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
+**Absolute regel:** geen internationale reizen met een verlopen paspoort. Luchtvaartmaatschappijen en grensbewaking wijzen je af.
 
 ## Belangrijkste punten
 
-- **Absolute regel:** geen internationale reizen met een verlopen paspoort. Luchtvaartmaatschappijen en grensbewaking wijzen je af.
 - **Binnenlandse uitzonderingen:** van het VK naar Ierland kan alternatieve foto-ID worden geaccepteerd; neem eerst contact op met je luchtvaartmaatschappij.
 - **Noodverlenging:** His Majesty's Passport Office biedt een 1 Day Premium-service, uitsluitend voor verlengingen van volwassenen: de vroegst mogelijke afspraak is 2 dagen na je aanvraag, en je nieuwe paspoort is 4 uur na de afspraak klaar om af te halen. Controleer de actuele kosten op gov.uk voordat je boekt.
 - **Reisverzekering:** verzekeraars wijzen claims vaak af als je zonder geldige documenten reisde, dus check je polisvoorwaarden.
 - **Als je in het buitenland bent:** neem contact op met de dichtstbijzijnde Britse ambassade of het consulaat voor een noodreisdocument.
+
+![Eén crèmekleurig paspoort dat plat en gesloten op een marineblauwe achtergrond ligt, klaar om gecontroleerd te worden voor de reis](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
 
 Of een paspoort dat vóór de terugreisdatum verloopt een probleem wordt, hangt volledig af van waar de reis heen gaat. Sommige landen vragen alleen dat het geldig is op de dag van binnenkomst. Veel landen eisen daarbovenop drie of zes maanden.
 

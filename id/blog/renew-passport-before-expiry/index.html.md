@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/id/blog/renew-passport-before-expiry/
 
 ---
 
-![Sketsa tangan seorang orang tua dan dua anak dilihat dari belakang di jendela yang disinari matahari di rumah, orang tua memegang paspor dan sebuah amplop, tepi paspor diberi sentuhan warna emas](https://traveldocumentvault.com/blog/renew-passport-before-expiry/cover.jpg)
+**Ya, Anda bisa memperpanjang lebih awal.** HM Passport Office tidak menetapkan tanggal paling awal, USAGov tidak mencantumkan masa tunggu, dan Kanada hanya menanyakan alasan jika Anda mengajukan lebih dari setahun sebelumnya.
 
 ## Poin Penting
 
-- **Ya, Anda bisa memperpanjang lebih awal.** HM Passport Office tidak menetapkan tanggal paling awal, USAGov tidak mencantumkan masa tunggu, dan Kanada hanya menanyakan alasan jika Anda mengajukan lebih dari setahun sebelumnya.
 - Di Inggris, **memperpanjang lebih awal berarti mengembalikan bulan yang masih tersisa**. Bulan itu tidak lagi ditambahkan ke paspor baru sejak Oktober 2018.
 - Paspor lama Anda **dibatalkan sebagai bagian dari perpanjangan**, dan pada jalur online Kanada, segera setelah Anda mengajukan.
 - Paspor baru memiliki **nomor baru**, sehingga ESTA AS, UK ETA, dan pemesanan apa pun yang terkait dengan paspor lama perlu diperiksa, dan visa di paspor lama berarti Anda perlu membawa keduanya.
 - Pandangan kami: **mulai merencanakan saat 12 bulan tersisa, ajukan permohonan selambatnya pada bulan kesembilan**, dalam rentang beberapa minggu tanpa perjalanan yang sudah dipesan.
+
+![Sketsa tangan seorang orang tua dan dua anak dilihat dari belakang di jendela yang disinari matahari di rumah, orang tua memegang paspor dan sebuah amplop, tepi paspor diberi sentuhan warna emas](https://traveldocumentvault.com/blog/renew-passport-before-expiry/cover.jpg)
 
 Ya, dan Anda tidak perlu alasan khusus. Paspor bisa diperpanjang selama masa berlakunya masih setahun atau lebih, dan orang yang memperpanjang lebih awal jarang menyesal karena tidak menunggu. Yang perlu diketahui lebih dulu adalah apa yang berubah begitu Anda melakukannya. Anda mengembalikan bulan yang belum terpakai, paspor lama Anda berhenti berfungsi mulai dari titik tertentu, bukan saat paspor baru tiba, dan nomor baru mengikuti Anda ke setiap pemesanan dan izin perjalanan.
 

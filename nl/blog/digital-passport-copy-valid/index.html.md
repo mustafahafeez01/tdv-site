@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/nl/blog/digital-passport-copy-valid/
 
 ---
 
-![Een paspoort naast een vage kopie van zichzelf op een koningsblauwe achtergrond met een klein gouden vinkje, wat een geldige digitale kopie suggereert](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
+Ga er niet van uit dat digitale paspoortkopieën worden geaccepteerd voor **inchecken in een hotel, vluchtboekingen of autoverhuurreserveringen**. Ze zijn geen reisdocumenten voor de grens of om aan boord te gaan.
 
 ## Belangrijkste punten
 
-- Ga er niet van uit dat digitale paspoortkopieën worden geaccepteerd voor **inchecken in een hotel, vluchtboekingen of autoverhuurreserveringen**. Ze zijn geen reisdocumenten voor de grens of om aan boord te gaan.
 - Voor internationale reizen heb je **doorgaans het originele paspoort nodig** bij de grens en om aan boord te gaan. Op sommige routes volstaat een nationale identiteitskaart (bijvoorbeeld voor [EU-burgers die binnen de EU reizen](https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm)), maar nooit een kopie.
 - Digitale kopieën hebben **geen juridische status als reisdocument**. Ze dienen alleen als ondersteunend bewijs.
 - Visumaanvragen vragen om **specifieke formaten**. Sommige vereisen gewaarmerkte kopieën, andere (bijvoorbeeld het [Indiase e-visum](https://indianvisaonline.gov.in/evisa/tvoa.html)) accepteren een duidelijke scan van de fotopagina. Volgens de richtlijnen voor het Indiase e-visum kan een upload worden afgewezen als die onduidelijk is of niet aan de vereiste specificaties voldoet. Controleer eerst de website van de ambassade.
 - Raakt je paspoort in het buitenland kwijt, dan kan een **kopie van de fotopagina je ambassade helpen** je gegevens te bevestigen als je een vervangend document aanvraagt.
+
+![Een paspoort naast een vage kopie van zichzelf op een koningsblauwe achtergrond met een klein gouden vinkje, wat een geldige digitale kopie suggereert](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
 
 Neem het originele paspoort mee dat u nodig hebt voor uw reis. Bewaar voor de zekerheid een duidelijke scan of foto van de pagina met uw persoonsgegevens.
 

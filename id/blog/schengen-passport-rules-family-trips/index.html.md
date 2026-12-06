@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/id/blog/schengen-passport-rules-family-t
 
 ---
 
-![Paspor dewasa berwarna krem di samping paspor anak yang terlihat lebih kecil, terhubung oleh satu garis emas tipis, dengan latar belakang biru laut kerajaan](https://traveldocumentvault.com/blog/schengen-passport-rules-family-trips/cover.jpg)
+Aturan ini berlaku bagi pengunjung non-UE untuk kunjungan singkat, seperti keluarga Inggris yang berlibur. Schengen umumnya mensyaratkan **masa berlaku 3 bulan setelah tanggal Anda meninggalkan Schengen**, ditambah paspor yang diterbitkan dalam 10 tahun terakhir, ini bukan "aturan 6 bulan".
 
 ## Poin Penting
 
-- Aturan ini berlaku bagi pengunjung non-UE untuk kunjungan singkat, seperti keluarga Inggris yang berlibur. Schengen umumnya mensyaratkan **masa berlaku 3 bulan setelah tanggal Anda meninggalkan Schengen**, ditambah paspor yang diterbitkan dalam 10 tahun terakhir, ini bukan "aturan 6 bulan".
 - **Paspor anak Inggris berlaku hanya 5 tahun**, sehingga paspor sekeluarga menjadi tidak sinkron, dan tanggal kedaluwarsa paling awal yang menentukan perjalanan.
 - Paspor Inggris yang diterbitkan sebelum Oktober 2018 **dengan bulan bonus** bisa gagal dalam uji 10 tahun meski buku paspornya masih terlihat berlaku.
 - Maskapai umumnya memeriksa paspor terhadap **basis data Timatic milik IATA** saat check-in, dan satu paspor yang gagal bisa menghentikan seluruh keluarga.
 - **Periksa setiap paspor pada hari Anda memesan**, bukan minggu Anda berangkat. Lima menit saat memesan adalah solusi lengkapnya.
+
+![Paspor dewasa berwarna krem di samping paspor anak yang terlihat lebih kecil, terhubung oleh satu garis emas tipis, dengan latar belakang biru laut kerajaan](https://traveldocumentvault.com/blog/schengen-passport-rules-family-trips/cover.jpg)
 
 Memesan perjalanan keluarga ke Eropa biasanya dimulai dengan cara yang sama: Anda memeriksa paspor Anda sendiri, melihat masih ada bertahun-tahun masa berlaku, dan mengonfirmasi pemesanan. Jebakannya muncul beberapa minggu kemudian, ketika seseorang akhirnya membuka laci dan menemukan bahwa paspor anak Inggris, yang masa berlakunya lebih pendek daripada paspor dewasa Inggris, habis masa berlakunya lebih cepat dari yang dikira siapa pun. Tidak ada yang mengirimkan surat peringatan kepada orang tua soal ini. Meja check-in yang menyampaikan kabar itu.
 

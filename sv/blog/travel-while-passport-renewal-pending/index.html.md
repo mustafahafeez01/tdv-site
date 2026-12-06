@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/sv/blog/travel-while-passport-renewal-pe
 
 ---
 
-![Två pass sida vid sida mot en marinblå bakgrund, sammanlänkade av en tunn guldlinje, ett äldre och ett nytt](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/cover.jpg)
+Om du kan resa under förnyelsen beror på hur och var du ansöker och om passet fortfarande är giltigt och finns hos dig.
 
 ## Viktiga punkter
 
-- Om du kan resa under förnyelsen beror på hur och var du ansöker och om passet fortfarande är giltigt och finns hos dig.
 - **USA:** Vid förnyelse per post skickar du in ditt nuvarande pass tillsammans med ansökan. Inrikesresor fungerar utan problem. Utrikesresor kräver att ditt förnyade pass har kommit.
 - **Storbritannien:** Vid förnyelse per post och vanlig förnyelse på nätet behöver du i regel skicka ditt gamla pass till HM Passport Office. En digital ansökan innebär inte att du kan fortsätta resa på det. Vänta med att boka resor tills det nya passet har kommit.
 - **Australien och Kanada:** Kraven beror på var och hur du ansöker. Vid vissa australiska förnyelser utomlands kan du fortsätta använda ett giltigt pass. Enligt Kanadas anvisningar för pappersansökningar från länder utanför Kanada och USA behöver du i regel lämna in originalpasset om det fortfarande är giltigt. Kontrollera med ansvarig passmyndighet.
 - Om resan är brådskande, fråga passmyndigheten vilka alternativ du kan använda. Utrikesresor kräver i regel ett giltigt pass eller en annan resehandling som godtas längs din resväg.
+
+![Två pass sida vid sida mot en marinblå bakgrund, sammanlänkade av en tunn guldlinje, ett äldre och ett nytt](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/cover.jpg)
 
 Det kan gå att resa medan passet förnyas om det fortfarande är giltigt och finns hos dig. Svaret beror på hur och var du ansöker. Förnyelse på nätet i Storbritannien är inget undantag som låter dig fortsätta resa på det gamla passet.
 

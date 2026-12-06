@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/it/blog/travel-while-passport-renewal-pe
 
 ---
 
-![Due passaporti uno accanto all'altro su uno sfondo blu navy collegati da una morbida linea dorata, uno più vecchio e uno nuovo](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/cover.jpg)
+La possibilità di viaggiare durante il rinnovo dipende dalla procedura, dal luogo in cui fai domanda e dal fatto che il passaporto resti valido e in tuo possesso.
 
 ## Punti chiave
 
-- La possibilità di viaggiare durante il rinnovo dipende dalla procedura, dal luogo in cui fai domanda e dal fatto che il passaporto resti valido e in tuo possesso.
 - **Stati Uniti:** Il rinnovo per posta richiede di inviare il passaporto attuale insieme alla domanda. I viaggi nazionali vanno bene. Per quelli internazionali devi aspettare il passaporto rinnovato.
 - **Regno Unito:** I rinnovi postali e online standard richiedono generalmente di inviare il vecchio passaporto a HM Passport Office. Fare domanda in formato digitale non consente di continuare a viaggiare con quel passaporto. Aspetta di ricevere quello nuovo prima di prenotare un viaggio.
 - **Australia e Canada:** I requisiti dipendono da dove e come fai domanda. Alcune procedure australiane all'estero consentono di continuare a usare un passaporto valido. Per i rinnovi canadesi con domanda cartacea presentata fuori dal Canada e dagli Stati Uniti è generalmente richiesto l'originale ancora valido. Verifica con l'ufficio passaporti competente.
 - Se devi viaggiare con urgenza, chiedi al tuo ufficio passaporti quali opzioni sono disponibili nel tuo caso. Per i viaggi internazionali serve generalmente un passaporto valido o un altro documento di viaggio accettato per il tuo itinerario.
+
+![Due passaporti uno accanto all'altro su uno sfondo blu navy collegati da una morbida linea dorata, uno più vecchio e uno nuovo](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/cover.jpg)
 
 Potresti riuscire a viaggiare durante il rinnovo se il passaporto resta valido e in tuo possesso. La risposta dipende dalla modalità di rinnovo e dal luogo in cui fai domanda. Il rinnovo online nel Regno Unito non costituisce un'eccezione che permette di continuare a viaggiare con il vecchio passaporto.
 

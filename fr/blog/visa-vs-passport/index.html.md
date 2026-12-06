@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/fr/blog/visa-vs-passport/
 
 ---
 
-![mère et jeune fille au guichet frontalier d'aéroport à l'aube, un livret de passeport doré et une feuille de visa tamponnée sur le comptoir](https://traveldocumentvault.com/blog/visa-vs-passport/cover.jpg)
+**Un passeport indique votre identité et votre nationalité**. Il est généralement délivré par le pays dont vous avez la nationalité.
 
 ## Points clés à retenir
 
-- **Un passeport indique votre identité et votre nationalité**. Il est généralement délivré par le pays dont vous avez la nationalité.
 - **Un visa permet généralement de voyager et de demander à entrer sur le territoire**, mais la décision finale revient à l'agent à la frontière.
 - Vous avez besoin d'un **passeport pour la plupart des voyages internationaux**. Vérifiez si votre voyage exige aussi un visa, une autorisation de voyage ou des justificatifs.
 - Les exigences de visa **varient selon la nationalité et la destination**, alors vérifiez toujours avant de voyager.
 - **Suivre les dates d'expiration des visas séparément de votre passeport** aide à prévenir les perturbations de voyage.
+
+![mère et jeune fille au guichet frontalier d'aéroport à l'aube, un livret de passeport doré et une feuille de visa tamponnée sur le comptoir](https://traveldocumentvault.com/blog/visa-vs-passport/cover.jpg)
 
 Votre passeport indique votre identité et votre nationalité. Un visa permet généralement de voyager et de demander à entrer sur le territoire pour un motif précis, mais la décision finale revient à l'agent à la frontière. La nécessité d'un visa dépend de votre voyage. Les voyageurs novices pensent souvent qu'un document remplace l'autre et ne découvrent leur erreur qu'à l'enregistrement ou à la frontière, quand il est trop tard pour y remédier. Vérifiez les deux avant de réserver.
 

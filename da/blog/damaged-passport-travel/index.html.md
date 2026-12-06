@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/damaged-passport-travel/
 
 ---
 
+**Ikke al slitage er skade.** En krøllet forside er fint. Vandskade, iturevne sider eller udviskede sikkerhedselementer er det ikke.
+
 ## Vigtigste punkter
 
-- **Ikke al slitage er skade.** En krøllet forside er fint. Vandskade, iturevne sider eller udviskede sikkerhedselementer er det ikke.
 - Luftfartsselskaber afviser boarding, hvis de mener et pas er beskadiget – **de hæfter for at lade en person boarde med et ugyldigt dokument** og vælger derfor forsigtighed frem for risiko.
 - Opdager du skaden **dage eller uger før** din rejse, har du tid til en hasteudstedelse. Opdager du den dagen før, er det en krise.
 - Bliver du afvist ved gaten, **så spørg din ambassade om et nødrejsedokument**.

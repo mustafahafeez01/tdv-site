@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/how-to-read-your-passport-d
 
 ---
 
-![手绘风格插画：明亮的候机大厅窗边，一对父母与孩子的背影，家长齐胸高举着打开的护照，内页沐浴在温暖的金色光晕中](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
+**入境规定都是从到期日往前倒推计算的**。把它和签发日期搞混，是填表时最常见的错误。
 
 ## 关键要点
 
-- **入境规定都是从到期日往前倒推计算的**。把它和签发日期搞混，是填表时最常见的错误。
 - 「date of expedition」是**fecha de expedición**和**data de expedição**的直译。它指的是签发日期，跟旅行毫无关系。
 - 签发日期不是摆设。**申根国家会核查非欧盟护照是否在入境日之前十年以内签发**，一些较老的护照即使有效期还剩好几个月，也可能过不了这一关。
 - **签发国决定了护照遗失时该找哪国大使馆求助**，而这未必是您目前居住的国家。
 - 换发护照会拿到**新的护照号码**。绑定旧号码的签证、订票和航空公司档案不会自动更新。
+
+![手绘风格插画：明亮的候机大厅窗边，一对父母与孩子的背影，家长齐胸高举着打开的护照，内页沐浴在温暖的金色光晕中](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
 
 护照资料页上，两个日期以完全相同的格式上下排列，且都没有明确标注。入境申请、航空公司表单和签证网站各自需要其中特定的一个。究竟需要哪一个，取决于正在填写的是什么。
 

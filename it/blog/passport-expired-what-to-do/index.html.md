@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/passport-expired-what-to-do/
 
 ---
 
+Ci sono due scenari distinti: scoprire che il tuo passaporto è scaduto **a casa, prima di un viaggio**, e scoprirlo **in aeroporto**. I passi da fare sono diversi.
+
 ## Punti chiave
 
-- Ci sono due scenari distinti: scoprire che il tuo passaporto è scaduto **a casa, prima di un viaggio**, e scoprirlo **in aeroporto**. I passi da fare sono diversi.
 - Generalmente non puoi prendere un volo internazionale con un passaporto scaduto.
 - Nel Regno Unito esiste un servizio Premium accelerato per le vere emergenze, prenotabile su gov.uk. Negli USA guarda travel.state.gov per le opzioni disponibili per i viaggi urgenti.
 - In aeroporto, parla prima con la tua compagnia aerea e chiedi se possono riprenotare senza penale per il cambio.

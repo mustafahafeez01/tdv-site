@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/passport-expired-what-to-do/
 
 ---
 
+Det finns två olika situationer: att upptäcka att passet har gått ut **hemma innan en resa**, och att upptäcka det **på flygplatsen**. Stegen skiljer sig åt för respektive situation.
+
 ## Viktiga punkter
 
-- Det finns två olika situationer: att upptäcka att passet har gått ut **hemma innan en resa**, och att upptäcka det **på flygplatsen**. Stegen skiljer sig åt för respektive situation.
 - Du kan i regel inte flyga internationellt med ett utgånget pass.
 - I Storbritannien finns en påskyndad Premium-tjänst för pass vid genuina nödsituationer – bokningsbar via gov.uk. I USA finns information om alternativ för brådskande resor på travel.state.gov.
 - På flygplatsen: kontakta flygbolaget först – fråga om de kan boka om dig utan ombokningsavgift.

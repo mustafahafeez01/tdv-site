@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/ko/blog/safest-way-to-store-passport-dig
 
 ---
 
-![최소 골드 보안함 프레임 내에 안전하게 배치된 여권으로, 안전한 여권 저장 방법을 암시하는 로열 네이비 배경](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
+**iCloud Photos (고급 데이터 보호 포함)**는 엔드투엔드 암호화를 제공하지만 여권 사본이 여전히 Apple ID 계정과 연결됩니다.
 
 ## 핵심 정리
 
-- **iCloud Photos (고급 데이터 보호 포함)**는 엔드투엔드 암호화를 제공하지만 여권 사본이 여전히 Apple ID 계정과 연결됩니다.
 - **Google Photos**는 Google이 엔드투엔드 암호화된다고 설명하지 않으며 콘텐츠를 색인화하여 민감한 신분증에 부적합합니다.
 - **전용 암호화 앱**은 AES-256 암호화로 장치에 여권 데이터를 저장하고, 계정이나 클라우드 업로드가 필요 없으며, 오프라인에서 작동합니다. 이것이 가장 안전한 옵션입니다.
 - 각 접근 방식은 선택 전에 이해해야 하는 편의성과 보안 간의 상충을 포함합니다.
 - 가장 안전한 방법은 개인적인 위험 허용도에 따라 달라지지만, 여권의 디지털 사본도 원본과 같은 수준으로 신경 써서 보호해야 합니다.
+
+![최소 골드 보안함 프레임 내에 안전하게 배치된 여권으로, 안전한 여권 저장 방법을 암시하는 로열 네이비 배경](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
 
 여권 사본은 오프라인에서도 열 수 있는 암호화된 공간에 보관하세요. 휴대폰을 잃어버려도 사본을 복구할 수 있는지 확인하세요.
 

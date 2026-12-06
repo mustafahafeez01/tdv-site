@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/nl/blog/what-documents-to-carry-when-tra
 
 ---
 
-![Een hand die een gevouwen crèmekleurige brief met gouden rand op een nette stapel crèmekleurige reisdocumenten legt, op een koningsblauwe achtergrond](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
+De meeste reizigers vergeten **toestemmingsverklaringen** voor reizende kinderen, vaccinatiebewijs, verblijfsbevestigingen en bewijs van doorreis – de ondersteunende documenten die grensbeambten bij de gate controleren.
 
 ## Belangrijkste punten
 
-- De meeste reizigers vergeten **toestemmingsverklaringen** voor reizende kinderen, vaccinatiebewijs, verblijfsbevestigingen en bewijs van doorreis – de ondersteunende documenten die grensbeambten bij de gate controleren.
 - Neem de originelen mee: paspoort, visa, instapkaarten en toestemmingsverklaringen. Bewaar digitale back-ups apart op je telefoon – versleuteld en offline.
 - Polisnummers, telefoonnummers van de verzekeraar en dekkingsdetails van je reisverzekering horen zowel op papier als in een offline digitale back-up die zonder internet toegankelijk is.
 - Veel landen verwachten een **toestemmingsverklaring** voor een kind dat met één ouder reist. Zonder die verklaring loop je het risico op geweigerde instap.
 - Offline digitale kopieën, apart bewaard van de fysieke documenten, zijn je beste bescherming als je tas in het buitenland kwijtraakt of gestolen wordt.
+
+![Een hand die een gevouwen crèmekleurige brief met gouden rand op een nette stapel crèmekleurige reisdocumenten legt, op een koningsblauwe achtergrond](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
 
 Reizigers merken vaak pas op de luchthaven dat ze toestemmingsverklaringen, vaccinatiebewijzen, verblijfsbevestigingen en bewijs van doorreis over het hoofd hebben gezien – documenten die minder belangrijk voelen dan een paspoort, maar net zo goed van belang zijn.
 

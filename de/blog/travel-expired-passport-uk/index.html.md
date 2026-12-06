@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/de/blog/travel-expired-passport-uk/
 
 ---
 
-![Ein einzelner cremefarbener Pass liegt flach und geschlossen auf einem dunkelblauen Hintergrund, bereit zur Überprüfung vor einer Reise](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
+**Absolute Regel:** Keine internationale Reise mit abgelaufenem Pass. Fluggesellschaften und Grenzkontrolle werden Sie ablehnen.
 
 ## Wichtigste Erkenntnisse
 
-- **Absolute Regel:** Keine internationale Reise mit abgelaufenem Pass. Fluggesellschaften und Grenzkontrolle werden Sie ablehnen.
 - **Inlandsausnahmen:** Bei Reisen vom Vereinigten Königreich nach Irland können alternative Lichtbildausweise akzeptiert werden; kontaktieren Sie Ihre Fluggesellschaft zuerst.
 - **Noterneuerung:** HM Passport Office bietet einen 1 Day Premium Service nur für Erneuerungen von Erwachsenen an: Der früheste Termin ist laut GOV.UK 2 Tage nach Antragstellung möglich, und der neue Pass ist 4 Stunden danach abholbereit. Prüfen Sie die aktuelle Gebühr auf gov.uk, bevor Sie buchen.
 - **Reiseversicherung:** Versicherer lehnen Ansprüche häufig ab, wenn Sie ohne gültige Reisedokumente gereist sind. Prüfen Sie Ihre Versicherungsbedingungen.
 - **Im Ausland:** Wenden Sie sich an die nächste britische Botschaft oder Konsulat für ein Notfall-Reisedokument.
+
+![Ein einzelner cremefarbener Pass liegt flach und geschlossen auf einem dunkelblauen Hintergrund, bereit zur Überprüfung vor einer Reise](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
 
 Ob ein Pass, der vor dem Rückreisedatum abläuft, zum Problem wird, hängt ganz davon ab, wohin die Reise geht. Manche Länder verlangen nur, dass er am Tag der Einreise gültig ist. Viele fordern drei oder sechs Monate darüber hinaus.
 

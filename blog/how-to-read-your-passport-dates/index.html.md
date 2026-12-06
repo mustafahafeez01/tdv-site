@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/
 
 ---
 
-![Hand-drawn sketch of a parent and child seen from behind at a bright terminal window, the parent holding an open passport at chest height with its inner page catching a warm gold glow](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
+**Entry rules count backwards from the date of expiry**. Confusing it with the date of issue is the most common form-filling mistake there is.
 
 ## Key Takeaways
 
-- **Entry rules count backwards from the date of expiry**. Confusing it with the date of issue is the most common form-filling mistake there is.
 - "Date of expedition" is a literal translation of **fecha de expedición** and **data de expedição**. It means date of issue, and it has nothing to do with a trip.
 - The date of issue is not decoration. **Schengen countries check that a non-EU passport was issued less than 10 years before you arrive**, which some older booklets fail while still showing months of validity.
 - **Issuing country decides whose embassy helps you** if the passport goes missing, and it is not always the country you live in.
 - Renewing gives you a **new passport number**. Visas, bookings and airline profiles tied to the old one do not update themselves.
+
+![Hand-drawn sketch of a parent and child seen from behind at a bright terminal window, the parent holding an open passport at chest height with its inner page catching a warm gold glow](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
 
 Two dates sit one above the other on a passport data page, printed in identical formatting, and neither is obviously labelled in English. Entry applications, airline forms and visa portals each want a specific one of them. Which one depends on what is being filled in.
 

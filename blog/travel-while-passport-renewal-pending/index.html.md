@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/blog/travel-while-passport-renewal-pendi
 
 ---
 
-![Two passports side by side on a royal navy background linked by a soft gold line, one older and one new](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/cover.jpg)
+Travel during renewal depends on your application route, where you apply, and whether your passport remains valid and in your possession.
 
 ## Key Takeaways
 
-- Travel during renewal depends on your application route, where you apply, and whether your passport remains valid and in your possession.
 - **United States:** Mail-in renewal means sending your current passport in with the application. Domestic travel is fine. International travel requires your renewed passport to arrive first.
 - **United Kingdom:** Postal and standard online renewals generally require you to send your old passport to HM Passport Office. Applying digitally does not let you keep travelling on it. Wait until your new passport arrives before booking travel.
 - **Australia and Canada:** Requirements depend on where and how you apply. Some Australian overseas renewals allow continued use of a valid passport. Canada's paper renewal guidance for applicants outside Canada and the United States generally requires the still-valid original. Check with the relevant passport office.
 - If travel is urgent, ask your passport office which options you qualify for. International travel generally requires a valid passport or another travel document accepted for your route.
+
+![Two passports side by side on a royal navy background linked by a soft gold line, one older and one new](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/cover.jpg)
 
 Travelling while a renewal is in progress may be possible if your passport remains valid and in your possession. The answer depends on your renewal method and where you apply. UK online renewal does not create an exception that lets you keep travelling on the old passport.
 

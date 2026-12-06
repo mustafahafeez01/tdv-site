@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-trav
 
 ---
 
-![A single premium passport standing upright on a royal navy background, cream cover with an embossed globe and gold page edges](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
+**Many adult passports are valid for up to 10 years** from the date of issue. Child passports typically expire after 5 years.
 
 ## Key Takeaways
 
-- **Many adult passports are valid for up to 10 years** from the date of issue. Child passports typically expire after 5 years.
 - Your passport doesn't have to be expired to get you turned away. **You can be refused boarding or entry** when your remaining validity falls short of a destination's requirement.
 - Popular destinations including Thailand, Vietnam, and Indonesia generally require **at least 6 months of validity on the day you arrive** for British passport holders - and Schengen countries count from the day you plan to leave, so check each destination.
 - Children's passports expire faster than parents', so **check every passport in your group individually** before booking, not just your own.
 - The practical renewal threshold is **12 months of validity remaining**, not the expiry date itself.
+
+![A single premium passport standing upright on a royal navy background, cream cover with an embossed globe and gold page edges](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
 Seven months left on your passport sounds like plenty. You book the flights, check the baggage allowance, start looking at hotels. Then you get to the check-in desk for your flight to Bangkok and the agent pauses: [Thailand requires](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) your passport to be valid for at least 6 months on the day you arrive, and you are two weeks short. You are not boarding.
 

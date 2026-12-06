@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/blog/visa-vs-passport/
 
 ---
 
-![mother and young daughter at a dawn-lit airport border desk, a gold passport booklet and a stamped visa sheet lying on the counter](https://traveldocumentvault.com/blog/visa-vs-passport/cover.jpg)
+**A passport shows who you are and your nationality**. The country you're a national of usually issues it.
 
 ## Key Takeaways
 
-- **A passport shows who you are and your nationality**. The country you're a national of usually issues it.
 - **A visa usually lets you travel and ask to enter**, with the final decision left to the border officer.
 - You need **a passport for most international travel**. Check whether your trip also needs a visa, travel authorisation or supporting documents.
 - Visa requirements **vary by nationality and destination**, so always verify requirements before travelling.
 - **Tracking visa expiry dates separately from your passport** helps prevent travel disruptions.
+
+![mother and young daughter at a dawn-lit airport border desk, a gold passport booklet and a stamped visa sheet lying on the counter](https://traveldocumentvault.com/blog/visa-vs-passport/cover.jpg)
 
 Your passport shows who you are and your nationality. A visa usually lets you travel and ask to enter for a set purpose, with the final decision left to the border officer. Whether you need one depends on your trip. First-time travellers often assume one document covers the other, only to find out at check-in or the border when there's no time to sort it out. Check both before you book, not at check-in.
 

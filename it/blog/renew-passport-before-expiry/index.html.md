@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/it/blog/renew-passport-before-expiry/
 
 ---
 
-![Schizzo a mano di un genitore e due bambini visti di spalle davanti a una finestra soleggiata in casa, il genitore con in mano un passaporto e una busta, il bordo del passaporto in risalto dorato](https://traveldocumentvault.com/blog/renew-passport-before-expiry/cover.jpg)
+**Sì, puoi rinnovare in anticipo.** HM Passport Office non indica una data prima della quale non si possa fare domanda, USAGov non elenca un periodo di attesa e il Canada chiede solo una motivazione se fai domanda più di un anno prima.
 
 ## Punti chiave
 
-- **Sì, puoi rinnovare in anticipo.** HM Passport Office non indica una data prima della quale non si possa fare domanda, USAGov non elenca un periodo di attesa e il Canada chiede solo una motivazione se fai domanda più di un anno prima.
 - Nel Regno Unito, **rinnovare in anticipo significa rinunciare ai mesi che ti restano**. Non vengono più aggiunti ai nuovi passaporti dall'ottobre 2018.
 - Il vecchio passaporto viene **annullato durante il rinnovo** e, con la procedura online canadese, non appena presenti la domanda.
 - Il nuovo passaporto ha **un nuovo numero**, quindi un ESTA statunitense, un ETA britannico e qualsiasi prenotazione legata al vecchio vanno controllati; se hai un visto sul vecchio passaporto, porta entrambi.
 - La nostra opinione: **inizia a pianificare a 12 mesi, fai domanda entro i nove**, in un periodo di settimane senza viaggi in programma.
+
+![Schizzo a mano di un genitore e due bambini visti di spalle davanti a una finestra soleggiata in casa, il genitore con in mano un passaporto e una busta, il bordo del passaporto in risalto dorato](https://traveldocumentvault.com/blog/renew-passport-before-expiry/cover.jpg)
 
 Sì, e non serve un motivo particolare. Un passaporto può essere rinnovato quando ha ancora un anno o più di validità, e chi rinnova in anticipo raramente si pente di averlo fatto. Quello che conviene sapere prima è cosa cambia quando lo fai. Perdi i mesi non usati, il vecchio passaporto smette di funzionare in un momento preciso, che non coincide con l'arrivo del nuovo, e il nuovo numero ti segue in ogni prenotazione e permesso di viaggio.
 

@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/
 
 ---
 
-![A cream passport open to a blank page with a fine gold arc of small dots curving across it like counted days, on a royal navy background](https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/cover.jpg)
+**EES replaces routine passport stamping for eligible short stays.** Since 10 April 2026 the EU's Entry/Exit System records eligible non-EU short-stay travellers' entries and exits digitally. EES stores a facial image and, for visa-free travellers aged 12 or over, four fingerprints.
 
 ## Key Takeaways
 
-- **EES replaces routine passport stamping for eligible short stays.** Since 10 April 2026 the EU's Entry/Exit System records eligible non-EU short-stay travellers' entries and exits digitally. EES stores a facial image and, for visa-free travellers aged 12 or over, four fingerprints.
 - EES now **detects overstays automatically**. Consequences depend on the country and circumstances and can include penalties or an entry ban.
 - **EES checks use your recorded stays.** The EU's EES online tool accepts future travel dates too. Keep your own trip history in case its records are incomplete.
 - The EU's **official short-stay calculator** has Check and Planning modes. Enter your dates yourself; if your short-stay visa allows fewer than 90 days, follow the allowance on your visa instead.
 - Families juggle **a separate window per person**. That's where day-limit tracking in an app earns its place.
+
+![A cream passport open to a blank page with a fine gold arc of small dots curving across it like counted days, on a royal navy background](https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/cover.jpg)
 
 Since 10 April 2026, the EU's Entry/Exit System (EES) has been [fully operational](https://home-affairs.ec.europa.eu/news/entryexit-system-will-become-fully-operational-10-april-2026-2026-03-30_en) at external Schengen borders. It has replaced routine passport stamping for travellers it covers.
 

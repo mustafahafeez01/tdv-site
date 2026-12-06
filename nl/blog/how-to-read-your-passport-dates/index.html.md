@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/nl/blog/how-to-read-your-passport-dates/
 
 ---
 
-![Met de hand getekende schets van een ouder en kind gezien van achteren bij een lichte terminalruit, de ouder houdt een geopend paspoort ter hoogte van de borst vast, met de binnenpagina die een warme gouden gloed opvangt](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
+**Inreisregels tellen terug vanaf de vervaldatum**. Die verwarren met de afgiftedatum is de meest voorkomende fout bij het invullen van formulieren.
 
 ## Belangrijkste punten
 
-- **Inreisregels tellen terug vanaf de vervaldatum**. Die verwarren met de afgiftedatum is de meest voorkomende fout bij het invullen van formulieren.
 - Op Engelstalige formulieren is «date of expedition» de letterlijke vertaling van **fecha de expedición** (Spaans) en **data de expedição** (Portugees). Het betekent afgiftedatum en heeft niets met een reis te maken.
 - De afgiftedatum is geen bijzaak. **Schengenlanden controleren of een niet-EU-paspoort minder dan 10 jaar voor aankomst is afgegeven**, een eis waar sommige oudere paspoorten niet aan voldoen terwijl ze nog maanden geldigheid tonen.
 - **Het land van afgifte bepaalt bij welke ambassade je terechtkunt** als je paspoort kwijtraakt, en dat is niet altijd het land waar je woont.
 - Bij verlenging krijg je een **nieuw paspoortnummer**. Visa, boekingen en luchtvaartprofielen die aan het oude nummer hangen, werken zichzelf niet bij.
+
+![Met de hand getekende schets van een ouder en kind gezien van achteren bij een lichte terminalruit, de ouder houdt een geopend paspoort ter hoogte van de borst vast, met de binnenpagina die een warme gouden gloed opvangt](https://traveldocumentvault.com/blog/how-to-read-your-passport-dates/cover.jpg)
 
 Twee data staan onder elkaar op de gegevenspagina van een paspoort, in identieke opmaak gedrukt, en geen van beide is duidelijk aangeduid. Inreisaanvragen, formulieren van luchtvaartmaatschappijen en visumportalen vragen elk om één specifieke daarvan. Welke, hangt af van wat er wordt ingevuld.
 

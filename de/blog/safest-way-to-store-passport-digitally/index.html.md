@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/de/blog/safest-way-to-store-passport-dig
 
 ---
 
-![Ein Reisepass, der sicher in einem minimalistischen Goldrahmen auf einem königsblauen Hintergrund verschachtelt ist und den sichersten Weg zu dessen Speicherung suggeriert](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
+**iCloud Fotos (mit Advanced Data Protection)** bietet Ende-zu-Ende-Verschlüsselung, verbindet Ihre Reisepasskopien jedoch weiterhin mit Ihrem Apple ID-Konto.
 
 ## Wichtigste Erkenntnisse
 
-- **iCloud Fotos (mit Advanced Data Protection)** bietet Ende-zu-Ende-Verschlüsselung, verbindet Ihre Reisepasskopien jedoch weiterhin mit Ihrem Apple ID-Konto.
 - **Google Fotos** wird von Google nicht als Ende-zu-Ende-verschlüsselt beschrieben und indexiert Ihre Inhalte, was es weniger geeignet für sensible Identitätsdokumente macht.
 - **Dedizierte verschlüsselte Apps** speichern Reisepassdaten auf dem Gerät mit AES-256-Verschlüsselung, benötigen kein Konto oder Cloud-Upload und funktionieren offline. Dies ist die sicherste Option.
 - Jeder Ansatz beinhaltet Kompromisse zwischen Bequemlichkeit und Sicherheit, die Sie verstehen sollten, bevor Sie sich entscheiden.
 - Die sicherste Methode hängt von Ihrer persönlichen Risikotoleranz ab, aber eine digitale Kopie Ihres Reisepasses verdient dieselbe Sorgfalt wie das Original.
+
+![Ein Reisepass, der sicher in einem minimalistischen Goldrahmen auf einem königsblauen Hintergrund verschachtelt ist und den sichersten Weg zu dessen Speicherung suggeriert](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
 
 Speichern Sie die Passkopie verschlüsselt an einem Ort, auf den Sie auch offline zugreifen können. Stellen Sie sicher, dass Sie die Kopie wiederherstellen können, falls Sie Ihr Handy verlieren.
 

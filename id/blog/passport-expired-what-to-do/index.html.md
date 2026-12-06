@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/passport-expired-what-to-do/
 
 ---
 
+Ada dua situasi berbeda: mengetahui paspor Anda kedaluwarsa **di rumah sebelum bepergian**, dan mengetahuinya **di bandara**. Langkah-langkahnya berbeda untuk setiap situasi.
+
 ## Poin Penting
 
-- Ada dua situasi berbeda: mengetahui paspor Anda kedaluwarsa **di rumah sebelum bepergian**, dan mengetahuinya **di bandara**. Langkah-langkahnya berbeda untuk setiap situasi.
 - Anda umumnya tidak bisa terbang ke luar negeri dengan paspor yang sudah kedaluwarsa.
 - Di Inggris, layanan Premium yang dipercepat tersedia untuk keadaan darurat yang genuin, bisa dipesan lewat gov.uk. Di Amerika Serikat, periksa travel.state.gov untuk opsi perjalanan mendesak.
 - Di bandara: hubungi maskapai Anda terlebih dahulu dan tanyakan apakah mereka bisa menjadwalkan ulang tanpa biaya perubahan.

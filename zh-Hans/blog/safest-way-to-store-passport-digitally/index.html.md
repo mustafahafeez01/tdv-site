@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/safest-way-to-store-passpor
 
 ---
 
-![护照安全地放在皇家海军背景上的最小金色保险库框架内，建议最安全的存储方式](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
+**iCloud 照片（启用高级数据保护）**提供端到端加密，但仍然将您的护照副本与您的 Apple ID 帐户关联。
 
 ## 关键要点
 
-- **iCloud 照片（启用高级数据保护）**提供端到端加密，但仍然将您的护照副本与您的 Apple ID 帐户关联。
 - **Google 照片**并未被 Google 描述为端到端加密，并索引您的内容，使其不太适合敏感的身份证件。
 - **专用加密应用**使用 AES-256 加密在设备上存储护照数据，不需要帐户或云上传，并可离线工作。这是最安全的选项。
 - 每种方法都涉及在便利和安全之间的权衡，您应该在选择前了解这些权衡。
 - 最安全的方法取决于您的个人风险容限，但护照的数字副本应得到与原件同等的保护。
+
+![护照安全地放在皇家海军背景上的最小金色保险库框架内，建议最安全的存储方式](https://traveldocumentvault.com/blog/safest-way-to-store-passport-digitally/cover.jpg)
 
 将护照副本保存在可以离线打开的加密空间里，并确认手机丢失后仍能找回副本。
 

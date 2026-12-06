@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/national-id-card-travel-europe/
 
 ---
 
+Ihr Buchungsformular fragt nach einem EWR-Personalausweis? Gemeint ist der nationale Personalausweis, den ein Land des Europäischen Wirtschaftsraums seinen eigenen Staatsangehörigen ausstellt.
+
 ## Wichtigste Erkenntnisse
 
-- Ihr Buchungsformular fragt nach einem EWR-Personalausweis? Gemeint ist der nationale Personalausweis, den ein Land des Europäischen Wirtschaftsraums seinen eigenen Staatsangehörigen ausstellt.
 - Als EU-Staatsangehörige können Sie mit einem gültigen Personalausweis oder Reisepass innerhalb der EU sowie nach Island, Liechtenstein, Norwegen und in die Schweiz reisen. Prüfen Sie die Gültigkeit auch für die Rückreise. Kinder brauchen ein eigenes Reisedokument.
 - Für die meisten Reisen ins Vereinigte Königreich brauchen Sie einen Reisepass. Die irische Passkarte wird ebenfalls anerkannt. Bestimmte Ausweisinhaber können unter eine Ausnahme fallen, etwa bei einem anerkannten Settled oder Pre-Settled Status.
 - Ein beschädigter, verblasster oder wassergeschädigter Ausweis kann an der Grenze beanstandet oder abgelehnt werden, obwohl er noch gültig ist. Wir würden einen abgenutzten Ausweis vor der Reise ersetzen.

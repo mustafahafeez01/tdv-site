@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/blog/travel-expired-passport-uk/
 
 ---
 
-![A single cream passport lying flat and closed on a royal navy background, ready to be checked before travel](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
+**Absolute rule:** No international travel with an expired passport. Airlines and border control will refuse you.
 
 ## Key Takeaways
 
-- **Absolute rule:** No international travel with an expired passport. Airlines and border control will refuse you.
 - **Domestic exceptions:** UK to Ireland may accept alternative photo ID; contact your airline first.
 - **Emergency renewal:** HM Passport Office runs a 1 Day Premium service for adult renewals only: the earliest appointment is 2 days after you apply, and the new passport is ready to collect 4 hours after it. Check the current fee on gov.uk before you book.
 - **Travel insurance:** Insurers often decline claims where you travelled without valid documents, so check your policy wording.
 - **If abroad:** Contact the nearest British embassy or consulate for an emergency travel document.
+
+![A single cream passport lying flat and closed on a royal navy background, ready to be checked before travel](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
 
 Whether a passport that expires before the return date causes a problem depends entirely on where the trip is going. Some countries ask only that it be valid on the day of entry. Many ask for three or six months beyond it.
 

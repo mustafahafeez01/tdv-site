@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/
 
 ---
 
-![A single passport on a deep navy background with a faint gold arc curving around it, suggesting the time left on its validity](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/cover.jpg)
+The **passport expiry 6 month rule** means your passport needs six months of validity left when you travel. Most countries measure that from the day you arrive, and some measure it from the day you leave, so counting from your departure date is the safer habit: it satisfies both.
 
 ## Key Takeaways
 
-- The **passport expiry 6 month rule** means your passport needs six months of validity left when you travel. Most countries measure that from the day you arrive, and some measure it from the day you leave, so counting from your departure date is the safer habit: it satisfies both.
 - Many countries in Asia and Africa enforce this rule - including popular destinations like Thailand, Indonesia, Vietnam, and India. Europe and most English-speaking countries generally don't.
 - Airlines can and do deny boarding if your passport falls short - even if the destination country itself would've let you in.
 - The rule gets applied inconsistently: the same country may waive it for some passport holders and enforce it for others based on bilateral agreements.
 - The safest move is to renew when you drop below 12 months of validity, so you always carry a comfortable buffer.
+
+![A single passport on a deep navy background with a faint gold arc curving around it, suggesting the time left on its validity](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/cover.jpg)
 
 Six months left on your passport is usually not enough for a country that applies the 6-month rule, because the six months are counted from the day you arrive, or for some countries the day you leave, not from today. [Thailand](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements), for one, wants an expiry date at least six months after you arrive. For destinations that only ask for a passport valid for your stay, or for the Schengen area, which asks for three months after the day you leave, six months left will generally get you in.
 

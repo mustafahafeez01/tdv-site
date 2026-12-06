@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/sv/blog/passport-expiry-6-month-rule/
 
 ---
 
-![Ett enda pass mot en djupt marinblå bakgrund med en svag guldfärgad båge som böjer sig runt det, som antyder tiden som återstår på dess giltighet](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/cover.jpg)
+**6-månadersregeln för pass** innebär att passet måste ha sex månaders giltighet kvar när du reser. De flesta länder räknar det från ankomstdagen, och en del från avresedagen, så att räkna från avresedatumet är den säkraste vanan: det uppfyller båda.
 
 ## Viktiga punkter
 
-- **6-månadersregeln för pass** innebär att passet måste ha sex månaders giltighet kvar när du reser. De flesta länder räknar det från ankomstdagen, och en del från avresedagen, så att räkna från avresedatumet är den säkraste vanan: det uppfyller båda.
 - Många länder i Asien och Afrika tillämpar regeln – bland annat populära resmål som Thailand, Indonesien, Vietnam och Indien. Europa och de flesta engelsktalande länder gör det oftast inte.
 - Flygbolag kan neka och nekar ombordstigning om passet inte räcker till – även om destinationslandet i sig hade släppt in dig.
 - Regeln tillämpas inkonsekvent: samma land kan göra undantag för vissa passinnehavare och tillämpa regeln strikt för andra, beroende på bilaterala avtal.
 - Det säkraste är att förnya passet så snart giltigheten sjunker under 12 månader, så du alltid har en bekväm marginal.
+
+![Ett enda pass mot en djupt marinblå bakgrund med en svag guldfärgad båge som böjer sig runt det, som antyder tiden som återstår på dess giltighet](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/cover.jpg)
 
 Gränspolisen tittade på min dotters pass, tvekade, och tittade sedan upp. "Du vet att det här går ut om sju månader, eller hur? Vissa länder släpper inte in dig med mindre än sex månaders giltighet." Vi klarade oss – precis. Men det ögonblicket fastnade hos mig, för jag hade kontrollerat passet innan bokningen och sju månader hade känts som gott om tid. Jag hade helt glömt bort 6-månadersregeln för pass.
 

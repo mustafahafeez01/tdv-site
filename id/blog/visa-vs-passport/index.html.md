@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/id/blog/visa-vs-passport/
 
 ---
 
-![ibu dan putrinya di meja pemeriksaan imigrasi bandara saat fajar, buku paspor emas dan lembar visa yang telah distempel tergeletak di meja](https://traveldocumentvault.com/blog/visa-vs-passport/cover.jpg)
+**Paspor menunjukkan identitas dan kebangsaan Anda**. Biasanya, paspor diterbitkan oleh negara sesuai kebangsaan Anda.
 
 ## Poin Penting
 
-- **Paspor menunjukkan identitas dan kebangsaan Anda**. Biasanya, paspor diterbitkan oleh negara sesuai kebangsaan Anda.
 - **Visa biasanya memungkinkan Anda bepergian dan mengajukan permohonan masuk**, sedangkan keputusan akhir ada pada petugas perbatasan.
 - Anda memerlukan **paspor untuk sebagian besar perjalanan internasional**. Periksa apakah perjalanan Anda juga memerlukan visa, otorisasi perjalanan, atau dokumen pendukung.
 - Persyaratan visa **berbeda-beda menurut kewarganegaraan dan negara tujuan**, jadi selalu periksa persyaratannya sebelum bepergian.
 - **Melacak tanggal kedaluwarsa visa secara terpisah dari paspor** membantu mencegah gangguan perjalanan.
+
+![ibu dan putrinya di meja pemeriksaan imigrasi bandara saat fajar, buku paspor emas dan lembar visa yang telah distempel tergeletak di meja](https://traveldocumentvault.com/blog/visa-vs-passport/cover.jpg)
 
 Paspor menunjukkan identitas dan kebangsaan Anda. Visa biasanya memungkinkan Anda bepergian dan mengajukan permohonan masuk untuk tujuan tertentu, sedangkan keputusan akhir ada pada petugas perbatasan. Perlu tidaknya visa bergantung pada perjalanan Anda. Pelancong pemula sering mengira satu dokumen bisa menggantikan yang lain, lalu baru menyadari kekeliruannya saat check-in atau di perbatasan ketika sudah tidak ada waktu untuk mengurusnya. Periksa keduanya sebelum memesan perjalanan.
 

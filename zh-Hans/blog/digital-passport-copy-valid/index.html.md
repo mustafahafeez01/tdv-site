@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/digital-passport-copy-valid
 
 ---
 
-![一本护照放在一个皇家海军蓝色背景上，旁边有一个淡淡的护照副本，带有一个小的金色复选标记，表示有效的数字副本](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
+不要以为**酒店入住、机票预订和汽车租赁预订**都接受数字护照副本。副本不能作为过境或登机的旅行证件。
 
 ## 主要要点
 
-- 不要以为**酒店入住、机票预订和汽车租赁预订**都接受数字护照副本。副本不能作为过境或登机的旅行证件。
 - **通常需要护照原件**在国际旅行过境和登机时。有些路线接受国民身份证（例如[欧盟公民在欧盟境内旅行](https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm)），但不接受副本。
 - 数字副本**没有作为旅行文件的法律效力**。它们仅是辅助文件。
 - 签证申请需要**特定格式**。有些需要认证副本，另一些（例如[印度电子签证](https://indianvisaonline.gov.in/evisa/tvoa.html)）接受清晰的照片页扫描件。印度电子签证指南说明，上传的文件如果不清晰或不符合规格要求，申请可能被拒。请先查看大使馆网站。
 - 如果您的护照在国外丢失，**照片页副本可以帮助大使馆在您申请补发时核实资料**。
+
+![一本护照放在一个皇家海军蓝色背景上，旁边有一个淡淡的护照副本，带有一个小的金色复选标记，表示有效的数字副本](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
 
 请随身携带本次旅行所需的护照原件，并将个人信息页扫描或拍成清晰的照片，留作备份。
 

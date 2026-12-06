@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/da/blog/digital-passport-copy-valid/
 
 ---
 
-![Et pas ved siden af en svag dublet af sig selv på en kongeblå baggrund med et lille gyldent flueben, der antyder en gyldig digital kopi](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
+Regn ikke med, at digitale paskopier accepteres til **indtjekning på hotel, flybookinger eller lejebilsreservationer**. De er ikke rejsedokumenter til grænsepassage eller boarding.
 
 ## Vigtigste punkter
 
-- Regn ikke med, at digitale paskopier accepteres til **indtjekning på hotel, flybookinger eller lejebilsreservationer**. De er ikke rejsedokumenter til grænsepassage eller boarding.
 - Til internationale rejser skal du **som regel bruge det originale pas** ved grænsen og til boarding. Nogle ruter accepterer i stedet et nationalt ID-kort (for eksempel for [EU-borgere, der rejser inden for EU](https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm)), men aldrig en kopi.
 - Digitale kopier har **ingen juridisk status som rejsedokument**. De er kun understøttende dokumentation.
 - Visumansøgninger kræver **specifikke formater**. Nogle kræver bekræftede kopier, mens andre (for eksempel [Indiens e-visum](https://indianvisaonline.gov.in/evisa/tvoa.html)) accepterer en tydelig scanning af fotosiden. Ifølge Indiens vejledning om e-visum kan en upload afvises, hvis den er utydelig eller ikke opfylder de krævede specifikationer. Tjek ambassadens hjemmeside først.
 - Mister du dit pas i udlandet, kan en **kopi af fotosiden hjælpe** ambassaden med at bekræfte dine oplysninger, når du søger om et nyt.
+
+![Et pas ved siden af en svag dublet af sig selv på en kongeblå baggrund med et lille gyldent flueben, der antyder en gyldig digital kopi](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
 
 Tag det originale pas med, som rejsen kræver. Gem en tydelig scanning eller et foto af siden med dine personoplysninger som backup.
 

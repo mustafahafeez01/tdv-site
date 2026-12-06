@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/fr/blog/digital-passport-copy-valid/
 
 ---
 
-![Un passeport à côté d'un doublon estompé de lui-même sur un fond bleu marine royal avec une petite coche d'or, suggérant une copie numérique valide](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
+Ne partez pas du principe que les copies numériques du passeport sont acceptées pour **l'enregistrement à l'hôtel, les réservations de vols ou les locations de voitures**. Elles ne sont pas des documents de voyage pour le passage des frontières ou l'embarquement en avion.
 
 ## Points clés à retenir
 
-- Ne partez pas du principe que les copies numériques du passeport sont acceptées pour **l'enregistrement à l'hôtel, les réservations de vols ou les locations de voitures**. Elles ne sont pas des documents de voyage pour le passage des frontières ou l'embarquement en avion.
 - Pour voyager à l'international, il faut **généralement présenter le passeport original** aux frontières et à l'embarquement. Certains trajets acceptent une carte d'identité nationale, par exemple pour [les citoyens de l'UE voyageant dans l'UE](https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm), mais jamais une copie.
 - Les copies numériques **n'ont pas de valeur juridique comme documents de voyage**. Elles ne sont que de la documentation d'appui.
 - Les demandes de visa exigent **des formats spécifiques**. Certaines demandent des copies certifiées ; d'autres, comme le [visa électronique indien](https://indianvisaonline.gov.in/evisa/tvoa.html), acceptent un scan net de la page avec photo. Les consignes du visa électronique indien précisent qu'un document téléversé peut être refusé s'il n'est pas net ou ne respecte pas les spécifications requises. Consultez d'abord le site de l'ambassade.
 - Si votre passeport est perdu à l'étranger, une **copie de la page avec photo peut aider** votre ambassade à confirmer vos informations lors d'une demande de remplacement.
+
+![Un passeport à côté d'un doublon estompé de lui-même sur un fond bleu marine royal avec une petite coche d'or, suggérant une copie numérique valide](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
 
 Emportez le passeport original exigé pour votre voyage. Gardez en secours un scan ou une photo nette de la page d’identité.
 

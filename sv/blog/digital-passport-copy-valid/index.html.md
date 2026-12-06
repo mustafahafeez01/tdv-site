@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/sv/blog/digital-passport-copy-valid/
 
 ---
 
-![Ett pass bredvid en svag dubblett av sig själv mot en marinblå bakgrund med en liten guldfärgad bock, som antyder en giltig digital kopia](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
+Utgå inte från att digitala passkopior accepteras vid **hotellincheckning, flygbokningar eller bilhyresbokningar**. De är inga resehandlingar för gränspassage eller ombordstigning.
 
 ## Viktiga punkter
 
-- Utgå inte från att digitala passkopior accepteras vid **hotellincheckning, flygbokningar eller bilhyresbokningar**. De är inga resehandlingar för gränspassage eller ombordstigning.
 - Vid internationella resor behöver du i regel **originalpasset** vid gränsen och för ombordstigning. Vissa resvägar godtar i stället ett nationellt ID-kort (till exempel för [EU-medborgare som reser inom EU](https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm)), men aldrig en kopia.
 - Digitala kopior har **ingen juridisk status som resehandling**. De är enbart kompletterande underlag.
 - Visumansökningar kräver **specifika format**. Vissa kräver bestyrkta kopior, medan andra (till exempel [Indiens e-visum](https://indianvisaonline.gov.in/evisa/tvoa.html)) godtar en tydlig skanning av fotosidan. Enligt anvisningarna för Indiens e-visum kan en uppladdad fil underkännas om den är otydlig eller inte uppfyller specifikationerna. Kontrollera ambassadens webbplats först.
 - Tappar du passet utomlands kan en kopia av fotosidan **hjälpa din ambassad att bekräfta dina uppgifter** när du ansöker om en ersättningshandling.
+
+![Ett pass bredvid en svag dubblett av sig själv mot en marinblå bakgrund med en liten guldfärgad bock, som antyder en giltig digital kopia](https://traveldocumentvault.com/blog/digital-passport-copy-valid/cover.jpg)
 
 Ta med det pass i original som krävs för resan. Spara en tydlig skanning eller bild av sidan med dina personuppgifter som reserv.
 

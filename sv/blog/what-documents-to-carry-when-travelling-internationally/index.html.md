@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/sv/blog/what-documents-to-carry-when-tra
 
 ---
 
-![En hand som lägger ett vikt krämfärgat brev med guldkant ovanpå en prydlig hög krämfärgade resehandlingar, mot en kunglig marinblå bakgrund](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
+De flesta resenärer glömmer **samtyckesbrev** för barns resa, vaccinationsbevis, boendebekräftelser och bevis på vidareresa – de stödjande handlingar som gränskontrollen kontrollerar vid gaten.
 
 ## Viktiga punkter
 
-- De flesta resenärer glömmer **samtyckesbrev** för barns resa, vaccinationsbevis, boendebekräftelser och bevis på vidareresa – de stödjande handlingar som gränskontrollen kontrollerar vid gaten.
 - Bär originalen med er: pass, visum, boardingkort och samtyckesbrev. Förvara digitala säkerhetskopior separat i telefonen – krypterade och offline.
 - Reseförsäkringens försäkringsnummer, kontaktuppgifter till försäkringsbolaget och villkor hör hemma både i fysisk form och i en offline digital säkerhetskopia som är tillgänglig utan internet.
 - Många länder förväntar sig ett **samtyckesbrev** för ett barn som reser med en förälder. Utan det riskerar ni nekad ombordstigning.
 - Digitala kopior som förvaras offline, separat från de fysiska handlingarna, är ert bästa skydd om väskan går förlorad eller blir stulen utomlands.
+
+![En hand som lägger ett vikt krämfärgat brev med guldkant ovanpå en prydlig hög krämfärgade resehandlingar, mot en kunglig marinblå bakgrund](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
 
 Resenärer upptäcker ofta att de missat samtyckesbrev, vaccinationsbevis, boendebekräftelser och bevis på vidareresa först när de kommer till flygplatsen – handlingar som känns mindre viktiga än ett pass men spelar minst lika stor roll.
 

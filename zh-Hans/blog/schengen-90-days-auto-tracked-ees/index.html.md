@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/schengen-90-days-auto-track
 
 ---
 
-![一本米色护照打开到空白页面，上面有一条精细的金色弧线，由小点组成，像计算的天数一样弧形跨越页面，背景为皇家海军蓝](https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/cover.jpg)
+**对于适用 EES 的短期停留，常规护照盖章已由电子记录替代。** 自 2026 年 4 月 10 日起，系统记录出入境情况和面部图像；年满 12 岁的免签旅客还需登记四枚指纹。
 
 ## 关键要点
 
-- **对于适用 EES 的短期停留，常规护照盖章已由电子记录替代。** 自 2026 年 4 月 10 日起，系统记录出入境情况和面部图像；年满 12 岁的免签旅客还需登记四枚指纹。
 - **EES 可以发现逾期停留。** 后果取决于所在国家和具体情况，可能包括处罚或入境禁令。
 - **EES 查询以已登记的停留为依据。** 查询工具也接受未来日期。请保留自己的行程记录，以备系统数据不全。
 - **官方短期停留计算器**设有核查和规划两种模式，需要自行输入日期。如果短期签证允许的停留时间少于 90 天，以签证注明的期限为准。
 - 家庭成员各自有**单独的窗口**。这正是在应用中进行日期限制跟踪发挥作用的地方。
+
+![一本米色护照打开到空白页面，上面有一条精细的金色弧线，由小点组成，像计算的天数一样弧形跨越页面，背景为皇家海军蓝](https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/cover.jpg)
 
 自 2026 年 4 月 10 日起，欧盟出入境系统（EES）已在申根区外部边境[全面运行](https://home-affairs.ec.europa.eu/news/entryexit-system-will-become-fully-operational-10-april-2026-2026-03-30_en)。对于适用该系统的旅客，电子登记取代了常规护照盖章。
 

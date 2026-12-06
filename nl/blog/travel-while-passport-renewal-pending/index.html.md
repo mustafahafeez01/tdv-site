@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/nl/blog/travel-while-passport-renewal-pe
 
 ---
 
-![Twee paspoorten naast elkaar op een koningsblauwe achtergrond, verbonden door een dunne gouden lijn, één ouder en één nieuw](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/cover.jpg)
+Of je tijdens de verlenging kunt reizen, hangt af van hoe en waar je de aanvraag indient en of je paspoort geldig en in je bezit blijft.
 
 ## Belangrijkste punten
 
-- Of je tijdens de verlenging kunt reizen, hangt af van hoe en waar je de aanvraag indient en of je paspoort geldig en in je bezit blijft.
 - **Verenigde Staten:** Bij verlenging per post stuur je je huidige paspoort mee met de aanvraag. Binnenlandse reizen zijn geen probleem. Voor internationale reizen moet je verlengde paspoort eerst zijn aangekomen.
 - **Verenigd Koninkrijk:** Bij verlenging per post en de standaard onlineprocedure moet je je oude paspoort doorgaans naar HM Passport Office sturen. Een digitale aanvraag betekent dus niet dat je ermee kunt blijven reizen. Wacht met het boeken van een reis tot je nieuwe paspoort is aangekomen.
 - **Australië en Canada:** De vereisten hangen af van waar en hoe je de aanvraag indient. Bij sommige Australische verlengingen vanuit het buitenland kun je een geldig paspoort blijven gebruiken. Volgens de Canadese instructies voor papieren verlengingsaanvragen van buiten Canada en de Verenigde Staten moet je het nog geldige origineel doorgaans meesturen. Vraag het na bij de paspoortinstantie die je aanvraag behandelt.
 - Moet je dringend reizen, vraag dan je paspoortinstantie voor welke opties je in aanmerking komt. Voor internationale reizen heb je doorgaans een geldig paspoort nodig of een ander reisdocument dat voor jouw route wordt geaccepteerd.
+
+![Twee paspoorten naast elkaar op een koningsblauwe achtergrond, verbonden door een dunne gouden lijn, één ouder en één nieuw](https://traveldocumentvault.com/blog/travel-while-passport-renewal-pending/cover.jpg)
 
 Reizen tijdens de verlenging kan mogelijk zijn als je paspoort geldig en in je bezit blijft. Dat hangt af van je aanvraagmethode en de plaats waar je de aanvraag indient. De Britse onlineprocedure vormt geen uitzondering waarmee je op je oude paspoort kunt blijven reizen.
 

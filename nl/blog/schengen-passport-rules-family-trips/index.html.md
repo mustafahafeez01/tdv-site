@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/nl/blog/schengen-passport-rules-family-t
 
 ---
 
-![Een crèmekleurig paspoort van een volwassene naast een zichtbaar kleiner kinderpaspoort, verbonden door een dunne gouden lijn, op een koningsblauwe achtergrond](https://traveldocumentvault.com/blog/schengen-passport-rules-family-trips/cover.jpg)
+Deze regels gelden voor bezoekers van buiten de EU die kort verblijven, zoals Britse gezinnen op vakantie. Schengen vereist doorgaans **3 maanden geldigheid na de datum waarop je vertrekt**, plus een paspoort dat binnen de afgelopen 10 jaar is afgegeven – het is niet de "6 maanden-regel".
 
 ## Belangrijkste punten
 
-- Deze regels gelden voor bezoekers van buiten de EU die kort verblijven, zoals Britse gezinnen op vakantie. Schengen vereist doorgaans **3 maanden geldigheid na de datum waarop je vertrekt**, plus een paspoort dat binnen de afgelopen 10 jaar is afgegeven – het is niet de "6 maanden-regel".
 - **Britse kinderpaspoorten verlopen na 5 jaar**, waardoor de paspoorten van een gezin uit de pas gaan lopen, en de vroegste vervaldatum bepaalt de reis.
 - Britse paspoorten van vóór oktober 2018 **met bonusmaanden** kunnen zakken voor de 10-jaarstest, ook al ziet het boekje er nog geldig uit.
 - Luchtvaartmaatschappijen controleren paspoorten doorgaans tegen **IATA's Timatic-database** bij het inchecken, en één afgekeurd paspoort kan het hele gezin vastzetten.
 - **Controleer elk paspoort op de dag dat je boekt**, niet de week dat je vertrekt. Vijf minuten op het moment van boeken is de hele oplossing.
+
+![Een crèmekleurig paspoort van een volwassene naast een zichtbaar kleiner kinderpaspoort, verbonden door een dunne gouden lijn, op een koningsblauwe achtergrond](https://traveldocumentvault.com/blog/schengen-passport-rules-family-trips/cover.jpg)
 
 Een gezinsreis naar Europa boeken begint meestal op dezelfde manier: je checkt je eigen paspoort, ziet nog jaren geldigheid over, en bevestigt de boeking. De valkuil komt weken later, wanneer iemand eindelijk de la opent en ontdekt dat het Britse paspoort van een kind – met een kortere geldigheid dan dat van een Britse volwassene – eerder verloopt dan iemand dacht. Niemand stuurt ouders hier een waarschuwingsbrief over. De incheckbalie brengt het nieuws in plaats daarvan.
 

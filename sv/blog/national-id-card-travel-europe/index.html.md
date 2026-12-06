@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/national-id-card-travel-europe/
 
 ---
 
+Frågar bokningsformuläret efter ett nationellt EES-id-kort? Det är ett nationellt identitetskort som ett land i Europeiska ekonomiska samarbetsområdet utfärdar till sina egna medborgare.
+
 ## Viktiga punkter
 
-- Frågar bokningsformuläret efter ett nationellt EES-id-kort? Det är ett nationellt identitetskort som ett land i Europeiska ekonomiska samarbetsområdet utfärdar till sina egna medborgare.
 - Som EU-medborgare kan du resa inom EU och till Island, Liechtenstein, Norge och Schweiz med giltigt nationellt id-kort eller pass. Kontrollera att dokumentet också gäller på hemresan. Barn behöver egna resehandlingar.
 - För de flesta besök i Storbritannien behövs pass. Irländskt passkort godtas också. Vissa innehavare kan använda nationellt id-kort, bland annat med rätt status enligt reglerna om settled eller pre-settled status.
 - Ett skadat, blekt eller vattenskadat ID-kort kan ifrågasättas eller nekas vid gränsen även om det inte har gått ut, så vi skulle ersätta ett slitet kort före resan.

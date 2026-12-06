@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/damaged-passport-travel/
 
 ---
 
+**Tidak semua keausan berarti kerusakan.** Sampul yang sedikit lecek masih wajar. Kerusakan akibat air, halaman robek, atau fitur keamanan yang pudar tidak wajar.
+
 ## Poin Penting
 
-- **Tidak semua keausan berarti kerusakan.** Sampul yang sedikit lecek masih wajar. Kerusakan akibat air, halaman robek, atau fitur keamanan yang pudar tidak wajar.
 - Maskapai bisa menolak keberangkatan Anda jika **mereka menganggap paspor rusak** — mereka bertanggung jawab jika memberangkatkan penumpang dengan dokumen tidak sah, sehingga mereka cenderung lebih berhati-hati.
 - Menemukan kerusakan **beberapa hari atau minggu sebelum** perjalanan memberi Anda waktu untuk mengurus penggantian darurat. Menemukannya sehari sebelum keberangkatan adalah krisis.
 - Jika Anda ditolak di gerbang keberangkatan, **tanyakan kepada kedutaan Anda tentang dokumen perjalanan darurat**.

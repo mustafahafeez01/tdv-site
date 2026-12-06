@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/it/blog/how-long-is-passport-valid-for-t
 
 ---
 
-![Un singolo passaporto premium che si erge verticalmente su uno sfondo blu navy reale, con copertina color crema con globo in rilievo e bordi pagina dorati](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
+**I nuovi passaporti britannici standard per adulti sono generalmente validi per 10 anni**. I passaporti per bambini di solito scadono dopo 5 anni.
 
 ## Punti chiave
 
-- **I nuovi passaporti britannici standard per adulti sono generalmente validi per 10 anni**. I passaporti per bambini di solito scadono dopo 5 anni.
 - Il passaporto non deve nemmeno essere scaduto perché ti rifiutino. **Possono negarti l’imbarco o l’ingresso** quando la validità rimanente è inferiore al requisito della destinazione.
 - Destinazioni popolari come Tailandia, Vietnam e Indonesia generalmente richiedono **almeno 6 mesi di validità nel giorno dell'arrivo** per i titolari di passaporto britannico — mentre i paesi Schengen contano dalla data in cui prevedi di partire, quindi controlla ogni destinazione.
 - I passaporti dei bambini scadono più velocemente di quelli dei genitori — **controlla ogni passaporto nel tuo gruppo individualmente** prima di prenotare, non solo il tuo.
 - La soglia pratica di rinnovo è **12 mesi di validità rimanente**, non la data di scadenza stessa.
+
+![Un singolo passaporto premium che si erge verticalmente su uno sfondo blu navy reale, con copertina color crema con globo in rilievo e bordi pagina dorati](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
 Sette mesi di validità sul passaporto sembrano parecchi. Prenoti i voli, controlli il bagaglio consentito, cominci a cercare hotel. Poi arrivi al banco del check-in per il volo verso Bangkok e l'addetto si ferma. [La Tailandia richiede](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) che il tuo passaporto sia valido per almeno 6 mesi nel giorno dell'arrivo. Ti mancano due settimane. Non ti fanno imbarcare.
 

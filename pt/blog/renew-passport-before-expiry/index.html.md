@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/pt/blog/renew-passport-before-expiry/
 
 ---
 
-![Esboço desenhado à mão de um progenitor e dois filhos vistos de costas junto a uma janela iluminada pelo sol em casa, o progenitor a segurar um passaporte e um envelope, a borda do passaporte realçada em dourado](https://traveldocumentvault.com/blog/renew-passport-before-expiry/cover.jpg)
+**Sim, pode renovar antecipadamente.** O HM Passport Office não define uma data mínima, a USAGov não indica um período de espera, e o Canadá só pergunta o motivo se pedir mais de um ano antes.
 
 ## Pontos-chave
 
-- **Sim, pode renovar antecipadamente.** O HM Passport Office não define uma data mínima, a USAGov não indica um período de espera, e o Canadá só pergunta o motivo se pedir mais de um ano antes.
 - No Reino Unido, **renovar antecipadamente significa devolver os meses que lhe restam**. Deixaram de ser adicionados aos novos passaportes desde outubro de 2018.
 - O seu passaporte antigo é **cancelado como parte da renovação**, e na via online do Canadá, logo que faz o pedido.
 - O novo passaporte tem **um novo número**, por isso uma ESTA dos EUA, uma ETA do Reino Unido e quaisquer reservas ligadas ao antigo precisam de verificação, e um visto no passaporte antigo significa levar os dois.
 - A nossa opinião: **comece a planear aos 12 meses, peça até aos nove**, num período de semanas sem viagem marcada.
+
+![Esboço desenhado à mão de um progenitor e dois filhos vistos de costas junto a uma janela iluminada pelo sol em casa, o progenitor a segurar um passaporte e um envelope, a borda do passaporte realçada em dourado](https://traveldocumentvault.com/blog/renew-passport-before-expiry/cover.jpg)
 
 Sim, e não precisa de um motivo especial. Um passaporte pode ser renovado enquanto ainda tiver um ano ou mais de validade, e quem renova antecipadamente raramente se arrepende de não ter esperado. O que vale a pena saber primeiro é o que muda quando o faz. Devolve os meses não usados, o seu passaporte antigo deixa de funcionar a partir de um ponto definido em vez de quando o novo chega, e um novo número acompanha-o em todas as reservas e autorizações de viagem.
 

@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/it/blog/passport-expiry-6-month-rule/
 
 ---
 
-![Un singolo passaporto su uno sfondo blu scuro con un arco d'oro smorzato che gira intorno ad esso, suggerendo il tempo rimanente sulla sua validità](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/cover.jpg)
+La **regola dei 6 mesi di validità del passaporto** significa che il tuo passaporto deve avere ancora sei mesi di validità quando viaggi. La maggior parte dei paesi li conta dal giorno dell'arrivo, e alcuni dal giorno della partenza, quindi contarli dalla partenza è l'abitudine più sicura: copre entrambi i casi.
 
 ## Punti Chiave
 
-- La **regola dei 6 mesi di validità del passaporto** significa che il tuo passaporto deve avere ancora sei mesi di validità quando viaggi. La maggior parte dei paesi li conta dal giorno dell'arrivo, e alcuni dal giorno della partenza, quindi contarli dalla partenza è l'abitudine più sicura: copre entrambi i casi.
 - Molti paesi in Asia e Africa applicano questa regola, comprese destinazioni molto frequentate come Thailandia, Indonesia, Vietnam e India. L'Europa e la maggior parte dei paesi di lingua inglese generalmente non la applicano.
 - Le compagnie aeree possono negarti l'imbarco, e lo fanno, se il passaporto non rispetta il requisito, anche se il paese di destinazione ti avrebbe fatto entrare.
 - La regola non si applica in modo uniforme: lo stesso paese può rinunciarvi per i possessori di certi passaporti e applicarla ad altri, in base ad accordi bilaterali.
 - La mossa più sicura è rinnovare quando scendi sotto i 12 mesi di validità, così hai sempre un buon margine di sicurezza.
+
+![Un singolo passaporto su uno sfondo blu scuro con un arco d'oro smorzato che gira intorno ad esso, suggerendo il tempo rimanente sulla sua validità](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/cover.jpg)
 
 L'ufficiale dell'immigrazione ha guardato il passaporto di mia figlia, ha fatto una pausa, e poi ha guardato me. "Lo sai che questo scade tra sette mesi, vero? Alcuni paesi non ti fanno entrare con meno di sei mesi di validità." Era andata bene, ma per un soffio. Quel momento mi è rimasto impresso, perché avevo controllato il passaporto prima di prenotare e sette mesi mi erano sembrati più che sufficienti. Mi ero completamente dimenticato della regola dei 6 mesi di validità del passaporto.
 

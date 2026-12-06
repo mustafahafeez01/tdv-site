@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/de/blog/how-long-is-passport-valid-for-t
 
 ---
 
-![Ein einzelner Premium-Reisepass, aufrecht auf einem königsblau Hintergrund, cremefarben Umschlag mit geprägte Globus und goldene Seitenkanten](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
+**Neu ausgestellte britische Standardreisepässe für Erwachsene sind in der Regel 10 Jahre gültig.** Kinderreisepässe verfallen normalerweise nach 5 Jahren.
 
 ## Wichtigste Erkenntnisse
 
-- **Neu ausgestellte britische Standardreisepässe für Erwachsene sind in der Regel 10 Jahre gültig.** Kinderreisepässe verfallen normalerweise nach 5 Jahren.
 - Ihr Reisepass muss nicht abgelaufen sein, damit Ihnen die Reise verwehrt wird. **Boarding oder Einreise können verweigert werden,** wenn die Restgültigkeit die Anforderungen des Ziellands nicht erfüllt.
 - Beliebte Ziele wie Thailand, Vietnam und Indonesien verlangen für britische Passinhaber in der Regel **mindestens 6 Monate Gültigkeit am Tag der Ankunft** – Schengen-Länder zählen dagegen vom geplanten Abreisedatum aus. Prüfen Sie daher jedes Zielland.
 - Kinderreisepässe verfallen schneller als die der Eltern – **überprüfen Sie jeden Reisepass in Ihrer Gruppe einzeln** vor der Buchung, nicht nur Ihren.
 - Die praktische Verlängerungsschwelle ist **12 Monate verbleibende Gültigkeit**, nicht das Verfallsdatum selbst.
+
+![Ein einzelner Premium-Reisepass, aufrecht auf einem königsblau Hintergrund, cremefarben Umschlag mit geprägte Globus und goldene Seitenkanten](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
 Sieben Monate Gültigkeit auf Ihrem Reisepass klingen reichlich. Sie buchen die Flüge, überprüfen die Gepäckbestimmungen, suchen nach Hotels. Dann kommen Sie zum Check-in-Schalter für Ihren Flug nach Bangkok an und der Agent zögert. [Thailand verlangt](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements), dass Ihr Reisepass am Tag Ihrer Ankunft mindestens 6 Monate gültig ist. Ihnen fehlen zwei Wochen. Sie steigen nicht ein.
 

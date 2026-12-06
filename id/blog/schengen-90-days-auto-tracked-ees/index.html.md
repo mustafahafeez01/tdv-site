@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/id/blog/schengen-90-days-auto-tracked-ee
 
 ---
 
-![Paspor berwarna krem terbuka pada halaman kosong dengan lengkungan tipis berwarna emas berisi titik-titik kecil melengkung menyerupai hari yang dihitung, dengan latar belakang biru laut](https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/cover.jpg)
+**EES menggantikan pemberian cap paspor rutin untuk kunjungan singkat yang tercakup.** Sejak 10 April 2026, sistem mencatat kedatangan, keberangkatan, dan foto wajah. Pelancong bebas visa berusia 12 tahun ke atas juga menyerahkan empat sidik jari.
 
 ## Poin Penting
 
-- **EES menggantikan pemberian cap paspor rutin untuk kunjungan singkat yang tercakup.** Sejak 10 April 2026, sistem mencatat kedatangan, keberangkatan, dan foto wajah. Pelancong bebas visa berusia 12 tahun ke atas juga menyerahkan empat sidik jari.
 - **EES dapat mendeteksi pelampauan masa tinggal.** Akibatnya bergantung pada negara dan keadaan, dan bisa berupa sanksi atau larangan masuk.
 - **Pemeriksaan EES memakai riwayat kunjungan yang tercatat.** Anda bisa memasukkan tanggal perjalanan mendatang. Simpan tanggal perjalanan sendiri jika ada data yang belum lengkap.
 - **Kalkulator resmi kunjungan singkat** menyediakan mode pemeriksaan dan perencanaan. Masukkan sendiri tanggal Anda. Jika visa mengizinkan kurang dari 90 hari, ikuti durasi yang tercantum pada visa.
 - Keluarga harus mengelola **jendela terpisah untuk setiap anggota**. Di sinilah pelacakan batas hari dalam sebuah aplikasi benar-benar berguna.
+
+![Paspor berwarna krem terbuka pada halaman kosong dengan lengkungan tipis berwarna emas berisi titik-titik kecil melengkung menyerupai hari yang dihitung, dengan latar belakang biru laut](https://traveldocumentvault.com/blog/schengen-90-days-auto-tracked-ees/cover.jpg)
 
 Sejak 10 April 2026, Sistem Masuk/Keluar Uni Eropa (EES) [beroperasi penuh](https://home-affairs.ec.europa.eu/news/entryexit-system-will-become-fully-operational-10-april-2026-2026-03-30_en) di perbatasan luar Schengen. Bagi pelancong yang tercakup, catatan digital menggantikan cap paspor rutin.
 

@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/de/blog/schengen-passport-rules-family-t
 
 ---
 
-![Ein cremefarbener Reisepass für Erwachsene neben einem deutlich kleineren Kinderreisepass, verbunden durch eine dünne goldene Linie, auf dunkelblauem Hintergrund](https://traveldocumentvault.com/blog/schengen-passport-rules-family-trips/cover.jpg)
+Diese Regeln gelten für Kurzaufenthalte von Reisenden aus Nicht-EU-Ländern, etwa für britische Familien im Urlaub. Schengen verlangt in der Regel **3 Monate Gültigkeit über die Ausreise hinaus**, plus einen Reisepass, der in den letzten 10 Jahren ausgestellt wurde – es ist nicht die "6-Monats-Regel".
 
 ## Wichtigste Erkenntnisse
 
-- Diese Regeln gelten für Kurzaufenthalte von Reisenden aus Nicht-EU-Ländern, etwa für britische Familien im Urlaub. Schengen verlangt in der Regel **3 Monate Gültigkeit über die Ausreise hinaus**, plus einen Reisepass, der in den letzten 10 Jahren ausgestellt wurde – es ist nicht die "6-Monats-Regel".
 - **Britische Kinderreisepässe verfallen nach 5 Jahren**, daher fallen die Reisepässe einer Familie auseinander und das früheste Verfallsdatum entscheidet über die Reise.
 - Vorher Oktober 2018 **britische Reisepässe mit Bonusmonate** können die 10-Jahres-Ausstellungsprüfung nicht bestehen, auch wenn das Büchlein noch gültig aussieht.
 - Airlines prüfen Reisepässe beim Check-in in der Regel anhand der **IATA-Timatic-Datenbank**. Ein nicht ausreichender Pass kann die ganze Familie am Weiterreisen hindern.
 - **Überprüfen Sie jeden Reisepass am Tag der Buchung**, nicht in der Woche des Fluges. Fünf Minuten zum Zeitpunkt der Buchung ist die ganze Lösung.
+
+![Ein cremefarbener Reisepass für Erwachsene neben einem deutlich kleineren Kinderreisepass, verbunden durch eine dünne goldene Linie, auf dunkelblauem Hintergrund](https://traveldocumentvault.com/blog/schengen-passport-rules-family-trips/cover.jpg)
 
 Eine Familienreise nach Europa bucht man normalerweise auf die gleiche Weise: Man prüft seinen eigenen Reisepass, sieht viele Jahre Gültigkeit übrig und bestätigt die Buchung. Der Haken kommt Wochen später, wenn jemand endlich den Schrank öffnet und feststellt, dass ein britischer Kinderreisepass – mit kürzerer Gültigkeit als ein britischer Erwachsenenreisepass – früher als erwartet abläuft. Keine Behörde sendet Eltern einen Warnbrief über diesen Sachverhalt. Der Schalter beim Check-in liefert die Nachricht stattdessen.
 

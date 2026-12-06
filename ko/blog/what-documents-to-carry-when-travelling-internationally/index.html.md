@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/ko/blog/what-documents-to-carry-when-tra
 
 ---
 
-![royal navy 배경에 크림색 여행 서류 더미에 금색 가장자리가 있는 접힌 크림색 편지를 올려놓는 손](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
+대부분의 여행자들은 미성년자 여행 **동의서**, 백신 접종 증명서, 숙박 확인증, 귀국 증명서 등 이민청에서 확인하는 보조 서류를 깜빡합니다.
 
 ## 핵심 요점
 
-- 대부분의 여행자들은 미성년자 여행 **동의서**, 백신 접종 증명서, 숙박 확인증, 귀국 증명서 등 이민청에서 확인하는 보조 서류를 깜빡합니다.
 - 원본을 휴대하세요: 여권, 비자, 탑승권, 동의서. 디지털 백업은 휴대폰에 암호화되고 오프라인으로 별도 보관하세요.
 - 여행 보험 증권 번호, 발급사 전화번호, 보장 세부사항은 물리적 형태와 인터넷 없이 접근 가능한 오프라인 디지털 백업 모두에 포함되어야 합니다.
 - 많은 국가에서 한 부모와 여행하는 미성년자를 위한 **동의서**를 요구합니다. 이것 없이는 탑승이 거부될 위험이 있습니다.
 - 물리적 서류와 별도로 보관된 오프라인 디지털 사본은 해외에서 가방을 잃어버리거나 도난당한 경우 최고의 보호입니다.
+
+![royal navy 배경에 크림색 여행 서류 더미에 금색 가장자리가 있는 접힌 크림색 편지를 올려놓는 손](https://traveldocumentvault.com/blog/what-documents-to-carry-when-travelling-internationally/cover.jpg)
 
 여행자들은 동의서, 백신 접종 증명서, 숙박 확인증, 귀국 증명서를 깜빡한 사실을 공항에 도착해야만 알게 됩니다. 이러한 서류들은 여권보다 덜 중요해 보이지만 사실 똑같이 중요합니다.
 

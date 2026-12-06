@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/fr/blog/how-long-is-passport-valid-for-t
 
 ---
 
-![Un seul passeport haut de gamme debout sur un fond bleu marine royale, couverture crème avec un globe embossé et des bords de page dorés](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
+**De nombreux passeports pour adultes sont valables jusqu'à 10 ans** à compter de la date de délivrance. Les passeports pour enfants expirent généralement après 5 ans.
 
 ## Points clés
 
-- **De nombreux passeports pour adultes sont valables jusqu'à 10 ans** à compter de la date de délivrance. Les passeports pour enfants expirent généralement après 5 ans.
 - Votre passeport n'a pas besoin d'être expiré pour poser problème. **L'embarquement ou l'entrée peut vous être refusé** si sa validité restante ne satisfait pas aux exigences de la destination.
 - Les destinations populaires comme la Thaïlande, le Vietnam et l'Indonésie exigent généralement **au moins 6 mois de validité le jour de l'arrivée** pour les titulaires d'un passeport britannique. Les pays Schengen comptent à partir du départ prévu : vérifiez chaque destination.
 - Les passeports des enfants expirent plus rapidement que ceux des parents — **vérifiez chaque passeport de votre groupe individuellement** avant de réserver, pas seulement le vôtre.
 - Le seuil de renouvellement pratique est **12 mois de validité restante**, pas la date d'expiration elle-même.
+
+![Un seul passeport haut de gamme debout sur un fond bleu marine royale, couverture crème avec un globe embossé et des bords de page dorés](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
 Sept mois restant sur votre passeport, cela semble beaucoup. Vous réservez les vols, vérifiez l'allocation de bagages, commencez à regarder les hôtels. Puis vous arrivez au guichet d'enregistrement de votre vol vers Bangkok et l'agent fait une pause. [La Thaïlande exige](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) que votre passeport soit valable au moins 6 mois le jour de votre arrivée. Vous êtes deux semaines en retard. Vous ne montez pas à bord.
 

@@ -6,15 +6,16 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/travel-expired-passport-uk/
 
 ---
 
-![一本奶油色护照平放在深蓝色背景上，已准备好在旅行前进行检查](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
+**绝对规则：**不能持过期护照进行国际旅行。航空公司和边境管制将拒绝您。
 
 ## 关键要点
 
-- **绝对规则：**不能持过期护照进行国际旅行。航空公司和边境管制将拒绝您。
 - **国内例外：**英国往返爱尔兰可能接受替代身份证件；请提前与您的航空公司联系。
 - **应急更新：**女王陛下护照办公室提供仅限成人更新的"1 Day Premium"服务：最早预约时间为申请后2天，预约后4小时即可取护照。当前费用请查看gov.uk。
 - **旅行保险：**如果您在没有有效证件的情况下出行，保险公司往往会拒赔，请查看您的保单条款。
 - **如果在国外：**与最近的英国大使馆或领事馆联系获取应急旅行证件。
+
+![一本奶油色护照平放在深蓝色背景上，已准备好在旅行前进行检查](https://traveldocumentvault.com/blog/travel-expired-passport-uk/cover.jpg)
 
 在返程日期之前到期的护照会不会造成问题，完全取决于此行前往何处。有些国家只要求入境当天仍然有效。也有不少国家要求在此之外再有三个月或六个月的有效期。
 
