@@ -16,6 +16,8 @@ Grønt betyder, at tilknyttede dokumenter består de tjek, du har angivet for di
 
 Hvert familiemedlem får sin egen beredskapsstatus baseret på dokumentudløbsdatoer og rejsekontekst.
 
+![Rejseoplysninger med en gul advarsel om et pas.](https://traveldocumentvault.com/assets/images/story/device/da/trip-readiness-example-360.webp) **Eksempel på en rejse.** Tjek udløbsdatoen på det pas, der er markeret i advarslen.
+
 ### Medlemmer kort
 
 Se status for hvert familiemedlem på et blik og tryk for at gennemse deres dokumenter – Ved hvems pas der udløber først.

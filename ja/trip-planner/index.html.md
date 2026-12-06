@@ -16,6 +16,8 @@ Source: https://traveldocumentvault.com/ja/trip-planner/
 
 各家族メンバーの準備完了状況は、証明書の有効期限と旅行内容に基づいて表示されます。
 
+![パスポートに関する黄色の警告が表示された旅行詳細画面。](https://traveldocumentvault.com/assets/images/story/device/ja/trip-readiness-example-360.webp) **旅行の例** 警告が表示されたパスポートの有効期限を確認してください。
+
 ### メンバーチップ
 
 各家族メンバーの状況を一目で確認でき、メンバーをタップして証明書を確認します。誰のパスポートが最初に期限切れになるかわかります。

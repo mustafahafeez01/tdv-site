@@ -16,6 +16,8 @@ Verde significa que los documentos vinculados pasan las comprobaciones que confi
 
 Cada miembro de la familia obtiene su propio estado de preparación basado en fechas de vencimiento de documentos y contexto del viaje.
 
+![Detalles del viaje con un aviso en ámbar sobre un pasaporte.](https://traveldocumentvault.com/assets/images/story/device/es/trip-readiness-example-360.webp) **Ejemplo de viaje.** Comprueba la fecha de caducidad del pasaporte que aparece en el aviso.
+
 ### Fichas de Miembros
 
 Ve el estado de cada miembro de la familia de un vistazo y toca para revisar sus documentos —sabe cuyo pasaporte vence primero.

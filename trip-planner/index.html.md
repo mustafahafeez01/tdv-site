@@ -16,6 +16,8 @@ Green means linked documents pass the checks you set for your saved trip dates. 
 
 Each family member gets their own readiness status based on document expiry dates and trip context.
 
+![Trip details with an amber passport warning.](https://traveldocumentvault.com/assets/images/story/device/en/trip-readiness-example-360.webp) **Sample trip.** Check the expiry date of the passport flagged in the warning.
+
 ### Member Chips
 
 See every family member's status at a glance and tap to review their documents - know whose passport expires first.

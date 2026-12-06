@@ -16,6 +16,8 @@ Il verde indica che i documenti collegati superano i controlli impostati per le 
 
 Ogni membro della famiglia ha il proprio status di disponibilità basato sulle date di scadenza dei documenti e il contesto del viaggio.
 
+![Dettagli del viaggio con un avviso in giallo relativo a un passaporto.](https://traveldocumentvault.com/assets/images/story/device/it/trip-readiness-example-360.webp) **Esempio di viaggio.** Controlla la data di scadenza del passaporto indicato nell’avviso.
+
 ### Chip dei Membri
 
 Vedi lo stato di ogni membro della famiglia a colpo d'occhio e tocca un membro per controllare i suoi documenti, così sai di chi scade per primo il passaporto.

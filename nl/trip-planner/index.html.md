@@ -16,6 +16,8 @@ Groen betekent dat gekoppelde documenten slagen voor de controles die u instelt 
 
 Elk gezinslid krijgt zijn eigen bereïdheidsstatus op basis van vervaldatums van documenten en reiscontext.
 
+![Reisdetails met een oranje waarschuwing over een paspoort.](https://traveldocumentvault.com/assets/images/story/device/nl/trip-readiness-example-360.webp) **Voorbeeldreis.** Controleer de vervaldatum van het paspoort dat in de waarschuwing staat.
+
 ### Lidtoken
 
 Zie de status van elk gezinslid in één oogopslag en tik om hun documenten te controleren – weet wiens paspoort het eerst verloopt.

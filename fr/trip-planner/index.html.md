@@ -16,6 +16,8 @@ Le vert signifie que les documents associés passent les vérifications que vous
 
 Chaque membre de la famille reçoit son propre statut de disponibilité basé sur les dates d'expiration des documents et le contexte du voyage.
 
+![Détails du voyage avec une alerte orange concernant un passeport.](https://traveldocumentvault.com/assets/images/story/device/fr/trip-readiness-example-360.webp) **Exemple de voyage.** Vérifiez la date d’expiration du passeport signalé dans l’alerte.
+
 ### Puces des membres
 
 Consultez le statut de chaque membre de la famille d'un seul coup d'œil et appuyez pour examiner leurs documents — découvrez dont le passeport expire en premier.

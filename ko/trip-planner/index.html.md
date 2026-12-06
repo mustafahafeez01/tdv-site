@@ -16,6 +16,8 @@ Source: https://traveldocumentvault.com/ko/trip-planner/
 
 각 가족 구성원은 문서 만료일과 여행 맥락을 기반으로 자신의 준비 상태를 얻습니다.
 
+![여권 관련 노란색 경고가 표시된 여행 상세 화면.](https://traveldocumentvault.com/assets/images/story/device/ko/trip-readiness-example-360.webp) **여행 예시.** 경고에 표시된 여권의 만료일을 확인하세요.
+
 ### 가족 구성원 칩
 
 한눈에 각 가족 구성원의 상태를 확인하고 구성원을 탭하여 자신의 서류를 검토하세요. 누구의 여권이 먼저 만료되는지 알아보세요.

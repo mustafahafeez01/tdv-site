@@ -16,6 +16,8 @@ Source: https://traveldocumentvault.com/zh-Hans/trip-planner/
 
 每位家庭成员都会根据文件到期日期和旅行背景获得自己的准备状态。
 
+![行程详情页面中显示黄色的护照提醒。](https://traveldocumentvault.com/assets/images/story/device/zh-Hans/trip-readiness-example-360.webp) **行程示例** 请查看提醒中标出的护照的到期日期。
+
 ### 成员卡片
 
 一眼看清每位家庭成员的状态并轻点查看其文件——知道谁的护照先到期。

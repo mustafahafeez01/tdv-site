@@ -16,6 +16,8 @@ Grönt betyder att länkade dokument klarar de kontroller du ställt in för din
 
 Varje familjemedlem får sin egen beredskapsstat baserad på utgångsdatum för dokument och resekontekt.
 
+![Resedetaljer med en gul varning om ett pass.](https://traveldocumentvault.com/assets/images/story/device/sv/trip-readiness-example-360.webp) **Exempelresa.** Kontrollera utgångsdatumet för passet som anges i varningen.
+
 ### Medlemmarkupbrickor
 
 Se statusen för varje familjemedlem på en blick och tryck för att granska deras dokument – Vet vems pass som upphör först.

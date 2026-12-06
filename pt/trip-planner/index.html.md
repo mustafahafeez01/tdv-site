@@ -16,6 +16,8 @@ Verde significa que os documentos associados passam as verificações que defini
 
 Cada membro da família recebe o seu próprio status de prontidão baseado nas datas de expiração dos documentos e contexto da viagem.
 
+![Detalhes da viagem com um alerta em amarelo sobre um passaporte.](https://traveldocumentvault.com/assets/images/story/device/pt/trip-readiness-example-360.webp) **Exemplo de viagem.** Confira a data de validade do passaporte indicado no alerta.
+
 ### Fichas de Membros
 
 Veja o status de cada membro da família num relance e toque para rever os seus documentos — saiba cujo passaporte expira primeiro.

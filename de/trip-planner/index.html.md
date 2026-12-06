@@ -16,6 +16,8 @@ Grün bedeutet, dass verknüpfte Dokumente die von Ihnen eingerichteten Prüfung
 
 Jedes Familienmitglied erhält seinen eigenen Bereitschaftsstatus basierend auf Ablaufdaten der Dokumente und Reisekontext.
 
+![Reisedetails mit einem gelben Hinweis zu einem Reisepass.](https://traveldocumentvault.com/assets/images/story/device/de/trip-readiness-example-360.webp) **Beispielreise.** Prüfen Sie das Ablaufdatum des im Hinweis genannten Reisepasses.
+
 ### Mitglieder-Chips
 
 Sehen Sie den Status jedes Familienmitglieds auf einen Blick und tippen, um ihre Dokumente zu prüfen – wissen Sie, wessen Pass zuerst abläuft.

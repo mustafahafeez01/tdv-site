@@ -16,6 +16,8 @@ Hijau berarti dokumen yang ditautkan lolos pemeriksaan yang Anda tetapkan untuk 
 
 Setiap anggota keluarga mendapatkan status kesiapannya sendiri berdasarkan tanggal kedaluwarsa dokumen dan konteks perjalanan.
 
+![Detail perjalanan dengan peringatan kuning tentang paspor.](https://traveldocumentvault.com/assets/images/story/device/id/trip-readiness-example-360.webp) **Contoh perjalanan.** Periksa tanggal kedaluwarsa paspor yang ditandai dalam peringatan.
+
 ### Chip Anggota
 
 Lihat status setiap anggota keluarga sekilas dan ketuk untuk memeriksa dokumennya, ketahui paspor siapa yang kedaluwarsa terlebih dahulu.
