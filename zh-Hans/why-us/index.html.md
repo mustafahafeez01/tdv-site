@@ -25,7 +25,7 @@ Source: https://traveldocumentvault.com/zh-Hans/why-us/
 
 [Mustafa Hafeez](https://mustafahafeez.com/)
 
-我是 Mustafa，在 Visokio 做软件开发，我做了 Travel Document Vault，方便家里整理旅行证件。
+我是 Mustafa，一名资深开发者。我为自己的家人开发了 Travel Document Vault，方便我们整理旅行证件。我希望它也能让世界各地的家庭在出门旅行时少操一点心。
 
 > “每次全家出行，都要在相册、邮箱和网盘里翻箱倒柜。我做这个应用，就是为了下一次不再这样。”
 

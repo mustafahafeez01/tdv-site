@@ -25,7 +25,7 @@ Créée par quelqu’un qui en avait besoin pour sa propre famille. Pas d’inve
 
 [Mustafa Hafeez](https://mustafahafeez.com/)
 
-Je m’appelle Mustafa, je suis développeur chez Visokio et j’ai créé Travel Document Vault pour aider ma famille à organiser nos documents de voyage.
+Je m’appelle Mustafa et je suis développeur senior. J’ai créé Travel Document Vault pour ma famille, pour qu’on puisse garder nos documents de voyage en ordre. J’espère que l’application aidera aussi des familles du monde entier à voyager un peu plus sereinement.
 
 > « Chaque voyage en famille tournait à la chasse au trésor entre Photos, les e-mails et Drive. J’ai créé cette application pour que le prochain voyage se passe autrement. »
 

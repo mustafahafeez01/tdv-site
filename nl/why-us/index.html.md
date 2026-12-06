@@ -25,7 +25,7 @@ Gemaakt door iemand die dit voor zijn eigen gezin nodig had. Geen durfkapitaal, 
 
 [Mustafa Hafeez](https://mustafahafeez.com/)
 
-Ik ben Mustafa, softwareontwikkelaar bij Visokio, en ik heb Travel Document Vault gemaakt om mijn gezin te helpen onze reisdocumenten op orde te houden.
+Ik ben Mustafa, senior developer. Ik heb Travel Document Vault voor mijn eigen gezin gemaakt, zodat we onze reisdocumenten op orde kunnen houden. Ik hoop dat de app ook gezinnen over de hele wereld helpt om met wat minder zorgen op reis te gaan.
 
 > "Elke gezinsreis werd een speurtocht door Foto's, e-mail en Drive. Ik heb dit gemaakt zodat dat bij de volgende reis niet meer zo zou zijn."
 

@@ -25,7 +25,7 @@ Source: https://traveldocumentvault.com/ja/why-us/
 
 [Mustafa Hafeez](https://mustafahafeez.com/)
 
-Visokioでソフトウェア開発をしているMustafaです。家族で渡航書類を整理しやすくするためにTravel Document Vaultを作りました。
+シニア開発者のMustafaです。家族の渡航書類を整理するために、Travel Document Vaultを作りました。世界中のご家族が少しでも安心して旅に出られるよう、このアプリが役に立てばうれしいです。
 
 > 「家族旅行のたびに、写真アプリ、メール、Driveを宝探しのように探し回っていました。次の旅行ではそうならないように、これを作りました。」
 

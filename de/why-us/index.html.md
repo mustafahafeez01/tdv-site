@@ -25,7 +25,7 @@ Entwickelt von jemandem, der das für seine eigene Familie brauchte. Keine Inves
 
 [Mustafa Hafeez](https://mustafahafeez.com/)
 
-Ich bin Mustafa, Softwareentwickler bei Visokio, und habe Travel Document Vault entwickelt, damit wir in meiner Familie unsere Reisedokumente besser organisieren können.
+Ich bin Mustafa und arbeite als Senior-Entwickler. Ich habe Travel Document Vault für meine eigene Familie entwickelt, damit wir unsere Reisedokumente im Griff haben. Ich hoffe, dass die App auch Familien auf der ganzen Welt hilft, etwas unbeschwerter zu reisen.
 
 > „Jede Familienreise wurde zur Schnitzeljagd durch Fotos, E-Mails und Drive. Ich habe die App gebaut, damit es bei der nächsten Reise anders läuft.“
 

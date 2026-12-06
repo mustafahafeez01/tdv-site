@@ -25,7 +25,7 @@ Built by a person who needed this for his own family. No VCs, no shareholders, n
 
 [Mustafa Hafeez](https://mustafahafeez.com/)
 
-I’m Mustafa, a software developer at Visokio, and I built Travel Document Vault to help my family keep our travel documents organised.
+I'm Mustafa, a senior developer. I built Travel Document Vault for my own family, to keep our travel documents organised, and I hope it helps families around the world travel with a little less worry.
 
 > "Every family trip turned into a scavenger hunt across Photos, email, and Drive. I built this so the next trip wouldn't."
 

@@ -25,7 +25,7 @@ Bygget af en, der selv havde brug for det til sin familie. Ingen investorer, ing
 
 [Mustafa Hafeez](https://mustafahafeez.com/)
 
-Jeg hedder Mustafa og arbejder som softwareudvikler hos Visokio, og jeg byggede Travel Document Vault for at hjælpe min familie med at holde styr på vores rejsedokumenter.
+Jeg hedder Mustafa og er seniorudvikler. Jeg lavede Travel Document Vault til min egen familie, så vi kunne holde styr på vores rejsedokumenter. Jeg håber, at det også kan hjælpe familier verden over med at rejse med lidt færre bekymringer.
 
 > »Hver familietur endte i en skattejagt på tværs af Fotos, e-mail og Drive. Jeg byggede det her, så den næste tur ikke gjorde.«
 

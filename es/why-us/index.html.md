@@ -25,7 +25,7 @@ Creada por alguien que la necesitaba para su propia familia. Sin fondos de capit
 
 [Mustafa Hafeez](https://mustafahafeez.com/)
 
-Soy Mustafa, desarrollador de software en Visokio, y creé Travel Document Vault para ayudar a mi familia a tener nuestros documentos de viaje en orden.
+Soy Mustafa, desarrollador sénior. Creé Travel Document Vault para mi propia familia, para tener en orden nuestros documentos de viaje. Espero que también ayude a familias de todo el mundo a viajar con un poco menos de preocupación.
 
 > «Cada viaje en familia se convertía en una búsqueda del tesoro entre Fotos, el correo y Drive. La creé para que el siguiente viaje no fuera igual.»
 

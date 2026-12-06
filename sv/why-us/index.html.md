@@ -25,7 +25,7 @@ Byggd av någon som behövde den för sin egen familj. Inga riskkapitalister, in
 
 [Mustafa Hafeez](https://mustafahafeez.com/)
 
-Jag heter Mustafa och jobbar som mjukvaruutvecklare på Visokio, och jag skapade Travel Document Vault för att hjälpa min familj att hålla ordning på våra resehandlingar.
+Jag heter Mustafa och är senior utvecklare. Jag skapade Travel Document Vault för min egen familj så att vi kan hålla ordning på våra resehandlingar. Jag hoppas att appen också kan hjälpa familjer runt om i världen att resa med lite mindre oro.
 
 > ”Varje familjeresa blev en skattjakt genom Bilder, e-post och Drive. Jag byggde det här för att nästa resa inte skulle bli det.”
 

@@ -25,7 +25,7 @@ Source: https://traveldocumentvault.com/ar/why-us/
 
 [Mustafa Hafeez](https://mustafahafeez.com/)
 
-أنا مصطفى، مطوّر برمجيات في Visokio، وقد أنشأت Travel Document Vault لمساعدة عائلتي على تنظيم وثائق سفرنا.
+أنا مصطفى، مطوّر برمجيات أول. أنشأت Travel Document Vault لعائلتي حتى نرتّب وثائق سفرنا، وأتمنى أن يساعد عائلات حول العالم على السفر بقلق أقل.
 
 > «تحوّلت كل رحلة عائلية إلى رحلة بحث بين الصور والبريد وDrive. أنشأت هذا التطبيق كي لا تكون الرحلة القادمة كذلك.»
 
