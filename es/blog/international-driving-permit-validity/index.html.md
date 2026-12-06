@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/international-driving-permit-val
 
 ---
 
+El permiso internacional de conducir es **una traducción del carné que ya tienes**, así que llevas los dos. Entregar solo el permiso no demuestra nada.
+
 ## Conclusiones Principales
 
-- El permiso internacional de conducir es **una traducción del carné que ya tienes**, así que llevas los dos. Entregar solo el permiso no demuestra nada.
 - Existen tres tipos, de tres tratados distintos. Un **permiso de Ginebra de 1949 dura un año**. Un **permiso de Viena de 1968 puede durar hasta tres**.
 - El permiso de Viena queda **limitado por tu carné de conducir**. Si el carné caduca antes, el permiso deja de servir en esa fecha, sea cual sea la que aparezca impresa en él.
 - Cada país ratificó tratados distintos, así que **un permiso aceptado en un país puede ser rechazado en el siguiente**.

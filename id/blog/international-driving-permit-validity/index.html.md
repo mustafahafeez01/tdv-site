@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/international-driving-permit-val
 
 ---
 
+IDP adalah **terjemahan resmi dari SIM yang sudah Anda miliki**, jadi Anda membawa keduanya. Menyerahkan izin ini saja tidak membuktikan apa pun.
+
 ## Poin Penting
 
-- IDP adalah **terjemahan resmi dari SIM yang sudah Anda miliki**, jadi Anda membawa keduanya. Menyerahkan izin ini saja tidak membuktikan apa pun.
 - Ada tiga jenis, dari tiga perjanjian. **Izin Konvensi Jenewa 1949 berlaku satu tahun**. **Izin Konvensi Wina 1968 berlaku hingga tiga tahun**.
 - Izin Wina **dibatasi oleh masa berlaku SIM Anda**. Jika SIM lebih dulu kedaluwarsa, izin tersebut berhenti berguna sejak tanggal itu, berapa pun tanggal yang tercetak di dokumennya.
 - Setiap negara meratifikasi konvensi yang berbeda-beda, sehingga **izin yang diterima di satu negara bisa ditolak di negara berikutnya**.

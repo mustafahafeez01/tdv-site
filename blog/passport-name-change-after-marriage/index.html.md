@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/passport-name-change-after-marriage
 
 ---
 
+**Marrying alone changes nothing.** You need a new passport only if you start using a different name.
+
 ## Key Takeaways
 
-- **Marrying alone changes nothing.** You need a new passport only if you start using a different name.
 - The name on your passport must match the name on your bookings, so the passport follows whichever name you travel in.
 - After the ceremony, send your **marriage or civil partnership certificate** with the application.
 - Applying before the ceremony gets you a **post-dated passport**, cancels your old one, and can complicate visas.

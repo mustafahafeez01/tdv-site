@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/travelling-with-two-passports/
 
 ---
 
+**Plan each leg separately.** Write down what each traveller needs for the outward journey and the return.
+
 ## Key Takeaways
 
-- **Plan each leg separately.** Write down what each traveller needs for the outward journey and the return.
 - **Check the country's own guidance.** US, UK and Canadian rules have different conditions and exceptions.
 - Keep both physical passports accessible and ask the airline how to record the documents for your itinerary.
 

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/passport-name-change-after-marri
 
 ---
 
+**Menikah saja tidak mengubah apa pun.** Anda memerlukan paspor baru hanya jika mulai memakai nama yang berbeda.
+
 ## Poin Penting
 
-- **Menikah saja tidak mengubah apa pun.** Anda memerlukan paspor baru hanya jika mulai memakai nama yang berbeda.
 - Nama di paspor harus sama dengan nama di pemesanan Anda, jadi paspor mengikuti nama mana pun yang Anda pakai untuk bepergian.
 - Setelah upacara, kirim **akta nikah atau akta kemitraan sipil** bersama permohonan.
 - Mengajukan sebelum upacara menghasilkan **paspor post-dated**, membatalkan paspor lama, dan bisa merumitkan urusan visa.

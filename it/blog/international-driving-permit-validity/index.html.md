@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/international-driving-permit-val
 
 ---
 
+Un IDP è **la traduzione della patente che hai già**, quindi porti con te tutte e due. Mostrare solo il permesso non dimostra nulla.
+
 ## Punti Chiave
 
-- Un IDP è **la traduzione della patente che hai già**, quindi porti con te tutte e due. Mostrare solo il permesso non dimostra nulla.
 - Ci sono tre tipi, nati da tre trattati diversi. Un **permesso della Convenzione di Ginevra del 1949 dura un anno**. Un **permesso della Convenzione di Vienna del 1968 arriva fino a tre**.
 - Il permesso di Vienna **dipende dalla tua patente di guida**. Se la patente scade prima, da quel giorno il permesso non serve più, qualunque data ci sia stampata sopra.
 - Ogni paese ha aderito a convenzioni diverse, quindi **un permesso accettato in un paese può essere rifiutato in quello dopo**.

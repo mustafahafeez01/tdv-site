@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/id/blog/travelling-with-two-passports/
 
 ---
 
+**Rencanakan setiap tahap secara terpisah.** Catat kebutuhan setiap pelancong untuk perjalanan pergi dan pulang.
+
 ## Poin penting
 
-- **Rencanakan setiap tahap secara terpisah.** Catat kebutuhan setiap pelancong untuk perjalanan pergi dan pulang.
 - **Periksa panduan resmi masing-masing negara.** Aturan AS, Britania Raya, dan Kanada memiliki syarat serta pengecualian yang berbeda.
 - Simpan kedua paspor asli di tempat yang mudah dijangkau dan tanyakan kepada maskapai cara mencatat dokumen untuk rute Anda.
 

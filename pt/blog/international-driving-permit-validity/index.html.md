@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/pt/blog/international-driving-permit-val
 
 ---
 
+Uma Carta de Condução Internacional é **uma tradução da carta que já tem**, por isso leva as duas consigo. Entregar apenas a carta internacional não prova nada.
+
 ## Pontos-Chave
 
-- Uma Carta de Condução Internacional é **uma tradução da carta que já tem**, por isso leva as duas consigo. Entregar apenas a carta internacional não prova nada.
 - Existem três tipos, resultantes de três convenções. Uma **carta de Genebra de 1949 dura um ano**. Uma **carta de Viena de 1968 dura até três**.
 - A carta de Viena está **limitada pela sua carta de condução nacional**. Se esta caducar primeiro, a carta internacional deixa de ser útil nessa data, seja qual for a data impressa nela.
 - Os países ratificaram convenções diferentes, por isso **uma carta aceite num país pode ser recusada no seguinte**.

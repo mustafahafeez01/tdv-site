@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/travelling-with-two-passports/
 
 ---
 
+**Planen Sie jede Etappe einzeln.** Notieren Sie, was jede reisende Person für Hin- und Rückreise benötigt.
+
 ## Das Wichtigste
 
-- **Planen Sie jede Etappe einzeln.** Notieren Sie, was jede reisende Person für Hin- und Rückreise benötigt.
 - **Prüfen Sie die offiziellen Hinweise des jeweiligen Landes.** Für die USA, Großbritannien und Kanada gelten unterschiedliche Bedingungen und Ausnahmen.
 - Halten Sie beide physischen Reisepässe griffbereit und fragen Sie die Fluggesellschaft, wie Sie die Dokumente für Ihre Reiseroute angeben sollen.
 

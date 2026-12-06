@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/international-driving-permit-val
 
 ---
 
+Et internationalt kørekort er **en oversættelse af det kørekort, du allerede har**, så du medbringer begge dele. At aflevere kun kortet beviser ingenting.
+
 ## Vigtigste punkter
 
-- Et internationalt kørekort er **en oversættelse af det kørekort, du allerede har**, så du medbringer begge dele. At aflevere kun kortet beviser ingenting.
 - Der findes tre typer, fra tre traktater. Et **Genève-kort fra 1949 gælder i ét år**. Et **Wien-kort fra 1968 gælder i op til tre**.
 - Wien-kortet er **begrænset af dit kørekort**. Udløber kørekortet først, stopper kortet med at være gyldigt på den dato – uanset hvad der står trykt på det.
 - Landene har ratificeret forskellige konventioner, så **et kort, der accepteres i ét land, kan blive afvist i det næste**.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/international-driving-permit-val
 
 ---
 
+Un PCI est **une traduction du permis que vous possédez déjà**, vous portez donc les deux. Remettre le permis international seul ne prouve rien.
+
 ## Points clés à retenir
 
-- Un PCI est **une traduction du permis que vous possédez déjà**, vous portez donc les deux. Remettre le permis international seul ne prouve rien.
 - Il existe trois types, issus de trois conventions. Un **permis de Genève de 1949 dure un an**. Un **permis de Vienne de 1968 va jusqu'à trois ans**.
 - Le permis de Vienne est **plafonné par votre permis de conduire**. Si celui-ci expire en premier, le PCI cesse d'être utile à cette date, quoi qu'il soit imprimé dessus.
 - Les pays ont ratifié des conventions différentes, donc **un permis accepté dans un pays peut être refusé dans le suivant**.

@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/travelling-with-two-passports/
 
 ---
 
+**Planera varje ressträcka för sig.** Skriv ned vad varje resenär behöver för utresan och hemresan.
+
 ## Det viktigaste
 
-- **Planera varje ressträcka för sig.** Skriv ned vad varje resenär behöver för utresan och hemresan.
 - **Läs landets egna anvisningar.** USA, Storbritannien och Kanada har olika villkor och undantag.
 - Ha båda de fysiska passen lätt tillgängliga och fråga flygbolaget hur handlingarna ska registreras för din resrutt.
 

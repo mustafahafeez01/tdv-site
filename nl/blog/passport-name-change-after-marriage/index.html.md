@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/passport-name-change-after-marri
 
 ---
 
+**Alleen trouwen verandert niets.** Je hebt pas een nieuw paspoort nodig als je een andere naam gaat gebruiken.
+
 ## Belangrijkste punten
 
-- **Alleen trouwen verandert niets.** Je hebt pas een nieuw paspoort nodig als je een andere naam gaat gebruiken.
 - De naam in je paspoort moet overeenkomen met de naam op je boekingen, dus het paspoort volgt de naam waarop je reist.
 - Stuur na de plechtigheid je **huwelijksakte of akte van geregistreerd partnerschap** mee met de aanvraag.
 - Aanvragen vóór de plechtigheid levert een **vooruitgedateerd paspoort** op, annuleert je oude paspoort en kan visa ingewikkelder maken.

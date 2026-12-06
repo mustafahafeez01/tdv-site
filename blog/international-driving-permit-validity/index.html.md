@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/blog/international-driving-permit-validi
 
 ---
 
+An IDP is **a translation of the licence you already hold**, so you carry both. Handing over the permit on its own proves nothing.
+
 ## Key Takeaways
 
-- An IDP is **a translation of the licence you already hold**, so you carry both. Handing over the permit on its own proves nothing.
 - There are three kinds, from three treaties. A **1949 Geneva permit lasts one year**. A **1968 Vienna permit runs up to three**.
 - The Vienna permit is **capped by your driving licence**. If the licence expires first, the permit stops being useful on that date, whatever is printed on it.
 - Countries ratified different conventions, so **a permit accepted in one country can be refused in the next**.

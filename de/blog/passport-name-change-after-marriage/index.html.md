@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/passport-name-change-after-marri
 
 ---
 
+**Heiraten allein ändert nichts.** Einen neuen Reisepass brauchen Sie nur, wenn Sie künftig einen anderen Namen verwenden.
+
 ## Wichtigste Erkenntnisse
 
-- **Heiraten allein ändert nichts.** Einen neuen Reisepass brauchen Sie nur, wenn Sie künftig einen anderen Namen verwenden.
 - Der Name im Reisepass muss mit dem Namen in Ihren Buchungen übereinstimmen, der Pass richtet sich also nach dem Namen, unter dem Sie reisen.
 - Nach der Trauung schicken Sie Ihre **Heiratsurkunde oder die Urkunde über die eingetragene Partnerschaft** mit dem Antrag.
 - Beantragen Sie vor der Trauung, erhalten Sie einen **vordatierten Reisepass**, Ihr alter wird entwertet, und bei Visa kann es kompliziert werden.

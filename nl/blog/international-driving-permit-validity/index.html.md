@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/international-driving-permit-val
 
 ---
 
+Een internationaal rijbewijs is **een vertaling van het rijbewijs dat je al hebt**, dus je draagt beide bij je. Alleen het internationale rijbewijs tonen bewijst niets.
+
 ## Belangrijkste punten
 
-- Een internationaal rijbewijs is **een vertaling van het rijbewijs dat je al hebt**, dus je draagt beide bij je. Alleen het internationale rijbewijs tonen bewijst niets.
 - Er bestaan drie soorten, uit drie verdragen. Een **rijbewijs onder het Verdrag van Genève (1949) is een jaar geldig**. Een **rijbewijs onder het Verdrag van Wenen (1968) loopt tot drie jaar**.
 - Het Weense internationale rijbewijs wordt **begrensd door je eigen rijbewijs**. Verloopt dat eerder, dan stopt het internationale rijbewijs op die datum, wat er ook op gedrukt staat.
 - Landen hebben verschillende verdragen geratificeerd, dus **een rijbewijs dat in het ene land wordt geaccepteerd, kan in het volgende worden geweigerd**.

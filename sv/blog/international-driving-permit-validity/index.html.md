@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/international-driving-permit-val
 
 ---
 
+Ett internationellt körkort är **en översättning av körkortet du redan har**, så du bär båda. Att bara visa upp tillståndet bevisar ingenting.
+
 ## Viktiga punkter
 
-- Ett internationellt körkort är **en översättning av körkortet du redan har**, så du bär båda. Att bara visa upp tillståndet bevisar ingenting.
 - Det finns tre typer, från tre konventioner. Ett **tillstånd enligt 1949 års Genèvekonvention gäller i ett år**. Ett **tillstånd enligt 1968 års Wienkonvention gäller i upp till tre**.
 - Wienkonventionens tillstånd **begränsas av ditt körkort**. Går körkortet ut först slutar tillståndet att gälla samma dag, oavsett vilket datum som står tryckt på det.
 - Länder har ratificerat olika konventioner, så **ett tillstånd som godtas i ett land kan nekas i nästa**.

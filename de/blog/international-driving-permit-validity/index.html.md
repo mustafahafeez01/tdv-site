@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/de/blog/international-driving-permit-val
 
 ---
 
+Ein Internationaler Führerschein ist **eine Übersetzung des Führerscheins, den Sie bereits besitzen**, Sie führen also beide mit sich. Nur den Führerschein vorzuzeigen, beweist nichts.
+
 ## Wichtigste Erkenntnisse
 
-- Ein Internationaler Führerschein ist **eine Übersetzung des Führerscheins, den Sie bereits besitzen**, Sie führen also beide mit sich. Nur den Führerschein vorzuzeigen, beweist nichts.
 - Es gibt drei Arten aus drei Abkommen. Ein **Führerschein nach dem Genfer Abkommen von 1949 gilt ein Jahr**, ein **Führerschein nach dem Wiener Übereinkommen von 1968 bis zu drei**.
 - Der Wiener Führerschein ist **an Ihren Führerschein gebunden**. Läuft dieser zuerst ab, verliert der Internationale Führerschein an diesem Datum seine Gültigkeit, unabhängig vom aufgedruckten Datum.
 - Länder haben unterschiedliche Abkommen ratifiziert, daher kann **ein in einem Land akzeptierter Führerschein im nächsten abgelehnt werden**.

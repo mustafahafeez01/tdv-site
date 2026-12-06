@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/es/blog/passport-name-change-after-marri
 
 ---
 
+**Casarse, por sí solo, no cambia nada.** Solo necesitas un pasaporte nuevo si empiezas a usar otro nombre.
+
 ## Puntos clave
 
-- **Casarse, por sí solo, no cambia nada.** Solo necesitas un pasaporte nuevo si empiezas a usar otro nombre.
 - El nombre del pasaporte debe coincidir con el de tus reservas, así que el pasaporte sigue al nombre con el que viajas.
 - Después de la ceremonia, envía con la solicitud tu **certificado de matrimonio o de unión civil**.
 - Si solicitas antes de la ceremonia, recibes un **pasaporte con fecha posterior**, se cancela el anterior y los visados pueden complicarse.

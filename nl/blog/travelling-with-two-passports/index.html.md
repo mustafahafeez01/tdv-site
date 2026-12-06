@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/nl/blog/travelling-with-two-passports/
 
 ---
 
+**Plan elk deel van de reis apart.** Schrijf op wat iedere reiziger nodig heeft voor de heenreis en de terugreis.
+
 ## De belangrijkste punten
 
-- **Plan elk deel van de reis apart.** Schrijf op wat iedere reiziger nodig heeft voor de heenreis en de terugreis.
 - **Raadpleeg de informatie van het land zelf.** De regels van de VS, het VK en Canada hebben verschillende voorwaarden en uitzonderingen.
 - Houd beide fysieke paspoorten bij de hand en vraag de luchtvaartmaatschappij hoe je de documenten voor je reisroute moet registreren.
 

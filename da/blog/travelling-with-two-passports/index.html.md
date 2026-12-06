@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/travelling-with-two-passports/
 
 ---
 
+**Planlæg hver rejseetape for sig.** Skriv ned, hvad hver rejsende har brug for på udrejsen og hjemrejsen.
+
 ## Det vigtigste
 
-- **Planlæg hver rejseetape for sig.** Skriv ned, hvad hver rejsende har brug for på udrejsen og hjemrejsen.
 - **Læs landets egen vejledning.** USA, Storbritannien og Canada har forskellige betingelser og undtagelser.
 - Hav begge fysiske pas ved hånden, og spørg flyselskabet, hvordan dokumenterne skal registreres for din rejserute.
 

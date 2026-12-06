@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/sv/blog/passport-name-change-after-marri
 
 ---
 
+**Själva giftermålet ändrar ingenting.** Du behöver ett nytt pass först när du börjar använda ett annat namn.
+
 ## Viktiga punkter
 
-- **Själva giftermålet ändrar ingenting.** Du behöver ett nytt pass först när du börjar använda ett annat namn.
 - Namnet i passet måste stämma med namnet på dina bokningar, så passet följer det namn du reser under.
 - Efter ceremonin skickar du med ditt **vigselbevis eller intyg om registrerat partnerskap** i ansökan.
 - Ansöker du före ceremonin får du ett **efterdaterat pass**, ditt gamla pass annulleras och det kan krångla till visum.

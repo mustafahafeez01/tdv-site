@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/it/blog/travelling-with-two-passports/
 
 ---
 
+**Prepara ogni tratta separatamente.** Annota ciò che serve a ogni viaggiatore per l’andata e per il ritorno.
+
 ## Punti chiave
 
-- **Prepara ogni tratta separatamente.** Annota ciò che serve a ogni viaggiatore per l’andata e per il ritorno.
 - **Consulta le indicazioni ufficiali di ciascun Paese.** Le regole di Stati Uniti, Regno Unito e Canada prevedono condizioni ed eccezioni diverse.
 - Tieni a portata di mano entrambi i passaporti fisici e chiedi alla compagnia aerea come inserire i documenti per il tuo itinerario.
 

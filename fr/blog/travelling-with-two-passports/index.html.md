@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/travelling-with-two-passports/
 
 ---
 
+**Préparez chaque trajet séparément.** Notez les documents nécessaires à chaque voyageur pour l’aller et le retour.
+
 ## À retenir
 
-- **Préparez chaque trajet séparément.** Notez les documents nécessaires à chaque voyageur pour l’aller et le retour.
 - **Consultez les consignes officielles de chaque pays.** Les règles américaines, britanniques et canadiennes prévoient des conditions et des exceptions différentes.
 - Gardez les deux passeports physiques à portée de main et demandez à la compagnie aérienne comment renseigner les documents pour votre itinéraire.
 

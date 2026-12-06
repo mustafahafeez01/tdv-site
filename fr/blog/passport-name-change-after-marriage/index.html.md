@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/fr/blog/passport-name-change-after-marri
 
 ---
 
+**Se marier ne change rien en soi.** Un nouveau passeport n'est nécessaire que si l'on commence à utiliser un autre nom.
+
 ## Points clés à retenir
 
-- **Se marier ne change rien en soi.** Un nouveau passeport n'est nécessaire que si l'on commence à utiliser un autre nom.
 - Le nom figurant sur le passeport doit correspondre à celui de vos réservations : le passeport suit donc le nom sous lequel vous voyagez.
 - Après la cérémonie, joignez à la demande votre **certificat de mariage ou de partenariat civil**.
 - Une demande faite avant la cérémonie donne un **passeport postdaté**, annule l'ancien et peut compliquer les visas.

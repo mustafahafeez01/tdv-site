@@ -6,9 +6,10 @@ Source: https://traveldocumentvault.com/da/blog/passport-name-change-after-marri
 
 ---
 
+**Et bryllup alene ændrer ingenting.** Du har kun brug for et nyt pas, hvis du begynder at bruge et andet navn.
+
 ## Vigtigste punkter
 
-- **Et bryllup alene ændrer ingenting.** Du har kun brug for et nyt pas, hvis du begynder at bruge et andet navn.
 - Navnet i passet skal svare til navnet på dine bookinger, så passet følger det navn, du rejser i.
 - Efter ceremonien sender du din **vielsesattest eller attest for registreret partnerskab** med ansøgningen.
 - Søger du før ceremonien, får du et **pas med senere startdato**, dit gamle pas bliver annulleret, og det kan give besvær med visa.
