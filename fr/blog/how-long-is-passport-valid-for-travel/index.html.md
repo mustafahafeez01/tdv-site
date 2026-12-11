@@ -17,7 +17,7 @@ Source: https://traveldocumentvault.com/fr/blog/how-long-is-passport-valid-for-t
 
 ![Un seul passeport haut de gamme debout sur un fond bleu marine royale, couverture crème avec un globe embossé et des bords de page dorés](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
-Sept mois restant sur votre passeport, cela semble beaucoup. Vous réservez les vols, vérifiez l'allocation de bagages, commencez à regarder les hôtels. Puis vous arrivez au guichet d'enregistrement de votre vol vers Bangkok et l'agent fait une pause. [La Thaïlande exige](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) que votre passeport soit valable au moins 6 mois le jour de votre arrivée. Vous êtes deux semaines en retard. Vous ne montez pas à bord.
+Un passeport peut être encore valide sans remplir les conditions d’entrée du pays de destination. Selon GOV.UK, pour un voyage du Royaume-Uni vers la [Thaïlande](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) avec un passeport ordinaire de citoyen britannique, le passeport doit être valide pendant au moins six mois à compter de l’arrivée.
 
 C'est l'une des règles les plus mal comprises du voyage. Un passeport qui n'a pas expiré peut ne pas répondre aux exigences d'entrée de dizaines de destinations populaires. Comprendre comment les mois de validité du passeport sont réellement comptabilisés peut vous éviter une très grosse erreur.
 
@@ -112,6 +112,8 @@ Oui. Un passeport britannique pour enfant est valable 5 ans au lieu de 10. Véri
 Vous devriez contacter l'ambassade ou le consulat de votre pays le plus proche pour obtenir un document de voyage d'urgence. Le processus est long et le document résultant peut ne pas être accepté par toutes les compagnies aériennes ou tous les pays. La définition d'un rappel bien à l'avance évite entièrement cette situation.
 
 ## Articles connexes
+
+[Règles de passeport5 min de lecture · 11 décembre 2026Passeport et départ à Noël : que pouvez-vous encore faire ?](https://traveldocumentvault.com/fr/blog/christmas-passport-crunch/)
 
 [Renouvellement7 min de lecture - octobre 2026Peut-on renouveler un passeport avant son expiration ?](https://traveldocumentvault.com/fr/blog/renew-passport-before-expiry/)
 

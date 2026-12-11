@@ -17,7 +17,7 @@ Source: https://traveldocumentvault.com/sv/blog/how-long-is-passport-valid-for-t
 
 ![Ett enda premiumpass som står upprätt mot en kunglig marinblå bakgrund, med krämfärgat omslag, en präglad jordglob och guldkantade sidor](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
-Sju månader kvar på passet låter som gott om tid. Du bokar flygen, kollar bagagevikten, börjar titta på hotell. Sedan kommer du till incheckningsdisken för flyget till Bangkok och personalen tvekar: [Thailand kräver](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) att ditt pass är giltigt i minst 6 månader den dag du anländer, och du saknar två veckor. Du får inte gå ombord.
+Ett pass kan fortfarande vara giltigt utan att uppfylla resmålets inresekrav. Enligt GOV.UK ska ett vanligt brittiskt medborgarpass vid resa från Storbritannien till [Thailand](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) vara giltigt i minst sex månader från ankomsten.
 
 Det är en av de mest missförstådda reglerna inom resande, eftersom ett pass som inte har gått ut ändå kan underkännas av inresekraven för dussintals populära destinationer. Att förstå hur passets giltighetsmånader faktiskt räknas kan rädda dig från ett mycket dyrt misstag.
 
@@ -112,6 +112,8 @@ Ja. Ett brittiskt barnpass gäller i 5 år i stället för 10. Kontrollera varje
 Du skulle behöva kontakta ditt lands närmaste ambassad eller konsulat för att få en tillfällig resehandling. Processen är tidskrävande och den handling du får kanske inte godtas av alla flygbolag eller länder. Att sätta en påminnelse i god tid undviker den här situationen helt.
 
 ## Relaterade artiklar
+
+[Passregler5 min läsning · 11 december 2026Passproblem inför jul: vad kan du ordna före flyget?](https://traveldocumentvault.com/sv/blog/christmas-passport-crunch/)
 
 [Förnyelse7 min läsning · oktober 2026Kan du förnya ett pass innan det går ut?](https://traveldocumentvault.com/sv/blog/renew-passport-before-expiry/)
 

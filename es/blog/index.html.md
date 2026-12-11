@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/es/blog/
 
 ##
 
+[Normas de pasaporteProblemas con el pasaporte en Navidad: qué puedes resolver antes de volar¿Vuelas en Navidad? Compara los trámites urgentes del Reino Unido y EE. UU. y comprueba la validez de tu pasaporte para Francia.11 de diciembre de 20265 min de lectura](https://traveldocumentvault.com/es/blog/christmas-passport-crunch/)
+
+##
+
 [Documentos para viajar en familia¿Problemas con tu vuelo durante las fiestas? Qué guardar para reclamar¿Tu vuelo se retrasa o se cancela durante las fiestas de fin de año? Guarda esta lista en el móvil para saber qué conservar antes de salir, en la puerta de embarque y después.5 de diciembre de 20267 min de lectura](https://traveldocumentvault.com/es/blog/festive-flight-delay-documents/)
 
 ##

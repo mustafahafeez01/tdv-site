@@ -17,7 +17,7 @@ O tempo de renovação de passaporte depende do seu país, da sua situação e d
 
 ![Um passaporte a sair parcialmente de um envelope creme simples num fundo azul-marinho profundo, sugerindo uma renovação em progresso](https://traveldocumentvault.com/blog/how-long-does-passport-renewal-take/cover.jpg)
 
-Marcou voos para uma viagem cinco meses a partir de agora. Tira os passaportes de toda a gente para verificar novamente e lá está: um expira em cinco meses e três semanas. Agora precisa saber exatamente quanto tempo demora a renovação de passaporte — porque a matemática de repente importa.
+O prazo para renovar um passaporte depende do país emissor, do serviço escolhido e da data do pedido. A estimativa atual do serviço de passaportes é o melhor ponto de partida. Convém contar também com o tempo de entrega.
 
 Não existe um número único, e qualquer artigo que lhe dê um está silenciosamente a apostar que nunca reparará quando este ficar desatualizado.
 
@@ -144,6 +144,8 @@ Candidate-se assim que souber que há um problema, e pague pela via mais rápida
 Por vezes — desde que o seu passaporte atual ainda seja válido e não o tenha entregue fisicamente como parte do processo de renovação. Algumas autoridades pedem que envie o passaporte atual com o pedido; outras permitem que continue a usá-lo durante o processamento e cancelam-no depois de emitirem o novo. Confirme as regras da sua autoridade antes de reservar ou viajar. Depois de o entregar, terá de esperar pelo novo. Verifique sempre com a sua autoridade de passaportes e considere quaisquer implicações de visto antes de viajar com o passaporte atual.
 
 ## Artigos Relacionados
+
+[Regras de Passaporte5 min de leitura · 11 de dezembro de 2026Problemas com o passaporte no Natal: o que ainda pode resolver antes do voo](https://traveldocumentvault.com/pt/blog/christmas-passport-crunch/)
 
 [Renovação7 min de leitura · outubro de 2026Pode renovar o passaporte antes de expirar?](https://traveldocumentvault.com/pt/blog/renew-passport-before-expiry/)
 

@@ -17,7 +17,7 @@ Source: https://traveldocumentvault.com/it/blog/how-long-is-passport-valid-for-t
 
 ![Un singolo passaporto premium che si erge verticalmente su uno sfondo blu navy reale, con copertina color crema con globo in rilievo e bordi pagina dorati](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
-Sette mesi di validità sul passaporto sembrano parecchi. Prenoti i voli, controlli il bagaglio consentito, cominci a cercare hotel. Poi arrivi al banco del check-in per il volo verso Bangkok e l'addetto si ferma. [La Tailandia richiede](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) che il tuo passaporto sia valido per almeno 6 mesi nel giorno dell'arrivo. Ti mancano due settimane. Non ti fanno imbarcare.
+Un passaporto ancora valido può non soddisfare i requisiti d’ingresso della destinazione. Secondo GOV.UK, per chi viaggia dal Regno Unito verso la [Thailandia](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) con un passaporto ordinario da cittadino britannico, il documento deve essere valido per almeno sei mesi dall’arrivo.
 
 È una delle regole di viaggio che si fraintendono più spesso. Un passaporto non scaduto può comunque non rispettare i requisiti di ingresso di decine di destinazioni popolari. Capire come si contano davvero i mesi di validità può evitarti un errore molto costoso.
 
@@ -112,6 +112,8 @@ Sì. Un passaporto britannico per bambini è valido per 5 anni anziché 10. Cont
 Dovresti contattare l'ambasciata o il consolato più vicino del tuo paese per ottenere un documento di viaggio di emergenza. Il processo è lungo e il documento risultante potrebbe non essere accettato da tutte le compagnie aeree o da tutti i paesi. Un promemoria impostato con largo anticipo ti evita del tutto questa situazione.
 
 ## Articoli correlati
+
+[Regole sul passaporto5 min di lettura · 11 dicembre 2026Passaporto a rischio per Natale: cosa puoi fare prima di partire](https://traveldocumentvault.com/it/blog/christmas-passport-crunch/)
 
 [Rinnovolettura di 7 min · ottobre 2026Puoi rinnovare il passaporto prima che scada?](https://traveldocumentvault.com/it/blog/renew-passport-before-expiry/)
 

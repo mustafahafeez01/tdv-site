@@ -17,7 +17,7 @@ Source: https://traveldocumentvault.com/nl/blog/how-long-is-passport-valid-for-t
 
 ![Eén premium paspoort dat rechtop staat tegen een koningsblauwe achtergrond, met een crèmekleurige kaft, een reliëf van een wereldbol en gouden paginaranden](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
-Zeven maanden geldigheid over op je paspoort klinkt als ruim voldoende. Je boekt de vluchten, checkt de bagagevrijstelling, begint naar hotels te kijken. Dan sta je bij de incheckbalie voor je vlucht naar Bangkok en aarzelt de medewerker: [Thailand vereist](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) dat je paspoort minstens 6 maanden geldig is op de dag van aankomst, en je komt twee weken tekort. Je mag niet instappen.
+Ook een paspoort dat nog geldig is, kan niet aan de inreisvoorwaarden van de bestemming voldoen. Volgens GOV.UK moet een regulier paspoort voor Britse staatsburgers bij een reis vanuit het Verenigd Koninkrijk naar [Thailand](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) vanaf aankomst nog minstens zes maanden geldig zijn.
 
 Het is een van de meest verkeerd begrepen regels in het reizen, omdat een paspoort dat niet is verlopen alsnog kan falen bij de inreisvereisten van tientallen populaire bestemmingen. Begrijpen hoe de geldigheidsmaanden van een paspoort werkelijk geteld worden, kan je een erg dure vergissing besparen.
 
@@ -112,6 +112,8 @@ Ja. Een Brits kinderpaspoort is 5 jaar geldig in plaats van 10. Controleer het p
 Dan moet je contact opnemen met de dichtstbijzijnde ambassade of het consulaat van je land voor een noodreisdocument. Het proces kost tijd, en het document dat je krijgt wordt mogelijk niet door alle luchtvaartmaatschappijen of landen geaccepteerd. Door ruim op tijd een herinnering in te stellen, voorkom je deze situatie helemaal.
 
 ## Gerelateerde artikelen
+
+[Paspoortregels5 min leestijd · 11 december 2026Paspoortproblemen met kerst: wat kun je vóór je vlucht nog regelen?](https://traveldocumentvault.com/nl/blog/christmas-passport-crunch/)
 
 [Verlenging7 min leestijd · oktober 2026Kun je een paspoort verlengen voordat het verloopt?](https://traveldocumentvault.com/nl/blog/renew-passport-before-expiry/)
 

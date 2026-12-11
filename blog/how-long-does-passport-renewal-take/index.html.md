@@ -17,7 +17,7 @@ How long renewal takes depends on your country, your situation, and the season y
 
 ![A passport sliding halfway out of a plain cream envelope on a deep navy background, suggesting a renewal in progress](https://traveldocumentvault.com/blog/how-long-does-passport-renewal-take/cover.jpg)
 
-You've booked flights for a trip five months from now. You pull out everyone's passports to double-check, and there it is: one expires in five months and three weeks. Now you want a straight number for how long renewal takes, so you can work out whether you've actually got time.
+Passport renewal times depend on the country issuing the passport, the service used and when the application is made. The passport office’s current estimate is the best starting point. Allow time for delivery, too.
 
 There isn't a single number, and any article that hands you one is quietly betting you'll never notice when it goes stale.
 
@@ -123,6 +123,8 @@ Apply as soon as you know there's a problem, and pay for the fastest route your 
 Sometimes - provided your current passport is still valid and you haven't physically handed it over as part of the renewal process. Some authorities ask you to send your current passport with the application; others let you keep using it while they process the application, then cancel it once the new one has been issued. Check yours before you book or travel. Once you've surrendered your old passport to the application, you'll need to wait for the new one. Always check with your own passport authority and consider any visa implications before travelling on your existing passport.
 
 ## Related Articles
+
+[Passport Rules5 min read · 11 December 2026The Christmas Passport Crunch: What You Can Still Fix Before You Fly](https://traveldocumentvault.com/blog/christmas-passport-crunch/)
 
 [Renewal6 min read · November 2026Passport Name Change After Marriage: When to Apply in the UK](https://traveldocumentvault.com/blog/passport-name-change-after-marriage/)
 

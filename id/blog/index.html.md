@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/id/blog/
 
 ##
 
+[Aturan PasporPaspor bermasalah menjelang Natal: apa yang masih bisa diurus sebelum terbang?Terbang saat Natal? Bandingkan layanan paspor mendesak Inggris dan AS serta periksa masa berlaku paspor untuk Prancis.11 Desember 20265 menit baca](https://traveldocumentvault.com/id/blog/christmas-passport-crunch/)
+
+##
+
 [Dokumen Perjalanan KeluargaPenerbangan Tertunda atau Dibatalkan Saat Liburan Akhir Tahun? Ini Bukti untuk KlaimPenerbangan tertunda atau dibatalkan saat liburan akhir tahun? Simpan daftar ini di ponsel untuk tahu apa yang perlu disimpan sebelum berangkat, di gate, dan setelahnya.5 Desember 20267 menit baca](https://traveldocumentvault.com/id/blog/festive-flight-delay-documents/)
 
 ##

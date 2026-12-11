@@ -17,7 +17,7 @@ Hoe lang een verlenging duurt hangt af van je land, je situatie en het seizoen w
 
 ![Een paspoort dat half uit een gewone crèmekleurige envelop glijdt op een diepblauwe achtergrond, wat een lopende verlenging suggereert](https://traveldocumentvault.com/blog/how-long-does-passport-renewal-take/cover.jpg)
 
-Je hebt vluchten geboekt voor een reis over vijf maanden. Je haalt ieders paspoort tevoorschijn om dubbel te checken, en daar is het: één verloopt over vijf maanden en drie weken. Nu wil je een precies getal voor hoe lang een verlenging duurt, zodat je kunt uitrekenen of je daadwerkelijk tijd hebt.
+Hoe lang een paspoortvernieuwing duurt, hangt af van het land van afgifte, de gekozen dienst en het tijdstip van de aanvraag. De actuele schatting van de paspoortdienst is het beste uitgangspunt. Houd ook rekening met de bezorgtijd.
 
 Er bestaat geen enkel getal, en elk artikel dat je er een geeft, gokt er stilzwijgend op dat je nooit merkt wanneer het verouderd raakt.
 
@@ -117,6 +117,8 @@ Vraag aan zodra je weet dat er een probleem is, en betaal voor de snelste route 
 Soms – mits je huidige paspoort nog geldig is en je het niet fysiek hebt afgegeven als onderdeel van het verlengingsproces. Sommige instanties vragen je huidige paspoort bij de aanvraag; andere laten je het tijdens de verwerking blijven gebruiken en maken het ongeldig nadat het nieuwe is uitgegeven. Controleer dit bij je eigen instantie voordat je boekt of reist. Zodra je je oude paspoort hebt ingeleverd bij de aanvraag, moet je op het nieuwe wachten. Controleer altijd bij je eigen paspoortinstantie en houd rekening met eventuele visumgevolgen voordat je op je bestaande paspoort reist.
 
 ## Gerelateerde artikelen
+
+[Paspoortregels5 min leestijd · 11 december 2026Paspoortproblemen met kerst: wat kun je vóór je vlucht nog regelen?](https://traveldocumentvault.com/nl/blog/christmas-passport-crunch/)
 
 [Verlenging7 min leestijd · oktober 2026Kun je een paspoort verlengen voordat het verloopt?](https://traveldocumentvault.com/nl/blog/renew-passport-before-expiry/)
 

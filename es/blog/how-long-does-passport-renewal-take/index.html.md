@@ -17,7 +17,7 @@ Cuánto tiempo tarda la renovación de pasaporte depende de tu país, tu situaci
 
 ![Un pasaporte deslizándose medio fuera de un sobre color crema plano sobre fondo azul marino oscuro, sugiriendo una renovación en progreso](https://traveldocumentvault.com/blog/how-long-does-passport-renewal-take/cover.jpg)
 
-Has reservado vuelos para un viaje cinco meses desde ahora. Sacas los pasaportes de todos para verificar, y ahí está: uno vence en cinco meses y tres semanas. Ahora necesitas saber exactamente cuánto tiempo tarda la renovación de pasaporte —porque las matemáticas de repente importan.
+El plazo para renovar un pasaporte depende del país que lo expide, el servicio elegido y la fecha de la solicitud. La estimación actual de la oficina de pasaportes es el mejor punto de partida. También conviene dejar margen para la entrega.
 
 No hay una única cifra, y cualquier artículo que te dé una está apostando en silencio a que nunca notarás cuándo queda desactualizada.
 
@@ -144,6 +144,8 @@ Solicita en cuanto sepas que hay un problema, y paga por la vía más rápida qu
 A veces, siempre que tu pasaporte actual siga siendo válido y no lo hayas entregado como parte de la renovación. Algunas autoridades piden que lo envíes con la solicitud; otras te permiten seguir usándolo mientras la tramitan y lo cancelan una vez emitido el nuevo. Consulta las normas de la tuya antes de reservar o viajar. Una vez entregado, tendrás que esperar al nuevo. Comprueba siempre los requisitos de tu autoridad de pasaportes y las posibles implicaciones para tus visados antes de viajar con el pasaporte actual.
 
 ## Artículos relacionados
+
+[Normas de pasaporte5 min de lectura · 11 de diciembre de 2026Problemas con el pasaporte en Navidad: qué puedes resolver antes de volar](https://traveldocumentvault.com/es/blog/christmas-passport-crunch/)
 
 [Renovación7 minutos de lectura · octubre de 2026¿Se puede renovar el pasaporte antes de que caduque?](https://traveldocumentvault.com/es/blog/renew-passport-before-expiry/)
 

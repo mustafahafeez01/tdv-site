@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/fr/blog/
 
 ##
 
+[Règles de passeportPasseport et départ à Noël : que pouvez-vous encore faire ?Vous partez à Noël ? Comparez les démarches urgentes au Royaume-Uni et aux États-Unis, et vérifiez la validité de votre passeport pour la France.11 décembre 20265 min de lecture](https://traveldocumentvault.com/fr/blog/christmas-passport-crunch/)
+
+##
+
 [Documents de voyage en familleVol perturbé pendant les fêtes ? Les justificatifs à garder pour votre demandeVol retardé ou annulé pendant les fêtes de fin d’année ? Gardez cette liste sur votre téléphone pour savoir quoi enregistrer avant de partir, à la porte d’embarquement et après.5 décembre 20267 min de lecture](https://traveldocumentvault.com/fr/blog/festive-flight-delay-documents/)
 
 ##

@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/
 
 ##
 
+[护照规则圣诞出行遇上护照问题，起飞前还能怎么办？圣诞节要坐飞机？订票或改签前，先比较英国和美国的护照加急方式，并查清护照是否符合赴法国的有效期要求。2026年12月11日5 分钟阅读](https://traveldocumentvault.com/zh-Hans/blog/christmas-passport-crunch/)
+
+##
+
 [家庭旅行证件节日期间航班延误或取消？索赔时该留哪些凭证航班在节日期间延误或取消？把这份清单保存在手机上，出发前、在登机口或事后都能查到要留什么。2026 年 12 月 5 日阅读约需 7 分钟](https://traveldocumentvault.com/zh-Hans/blog/festive-flight-delay-documents/)
 
 ##

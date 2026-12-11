@@ -17,7 +17,7 @@ Source: https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-trav
 
 ![A single premium passport standing upright on a royal navy background, cream cover with an embossed globe and gold page edges](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
-Seven months left on your passport sounds like plenty. You book the flights, check the baggage allowance, start looking at hotels. Then you get to the check-in desk for your flight to Bangkok and the agent pauses: [Thailand requires](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) your passport to be valid for at least 6 months on the day you arrive, and you are two weeks short. You are not boarding.
+A passport can still be in date and fall short of a destination’s entry rules. For travellers from the UK using a full British citizen passport, GOV.UK says a passport must be valid for at least six months from arrival in [Thailand](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements).
 
 It is one of the most commonly misunderstood rules in travel, because a passport that has not expired can still fail the entry requirements for dozens of popular destinations. Understanding how passport validity months are actually counted can save you a very expensive mistake.
 
@@ -116,6 +116,8 @@ Yes. A UK child passport is valid for 5 years rather than 10. Check each family 
 You would need to contact your country's nearest embassy or consulate to obtain an emergency travel document. The process is time-consuming and the resulting document may not be accepted by all airlines or countries. Setting a reminder well in advance avoids this situation entirely.
 
 ## Related Articles
+
+[Passport Rules5 min read · 11 December 2026The Christmas Passport Crunch: What You Can Still Fix Before You Fly](https://traveldocumentvault.com/blog/christmas-passport-crunch/)
 
 [Renewal7 min read · October 2026Can You Renew a Passport Before It Expires?](https://traveldocumentvault.com/blog/renew-passport-before-expiry/)
 

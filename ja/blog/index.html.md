@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/ja/blog/
 
 ##
 
+[旅行書類クリスマス前にパスポートの問題が発覚したら。出発までにできることクリスマスに飛行機で出かける方へ。英国と米国の急ぎの手続きと、フランス入国に必要なパスポートの条件を、航空券の予約や変更の前に確認しましょう。2026年12月11日読了時間 5分](https://traveldocumentvault.com/ja/blog/christmas-passport-crunch/)
+
+##
+
 [家族旅行の書類年末年始のフライトが遅延・欠航したら、請求に備えて何を残す？年末年始の便が遅延・欠航したら、このチェックリストをスマートフォンに保存。出発前、搭乗口、その後に残しておきたい書類が分かります。2026年12月5日読了の目安：7分](https://traveldocumentvault.com/ja/blog/festive-flight-delay-documents/)
 
 ##

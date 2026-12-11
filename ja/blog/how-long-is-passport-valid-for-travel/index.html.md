@@ -17,7 +17,7 @@ Source: https://traveldocumentvault.com/ja/blog/how-long-is-passport-valid-for-t
 
 ![王紺色の背景に立ちはだかるプレミアムパスポート。クリーム色のカバーに金色のエンボス加工が施され、ページの端に金色が入っている](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
-パスポートにあと7ヶ月の有効期限があると聞こえてきます。フライトを予約し、荷物の制限を確認し、ホテルを検索し始めます。バンコク行きのチェックインカウンターに到着すると、航空会社の係員が立ち止まります。[タイ](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements)は到着日時点でパスポートが少なくとも6ヶ月間有効であることを要求しています。あなたは2週間足りません。搭乗できません。
+パスポートが有効期限内でも、渡航先の入国要件を満たすとは限りません。GOV.UKによると、英国市民用の一般旅券で英国から[タイ](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements)へ渡航する場合、旅券は到着日から少なくとも6か月間有効である必要があります。
 
 これは旅行で最も誤解されているルールの1つです。期限が切れていないパスポートでも、数十の人気目的地への入国要件を満たさない可能性があります。パスポート有効期限の実際のカウント方法を理解することで、非常に高額な間違いを避けることができます。
 
@@ -112,6 +112,8 @@ Source: https://traveldocumentvault.com/ja/blog/how-long-is-passport-valid-for-t
 その場合、自国の最寄りの大使館または領事館に連絡して緊急旅行書類を取得する必要があります。プロセスは時間がかかります。発行される書類はすべての航空会社や国に受け入れられない可能性があります。事前にリマインダーを設定することで、この状況を完全に回避できます。
 
 ## 関連記事
+
+[旅行書類読了時間 5分 · 2026年12月11日クリスマス前にパスポートの問題が発覚したら。出発までにできること](https://traveldocumentvault.com/ja/blog/christmas-passport-crunch/)
 
 [更新7分で読める・2026年10月パスポートは期限切れ前に更新できますか？](https://traveldocumentvault.com/ja/blog/renew-passport-before-expiry/)
 

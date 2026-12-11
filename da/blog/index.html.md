@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/da/blog/
 
 ##
 
+[PasreglerPasproblemer før jul: Hvad kan du nå at ordne inden flyet?Skal du flyve i julen? Sammenlign britiske og amerikanske hasteordninger, og tjek passets gyldighed for Frankrig, inden du booker eller ændrer flyet.11. december 20265 min læsning](https://traveldocumentvault.com/da/blog/christmas-passport-crunch/)
+
+##
+
 [Familiens rejsedokumenterForsinket eller aflyst fly i højtiden? Gem dette til dit kravEr flyet forsinket eller aflyst i højtiden? Gem tjeklisten på telefonen, så du ved, hvad du skal gemme før afrejse, ved gaten og bagefter.5. december 20267 min. læsetid](https://traveldocumentvault.com/da/blog/festive-flight-delay-documents/)
 
 ##

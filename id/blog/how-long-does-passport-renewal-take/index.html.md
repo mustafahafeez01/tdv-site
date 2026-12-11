@@ -17,7 +17,7 @@ Berapa lama perpanjangan berlangsung bergantung pada negara Anda, situasi Anda, 
 
 ![Sebuah paspor yang meluncur setengah keluar dari amplop krem polos dengan latar belakang biru laut tua, menyiratkan perpanjangan yang sedang berlangsung](https://traveldocumentvault.com/blog/how-long-does-passport-renewal-take/cover.jpg)
 
-Anda sudah memesan tiket pesawat untuk perjalanan lima bulan lagi. Anda mengeluarkan paspor semua orang untuk memeriksa ulang, dan ternyata ada satu yang kedaluwarsa dalam lima bulan tiga minggu lagi. Sekarang Anda ingin angka pasti untuk berapa lama perpanjangan berlangsung, supaya bisa menghitung apakah Anda benar-benar punya waktu.
+Waktu perpanjangan paspor bergantung pada negara penerbit, layanan yang dipilih, dan waktu pengajuan. Perkiraan terbaru dari kantor paspor adalah acuan terbaik. Sisakan juga waktu untuk pengiriman.
 
 Tidak ada satu angka pasti, dan artikel mana pun yang memberi Anda satu angka diam-diam berjudi bahwa Anda tidak akan pernah menyadari kapan angka itu jadi usang.
 
@@ -117,6 +117,8 @@ Ajukan begitu Anda tahu ada masalah, dan bayar untuk jalur tercepat yang ditawar
 Kadang bisa, asalkan paspor Anda saat ini masih berlaku dan Anda belum menyerahkannya secara fisik sebagai bagian dari proses perpanjangan. Sebagian otoritas meminta Anda mengirim paspor saat ini bersama permohonan; yang lain mengizinkan Anda tetap menggunakannya selama permohonan diproses, lalu membatalkannya setelah paspor baru diterbitkan. Periksa ketentuannya sebelum memesan atau bepergian. Begitu Anda menyerahkan paspor lama sebagai bagian dari permohonan, Anda harus menunggu paspor baru. Selalu periksa dengan otoritas paspor Anda sendiri dan pertimbangkan konsekuensi visa apa pun sebelum bepergian dengan paspor Anda yang ada.
 
 ## Artikel Terkait
+
+[Aturan Paspor5 menit baca · 11 Desember 2026Paspor bermasalah menjelang Natal: apa yang masih bisa diurus sebelum terbang?](https://traveldocumentvault.com/id/blog/christmas-passport-crunch/)
 
 [Perpanjangan7 menit baca · Oktober 2026Bisakah Anda Memperpanjang Paspor Sebelum Kedaluwarsa?](https://traveldocumentvault.com/id/blog/renew-passport-before-expiry/)
 

@@ -17,7 +17,7 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/how-long-is-passport-valid-
 
 ![单本优质护照直立放在皇家海军蓝背景上，米色封面带有浮雕地球和镀金书页](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
-护照上还剩七个月听起来足够了。您预订航班，检查行李限额，开始查看酒店。然后您到达前往曼谷航班的值机柜台，代理人停顿了一下。[泰国要求](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements)您的护照在抵达之日起至少有效6个月。您差两周。您无法登机。
+护照尚未过期，也可能不符合目的地的入境要求。根据 GOV.UK 的信息，持英国公民普通护照从英国前往[泰国](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements)时，护照自抵达之日起必须至少还有六个月有效期。
 
 这是旅行中最常被误解的规则之一。一本尚未过期的护照仍然可能无法满足数十个热门目的地的入境要求。了解护照有效期月数的实际计算方式可以帮助您避免一次非常昂贵的错误。
 
@@ -112,6 +112,8 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/how-long-is-passport-valid-
 您需要联系所在国最近的大使馆或领事馆以获取紧急旅行证件。该过程耗时，所得证件可能不被所有航空公司或国家接受。提前设置提醒可以完全避免这种情况。
 
 ## 相关文章
+
+[护照规则5 分钟阅读 · 2026年12月11日圣诞出行遇上护照问题，起飞前还能怎么办？](https://traveldocumentvault.com/zh-Hans/blog/christmas-passport-crunch/)
 
 [更新7 分钟阅读 · 2026年10月护照可以在到期前更新吗？](https://traveldocumentvault.com/zh-Hans/blog/renew-passport-before-expiry/)
 

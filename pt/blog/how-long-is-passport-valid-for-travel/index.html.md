@@ -17,7 +17,7 @@ Source: https://traveldocumentvault.com/pt/blog/how-long-is-passport-valid-for-t
 
 ![Um passaporte premium isolado em posição vertical sobre um fundo azul real, capa creme com um globo em relevo e bordas das páginas em ouro](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
-Sete meses no seu passaporte parece bastante tempo. Marca os voos, verifica a bagagem permitida, começa a procurar hotéis. Depois chega ao balcão de check-in para o seu voo para Bangkok e o agente pausa. [A Tailândia requer](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) que o seu passaporte seja válido durante pelo menos 6 meses no dia em que chega. Está duas semanas aquém. Não vai embarcar.
+Um passaporte ainda válido pode não cumprir os requisitos de entrada do destino. Segundo o GOV.UK, para quem viaja do Reino Unido para a [Tailândia](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) com um passaporte normal de cidadão britânico, o documento deve ser válido por pelo menos seis meses após a chegada.
 
 É uma das regras de viagem mais incompreendidas. Um passaporte que não expirou pode ainda assim falhar os requisitos de entrada para dezenas de destinos populares. Compreender como os meses de validade do passaporte são contados pode poupar-lhe um erro muito caro.
 
@@ -112,6 +112,8 @@ Sim. Um passaporte de criança do Reino Unido é válido por 5 anos em vez de 10
 Teria de contactar a embaixada ou consulado mais próximo do seu país para obter um documento de viagem de emergência. O processo é demorado e o documento resultante pode não ser aceite por todas as companhias aéreas ou países. Definir um lembrete bem em avanço evita completamente esta situação.
 
 ## Artigos Relacionados
+
+[Regras de Passaporte5 min de leitura · 11 de dezembro de 2026Problemas com o passaporte no Natal: o que ainda pode resolver antes do voo](https://traveldocumentvault.com/pt/blog/christmas-passport-crunch/)
 
 [Renovação7 min de leitura · outubro de 2026Pode renovar o passaporte antes de expirar?](https://traveldocumentvault.com/pt/blog/renew-passport-before-expiry/)
 

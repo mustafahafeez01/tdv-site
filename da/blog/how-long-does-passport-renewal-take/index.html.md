@@ -17,7 +17,7 @@ Hvor lang tid en fornyelse tager, afhænger af dit land, din situation og den å
 
 ![Et pas, der glider halvvejs ud af en almindelig cremefarvet kuvert på en mørkeblå baggrund, hvilket antyder en fornyelse i gang](https://traveldocumentvault.com/blog/how-long-does-passport-renewal-take/cover.jpg)
 
-Du har booket fly til en tur om fem måneder. Du tager alles pas frem for at dobbelttjekke, og der er det: ét udløber om fem måneder og tre uger. Nu vil du have et præcist tal for, hvor lang tid en fornyelse tager, så du kan regne ud, om du reelt har tid.
+Tiden for at få fornyet et pas afhænger af udstedelseslandet, den valgte service og tidspunktet for ansøgningen. Pasmyndighedens seneste estimat er et godt udgangspunkt. Husk også at afsætte tid til levering.
 
 Der findes ikke ét tal, og enhver artikel, der giver dig ét, satser stiltiende på, at du aldrig lægger mærke til, når det bliver forældet.
 
@@ -115,6 +115,8 @@ Ansøg, så snart du ved, der er et problem, og betal for den hurtigste rute, di
 Nogle gange – forudsat at dit nuværende pas stadig er gyldigt, og du ikke fysisk har afleveret det som en del af fornyelsesprocessen. Nogle myndigheder beder dig sende dit nuværende pas med ansøgningen; andre lader dig fortsætte med at bruge det, mens de behandler ansøgningen, og annullerer det, når det nye pas er udstedt. Tjek din egen myndigheds regler, før du booker eller rejser. Når du har afleveret dit gamle pas til ansøgningen, må du vente på det nye. Tjek altid med din egen pasmyndighed, og overvej eventuelle visumkonsekvenser, før du rejser på dit nuværende pas.
 
 ## Relaterede artikler
+
+[Pasregler5 min læsning · 11. december 2026Pasproblemer før jul: Hvad kan du nå at ordne inden flyet?](https://traveldocumentvault.com/da/blog/christmas-passport-crunch/)
 
 [Fornyelse7 min læsning · oktober 2026Kan du forny dit pas, før det udløber?](https://traveldocumentvault.com/da/blog/renew-passport-before-expiry/)
 

@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/sv/blog/
 
 ##
 
+[PassreglerPassproblem inför jul: vad kan du ordna före flyget?Ska du flyga över jul? Jämför brittiska och amerikanska snabbalternativ och kontrollera passets giltighet för Frankrike.11 december 20265 min läsning](https://traveldocumentvault.com/sv/blog/christmas-passport-crunch/)
+
+##
+
 [Resehandlingar för familjenFörsenat eller inställt flyg under helgerna? Spara detta för ett ersättningskravBlev flyget försenat eller inställt under helgerna? Ha checklistan i telefonen så att du vet vad du ska spara före avresa, vid gaten och efteråt.5 december 20267 min läsning](https://traveldocumentvault.com/sv/blog/festive-flight-delay-documents/)
 
 ##

@@ -17,7 +17,7 @@ Source: https://traveldocumentvault.com/ko/blog/how-long-is-passport-valid-for-t
 
 ![왕실 해군색 배경 위에 서 있는 프리미엄 패스포트 한 권, 크림색 표지에 은박으로 인쇄된 지구본과 금색 모서리](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
-패스포트에 7개월의 유효 기간이 남아 있으면 충분하다고 생각할 수 있습니다. 항공편을 예약하고, 수하물 규정을 확인하고, 호텔을 살펴보기 시작합니다. 그런데 방콕 가는 항공편 체크인 데스크에 도착했을 때 직원이 잠깐 멈춥니다. [태국은](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) 입국 당일 패스포트가 최소 6개월 유효해야 합니다. 당신은 2주 부족합니다. 당신은 탑승하지 못할 것입니다.
+아직 유효한 여권도 목적지의 입국 요건을 충족하지 못할 수 있습니다. GOV.UK에 따르면 영국 시민용 일반 여권으로 영국에서 [태국](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements)에 입국할 때는 여권이 도착일로부터 최소 6개월 동안 유효해야 합니다.
 
 이는 여행에서 가장 흔하게 잘못 이해되는 규칙 중 하나입니다. 만료되지 않은 패스포트도 수십 개의 인기 있는 목적지의 입국 요구 사항을 충족하지 못할 수 있습니다. 패스포트 유효 기간 개월 수가 실제로 어떻게 계산되는지 이해하면 매우 비싼 실수를 피할 수 있습니다.
 
@@ -112,6 +112,8 @@ Source: https://traveldocumentvault.com/ko/blog/how-long-is-passport-valid-for-t
 해당 국가의 가장 가까운 대사관이나 영사관에 연락하여 긴급 여행 서류를 발급받아야 합니다. 이 과정은 시간이 많이 걸리며, 발급받은 서류가 모든 항공사나 국가에서 인정되지 않을 수 있습니다. 미리 알림을 설정하면 이 상황을 완전히 피할 수 있습니다.
 
 ## 관련 기사
+
+[여권 규정5분 읽기 · 2026년 12월 11일크리스마스 전 여권에 문제가 생겼다면: 출발 전에 할 수 있는 일](https://traveldocumentvault.com/ko/blog/christmas-passport-crunch/)
 
 [갱신약 7분 · 2026년 10월여권, 만료 전에 갱신해도 될까요?](https://traveldocumentvault.com/ko/blog/renew-passport-before-expiry/)
 

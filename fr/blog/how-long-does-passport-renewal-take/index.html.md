@@ -17,7 +17,7 @@ Le temps nécessaire pour le renouvellement d'un passeport dépend de votre pays
 
 ![Un passeport qui glisse à moitié hors d'une enveloppe unie de couleur crème sur un fond bleu marine foncé, suggérant un renouvellement en cours](https://traveldocumentvault.com/blog/how-long-does-passport-renewal-take/cover.jpg)
 
-Vous avez réservé des vols pour un voyage dans cinq mois. Vous sortez les passeports de tout le monde pour vérifier, et voilà : l'un d'eux expire dans cinq mois et trois semaines. Maintenant vous avez besoin de savoir exactement combien de temps prend le renouvellement d'un passeport — parce que les calculs deviennent soudainement importants.
+Le délai de renouvellement d’un passeport dépend du pays qui le délivre, du service choisi et de la date de la demande. L’estimation publiée par le service des passeports est le meilleur point de départ. Il faut aussi prévoir le délai de livraison.
 
 Il n'existe pas de chiffre unique, et tout article qui vous en donne un parie silencieusement que vous ne remarquerez jamais quand il devient obsolète.
 
@@ -144,6 +144,8 @@ Présentez votre demande dès que vous savez qu'il y a un problème, et payez po
 C'est parfois possible, à condition que votre passeport actuel soit toujours valide et que vous ne l'ayez pas remis avec votre demande. Certaines autorités demandent de l'envoyer avec la demande ; d'autres vous laissent l'utiliser pendant le traitement, puis l'annulent une fois le nouveau délivré. Vérifiez auprès de la vôtre avant de réserver ou de voyager. Une fois envoyé, vous devrez attendre le nouveau. Consultez toujours votre autorité de passeport et tenez compte des règles relatives aux visas avant de voyager.
 
 ## Articles connexes
+
+[Règles de passeport5 min de lecture · 11 décembre 2026Passeport et départ à Noël : que pouvez-vous encore faire ?](https://traveldocumentvault.com/fr/blog/christmas-passport-crunch/)
 
 [Renouvellement7 min de lecture · octobre 2026Peut-on renouveler un passeport avant son expiration ?](https://traveldocumentvault.com/fr/blog/renew-passport-before-expiry/)
 

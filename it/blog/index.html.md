@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/it/blog/
 
 ##
 
+[Regole sul passaportoPassaporto a rischio per Natale: cosa puoi fare prima di partireVoli a Natale? Confronta le procedure urgenti per i passaporti britannici e statunitensi e verifica la validità per la Francia.11 dicembre 20265 min di lettura](https://traveldocumentvault.com/it/blog/christmas-passport-crunch/)
+
+##
+
 [Documenti di viaggio per la famigliaVolo in ritardo o cancellato durante le feste? Cosa conservare per il reclamoVolo in ritardo o cancellato durante le feste di fine anno? Tieni sul telefono questa lista per sapere cosa salvare prima di partire, al gate e dopo.5 dicembre 20267 min di lettura](https://traveldocumentvault.com/it/blog/festive-flight-delay-documents/)
 
 ##

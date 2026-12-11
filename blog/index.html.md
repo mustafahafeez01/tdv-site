@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/blog/
 
 ##
 
+[Passport RulesThe Christmas Passport Crunch: What You Can Still Fix Before You FlyFlying at Christmas? Compare urgent UK and US passport routes and check your passport’s validity for France before you book or change a flight.11 December 20265 min read](https://traveldocumentvault.com/blog/christmas-passport-crunch/)
+
+##
+
 [Family Travel DocumentsFlight Disrupted Over the Festive Period? What to Keep for a ClaimFlight delayed or cancelled over the festive period? Keep this three-stage evidence checklist on your phone: what to save before leaving, at the gate, and after.5 December 20267 min read](https://traveldocumentvault.com/blog/festive-flight-delay-documents/)
 
 ##

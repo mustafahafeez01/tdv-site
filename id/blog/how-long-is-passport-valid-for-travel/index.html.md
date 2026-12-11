@@ -17,7 +17,7 @@ Source: https://traveldocumentvault.com/id/blog/how-long-is-passport-valid-for-t
 
 ![Satu paspor premium berdiri tegak dengan latar belakang biru laut, sampul krem dengan gambar timbul bola dunia dan tepi halaman berwarna emas](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
-Sisa masa berlaku paspor tujuh bulan terdengar cukup lama. Anda memesan tiket pesawat, memeriksa bagasi, mulai mencari hotel. Lalu Anda tiba di meja check-in untuk penerbangan ke Bangkok, dan petugas terdiam sejenak: [Thailand mensyaratkan](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) paspor Anda berlaku minimal 6 bulan pada hari kedatangan, dan masa berlaku Anda kurang dua minggu. Anda tidak bisa naik pesawat.
+Paspor yang masih berlaku belum tentu memenuhi syarat masuk negara tujuan. Menurut GOV.UK, pelancong dari Britania Raya ke [Thailand](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) yang menggunakan paspor reguler warga negara Britania Raya memerlukan paspor yang berlaku setidaknya enam bulan sejak tanggal kedatangan.
 
 Ini salah satu aturan yang paling sering disalahpahami dalam perjalanan, karena paspor yang belum kedaluwarsa tetap bisa gagal memenuhi persyaratan masuk untuk puluhan destinasi populer. Memahami cara menghitung masa berlaku paspor yang sebenarnya bisa menyelamatkan Anda dari kesalahan yang sangat mahal.
 
@@ -112,6 +112,8 @@ Ya. Paspor anak Inggris berlaku 5 tahun, bukan 10 tahun. Periksa paspor setiap a
 Anda perlu menghubungi kedutaan besar atau konsulat negara Anda yang terdekat untuk mendapatkan dokumen perjalanan darurat. Prosesnya memakan waktu, dan dokumen yang dihasilkan mungkin tidak diterima oleh semua maskapai atau negara. Mengatur pengingat jauh-jauh hari sepenuhnya menghindari situasi ini.
 
 ## Artikel Terkait
+
+[Aturan Paspor5 menit baca · 11 Desember 2026Paspor bermasalah menjelang Natal: apa yang masih bisa diurus sebelum terbang?](https://traveldocumentvault.com/id/blog/christmas-passport-crunch/)
 
 [Perpanjangan7 menit baca · Oktober 2026Bisakah Anda Memperpanjang Paspor Sebelum Kedaluwarsa?](https://traveldocumentvault.com/id/blog/renew-passport-before-expiry/)
 

@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/nl/blog/
 
 ##
 
+[PaspoortregelsPaspoortproblemen met kerst: wat kun je vóór je vlucht nog regelen?Vlieg je met kerst? Vergelijk de Britse en Amerikaanse spoedprocedures en controleer vóór het boeken of omboeken of je paspoort geldig is voor Frankrijk.11 december 20265 min leestijd](https://traveldocumentvault.com/nl/blog/christmas-passport-crunch/)
+
+##
+
 [Reisdocumenten voor het gezinVlucht vertraagd of geannuleerd rond de feestdagen? Bewaar dit voor je claimIs je vlucht rond de feestdagen vertraagd of geannuleerd? Gebruik de checklist voor bewijsstukken die je vóór vertrek, bij de gate en daarna kunt bewaren.5 december 20267 min leestijd](https://traveldocumentvault.com/nl/blog/festive-flight-delay-documents/)
 
 ##

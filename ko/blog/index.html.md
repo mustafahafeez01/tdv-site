@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/ko/blog/
 
 ##
 
+[여권 규정크리스마스 전 여권에 문제가 생겼다면: 출발 전에 할 수 있는 일크리스마스에 비행기를 타나요? 항공권을 예약하거나 변경하기 전에 영국과 미국의 긴급 여권 절차와 프랑스 여행 시 여권 유효기간을 확인하세요.2026년 12월 11일5분 읽기](https://traveldocumentvault.com/ko/blog/christmas-passport-crunch/)
+
+##
+
 [가족 여행 서류연말연시 항공편 지연·결항, 비용 청구에 대비해 챙길 자료연말연시에 항공편이 지연되거나 결항됐나요? 출발 전, 탑승구, 비용을 지불한 뒤에 무엇을 보관해야 하는지 휴대전화로 확인하세요.2026년 12월 5일읽는 데 약 7분](https://traveldocumentvault.com/ko/blog/festive-flight-delay-documents/)
 
 ##

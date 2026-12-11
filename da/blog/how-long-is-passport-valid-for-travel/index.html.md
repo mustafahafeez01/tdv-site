@@ -17,7 +17,7 @@ Source: https://traveldocumentvault.com/da/blog/how-long-is-passport-valid-for-t
 
 ![Et enkelt luksuspas, der står oprejst på en kongeblå baggrund, med cremefarvet omslag, en præget globus og guldkantede sider](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
-Syv måneders gyldighed tilbage på passet lyder som rigeligt. Du booker flyene, tjekker bagagegrænsen, begynder at kigge på hoteller. Så kommer du til check-in til flyet til Bangkok, og medarbejderen tøver: [Thailand kræver](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements), at dit pas er gyldigt i mindst 6 måneder den dag, du ankommer, og du mangler to uger. Du kommer ikke med.
+Et pas kan stadig være gyldigt uden at opfylde rejsemålets indrejsekrav. Ifølge GOV.UK skal rejsende fra Storbritannien til [Thailand](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) med et fuldt britisk statsborgerpas have et pas, som er gyldigt i mindst seks måneder fra ankomstdatoen.
 
 Det er en af de mest misforståede regler inden for rejser, fordi et pas, der ikke er udløbet, alligevel kan mislykkes i forhold til indrejsekravene for snesevis af populære destinationer. At forstå, hvordan pasgyldighed i måneder faktisk tælles, kan spare dig for en meget dyr fejl.
 
@@ -112,6 +112,8 @@ Ja. Et britisk børnepas er gyldigt i 5 år i stedet for 10. Tjek hvert familiem
 Du skal kontakte dit lands nærmeste ambassade eller konsulat for at få et nøddokument til rejse. Processen er tidskrævende, og det udstedte dokument accepteres muligvis ikke af alle flyselskaber eller lande. Sætter du en påmindelse i god tid, undgår du helt denne situation.
 
 ## Relaterede artikler
+
+[Pasregler5 min læsning · 11. december 2026Pasproblemer før jul: Hvad kan du nå at ordne inden flyet?](https://traveldocumentvault.com/da/blog/christmas-passport-crunch/)
 
 [Fornyelse7 min læsning · oktober 2026Kan du forny dit pas, før det udløber?](https://traveldocumentvault.com/da/blog/renew-passport-before-expiry/)
 

@@ -17,7 +17,7 @@ Hur lång tid en förnyelse tar beror på ditt land, din situation och årstiden
 
 ![Ett pass som glider halvvägs ut ur ett vanligt krämfärgat kuvert mot en djup marinblå bakgrund, som antyder en pågående förnyelse](https://traveldocumentvault.com/blog/how-long-does-passport-renewal-take/cover.jpg)
 
-Du har bokat flygbiljetter för en resa om fem månader. Du plockar fram allas pass för att dubbelkolla, och där är det: ett går ut om fem månader och tre veckor. Nu vill du ha en exakt siffra för hur lång tid en förnyelse tar, så att du kan räkna ut om du faktiskt har tid.
+Tiden för att förnya ett pass beror på utfärdandelandet, vilken tjänst som används och när ansökan lämnas in. Passmyndighetens aktuella uppskattning är den bästa utgångspunkten. Räkna också med tid för leverans.
 
 Det finns ingen enda siffra, och alla artiklar som ger dig en gör i tysthet en gissning på att du aldrig märker när den blir inaktuell.
 
@@ -115,6 +115,8 @@ Ansök så snart du vet att det finns ett problem, och betala för den snabbaste
 Ibland – förutsatt att ditt nuvarande pass fortfarande är giltigt och du inte fysiskt har lämnat ifrån dig det som en del av förnyelseprocessen. Vissa myndigheter kräver att du skickar in ditt nuvarande pass med ansökan; andra låter dig fortsätta använda det medan de handlägger ansökan och spärrar det sedan när det nya har utfärdats. Kontrollera vad din kräver innan du bokar eller reser. När du har lämnat in ditt gamla pass med ansökan måste du vänta på det nya. Kontrollera alltid med din egen passmyndighet och tänk på eventuella visumkonsekvenser innan du reser på ditt befintliga pass.
 
 ## Relaterade artiklar
+
+[Passregler5 min läsning · 11 december 2026Passproblem inför jul: vad kan du ordna före flyget?](https://traveldocumentvault.com/sv/blog/christmas-passport-crunch/)
 
 [Förnyelse7 min läsning · oktober 2026Kan du förnya ett pass innan det går ut?](https://traveldocumentvault.com/sv/blog/renew-passport-before-expiry/)
 

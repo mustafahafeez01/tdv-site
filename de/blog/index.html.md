@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/de/blog/
 
 ##
 
+[Reisepass-RegelnPassprobleme vor Weihnachten: Was vor dem Abflug noch möglich istWeihnachtsreise geplant? Prüfen Sie Eilverfahren für britische und US-Pässe und die Passgültigkeit für Frankreich, bevor Sie den Flug buchen.11. Dezember 20265 Min. Lesezeit](https://traveldocumentvault.com/de/blog/christmas-passport-crunch/)
+
+##
+
 [Reiseunterlagen für FamilienFlug über die Feiertage verspätet oder gestrichen? Diese Belege sollten Sie aufhebenIhr Flug zum Jahreswechsel ist verspätet oder fällt aus? Speichern Sie diese Checkliste auf Ihrem Handy. Sie zeigt, welche Belege Sie vor der Abreise, am Gate und danach sichern sollten.5. Dezember 20267 Min. Lesezeit](https://traveldocumentvault.com/de/blog/festive-flight-delay-documents/)
 
 ##

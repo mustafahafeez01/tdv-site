@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/pt/blog/
 
 ##
 
+[Regras de PassaporteProblemas com o passaporte no Natal: o que ainda pode resolver antes do vooVai voar no Natal? Compare as vias urgentes do Reino Unido e dos EUA e verifique a validade do passaporte para França.11 de dezembro de 20265 min de leitura](https://traveldocumentvault.com/pt/blog/christmas-passport-crunch/)
+
+##
+
 [Documentos de viagem em famíliaVoo atrasado ou cancelado durante as festas? Que comprovativos guardar para reclamarO seu voo atrasou-se ou foi cancelado durante as festas de fim de ano? Guarde no telemóvel esta lista de comprovativos para consultar antes de sair, na porta de embarque e depois.5 de dezembro de 20267 min de leitura](https://traveldocumentvault.com/pt/blog/festive-flight-delay-documents/)
 
 ##

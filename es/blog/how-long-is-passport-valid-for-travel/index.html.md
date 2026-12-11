@@ -17,7 +17,7 @@ Source: https://traveldocumentvault.com/es/blog/how-long-is-passport-valid-for-t
 
 ![Un pasaporte premium único de pie sobre un fondo azul marino real, con portada crema y bordes de página dorados estampados](https://traveldocumentvault.com/blog/how-long-is-passport-valid-for-travel/cover.jpg)
 
-Siete meses restantes en tu pasaporte suena como mucho. Reservas los vuelos, verificas la asignación de equipaje, empiezas a buscar hoteles. Luego llegas al mostrador de check-in para tu vuelo a Bangkok y el agente se detiene. [Tailandia requiere](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) que tu pasaporte sea válido durante al menos 6 meses en el día que llegas. Te faltan dos semanas. No embarcarás.
+Un pasaporte puede seguir vigente y aun así no cumplir los requisitos de entrada del destino. Según GOV.UK, quienes viajen desde el Reino Unido a [Tailandia](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements) con un pasaporte ordinario de ciudadano británico necesitan que sea válido durante al menos seis meses desde la llegada.
 
 Es una de las reglas de viaje más malentendidas. Un pasaporte que no ha vencido puede aun así no cumplir los requisitos de entrada para docenas de destinos populares. Entender cómo se cuentan realmente los meses de validez del pasaporte puede salvarte de un error muy costoso.
 
@@ -112,6 +112,8 @@ Sí. Un pasaporte infantil británico tiene una validez de 5 años en lugar de 1
 Necesitarías ponerte en contacto con la embajada o consulado más cercano de tu país para obtener un documento de viaje de emergencia. El proceso es consumidor de tiempo y el documento resultante puede no ser aceptado por todas las aerolíneas o países. Establecer un recordatorio bien de antemano evita completamente esta situación.
 
 ## Artículos Relacionados
+
+[Normas de pasaporte5 min de lectura · 11 de diciembre de 2026Problemas con el pasaporte en Navidad: qué puedes resolver antes de volar](https://traveldocumentvault.com/es/blog/christmas-passport-crunch/)
 
 [Renovación7 min de lectura · octubre 2026¿Se puede renovar el pasaporte antes de que caduque?](https://traveldocumentvault.com/es/blog/renew-passport-before-expiry/)
 
