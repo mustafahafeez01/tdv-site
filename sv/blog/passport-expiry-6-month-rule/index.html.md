@@ -23,7 +23,7 @@ Det är ett av de mest missförstådda kraven inom internationellt resande: den 
 
 ## Vad är egentligen 6-månadersregeln för pass?
 
-Regeln kräver sex månaders passgiltighet för resan. De flesta länder räknar det från ankomstdagen, och en del från avresedagen, så att räkna från avresedatumet täcker båda fallen. I praktiken innebär det:
+För dig som reser från Storbritannien med ett vanligt pass för brittiska medborgare anger GOV.UK två olika startdatum för sexmånadersregeln. Thailand räknar sex månader från ankomstdagen och [Bhutan](https://www.gov.uk/foreign-travel-advice/bhutan/entry-requirements) från den dag du planerar att lämna landet. Så här räknar du för Thailand.
 
 - Ska du besöka Thailand och reser in i landet den 1 augusti måste passet vara giltigt till minst den 1 februari året därpå.
 - Ett pass som går ut den 30 november är tekniskt "giltigt" för din augustiresa – men det uppfyller inte kravet, med två månaders marginal.
@@ -100,11 +100,13 @@ Att komma igenom avresan men nekas inresa av gränspolisen på andra sidan är �
 
 ## Vad du ska göra om passet har mindre än 6 månader kvar
 
-Behandla passet som ett bildäck och vänta inte tills det är platt: förnya så snart giltigheten sjunker under 12 månader, vilket ger dig en marginal på sex månader utöver kravet, med gott om utrymme kvar.
+När passet har ett år kvar skulle vi se över resdatumen. Enligt [GOV.UK](https://www.gov.uk/renew-adult-passport/renew) måste du som har ett brittiskt vuxenpass förnya det före resan om den återstående giltighetstiden inte räcker för resmålets krav. [Storbritannien lägger inte längre till de återstående månaderna på det nya passets giltighetstid](https://qna.files.parliament.uk/qnadailyreports/Written-Questions-Answers-Statements-Daily-Report-Commons-2023-03-27.pdf#page=79). Har du ett amerikanskt pass med tio års giltighetstid och vill [förnya det innan det går ut](https://traveldocumentvault.com/sv/blog/renew-passport-before-expiry/)? Enligt USA:s utrikesdepartement kan du [förnya passet på nätet](https://travel.state.gov/en/passports/renew-replace/online.html) först när det är högst ett år kvar. Den ettårsgränsen gäller inte vid [förnyelse per post](https://travel.state.gov/en/passports/renew-replace/mail.html). Båda alternativen har andra villkor som du också måste uppfylla.
 
-Räkna sex månader framåt från den dag du lämnar destinationen inför varje resa – det är det senare datumet och uppfyller därmed båda versionerna av regeln. Kontrollera passets utgångsdatum mot det datumet – inte bara mot resedatumen.
+Kontrollera före bokningen vad myndigheterna i landet du ska till anger för varje resenärs pass. Från vilken dag ska du räkna? Räkna ut det tidigaste godtagbara utgångsdatumet. Ta ett separat papper och skriv upp varje resenärs namn, utgångsdatumet i passet och det tidigaste godtagbara utgångsdatumet. Skriv inga anteckningar om förnyelsen i passet och följ den utfärdande myndighetens anvisningar om underskrift.
 
-Att hålla koll på flera pass i en familj med olika utgångsdatum är där det blir rörigt. Travel Document Vault håller koll på passets utgångsdatum, och med Pro kan du lägga till hela familjen. Passpåminnelser börjar som standard åtta månader före utgångsdatumet och upprepas när datumet närmar sig. Kontrollera destinationens giltighetsregel före bokning. Du hittar även fler praktiska tips om resedokument på [bloggen](https://traveldocumentvault.com/sv/blog/).
+**Anta att passet måste gälla till och med den 15 oktober.** Ditt pass går ut den 20 oktober, men din dotters går ut den 12 oktober. Det fattas tre dagar för henne. [Samla hela familjens utgångsdatum](https://traveldocumentvault.com/sv/blog/how-to-organise-family-travel-documents/#reader-section-4) på det separata papperet och skriv ”förnya” bredvid din dotters namn.
+
+När hennes nya pass kommer uppdaterar du utgångsdatumet på papperslistan.
 
 ## En anmärkning om att kontrollera kraven innan du reser
 
@@ -155,7 +157,7 @@ Ja. Flygbolag kontrollerar passets giltighet med hjälp av en branschomfattande 
 
 ### Hur kontrollerar jag om mitt pass uppfyller 6-månadersregeln?
 
-Räkna sex månader framåt från den dag du lämnar destinationen, och kontrollera sedan om passet går ut efter det datumet. Det är det senare av de två datum länder använder, så det täcker båda fallen. Ska du resa den 1 augusti måste passet vara giltigt till minst den 1 februari året därpå. Med Pro kontrollerar Travel Document Vault länkade pass mot en standardmarginal på 180 dagar efter den sparade resans slut, om du inte anger en egen giltighetsmarginal. Kontrollera destinationens faktiska regel separat; 180 dagar är inte alltid sex kalendermånader.
+Kontrollera vilken dag resmålet utgår från för ditt pass, till exempel ankomstdagen eller den planerade utresedagen. Om passet måste gälla i minst sex månader räknar du sex kalendermånader framåt från den dagen. Räknar du från den 1 augusti uppfyller ett pass som går ut den 1 februari året därpå eller senare minimikravet. Kontrollera vilken regel som gäller på resmålet separat. Sex kalendermånader kan skilja sig från 180 dagar.
 
 ### Behöver jag sex månader på passet för att resa till Europa?
 

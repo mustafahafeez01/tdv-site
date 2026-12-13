@@ -23,7 +23,7 @@ L'ufficiale dell'immigrazione ha guardato il passaporto di mia figlia, ha fatto 
 
 ## Qual è la Regola di Validità dei 6 Mesi del Passaporto?
 
-La regola richiede che il passaporto abbia ancora sei mesi di validità per il tuo viaggio. La maggior parte dei paesi li conta dal giorno dell'arrivo, e alcuni dal giorno della partenza, quindi contarli dalla partenza copre entrambi i casi. In pratica significa questo:
+Se parti dal Regno Unito con un passaporto ordinario di cittadino britannico, GOV.UK indica due date diverse da cui contare i sei mesi di validità. La Thailandia li conta dalla data di arrivo e il [Bhutan](https://www.gov.uk/foreign-travel-advice/bhutan/entry-requirements) dalla data prevista di uscita dal Paese. Vediamo come funziona per la Thailandia.
 
 - Se visiti la Thailandia e arrivi il 1 agosto, il passaporto deve restare valido almeno fino al 1 febbraio dell'anno successivo.
 - Un passaporto che scade il 30 novembre è tecnicamente "valido" per il tuo viaggio di agosto, ma non rispetta il requisito dei sei mesi: ne mancano due.
@@ -102,11 +102,13 @@ E se arrivi a destinazione e l'immigrazione ti respinge? È decisamente peggio. 
 
 ## Cosa Fare se il Tuo Passaporto Ha Meno di 6 Mesi di Validità
 
-Tratta il passaporto come uno pneumatico: non aspettare che sia a terra. Rinnova quando scendi sotto i 12 mesi di validità. Così hai sei mesi di margine oltre la regola, più una riserva.
+Quando manca un anno alla scadenza, ti consigliamo di controllare le date del viaggio. Secondo [GOV.UK](https://www.gov.uk/renew-adult-passport/renew), se hai un passaporto britannico per adulti e la validità residua è inferiore a quella richiesta dal Paese di destinazione, devi rinnovarlo prima di partire. [Il Regno Unito non aggiunge più i mesi di validità residua al nuovo passaporto](https://qna.files.parliament.uk/qnadailyreports/Written-Questions-Answers-Statements-Daily-Report-Commons-2023-03-27.pdf#page=79). Se hai un passaporto statunitense valido dieci anni e vuoi [rinnovarlo prima della scadenza](https://traveldocumentvault.com/it/blog/renew-passport-before-expiry/), secondo il Dipartimento di Stato degli Stati Uniti puoi [rinnovarlo online](https://travel.state.gov/en/passports/renew-replace/online.html) solo quando manca un anno o meno alla scadenza. Il limite di un anno non vale per il [rinnovo per posta](https://travel.state.gov/en/passports/renew-replace/mail.html). In entrambi i casi ci sono altri requisiti da soddisfare.
 
-Prima di qualsiasi viaggio, conta sei mesi a partire dal giorno in cui lasci la destinazione: è la data più tarda e rispetta entrambe le versioni della regola. Confronta con quella data la scadenza del passaporto, non solo le date di viaggio.
+Prima di prenotare, consulta le indicazioni ufficiali del Paese di destinazione per il passaporto di ogni viaggiatore. Da quale data si comincia a contare? Calcola la prima data di scadenza ammessa. Su un foglio a parte scrivi il nome di ciascun viaggiatore, la data di scadenza riportata sul passaporto e la prima data di scadenza ammessa. Non prendere appunti sul rinnovo nel passaporto e, per la firma, segui le indicazioni dell’autorità che lo ha rilasciato.
 
-Il difficile è gestire i passaporti di tutta la famiglia, ognuno con una scadenza diversa. [Travel Document Vault](https://traveldocumentvault.com/it/) tiene traccia della scadenza del tuo passaporto e ti permette di aggiungere tutta la famiglia con Pro. I promemoria per i passaporti partono per impostazione predefinita otto mesi prima della scadenza e si ripetono man mano che si avvicina. Verifica la regola di validità della destinazione prima di prenotare. Sul blog trovi anche altri consigli pratici [su come gestire i documenti di viaggio](https://traveldocumentvault.com/it/).
+**Supponiamo che il passaporto debba essere valido fino al 15 ottobre.** Il tuo scade il 20 ottobre, quello di tua figlia il 12. Le mancano tre giorni. [Riunisci le scadenze di tutta la famiglia](https://traveldocumentvault.com/it/blog/how-to-organise-family-travel-documents/#reader-section-4) su quel foglio e scrivi «da rinnovare» accanto al nome di tua figlia.
+
+Quando arriva il nuovo passaporto di tua figlia, aggiorna la data di scadenza sull’elenco cartaceo.
 
 ## Una Nota sul Controllo dei Requisiti Prima di Partire
 
@@ -157,7 +159,7 @@ Sì. Le compagnie aeree controllano la validità del passaporto con un database 
 
 ### Come controllo se il mio passaporto soddisfa la regola dei 6 mesi?
 
-Conta sei mesi a partire dal giorno in cui lasci la destinazione, poi controlla se il passaporto scade dopo quella data. È la più tarda delle due date usate dai paesi, quindi copre entrambi i casi. Se parti il 1 agosto, il passaporto deve restare valido almeno fino al 1 febbraio dell'anno seguente. Con Pro, Travel Document Vault controlla i passaporti collegati applicando un margine predefinito di 180 giorni dopo la fine del viaggio salvato, salvo che tu imposti un margine di validità personalizzato. Verifica separatamente la regola effettiva della destinazione: 180 giorni non equivalgono sempre a sei mesi di calendario.
+Verifica quale data considera il Paese di destinazione per il tuo passaporto, ad esempio quella di arrivo o quella prevista per la partenza dal Paese. Se richiede almeno sei mesi di validità, conta sei mesi di calendario da quella data. Se inizi a contare dal 1º agosto, un passaporto che scade il 1º febbraio dell’anno successivo o più tardi soddisfa il requisito minimo. La regola della destinazione va verificata separatamente. Sei mesi di calendario possono non corrispondere a 180 giorni.
 
 ### Devo avere sei mesi di validità sul passaporto per viaggiare in Europa?
 

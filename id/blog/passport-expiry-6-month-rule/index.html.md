@@ -23,7 +23,7 @@ Ini salah satu persyaratan yang paling sering disalahpahami dalam perjalanan int
 
 ## Apa Itu Sebenarnya Aturan Paspor 6 Bulan?
 
-Aturan ini mewajibkan sisa masa berlaku paspor enam bulan untuk perjalanan Anda. Sebagian besar negara menghitungnya dari hari Anda tiba, dan sebagian dari hari Anda berangkat, sehingga menghitung dari tanggal keberangkatan Anda mencakup keduanya. Dalam praktiknya, ini berarti:
+Jika Anda berangkat dari Britania Raya dengan paspor biasa untuk warga negara Britania Raya, GOV.UK mencantumkan dua tanggal acuan berbeda untuk menghitung sisa masa berlaku enam bulan. Thailand menghitung enam bulan sejak tanggal kedatangan, sedangkan [Bhutan](https://www.gov.uk/foreign-travel-advice/bhutan/entry-requirements) menghitungnya sejak tanggal rencana Anda meninggalkan negara itu. Berikut contoh perhitungannya untuk Thailand.
 
 - Jika Anda mengunjungi Thailand dan tiba pada 1 Agustus, paspor Anda harus tetap berlaku hingga setidaknya 1 Februari tahun berikutnya.
 - Paspor yang kedaluwarsa pada 30 November secara teknis masih "berlaku" untuk perjalanan Agustus Anda — tapi tidak memenuhi persyaratan ini, kurang dua bulan.
@@ -100,11 +100,13 @@ Berhasil melewati keberangkatan tapi ditolak masuk oleh imigrasi di ujung lain j
 
 ## Apa yang Harus Dilakukan Jika Masa Berlaku Paspor Anda Kurang dari 6 Bulan
 
-Perlakukan paspor Anda seperti ban mobil dan jangan menunggu sampai kempes: perbarui begitu masa berlaku turun di bawah 12 bulan, yang memberi Anda jarak aman enam bulan di atas persyaratan aturan, dengan ruang lebih.
+Saat masa berlaku paspor tersisa satu tahun, kami sarankan Anda memeriksa tanggal perjalanan. Menurut [GOV.UK](https://www.gov.uk/renew-adult-passport/renew), jika sisa masa berlaku paspor dewasa Britania Raya Anda tidak memenuhi persyaratan negara tujuan, Anda harus memperbaruinya sebelum bepergian. [Britania Raya tidak lagi menambahkan sisa masa berlaku paspor lama ke paspor baru](https://qna.files.parliament.uk/qnadailyreports/Written-Questions-Answers-Statements-Daily-Report-Commons-2023-03-27.pdf#page=79). Jika Anda memegang paspor AS dengan masa berlaku sepuluh tahun dan ingin [memperbaruinya sebelum kedaluwarsa](https://traveldocumentvault.com/id/blog/renew-passport-before-expiry/), menurut Departemen Luar Negeri AS, Anda hanya bisa mengajukan [perpanjangan secara daring](https://travel.state.gov/en/passports/renew-replace/online.html) jika sisa masa berlakunya satu tahun atau kurang. Batas satu tahun ini tidak berlaku untuk [perpanjangan melalui pos](https://travel.state.gov/en/passports/renew-replace/mail.html). Kedua cara tersebut memiliki persyaratan lain yang harus dipenuhi.
 
-Sebelum perjalanan apa pun, hitung enam bulan ke depan dari hari Anda meninggalkan negara tujuan, yang merupakan tanggal lebih akhir sehingga memenuhi versi mana pun dari aturan ini. Periksa tanggal kedaluwarsa paspor Anda terhadap tanggal itu, bukan hanya tanggal perjalanan Anda.
+Sebelum memesan, periksa panduan resmi negara tujuan untuk paspor setiap pelancong. Dari tanggal berapa perhitungannya dimulai? Hitung tanggal kedaluwarsa paling awal yang masih memenuhi syarat. Di selembar kertas terpisah, tuliskan nama setiap pelancong, tanggal kedaluwarsa yang tertera di paspornya, dan tanggal kedaluwarsa paling awal yang memenuhi syarat. Jangan membuat catatan tentang perpanjangan di paspor dan ikuti petunjuk instansi penerbit paspor mengenai tanda tangan.
 
-Mengelola beberapa paspor dalam satu keluarga dengan tanggal kedaluwarsa yang berbeda-beda adalah saat semuanya jadi rumit. Travel Document Vault melacak tanggal kedaluwarsa paspor Anda, dan Anda bisa menambahkan seluruh keluarga dengan Pro. Pengingat paspor secara default dimulai delapan bulan sebelum kedaluwarsa dan berulang saat tanggalnya semakin dekat. Periksa aturan masa berlaku negara tujuan sebelum memesan. Anda juga bisa menemukan lebih banyak tips praktis tentang dokumen perjalanan di [blog](https://traveldocumentvault.com/id/blog/) kami.
+**Misalnya, paspor harus berlaku hingga 15 Oktober.** Paspor Anda kedaluwarsa pada 20 Oktober, tetapi paspor anak perempuan Anda kedaluwarsa pada 12 Oktober. Masa berlakunya kurang tiga hari. [Catat semua tanggal kedaluwarsa paspor keluarga](https://traveldocumentvault.com/id/blog/how-to-organise-family-travel-documents/#reader-section-4) di kertas terpisah tadi dan tulis “perbarui” di samping nama anak perempuan Anda.
+
+Saat paspor barunya tiba, perbarui tanggal kedaluwarsa paspornya pada daftar di kertas tadi.
 
 ## Catatan tentang Memeriksa Persyaratan Sebelum Anda Bepergian
 
@@ -155,7 +157,7 @@ Ya. Maskapai memeriksa masa berlaku paspor menggunakan basis data persyaratan ma
 
 ### Bagaimana cara memeriksa apakah paspor saya memenuhi aturan 6 bulan?
 
-Hitung enam bulan ke depan dari hari Anda meninggalkan negara tujuan, lalu periksa apakah paspor Anda kedaluwarsa setelah tanggal tersebut. Itu adalah tanggal yang lebih akhir dari dua tanggal yang digunakan berbagai negara, sehingga mencakup keduanya. Jika Anda dijadwalkan berangkat pada 1 Agustus, paspor Anda harus tetap berlaku hingga setidaknya 1 Februari tahun berikutnya. Dengan Pro, Travel Document Vault memeriksa paspor yang ditautkan menggunakan batas tambahan default 180 hari setelah perjalanan yang Anda simpan berakhir, kecuali jika Anda menetapkan batas masa berlaku khusus. Periksa aturan sebenarnya dari negara tujuan secara terpisah; 180 hari tidak selalu sama dengan enam bulan kalender.
+Periksa tanggal yang dijadikan acuan oleh negara tujuan untuk paspor Anda, misalnya tanggal kedatangan atau tanggal rencana keberangkatan dari negara tersebut. Jika sisa masa berlaku yang disyaratkan minimal enam bulan, hitung enam bulan kalender ke depan dari tanggal itu. Jika Anda mulai menghitung dari 1 Agustus, paspor yang kedaluwarsa pada 1 Februari tahun berikutnya atau setelahnya memenuhi batas minimum tersebut. Periksa secara terpisah aturan yang berlaku di negara tujuan Anda. Enam bulan kalender bisa berbeda dari 180 hari.
 
 ### Apakah saya perlu sisa 6 bulan di paspor untuk bepergian ke Eropa?
 

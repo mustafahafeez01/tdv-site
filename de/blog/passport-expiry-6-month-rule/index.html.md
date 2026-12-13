@@ -23,7 +23,7 @@ Es ist eine der am meisten missverstandenen Anforderungen im internationalen Rei
 
 ## Was ist die Sechsmonats-Reisepass-Regel?
 
-Die Regel verlangt sechs Monate Reisepass-Gültigkeit für Ihre Reise. Die meisten Länder rechnen das ab dem Tag Ihrer Ankunft, einige ab dem Tag Ihrer Abreise, weshalb das Rechnen ab Ihrem Abreisedatum beide Fälle abdeckt. In der Praxis bedeutet dies:
+Wenn Sie mit einem regulären Reisepass für britische Staatsbürger aus dem Vereinigten Königreich reisen, nennt GOV.UK für die sechs Monate Restgültigkeit zwei unterschiedliche Stichtage. Thailand rechnet ab dem Tag der Einreise, [Bhutan](https://www.gov.uk/foreign-travel-advice/bhutan/entry-requirements) ab dem Tag der geplanten Ausreise. So sieht die Rechnung für Thailand aus.
 
 - Wenn Sie Thailand besuchen und am 1. August einreisen, muss Ihr Reisepass mindestens bis zum 1. Februar des folgenden Jahres gültig sein.
 - Ein Reisepass, der am 30. November abläuft, ist technisch "gültig" für Ihre Reise im August – aber er verfehlt diese Anforderung um zwei Monate.
@@ -102,11 +102,13 @@ Kommen Sie zum Ziel und werden abgelehnt von der Einwanderung? Das ist wesentlic
 
 ## Was tun, wenn Ihr Reisepass weniger als 6 Monate gültig ist
 
-Behandeln Sie Ihren Reisepass wie einen Autorreifen – warten Sie nicht, bis er platt ist. Erneuern Sie, wenn Sie unter 12 Monaten Gültigkeit fallen. Dies gibt Ihnen einen zusätzlichen sechsmonatigen Puffer oben auf der Regel, mit Platz zum Verschenken.
+Wir empfehlen Ihnen, ein Jahr vor Ablauf Ihres Reisepasses Ihre Reisedaten zu prüfen. Haben Sie einen britischen Reisepass für Erwachsene, müssen Sie ihn laut [GOV.UK](https://www.gov.uk/renew-adult-passport/renew) vor der Reise erneuern, wenn die Restgültigkeit für Ihr Reiseziel nicht ausreicht. [Das Vereinigte Königreich rechnet verbleibende Monate nicht mehr auf die Gültigkeit des neuen Passes an](https://qna.files.parliament.uk/qnadailyreports/Written-Questions-Answers-Statements-Daily-Report-Commons-2023-03-27.pdf#page=79). Sie haben einen zehn Jahre gültigen US-Reisepass und möchten [ihn vor Ablauf erneuern](https://traveldocumentvault.com/de/blog/renew-passport-before-expiry/)? Laut US-Außenministerium ist die [Erneuerung online](https://travel.state.gov/en/passports/renew-replace/online.html) erst bei einer Restgültigkeit von höchstens einem Jahr möglich. Bei der [Beantragung per Post](https://travel.state.gov/en/passports/renew-replace/mail.html) gilt diese Jahresgrenze nicht. Für beide Verfahren gelten weitere Voraussetzungen.
 
-Zählen Sie vor jeder Reise sechs Monate voraus ab dem Tag, an dem Sie das Ziel verlassen – das ist das spätere Datum und erfüllt damit beide Versionen der Regel. Überprüfen Sie das Ablaufdatum Ihres Reisepasses gegen dieses Datum – nicht nur gegen Ihre Reisedaten.
+Prüfen Sie vor der Buchung für jeden Reisepass die offiziellen Hinweise des Ziellandes. Ab welchem Datum wird gerechnet? Ermitteln Sie das frühestmögliche zulässige Ablaufdatum. Notieren Sie auf einem separaten Blatt Papier für jede Person den Namen, das Ablaufdatum laut Pass und das früheste zulässige Ablaufdatum. Schreiben Sie keine Notizen zur Passerneuerung in den Reisepass und beachten Sie die Hinweise der ausstellenden Behörde zur Unterschrift.
 
-Die Verwaltung mehrerer Reisepässe über eine Familie mit unterschiedlichen Ablaufdaten ist der Ort, an dem es unübersichtlich wird. [Travel Document Vault](https://traveldocumentvault.com) verfolgt Ihr Pass-Ablaufdatum, und mit Pro können Sie die ganze Familie hinzufügen. Pass-Erinnerungen beginnen standardmäßig acht Monate vor Ablauf und wiederholen sich, wenn das Datum näher rückt. Prüfen Sie die Gültigkeitsregel Ihres Ziellandes vor der Buchung. Sie können auch weitere praktische [Reisedokumenttipps](https://traveldocumentvault.com/de/blog/) im Blog finden.
+**Angenommen, der Pass muss bis zum 15. Oktober gültig sein.** Ihr Pass läuft am 20. Oktober ab, der Ihrer Tochter schon am 12. Oktober. Ihr fehlen drei Tage. [Sammeln Sie die Ablaufdaten der ganzen Familie](https://traveldocumentvault.com/de/blog/how-to-organise-family-travel-documents/#reader-section-4) auf diesem Blatt und schreiben Sie neben den Namen Ihrer Tochter „erneuern“.
+
+Sobald der neue Pass Ihrer Tochter da ist, aktualisieren Sie das Ablaufdatum auf der Papierliste.
 
 ## Ein Hinweis zum Überprüfen von Anforderungen vor Ihrer Reise
 
@@ -157,7 +159,7 @@ Ja. Airlines überprüfen die Reisepass-Gültigkeit mit einer branchenweit verbr
 
 ### Wie überprüfe ich, ob mein Reisepass die Sechsmonats-Regel erfüllt?
 
-Zählen Sie sechs Monate ab dem Tag, an dem Sie das Ziel verlassen, und überprüfen Sie, ob Ihr Reisepass nach diesem Datum abläuft. Das ist das spätere der beiden Daten, die Länder verwenden, daher deckt es beide Fälle ab. Wenn Sie beispielsweise am 1. August abreisen, muss Ihr Reisepass mindestens bis zum 1. Februar des folgenden Jahres gültig sein. Mit Pro prüft Travel Document Vault verknüpfte Reisepässe standardmäßig mit einem Puffer von 180 Tagen nach dem gespeicherten Reiseende, sofern Sie keinen eigenen Gültigkeitspuffer festlegen. Prüfen Sie die tatsächliche Regel des Ziellandes gesondert; 180 Tage entsprechen nicht immer sechs Kalendermonaten.
+Prüfen Sie, welcher Stichtag im Zielland für Ihren Reisepass gilt, etwa die Einreise oder die geplante Ausreise. Sind mindestens sechs Monate vorgeschrieben, rechnen Sie von diesem Tag an sechs Kalendermonate weiter. Ab dem 1. August gerechnet ist die Mindestdauer erfüllt, wenn der Pass am 1. Februar des Folgejahres oder später abläuft. Prüfen Sie die Regel Ihres Ziellandes gesondert. Sechs Kalendermonate können von 180 Tagen abweichen.
 
 ### Brauche ich sechs Monate Gültigkeit auf meinem Reisepass, um nach Europa zu reisen?
 

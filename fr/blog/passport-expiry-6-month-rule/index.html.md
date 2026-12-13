@@ -23,7 +23,7 @@ C'est l'une des exigences les plus mal comprises des voyages internationaux, et 
 
 ## Qu'est-ce que la règle des 6 mois de validité du passeport ?
 
-Cette règle exige six mois de validité du passeport pour votre voyage. La plupart des pays comptent cela à partir du jour de votre arrivée, et certains à partir du jour de votre départ, donc compter à partir de votre date de départ couvre les deux cas. En pratique, cela signifie :
+Si vous partez du Royaume-Uni avec un passeport ordinaire de citoyen britannique, GOV.UK indique deux points de départ différents pour le calcul des six mois de validité. La Thaïlande compte six mois à partir de votre arrivée et le [Bhoutan](https://www.gov.uk/foreign-travel-advice/bhutan/entry-requirements) à partir de la date prévue de votre départ du pays. Prenons l’exemple de la Thaïlande.
 
 - Si vous visitez la Thaïlande et arrivez le 1er août, votre passeport doit rester valide jusqu'au 1er février de l'année suivante.
 - Un passeport expirant le 30 novembre est techniquement « valide » pour votre voyage en août — mais il ne répond pas à cette exigence de deux mois.
@@ -102,11 +102,13 @@ Arrivez à la destination et êtes refusé par l'immigration ? C'est bien pire. 
 
 ## Que faire si votre passeport a moins de 6 mois de validité
 
-Traitez votre passeport comme un pneu de voiture — ne pas attendre jusqu'à ce qu'il soit plat. Renouvelez quand vous descendez en dessous de 12 mois de validité. Cela vous donne un tampon de six mois en plus de la règle, avec une marge supplémentaire.
+Un an avant l’expiration de votre passeport, nous vous conseillons de vérifier vos dates de voyage. Selon [GOV.UK](https://www.gov.uk/renew-adult-passport/renew), vous devez renouveler votre passeport britannique pour adulte avant de partir si sa durée de validité restante est inférieure à celle qu’exige votre destination. [Le Royaume-Uni ne reporte plus les mois de validité restants sur le nouveau passeport](https://qna.files.parliament.uk/qnadailyreports/Written-Questions-Answers-Statements-Daily-Report-Commons-2023-03-27.pdf#page=79). Vous avez un passeport américain valable dix ans et souhaitez [le renouveler avant son expiration](https://traveldocumentvault.com/fr/blog/renew-passport-before-expiry/) ? Selon le département d’État américain, le [renouvellement en ligne](https://travel.state.gov/en/passports/renew-replace/online.html) n’est possible que s’il reste au plus un an de validité. Cette limite d’un an ne s’applique pas au [renouvellement par courrier](https://travel.state.gov/en/passports/renew-replace/mail.html). D’autres conditions s’appliquent dans les deux cas.
 
-Avant n'importe quel voyage, comptez six mois à partir du jour où vous quittez la destination, qui est la date la plus tardive et satisfait donc les deux versions de la règle. Vérifiez votre date d'expiration du passeport par rapport à cette date — pas seulement vos dates de voyage.
+Avant de réserver, consultez les consignes officielles du pays de destination pour le passeport de chaque voyageur. À partir de quelle date faut-il compter ? Calculez la première date d’expiration acceptable. Sur une feuille à part, notez pour chaque personne son nom, la date d’expiration qui figure sur son passeport et la date minimale requise. Ne notez rien sur le renouvellement dans votre passeport et, pour la signature, suivez les consignes de l’autorité qui l’a délivré.
 
-Gérer plusieurs passeports au sein d'une famille avec des dates d'expiration différentes est là que cela devient compliqué. [Travel Document Vault](https://traveldocumentvault.com) suit l’expiration de votre passeport, et vous pouvez ajouter toute la famille avec Pro. Les rappels de passeport commencent par défaut huit mois avant l’expiration et se répètent à l’approche de la date. Vérifiez la règle de validité de votre destination avant de réserver. Vous pouvez également trouver plus de conseils pratiques [sur le blog](https://traveldocumentvault.com/fr/) concernant les documents de voyage.
+**Supposons que le passeport doive rester valable jusqu’au 15 octobre.** Le vôtre expire le 20 octobre, celui de votre fille le 12. Il lui manque trois jours. [Regroupez les dates d’expiration de toute la famille](https://traveldocumentvault.com/fr/blog/how-to-organise-family-travel-documents/#reader-section-4) sur cette feuille et inscrivez « à renouveler » à côté du nom de votre fille.
+
+À réception de son nouveau passeport, mettez à jour sa date d’expiration sur la liste papier.
 
 ## Un mot sur la vérification des exigences avant de voyager
 
@@ -157,7 +159,7 @@ Oui. Les compagnies aériennes vérifient la validité du passeport en utilisant
 
 ### Comment vérifier si mon passeport répond à la règle des 6 mois ?
 
-Comptez six mois à partir du jour où vous quittez la destination, puis vérifiez si votre passeport expire après cette date. C'est la plus tardive des deux dates utilisées par les pays, donc cela couvre les deux cas. Si vous prévoyez de partir le 1er août, votre passeport doit être valide jusqu'au 1er février de l'année suivante. Avec Pro, Travel Document Vault vérifie les passeports associés en appliquant par défaut une marge de validité de 180 jours après la fin du voyage enregistré, sauf si vous définissez une marge personnalisée. Vérifiez séparément la règle réelle de votre destination ; 180 jours ne correspondent pas toujours à six mois calendaires.
+Vérifiez quelle date votre destination retient pour votre passeport, par exemple la date d’arrivée ou celle du départ prévu. Si elle exige au moins six mois de validité, comptez six mois calendaires à partir de cette date. Si le calcul commence le 1er août, un passeport qui expire le 1er février de l’année suivante ou plus tard respecte ce minimum. Vérifiez la règle de votre destination séparément. Six mois calendaires peuvent différer de 180 jours.
 
 ### Ai-je besoin de six mois de validité sur mon passeport pour voyager en Europe ?
 

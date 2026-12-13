@@ -23,7 +23,7 @@ Det er et af de mest misforståede krav inden for international rejse: det ramme
 
 ## Hvad er egentlig 6-måneders-reglen for pas?
 
-Reglen kræver seks måneders pasgyldighed til din rejse. De fleste lande regner det fra den dag, du ankommer, og nogle fra den dag, du rejser hjem, så at regne fra din afrejsedato dækker begge tilfælde. I praksis betyder det:
+Hvis du rejser fra Storbritannien med et almindeligt pas for britiske statsborgere, angiver GOV.UK to forskellige startdatoer for seksmånedersreglen. Thailand tæller seks måneder fra ankomstdagen og [Bhutan](https://www.gov.uk/foreign-travel-advice/bhutan/entry-requirements) fra den dag, du planlægger at forlade landet. Sådan regner du det ud for Thailand.
 
 - Skal du besøge Thailand og ankommer den 1. august, skal passet være gyldigt til mindst den 1. februar året efter.
 - Et pas, der udløber den 30. november, er teknisk "gyldigt" til din augustrejse – men det opfylder ikke kravet, med to måneders margin.
@@ -100,11 +100,13 @@ At komme forbi afrejsen, men blive nægtet indrejse af immigrationsmyndighederne
 
 ## Hvad du skal gøre, hvis dit pas har mindre end 6 måneder tilbage
 
-Behandl dit pas som et bildæk, og vent ikke, til det er fladt: forny det, så snart gyldigheden kommer under 12 måneder, hvilket giver dig en margin på seks måneder oveni reglen, med god plads til overs.
+Når der er et år tilbage, ville vi tjekke rejsedatoerne. Har du et britisk voksenpas, skal du ifølge [GOV.UK](https://www.gov.uk/renew-adult-passport/renew) forny det inden rejsen, hvis den resterende gyldighed ikke opfylder rejsemålets krav. [Storbritannien lægger ikke længere de resterende måneder til det nye pas’ gyldighedsperiode](https://qna.files.parliament.uk/qnadailyreports/Written-Questions-Answers-Statements-Daily-Report-Commons-2023-03-27.pdf#page=79). Har du et amerikansk pas med ti års gyldighed, og vil du [forny det, inden det udløber](https://traveldocumentvault.com/da/blog/renew-passport-before-expiry/)? Ifølge det amerikanske udenrigsministerium kan du først [forny passet online](https://travel.state.gov/en/passports/renew-replace/online.html), når der er højst et år tilbage. Den grænse på et år gælder ikke ved [fornyelse med posten](https://travel.state.gov/en/passports/renew-replace/mail.html). Der er andre betingelser, du skal opfylde i begge tilfælde.
 
-Tæl seks måneder frem fra den dag, du forlader destinationen, før enhver rejse – det er den seneste dato og opfylder dermed begge versioner af reglen. Tjek dit pas' udløbsdato mod den dato – ikke bare dine rejsedatoer.
+Tjek inden bestilling, hvad myndighederne på rejsemålet kræver for hver rejsendes pas. Hvilken dato skal du tælle fra? Beregn den tidligste udløbsdato, der kan godkendes. Skriv hver rejsendes navn, udløbsdatoen i passet og den tidligste tilladte udløbsdato på et særskilt ark papir. Skriv ikke noter om fornyelse i passet, og følg den udstedende myndigheds vejledning om underskrift.
 
-At holde styr på flere pas i en familie med forskellige udløbsdatoer er der, hvor det bliver rodet. Travel Document Vault holder styr på dit pasudløb, og du kan tilføje hele familien med Pro. Paspåmindelser starter som standard otte måneder før udløb og gentages, efterhånden som datoen nærmer sig. Tjek destinationens gyldighedsregel, før du booker. Du kan også finde flere praktiske tips om rejsedokumenter på [bloggen](https://traveldocumentvault.com/da/blog/).
+**Forestil dig, at passet skal være gyldigt til og med den 15. oktober.** Dit pas udløber den 20. oktober, men din datters udløber den 12. oktober. Hun mangler tre dage. [Saml hele familiens udløbsdatoer](https://traveldocumentvault.com/da/blog/how-to-organise-family-travel-documents/#reader-section-4) på det særskilte ark, og skriv ”forny” ud for din datters navn.
+
+Når hendes nye pas kommer, opdaterer du udløbsdatoen på papirlisten.
 
 ## En bemærkning om at tjekke krav, før du rejser
 
@@ -155,7 +157,7 @@ Ja. Flyselskaber tjekker pasgyldighed ved hjælp af en brancheomfattende databas
 
 ### Hvordan tjekker jeg, om mit pas overholder 6-måneders-reglen?
 
-Tæl seks måneder frem fra den dag, du forlader destinationen, og tjek derefter, om dit pas udløber efter den dato. Det er den seneste af de to datoer, lande bruger, så den dækker begge tilfælde. Skal du rejse den 1. august, skal passet være gyldigt til mindst den 1. februar året efter. Med Pro tjekker Travel Document Vault tilknyttede pas med en standardbuffer på 180 dage efter din gemte rejses afslutning, medmindre du angiver en brugerdefineret gyldighedsbuffer. Tjek destinationens faktiske regel separat; 180 dage er ikke altid seks kalendermåneder.
+Tjek, hvilken dato rejsemålet regner fra for dit pas, for eksempel ankomstdagen eller den planlagte udrejsedag. Hvis der kræves mindst seks måneders gyldighed, skal du tælle seks kalendermåneder frem fra den dato. Tæller du fra den 1. august, opfylder et pas, der udløber den 1. februar året efter eller senere, minimumskravet. Tjek rejsemålets regel særskilt. Seks kalendermåneder svarer ikke nødvendigvis til 180 dage.
 
 ### Skal jeg have seks måneders gyldighed på mit pas for at rejse til Europa?
 

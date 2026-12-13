@@ -23,7 +23,7 @@ Het is een van de meest verkeerd begrepen vereisten in internationaal reizen: he
 
 ## Wat is de 6 maanden-paspoortregel precies?
 
-De regel vereist zes maanden paspoortgeldigheid voor je reis. De meeste landen rekenen dit vanaf je aankomstdag, en sommige vanaf je vertrekdag, dus rekenen vanaf je vertrekdatum dekt beide gevallen. In de praktijk betekent dit:
+Als je vanuit het Verenigd Koninkrijk reist met een regulier paspoort voor Britse staatsburgers, noemt GOV.UK twee verschillende begindata voor de zesmaandenregel. Thailand rekent zes maanden vanaf de dag van aankomst en [Bhutan](https://www.gov.uk/foreign-travel-advice/bhutan/entry-requirements) vanaf de dag waarop je van plan bent het land te verlaten. Zo werkt dat voor Thailand.
 
 - Ga je naar Thailand en kom je aan op 1 augustus, dan moet je paspoort geldig blijven tot minstens 1 februari van het jaar erna.
 - Een paspoort dat op 30 november verloopt, is technisch "geldig" voor je reis in augustus – maar voldoet niet aan deze eis, met twee maanden verschil.
@@ -100,11 +100,13 @@ Door de vertrekcontrole komen maar bij immigratie aan de andere kant geweigerd w
 
 ## Wat te doen als je paspoort minder dan 6 maanden geldig is
 
-Behandel je paspoort als een autoband en wacht niet tot hij leeg is: vernieuw het zodra de geldigheid onder de 12 maanden komt, wat je een marge van zes maanden bovenop de regel geeft, met nog wat ruimte over.
+We raden je aan je reisdata te controleren zodra je paspoort nog maar een jaar geldig is. Volgens [GOV.UK](https://www.gov.uk/renew-adult-passport/renew) moet je een Brits paspoort voor volwassenen vóór je reis vernieuwen als het voor je bestemming niet lang genoeg geldig is. [Het Verenigd Koninkrijk telt de resterende maanden niet meer op bij de geldigheidsduur van het nieuwe paspoort](https://qna.files.parliament.uk/qnadailyreports/Written-Questions-Answers-Statements-Daily-Report-Commons-2023-03-27.pdf#page=79). Heb je een Amerikaans paspoort met een geldigheidsduur van tien jaar en wil je [het vernieuwen voordat het verloopt](https://traveldocumentvault.com/nl/blog/renew-passport-before-expiry/)? Volgens het Amerikaanse ministerie van Buitenlandse Zaken kun je het pas [online vernieuwen](https://travel.state.gov/en/passports/renew-replace/online.html) als het nog hooguit een jaar geldig is. Bij [vernieuwing per post](https://travel.state.gov/en/passports/renew-replace/mail.html) geldt die grens van één jaar niet. Voor beide manieren gelden nog andere voorwaarden.
 
-Tel voor elke reis zes maanden vooruit vanaf de dag dat je de bestemming verlaat – dat is de latere datum en voldoet daarmee aan beide versies van de regel. Controleer de vervaldatum van je paspoort aan de hand van die datum – niet alleen je reisdata.
+Controleer voordat je boekt voor het paspoort van elke reiziger de officiële richtlijnen van het land van bestemming. Vanaf welke datum moet je rekenen? Bereken de vroegst toegestane vervaldatum. Schrijf op een apart vel papier voor elke reiziger de naam, de vervaldatum uit het paspoort en de vroegst toegestane vervaldatum. Maak in het paspoort geen aantekeningen over de vernieuwing ervan en volg voor de handtekening de instructies van de instantie die het paspoort heeft afgegeven.
 
-Het beheren van meerdere paspoorten binnen een gezin met verschillende vervaldatums is waar het rommelig wordt. Travel Document Vault houdt de vervaldatum van je paspoort bij en met Pro kun je het hele gezin toevoegen. Paspoortherinneringen beginnen standaard acht maanden voor de vervaldatum en worden herhaald naarmate die datum dichterbij komt. Controleer de geldigheidsregel van je bestemming voordat je boekt. Meer praktische tips over reisdocumenten vind je op onze [blog](https://traveldocumentvault.com/nl/blog/).
+**Stel dat het paspoort geldig moet zijn tot en met 15 oktober.** Je eigen paspoort verloopt op 20 oktober, maar dat van je dochter op 12 oktober. Zij komt drie dagen tekort. [Zet de vervaldata van het hele gezin bij elkaar](https://traveldocumentvault.com/nl/blog/how-to-organise-family-travel-documents/#reader-section-4) op dat aparte vel en schrijf ‘vernieuwen’ naast de naam van je dochter.
+
+Zodra haar nieuwe paspoort er is, pas je de vervaldatum op de papieren lijst aan.
 
 ## Een opmerking over het controleren van vereisten voor je vertrekt
 
@@ -155,7 +157,7 @@ Ja. Luchtvaartmaatschappijen controleren de paspoortgeldigheid via een sectorbre
 
 ### Hoe controleer ik of mijn paspoort aan de 6 maanden-regel voldoet?
 
-Tel zes maanden vooruit vanaf de dag dat je de bestemming verlaat, en controleer dan of je paspoort na die datum verloopt. Dat is de latere van de twee data die landen gebruiken, dus het dekt beide gevallen. Vertrek je op 1 augustus, dan moet je paspoort geldig zijn tot minstens 1 februari van het jaar erna. Met Pro controleert Travel Document Vault gekoppelde paspoorten op een standaard geldigheidsmarge van 180 dagen na het einde van je opgeslagen reis, tenzij je zelf een andere marge instelt. Controleer de daadwerkelijke regel van je bestemming apart; 180 dagen is niet altijd zes kalendermaanden.
+Ga na vanaf welke datum je bestemming voor jouw paspoort rekent, bijvoorbeeld de aankomstdatum of de geplande vertrekdatum. Moet het nog minstens zes maanden geldig zijn, tel dan zes kalendermaanden bij die datum op. Reken je vanaf 1 augustus, dan voldoet een paspoort dat op 1 februari van het volgende jaar of later verloopt aan die minimumeis. Controleer de regel van de bestemming apart. Zes kalendermaanden komen niet altijd overeen met 180 dagen.
 
 ### Heb ik zes maanden geldigheid nodig op mijn paspoort om naar Europa te reizen?
 

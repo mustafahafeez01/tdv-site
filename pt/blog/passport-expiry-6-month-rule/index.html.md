@@ -23,7 +23,7 @@ O funcionário de imigração olhou para o passaporte da minha filha, fez uma pa
 
 ## O Que É a Regra dos 6 Meses de Validade do Passaporte?
 
-A regra exige seis meses de validade do passaporte para a sua viagem. A maioria dos países conta isto a partir do dia em que chega, e alguns a partir do dia em que parte, por isso contar a partir da sua data de partida cobre ambos os casos. Na prática, isto significa:
+Se viajar a partir do Reino Unido com um passaporte comum de cidadão britânico, o GOV.UK indica duas datas diferentes para começar a contar os seis meses de validade. A Tailândia conta a partir da chegada e o [Butão](https://www.gov.uk/foreign-travel-advice/bhutan/entry-requirements) a partir da data prevista de saída do país. Vejamos o exemplo da Tailândia.
 
 - Se está a visitar a Tailândia e chega a 1 de agosto, o seu passaporte deve manter-se válido até pelo menos 1 de fevereiro do ano seguinte.
 - Um passaporte que expira em 30 de novembro é tecnicamente "válido" para a sua viagem em agosto — mas falha este requisito por dois meses.
@@ -102,11 +102,13 @@ Chegar ao destino e ser negado pela imigração? Isso é consideravelmente pior.
 
 ## O Que Fazer Se o Seu Passaporte Tiver Menos de 6 Meses de Validade
 
-Trate o seu passaporte como um pneu de carro — não espere até estar furado. Renove quando descer abaixo de 12 meses de validade. Isto dá-lhe uma margem de seis meses em cima da regra, com espaço de sobra.
+Quando faltar um ano para o passaporte caducar, recomendamos que reveja as datas da viagem. Segundo o [GOV.UK](https://www.gov.uk/renew-adult-passport/renew), se tiver um passaporte britânico de adulto e a validade restante for inferior à exigida pelo destino, tem de o renovar antes de viajar. [O Reino Unido deixou de acrescentar os meses de validade restantes ao novo passaporte](https://qna.files.parliament.uk/qnadailyreports/Written-Questions-Answers-Statements-Daily-Report-Commons-2023-03-27.pdf#page=79). Se tiver um passaporte dos EUA com validade de dez anos e quiser [renová-lo antes de caducar](https://traveldocumentvault.com/pt/blog/renew-passport-before-expiry/), o Departamento de Estado dos EUA indica que a [renovação online](https://travel.state.gov/en/passports/renew-replace/online.html) só é possível quando faltar um ano ou menos para o fim da validade. Este limite de um ano não se aplica à [renovação por correio](https://travel.state.gov/en/passports/renew-replace/mail.html). Há outros requisitos em ambos os casos.
 
-Antes de qualquer viagem, conte seis meses para a frente a partir do dia em que sai do destino, que é a data mais tardia e por isso satisfaz qualquer versão da regra. Verifique a expiração do seu passaporte contra essa data — não apenas as suas datas de viagem.
+Antes de reservar, consulte as orientações oficiais do destino para o passaporte de cada viajante. A partir de que data começa a contagem? Calcule a data de validade mínima aceite. Numa folha de papel à parte, anote o nome de cada viajante, a data de validade indicada no passaporte e a data mínima aceite. Não faça anotações sobre a renovação no passaporte e siga as instruções da entidade emissora quanto à assinatura.
 
-Gerir múltiplos passaportes em toda uma família com diferentes datas de expiração é onde fica complicado. [Travel Document Vault](https://traveldocumentvault.com) acompanha a validade do seu passaporte, e pode adicionar toda a família com Pro. Os lembretes para passaportes começam oito meses antes do fim da validade por predefinição e repetem-se à medida que a data se aproxima. Verifique a regra de validade do destino antes de reservar. Também pode encontrar mais dicas práticas [de documentos de viagem](https://traveldocumentvault.com/pt/blog/) no blogue.
+**Suponha que o passaporte tem de ser válido até 15 de outubro.** O seu caduca a 20 de outubro, mas o da sua filha caduca a 12. Faltam-lhe três dias. [Reúna as datas de validade de toda a família](https://traveldocumentvault.com/pt/blog/how-to-organise-family-travel-documents/#reader-section-4) nessa folha e escreva «renovar» junto ao nome da sua filha.
+
+Quando chegar o novo passaporte da sua filha, atualize a data de validade na lista em papel.
 
 ## Uma Nota Sobre Verificar Requisitos Antes de Viajar
 
@@ -157,7 +159,7 @@ Sim. As companhias aéreas verificam a validade do passaporte utilizando uma bas
 
 ### Como verifico se o meu passaporte cumpre a regra dos 6 meses?
 
-Conte seis meses para a frente a partir do dia em que sai do destino, depois verifique se o seu passaporte expira depois dessa data. Essa é a mais tardia das duas datas usadas pelos países, por isso cobre ambos os casos. Se partir a 1 de agosto, o seu passaporte precisa estar válido até pelo menos 1 de fevereiro do ano seguinte. Com Pro, Travel Document Vault verifica os passaportes associados com uma margem predefinida de 180 dias após o fim da viagem guardada, salvo se definir uma margem de validade personalizada. Verifique separadamente a regra efetiva do destino; 180 dias nem sempre equivalem a seis meses de calendário.
+Confirme a data que o destino usa como referência para o seu passaporte, por exemplo, a de chegada ou a de saída prevista. Se exigir pelo menos seis meses de validade, conte seis meses de calendário a partir dessa data. Se começar a 1 de agosto, um passaporte que caduque a 1 de fevereiro do ano seguinte ou depois cumpre esse mínimo. Verifique separadamente a regra do destino. Seis meses de calendário podem não corresponder a 180 dias.
 
 ### Preciso de seis meses de validade no meu passaporte para viajar para a Europa?
 

@@ -25,7 +25,7 @@ Es uno de los requisitos más malentendidos en viajes internacionales, y atrapa 
 
 ## ¿Qué Es la Regla de los 6 Meses del Pasaporte?
 
-La regla requiere seis meses de validez del pasaporte para tu viaje. La mayoría de los países lo cuentan desde el día que llegas, y algunos desde el día que sales, así que contar desde tu fecha de salida cubre ambos casos. En la práctica, esto significa:
+Si viajas desde el Reino Unido con un pasaporte ordinario de ciudadano británico, GOV.UK indica dos fechas distintas para empezar a contar los seis meses de validez. Tailandia los cuenta desde tu llegada y [Bután](https://www.gov.uk/foreign-travel-advice/bhutan/entry-requirements), desde la fecha en que tienes previsto salir del país. Veamos el ejemplo de Tailandia.
 
 - Si visitas Tailandia y llegas el 1 de agosto, tu pasaporte debe permanecer válido hasta por lo menos el 1 de febrero del año siguiente.
 - Un pasaporte que vence el 30 de noviembre es técnicamente "válido" para tu viaje de agosto —pero falla este requisito por dos meses.
@@ -106,11 +106,13 @@ Que se te niegue el embarque en el aeropuerto de salida y tus opciones son deplo
 
 ## Qué Hacer Si Tu Pasaporte Tiene Menos de 6 Meses de Validez
 
-Trata tu pasaporte como un neumático de coche —no esperes hasta que esté desinflado. Renueva cuando caigas por debajo de 12 meses de validez. Eso te da un margen de seis meses además de la regla, con espacio de sobra.
+Cuando falte un año para que caduque tu pasaporte, te recomendamos revisar tus fechas de viaje. Según [GOV.UK](https://www.gov.uk/renew-adult-passport/renew), si tienes un pasaporte británico para adultos y no te queda suficiente tiempo de validez para cumplir el requisito del destino, debes renovarlo antes de viajar. [El Reino Unido ya no suma los meses de validez restantes al nuevo pasaporte](https://qna.files.parliament.uk/qnadailyreports/Written-Questions-Answers-Statements-Daily-Report-Commons-2023-03-27.pdf#page=79). Si tienes un pasaporte estadounidense con una validez de diez años y quieres [renovarlo antes de que caduque](https://traveldocumentvault.com/es/blog/renew-passport-before-expiry/), el Departamento de Estado de EE. UU. indica que solo puedes [renovarlo por internet](https://travel.state.gov/en/passports/renew-replace/online.html) cuando quede un año o menos de validez. Ese límite de un año no se aplica a la [renovación por correo postal](https://travel.state.gov/en/passports/renew-replace/mail.html). Ambas vías tienen otros requisitos.
 
-Antes de cualquier viaje, cuenta seis meses hacia adelante desde el día que sales del destino, que es la fecha más tardía y por tanto satisface cualquier versión de la regla. Comprueba el vencimiento de tu pasaporte contra esa fecha —no solo tus fechas de viaje.
+Antes de reservar, consulta las indicaciones oficiales del destino para el pasaporte de cada viajero. ¿Desde qué fecha se empieza a contar? Calcula la fecha de caducidad mínima admitida. En una hoja aparte, anota el nombre de cada viajero, la fecha de caducidad que figura en su pasaporte y la fecha mínima admitida. No apuntes nada sobre la renovación en el pasaporte y, en cuanto a la firma, sigue las instrucciones de la autoridad que lo expidió.
 
-Administrar múltiples pasaportes en toda una familia con diferentes fechas de vencimiento es donde se pone desordenado. [Travel Document Vault](https://traveldocumentvault.com) controla el vencimiento de tu pasaporte, y puedes añadir a toda la familia con Pro. Los recordatorios de pasaporte empiezan por defecto ocho meses antes del vencimiento y se repiten a medida que se acerca la fecha. Comprueba la norma de validez de tu destino antes de reservar. También puedes encontrar más [consejos prácticos sobre documentos de viaje](https://traveldocumentvault.com/es/blog/) en el blog.
+**Supongamos que el pasaporte tiene que ser válido hasta el 15 de octubre.** El tuyo caduca el 20 de octubre y el de tu hija, el 12. Al suyo le faltan tres días. [Apunta juntas las fechas de caducidad de toda la familia](https://traveldocumentvault.com/es/blog/how-to-organise-family-travel-documents/#reader-section-4) en esa hoja y escribe «renovar» junto al nombre de tu hija.
+
+Cuando llegue el nuevo pasaporte de tu hija, actualiza la fecha de caducidad en la lista de papel.
 
 ## Una Nota Sobre la Verificación de Requisitos Antes de Viajar
 
@@ -161,7 +163,7 @@ Sí. Las aerolíneas verifican la validez del pasaporte usando una base de datos
 
 ### ¿Cómo verifico si mi pasaporte cumple la regla de los 6 meses?
 
-Cuenta seis meses hacia adelante desde el día que sales del destino, luego comprueba si tu pasaporte vence después de esa fecha. Esa es la más tardía de las dos fechas que usan los países, así que cubre ambos casos. Si sales el 1 de agosto, tu pasaporte necesita ser válido hasta por lo menos el 1 de febrero del año siguiente. Con Pro, Travel Document Vault comprueba los pasaportes vinculados usando un margen predeterminado de 180 días después del final del viaje guardado, salvo que configures un margen de validez personalizado. Comprueba por separado la norma real del destino; 180 días no siempre equivalen a seis meses naturales.
+Comprueba qué fecha toma como referencia tu destino para tu pasaporte, por ejemplo, la de llegada o la de salida prevista. Si exige al menos seis meses de validez, cuenta seis meses naturales desde esa fecha. Si empiezas el 1 de agosto, un pasaporte que caduque el 1 de febrero del año siguiente o después cumple ese mínimo. Comprueba por separado la norma de tu destino. Seis meses naturales pueden no coincidir con 180 días.
 
 ### ¿Necesito seis meses de validez en mi pasaporte para viajar a Europa?
 

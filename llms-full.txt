@@ -3116,11 +3116,11 @@ It's one of the most misunderstood requirements in international travel: it catc
 
 How to track your family’s passport expiry dates · 16 seconds
 
-![Travel Document Vault preview showing linked passports for a family trip](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/family-passports-poster.jpg) Advertisement. Family profiles require Pro. Voices are AI-generated. YouTube loads when you press play and may set cookies.
+![Travel Document Vault preview showing linked passports for a family trip](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/family-passports-poster.jpg) Advertisement. Voices are AI-generated. YouTube loads when you press play and may set cookies.
 
 ## What Is the Passport Expiry 6 Month Rule?
 
-The rule requires six months of passport validity for your trip. Most countries count that from the day you arrive, and some from the day you leave, so counting from your departure date covers both. In practice, this means:
+If you’re travelling from the UK on a full British citizen passport, GOV.UK gives two different starting dates for the six-month rule. For passport validity, Thailand counts six months from arrival and [Bhutan](https://www.gov.uk/foreign-travel-advice/bhutan/entry-requirements) counts six months from the day you plan to leave. Here’s how that works for Thailand.
 
 - If you're visiting Thailand and arrive on 1 August, your passport must stay valid until at least 1 February the following year.
 - A passport expiring on 30 November is technically "valid" for your August trip - but it fails this requirement by two months.
@@ -3199,11 +3199,13 @@ Getting past departure but denied entry by immigration on the other end is worse
 
 ## What to Do if Your Passport Has Less Than 6 Months Left
 
-Treat your passport like a car tyre and don't wait until it's flat: renew as soon as you drop below 12 months of validity, which gives you a six-month buffer on top of the rule, with room to spare. There's no waiting period to [renew your passport before it expires](https://traveldocumentvault.com/blog/renew-passport-before-expiry/) in the UK or US, though a UK renewal no longer carries over the months you have left.
+With a year left, we’d check your travel dates. For UK adult passports, [GOV.UK](https://www.gov.uk/renew-adult-passport/renew) says you must renew before travel if your passport falls short of the destination’s validity requirement. [The UK stopped carrying unused months over to new passports](https://qna.files.parliament.uk/qnadailyreports/Written-Questions-Answers-Statements-Daily-Report-Commons-2023-03-27.pdf#page=79). If you want to [renew your passport before it expires](https://traveldocumentvault.com/blog/renew-passport-before-expiry/) and hold a ten-year US passport, the US State Department says [online renewal](https://travel.state.gov/en/passports/renew-replace/online.html) requires a year or less left. [Renewal by mail](https://travel.state.gov/en/passports/renew-replace/mail.html) has no such one-year limit, but both routes have other eligibility requirements.
 
-Before any trip, count six months forward from the day you leave the destination, which is the later date and so satisfies either version of the rule. Check your passport expiry against that date - not just your travel dates.
+Before you book, check the destination’s official advice for each traveller’s passport. Which date does the rule count from? Work out the earliest acceptable expiry date. On a separate sheet of paper, list each traveller’s name, the expiry date from their passport and the earliest acceptable expiry date. Keep renewal notes out of your passport and follow the issuing authority’s instructions on signing it.
 
-Managing multiple passports across a family with different expiry dates is where it gets messy. [Travel Document Vault](https://traveldocumentvault.com) tracks your passport expiry, and you can add the whole family with Pro. Passport reminders start eight months before expiry by default and repeat as the date approaches. Check your destination’s validity rule before booking. You can also find more practical [travel document tips](https://traveldocumentvault.com/blog/) on the blog.
+**Suppose the passport needs to be valid until 15 October.** Yours expires on 20 October, but your daughter’s expires on 12 October. Hers falls three days short. [Keep the family’s expiry dates together](https://traveldocumentvault.com/blog/how-to-organise-family-travel-documents/#reader-section-4) on that separate sheet and write “renew” next to your daughter’s name.
+
+When her new passport arrives, update her expiry date on the paper list.
 
 ## A Note on Checking Requirements Before You Travel
 
@@ -3260,7 +3262,7 @@ Yes. Airlines check passport validity using an industry-wide database of entry r
 
 ### How do I check if my passport meets the 6-month rule?
 
-Count six months forward from the day you leave the destination, then check whether your passport expires after that date. That is the later of the two dates countries use, so it covers both. If you're due to leave on 1 August, your passport needs to be valid until at least 1 February the following year. With Pro, Travel Document Vault checks linked passports against a default 180-day buffer after your saved trip ends, unless you set a custom validity buffer. Check the destination’s actual rule separately; 180 days is not always six calendar months.
+Check which date your destination uses for your passport, such as arrival or planned departure. If it requires at least six months, count six calendar months forward from that date. If you start on 1 August, an expiry date of 1 February the following year or later meets that minimum. Check your destination’s rule separately. Six calendar months can differ from 180 days.
 
 ### Do I need six months on my passport to travel to Europe?
 

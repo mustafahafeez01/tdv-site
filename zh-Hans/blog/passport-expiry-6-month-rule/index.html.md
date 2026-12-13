@@ -23,7 +23,7 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/passport-expiry-6-month-rul
 
 ## 什么是护照有效期6个月规则
 
-该规则要求您的护照在旅行时还有6个月的有效期。大多数国家从您抵达的当天开始计算，也有一些国家从您离开的当天开始计算，因此从离境日期计算能同时满足两种情况。实际上，这意味着：
+如果您持英国公民普通护照从英国出发，GOV.UK 列出的以下两个目的地对护照剩余有效期的起算日期有不同规定。泰国从入境当天起算六个月，[不丹](https://www.gov.uk/foreign-travel-advice/bhutan/entry-requirements)则从计划离境当天起算六个月。以泰国为例。
 
 - 如果您正在访问泰国并在8月1日入境，您的护照必须至少有效至第二年的2月1日。
 - 在11月30日过期的护照在技术上对您的8月之旅仍然"有效"，但按照这一要求，它已经过期了两个月。
@@ -102,11 +102,13 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/passport-expiry-6-month-rul
 
 ## 如果护照有效期不足6个月该怎么办
 
-将您的护照视为汽车轮胎，不要等到它爆裂。当有效期低于12个月时进行更新。这给您在规则之上额外提供了6个月的缓冲，并且还有余地。
+护照还有一年到期时，建议您核对一下出行日期。根据 [GOV.UK](https://www.gov.uk/renew-adult-passport/renew) 的说明，如果您的英国成人护照剩余有效期不符合目的地的要求，就必须在出行前换发护照。[英国已不再将旧护照剩余的有效期累加到新护照上](https://qna.files.parliament.uk/qnadailyreports/Written-Questions-Answers-Statements-Daily-Report-Commons-2023-03-27.pdf#page=79)。如果您持有有效期为十年的美国护照，想[在到期前换发护照](https://traveldocumentvault.com/zh-Hans/blog/renew-passport-before-expiry/)，按美国国务院的规定，只有在剩余有效期不超过一年时才能[在线申请换发](https://travel.state.gov/en/passports/renew-replace/online.html)。[邮寄申请换发](https://travel.state.gov/en/passports/renew-replace/mail.html)没有这一年期限的限制。两种方式都还有其他申请条件。
 
-在任何旅行前，从您离开该目的地的当天起向前数6个月，这是较晚的日期，因此能满足该规则的两种版本。检查您的护照过期日期与该日期的关系，而不仅仅是您的旅行日期。
+预订前，请查阅目的地官方发布的入境须知，逐一核对适用于每位旅客所持护照的规定。有效期从哪一天算起？算出护照至少要有效到哪一天。另拿一张纸，写下每位旅客的姓名、护照上注明的到期日和按规定算出的最早可接受的到期日。请勿在护照上记录换发护照的相关事项，签名请遵照护照签发机关的要求。
 
-管理一个家庭中多本护照且过期日期不同的情况变得很复杂。[Travel Document Vault](https://traveldocumentvault.com) 追踪您的护照到期日，Pro 支持添加全家成员。护照提醒默认从到期前八个月开始，并在临近到期时再次提醒。预订前请核实目的地的有效期规定。您也可以在博客上找到更多实用的[旅行文件提示](https://traveldocumentvault.com/zh-Hans/blog/)。
+**假设护照必须至少有效到10月15日。**您的护照10月20日到期，女儿的护照却在10月12日就到期了，还差三天。请在那张纸上[汇总全家人的护照到期日](https://traveldocumentvault.com/zh-Hans/blog/how-to-organise-family-travel-documents/#reader-section-4)，并在女儿的名字旁写上“需换发”。
+
+收到女儿的新护照后，请在纸质清单上更新她的护照到期日。
 
 ## 关于在出行前检查要求的说明
 
@@ -157,7 +159,7 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/passport-expiry-6-month-rul
 
 ### 如何检查我的护照是否符合6个月规则
 
-从您离开目的地的当天起向前数6个月，然后检查您的护照是否在该日期之后过期。这是各国使用的两个日期中较晚的一个，因此能同时满足两种情况。如果您计划在8月1日离开，您的护照需要至少有效至第二年的2月1日。通过 Pro，Travel Document Vault 会按已保存的行程结束后默认180天的缓冲期检查关联护照，除非您设置了自定义有效期缓冲。请另行核实目的地的实际规定；180天不一定等于六个日历月。
+请确认目的地以哪一天为准来计算您所持护照的剩余有效期，例如入境日或计划离境日。如果要求至少六个月，就从那一天起按日历往后推六个月。如果从8月1日算起，护照在次年2月1日当天或之后到期就符合这一最低要求。请另行核实目的地的规定。按日历计算的六个月不一定等于180天。
 
 ### 护照有效期是否需要满6个月才能前往欧洲旅行？
 
