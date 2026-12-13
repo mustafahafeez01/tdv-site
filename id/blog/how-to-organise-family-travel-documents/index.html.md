@@ -98,7 +98,7 @@ Ini pola kegagalan yang menjebak keluarga: Anda memperpanjang paspor sendiri, me
 - **Spreadsheet:** Berfungsi baik jika Anda benar-benar memeliharanya. Satu baris per dokumen per orang, tanggal kedaluwarsa, dan rumus yang menyorot apa pun yang kedaluwarsa dalam 12 bulan.
 - **Aplikasi khusus:** Travel Document Vault menjadwalkan pengingat paspor mulai delapan bulan sebelum kedaluwarsa, dengan peringatan yang semakin sering menjelang tanggalnya. Pindai paspor lalu konfirmasi atau masukkan tanggal kedaluwarsanya; Anda memilih apakah akan mengaktifkan pengingat.
 
-Ketiga pendekatan ini akan berhasil, tetapi saya akan memilih yang mengirim pengingat secara otomatis, karena spreadsheet hanya berguna jika Anda ingat membukanya. Yang paling penting adalah memilih salah satu yang sesuai dengan cara Anda sudah beroperasi dan benar-benar mempertahankannya.
+Jika versi Travel Document Vault yang Anda gunakan menyediakan profil gratis, mulailah dengan paspor anggota keluarga yang paling cepat kedaluwarsa. Catat tanggal kedaluwarsa semua paspor dalam daftar terpisah agar Anda bisa memeriksanya sekaligus sebelum memesan perjalanan.
 
 ## Daftar Periksa Dokumen Sebelum Perjalanan untuk Keluarga
 

@@ -98,7 +98,7 @@ Dit is het patroon dat gezinnen te pakken krijgt: je vernieuwt je eigen paspoort
 - **Spreadsheet:** Werkt prima als je het daadwerkelijk bijhoudt. Eén rij per document per persoon, de vervaldatum, en een formule die alles markeert wat binnen 12 maanden verloopt.
 - **Speciale app:** Travel Document Vault plant paspoortherinneringen vanaf acht maanden voor de vervaldatum, met meldingen op kortere intervallen. Scan een paspoort en bevestig de vervaldatum of voer die zelf in; je kiest zelf of je herinneringen inschakelt.
 
-Alle drie de methoden werken, maar ik zou de methode kiezen die de herinnering automatisch stuurt, want een spreadsheet helpt alleen als je eraan denkt hem te openen. Waar het het meest op aankomt, is er een kiezen die past bij hoe je al werkt en er ook echt aan vasthouden.
+Als je versie van Travel Document Vault een gratis profiel biedt, begin dan met het paspoort in je gezin dat het eerst verloopt. Zet de vervaldatums van alle paspoorten op een aparte lijst, zodat je ze vóór het boeken in één keer kunt controleren.
 
 ## Checklist voor gezinnen voor vertrek
 

@@ -98,7 +98,7 @@ Aqui está o padrão de falha que apanha famílias: renova o seu próprio passap
 - **Folha de cálculo:** Funciona bem se realmente vai mantê-la. Uma linha por documento por pessoa, a data de validade, e uma fórmula que realça qualquer coisa expirando nos próximos 12 meses.
 - **Aplicação dedicada:** Travel Document Vault agenda lembretes para passaportes a partir de oito meses antes do fim da validade, com alertas em intervalos mais próximos. Digitalize um passaporte e confirme ou introduza a data de validade; pode escolher se pretende ativar os lembretes.
 
-Qualquer uma destas três abordagens funcionará, mas por defeito escolheria a que envia o lembrete automaticamente, já que uma folha de cálculo só ajuda se se lembrar de a abrir. O que mais importa é escolher uma que se adeque à forma como já opera e realmente cumprir com ela.
+Se a sua versão do Travel Document Vault disponibilizar um perfil gratuito, comece pelo passaporte da família que perde a validade primeiro. Aponte as datas de validade de todos os passaportes numa lista à parte para as poder verificar em conjunto antes de reservar.
 
 ## Lista de Verificação de Documentos Pré-Viagem para Famílias
 

@@ -98,7 +98,7 @@ Her er mønstret, der fanger familier: I fornyer jeres eget pas, opdaterer kalen
 - **Regneark:** Virker godt, hvis I rent faktisk vedligeholder det. Én række pr. dokument pr. person, udløbsdatoen, og en formel, der markerer alt, der udløber inden for 12 måneder.
 - **Dedikeret app:** Travel Document Vault planlægger paspåmindelser fra otte måneder før udløb med advarsler med tættere intervaller. Scan et pas, og bekræft eller indtast udløbsdatoen; I vælger selv, om påmindelser skal slås til.
 
-Alle tre metoder virker, men jeg ville som udgangspunkt vælge den, der sender påmindelsen automatisk, for et regneark hjælper kun, hvis I husker at åbne det. Det vigtigste er at vælge den, der passer til, hvordan I allerede gør tingene, og rent faktisk holde fast i den.
+Hvis den version af Travel Document Vault, I bruger, tilbyder en gratis profil, kan I begynde med det pas i familien, der udløber først. Skriv udløbsdatoerne for alle familiens pas på en separat liste, så I kan tjekke dem samlet, inden I booker.
 
 ## Tjekliste før afrejse for familier
 

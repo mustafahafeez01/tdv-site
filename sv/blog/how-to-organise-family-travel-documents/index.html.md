@@ -98,7 +98,7 @@ Här är mönstret som fångar familjer på sängen: ni förnyar ert eget pass, 
 - **Kalkylblad:** Fungerar bra om ni faktiskt underhåller det. En rad per handling per person, utgångsdatumet, och en formel som markerar allt som går ut inom 12 månader.
 - **Dedikerad app:** Travel Document Vault schemalägger passpåminnelser från åtta månader före utgångsdatumet, med tätare intervall när datumet närmar sig. Skanna ett pass och bekräfta eller ange utgångsdatumet; du väljer själv om du vill aktivera påminnelser.
 
-Alla tre metoderna fungerar, men jag skulle välja den som skickar påminnelsen automatiskt, eftersom ett kalkylblad bara hjälper om ni kommer ihåg att öppna det. Viktigast är att välja en som passar hur ni redan gör saker och faktiskt hålla fast vid den.
+Om din version av Travel Document Vault erbjuder en gratis profil kan du börja med det pass i familjen som går ut först. Skriv upp alla passens utgångsdatum på en separat lista så att du kan gå igenom dem samtidigt innan du bokar.
 
 ## Checklista inför resan för familjer
 

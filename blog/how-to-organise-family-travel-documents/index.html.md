@@ -98,7 +98,7 @@ Here's the failure pattern that catches families out. You renew your own passpor
 - **Spreadsheet:** Works well if you'll actually maintain it. One row per document per person, the expiry date, and a formula that highlights anything expiring within 12 months.
 - **Dedicated app:** Travel Document Vault schedules passport reminders from eight months before expiry, with alerts at closer intervals. Scan a passport and confirm or enter its expiry date; you choose whether to switch reminders on.
 
-Any of these three approaches will work, but I'd default to whichever one sends the reminder automatically, since a spreadsheet only helps if you remember to open it. What matters most is picking one that fits how you already operate and actually sticking with it.
+If your version of Travel Document Vault offers a free profile, start with the family passport that expires first. Keep a separate list of everyone’s expiry dates so you can check them together before booking.
 
 ## Pre-Trip Document Checklist for Families
 

@@ -98,7 +98,7 @@ Hier ist das Fehlermuster, das Familien überrascht: Sie erneuern Ihren eigenen 
 - **Tabellenkalkulation:** Funktioniert gut, wenn Sie sie tatsächlich aktualisieren werden. Eine Zeile pro Dokument pro Person, das Ablaufdatum und eine Formel, die alles hervorhebt, das in 12 Monaten abläuft.
 - **Spezielle App:** Travel Document Vault plant Pass-Erinnerungen ab acht Monaten vor Ablauf, mit weiteren Benachrichtigungen in kürzeren Abständen. Scannen Sie einen Reisepass und bestätigen Sie sein Ablaufdatum oder geben Sie es ein; Sie entscheiden, ob Sie Erinnerungen einschalten.
 
-Jeder dieser drei Ansätze funktioniert, aber ich würde uns standardmäßig für den entscheiden, der die Erinnerung automatisch schickt, denn eine Tabellenkalkulation hilft nur, wenn Sie daran denken, sie zu öffnen. Am wichtigsten ist, einen auszuwählen, der zu Ihrer bereits bestehenden Arbeitsweise passt, und ihn tatsächlich durchzuhalten.
+Falls Ihre Version von Travel Document Vault ein kostenloses Profil anbietet, beginnen Sie mit dem Reisepass in Ihrer Familie, der zuerst abläuft. Notieren Sie die Ablaufdaten aller Reisepässe auf einer separaten Liste, damit Sie sie vor der Buchung gemeinsam prüfen können.
 
 ## Checkliste vor der Reise für Familien
 

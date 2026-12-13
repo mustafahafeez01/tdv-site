@@ -98,7 +98,7 @@ Ecco come ci si fa cogliere impreparati in famiglia: rinnovi il tuo passaporto, 
 - **Foglio di calcolo:** Funziona bene, se lo aggiorni davvero. Una riga per ogni documento di ogni persona, la data di scadenza e una formula che evidenzia tutto ciò che scade entro 12 mesi.
 - **App dedicata:** Travel Document Vault programma promemoria per i passaporti a partire da otto mesi prima della scadenza, con avvisi a intervalli più ravvicinati. Scansiona un passaporto e conferma o inserisci la data di scadenza; scegli tu se attivare i promemoria.
 
-Tutti e tre vanno bene, ma noi sceglierei quello che manda il promemoria in automatico, perché un foglio di calcolo serve solo se ti ricordi di aprirlo. Quello che conta è sceglierne uno adatto a te e usarlo davvero.
+Se la versione di Travel Document Vault in uso offre un profilo gratuito, tra i passaporti dei familiari si può partire da quello che scade per primo. Conviene annotare in un elenco a parte le date di scadenza di tutti i passaporti, così da poterle controllare insieme prima di prenotare.
 
 ## Elenco di controllo dei documenti pre-viaggio per le famiglie
 

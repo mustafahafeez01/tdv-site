@@ -98,7 +98,7 @@ Aquí está el patrón de fallo que atrapa a las familias: renuevas tu propio pa
 - **Hoja de cálculo:** Funciona bien si realmente la mantienes. Una fila por documento por persona, la fecha de vencimiento, y una fórmula que destaque cualquier cosa que venza dentro de 12 meses.
 - **Aplicación dedicada:** Travel Document Vault programa recordatorios de pasaporte desde ocho meses antes del vencimiento, con alertas a intervalos más cercanos. Escanea un pasaporte y confirma o introduce su fecha de vencimiento; tú decides si activas los recordatorios.
 
-Cualquiera de estos tres enfoques funcionará, pero nosotros elegiría por defecto el que envía el recordatorio automáticamente, porque una hoja de cálculo solo sirve si te acuerdas de abrirla. Lo más importante es elegir uno que se ajuste a cómo ya operas y realmente adherirse a él.
+Si tu versión de Travel Document Vault ofrece un perfil gratuito, empieza por el pasaporte de tu familia que caduque primero. Anota aparte las fechas de vencimiento de todos los pasaportes para revisarlas juntas antes de reservar.
 
 ## Lista de verificación de documentos previo al viaje para familias
 

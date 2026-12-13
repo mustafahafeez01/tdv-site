@@ -98,7 +98,7 @@ Voici le modèle d'échec qui attrape les familles: vous renouvelez votre propre
 - **Feuille de calcul:** Fonctionne bien si vous la maintenez réellement. Une ligne par document par personne, la date d'expiration, et une formule qui met en évidence tout ce qui expire dans les 12 mois.
 - **Application dédiée:** Travel Document Vault programme des rappels de passeport dès huit mois avant l’expiration, puis à intervalles plus rapprochés. Scannez un passeport et confirmez ou saisissez sa date d’expiration ; vous choisissez d’activer ou non les rappels.
 
-N'importe laquelle de ces trois approches fonctionne, mais je choisirais par défaut celle qui envoie le rappel automatiquement, car une feuille de calcul n'aide que si vous pensez à l'ouvrir. Ce qui compte avant tout est de choisir celle qui correspond à votre fonctionnement et de vous y tenir réellement.
+Si votre version de Travel Document Vault propose un profil gratuit, commencez par le passeport qui expire le premier dans votre famille. Notez les dates d’expiration de tous les passeports sur une liste à part pour les vérifier ensemble avant de réserver.
 
 ## Liste de contrôle pré-voyage pour les familles
 
