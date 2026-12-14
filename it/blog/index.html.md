@@ -36,7 +36,7 @@ Source: https://traveldocumentvault.com/it/blog/
 
 ##
 
-[Regole sul passaportoBRP scaduto? Configura il tuo account UKVI prima della data limiteSecondo GOV.UK un BRP scaduto può valere ancora 24 mesi dopo la data stampata o fino al 31 dicembre 2026, a seconda di quale arriva prima.30 ottobre 20265 min di lettura](https://traveldocumentvault.com/it/blog/uk-brp-expired-evisa-deadline/)
+[Regole sul passaportoBRP scaduto? Controlla il tuo eVisa prima di partire per NataleControlla il passaporto associato all’account UKVI e lo status riportato nell’eVisa. Procurati un codice di condivisione per il viaggio prima di volare nel Regno Unito.15 dicembre 20266 min di lettura](https://traveldocumentvault.com/it/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 

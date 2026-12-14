@@ -1,73 +1,75 @@
-# ¿BRP caducado? Crea tu cuenta UKVI antes de la fecha límite
+# ¿BRP caducado? Revisa tu eVisa antes de viajar en Navidad
 
-> Según GOV.UK, un BRP caducado puede seguir funcionando 24 meses tras su fecha impresa o hasta el 31 de diciembre de 2026, lo que ocurra antes.
+> ¿Vuelas al Reino Unido con una eVisa? Revisa el pasaporte vinculado y tu situación migratoria. Obtén un código para compartirla antes de volar.
 
 Source: https://traveldocumentvault.com/es/blog/uk-brp-expired-evisa-deadline/
 
 ---
 
-La mayoría de las personas con un BRP caducado solo necesitan **crear una cuenta UKVI**, y la tarjeta todavía puede ayudarte a hacerlo durante un tiempo.
+Un BRP caducado ya no es válido para viajar. Si tienes una eVisa, viaja con un pasaporte o documento de viaje válido **vinculado a tu cuenta de UKVI**. Obtén un código de viaje por si la compañía de transporte te pide una prueba adicional.
 
 ## Puntos clave
 
-- GOV.UK dice que puede que puedas usarla durante **24 meses** después de la fecha de caducidad impresa, o hasta el 31 de diciembre de 2026, lo que ocurra antes.
-- ¿Sin tarjeta válida? Un pasaporte válido junto con tu número de solicitud de visado o tu número de BRP también te da acceso.
-- Cada hijo necesita **su propia cuenta**, que un progenitor puede gestionar con su propio teléfono y correo electrónico.
-- Para viajar, el pasaporte con el que vuelas tiene que estar en tu cuenta UKVI, con datos que coincidan con tu reserva.
+- GOV.UK indica que un BRP caducado ya no sirve para acreditar tu identidad o situación migratoria ni para solicitar quedarte en el Reino Unido.
+- UKVI sigue indicando que el **número** de un BRP caducado puede servir en algunos casos para iniciar sesión o para crear una cuenta con un pasaporte válido.
+- Si viajas con una eVisa, vincula el pasaporte o documento de viaje vigente a tu cuenta de UKVI y comprueba que los datos coinciden con los que diste a la compañía de transporte.
+- El código para compartir tu situación migratoria dura **90 días** y se puede usar más de una vez. Pídelo antes de volar.
 
-![Un progenitor y dos niños frente a una ventana soleada, su mano apoyada sobre un pequeño montón de pasaportes en el alféizar de la ventana](https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/cover.jpg)
+![Al anochecer, un padre o una madre y su hijo miran un avión por la ventana de un aeropuerto.](https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/cover.jpg)
 
-Si tienes un Biometric Residence Permit (BRP, permiso de residencia biométrico) caducado y sigues teniendo permiso para permanecer en el país, GOV.UK te pide crear una cuenta UKVI (UK Visas and Immigration), usando la tarjeta para demostrar quién eres. Se hace de una sola vez, y la tarjeta caducada todavía sirve para eso, al menos durante un tiempo. Tu estatus migratorio no ha cambiado. Lo que ha cambiado es dónde está.
+Si renovaste el pasaporte después del último viaje, es posible que en la cuenta de UKVI siga figurando el número anterior. Conviene revisarla antes de salir del Reino Unido en Navidad.
 
-![Diagrama de cuánto tiempo sigue funcionando un BRP caducado: durante 24 meses tras la fecha de caducidad impresa o hasta el 31 de diciembre de 2026, lo que ocurra antes. Durante ese tiempo todavía se puede usar para iniciar sesión y obtener un código para compartir, crear una cuenta UKVI, o solicitar una prórroga de tu estancia](https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/brp-window-es.jpg) Dos fechas, y la que llega antes es la tuya.
+El Reino Unido ha sustituido los permisos de residencia biométricos (BRP) por las eVisas. Si aún tienes permiso para quedarte, [la guía de GOV.UK sobre los BRP](https://www.gov.uk/biometric-residence-permits) explica cómo consultar tu situación en la cuenta del servicio de Visados e Inmigración del Reino Unido (UKVI).
 
-[GOV.UK](https://www.gov.uk/biometric-residence-permits) dice que todos los BRP han caducado ya y han sido sustituidos por eVisas. Un eVisa es un [registro digital de tu identidad y tu estatus migratorio](https://www.gov.uk/evisa), al que accedes a través de una cuenta UKVI en lugar de llevarlo en la cartera. Por eso la cuenta es el paso que importa, para ti y para cada miembro de tu familia que tuviera una tarjeta.
+## Qué cambió GOV.UK en diciembre
 
-Una tarjeta caducada no significa que tu permiso de estancia haya terminado. Las instrucciones de GOV.UK están escritas precisamente para este caso: personas cuyo BRP ha caducado pero que todavía tienen permiso para permanecer en el Reino Unido.
+GOV.UK indicaba antes que, para ciertos usos, el BRP caducado podía utilizarse hasta 24 meses después de la fecha impresa en la tarjeta y, como máximo, hasta el 31 de diciembre de 2026. En su [actualización del 9 de diciembre de 2026](https://www.gov.uk/government/publications/updates-on-the-move-to-evisas), UKVI aclara que la tarjeta caducada ya no sirve para acreditar la identidad o situación migratoria ni para solicitar quedarse en el Reino Unido.
 
-## El límite de 24 meses de tu tarjeta puede llegar antes del 31 de diciembre de 2026
+El número de la tarjeta aún puede servir. [La guía para crear una cuenta de UKVI](https://www.gov.uk/evisa/set-up-ukvi-account) lo admite en lugar del número de solicitud de visado si tienes un pasaporte válido. [La guía para iniciar sesión](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status) también lo admite si es el número que utiliza tu cuenta.
 
-La redacción de GOV.UK es cuidadosa. Puede que puedas usar tu BRP caducado durante 24 meses después de la fecha de caducidad impresa en la tarjeta, o hasta el 31 de diciembre de 2026, lo que ocurra antes. Ese «puede que» es la cautela del Home Office, no la nuestra, y es una buena razón para no dejarlo para la última semana.
+## Qué llevar para viajar
 
-Mucha gente oye la fecha de diciembre y se queda ahí. La fecha impresa es la que pilla desprevenidas a las familias. Toma la fecha de caducidad de tu tarjeta y añádele 24 meses: si eso cae antes del 31 de diciembre de 2026, ese es tu verdadero límite, y puede estar más cerca de lo que piensas.
+Según [la guía de viaje de GOV.UK](https://www.gov.uk/evisa/travel-with-evisa), lleva el pasaporte o documento de viaje válido que figura en tu cuenta de UKVI. La compañía comprueba tu eVisa al facturar para volver al Reino Unido. Las autoridades británicas también la comprueban al entrar o salir del país.
 
-Nosotros crearíamos la cuenta de cada miembro de la familia esta semana, empezando por quien tenga la tarjeta con la fecha de caducidad impresa más antigua, ya que es probable que sea la primera en agotarse. Antes de ponerte con ello, reúne tres cosas para cada persona: su tarjeta (o un pasaporte válido y un número de referencia), un número de teléfono y una dirección de correo electrónico para la cuenta, y el pasaporte con el que viajará la próxima vez. Para un niño, el teléfono y el correo pueden ser los tuyos. Con eso a mano, puedes ir avanzando por la familia, cuenta a cuenta.
+Comprueba que los datos que diste a la compañía de transporte coinciden exactamente con los de tu cuenta de UKVI. Si hay diferencias, pueden retrasarte en la frontera o impedir que viajes.
 
-## Un BRP caducado solo sirve para tres cosas
+La compañía de transporte o un agente fronterizo puede pedir una prueba adicional de tu situación migratoria. Obtén el código de viaje antes de salir y ten a mano tu fecha de nacimiento para compartirlo. Puedes volver a usar el código mientras siga vigente, durante 90 días.
 
-GOV.UK indica exactamente para qué sirve todavía la tarjeta. Puedes usarla para iniciar sesión y consultar tu eVisa y obtener un código para compartir (share code), para crear una cuenta UKVI y así acceder a tu eVisa, o para solicitar una prórroga de tu permiso de estancia en el Reino Unido. Ninguno de estos usos tiene que ver con cruzar una frontera.
+## Qué comprobar antes de volar en Navidad
 
-El tercer uso es fácil de pasar por alto. Si tu permiso de estancia está próximo a prorrogarse, la tarjeta caducada todavía puede jugar un papel en esa solicitud mientras su plazo esté abierto, lo que es una razón más para conocer tu fecha. Para viajar, GOV.UK remite a tu eVisa y al pasaporte vinculado a él, un punto al que llegamos más abajo.
+Reserva un rato antes de Navidad para hacer estas comprobaciones por cada persona que viaje con una eVisa.
 
-Una vez dentro, la cuenta es la forma de demostrar tu estatus día a día. [GOV.UK](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status) dice que puedes consultar tu eVisa y obtener un código para compartir para demostrar tu estatus migratorio, por ejemplo al empezar un nuevo trabajo o alquilar una vivienda. El eVisa también muestra las condiciones de tu estatus, como si puedes trabajar o estudiar. Merece la pena echarle un vistazo aunque no tengas ningún viaje previsto.
+1. Entra en UKVI y comprueba que en la cuenta de cada persona figura el pasaporte o documento de viaje que va a utilizar.
+2. Compara los datos de UKVI con los que diste a la compañía de transporte.
+3. Abre cada eVisa y revisa la situación que muestra. Genera un código de viaje por si te lo piden.
 
-## Un pasaporte y un número de referencia también abren una cuenta UKVI
+Antes de reservar, compara la fecha de caducidad del pasaporte que vas a usar con las fechas del viaje. Si guardas tus pasaportes en Travel Document Vault, introduce la fecha que figura en el pasaporte y abre de nuevo la ficha al planificar el viaje. Comprueba en tu cuenta de UKVI qué documento está vinculado y cuál es tu situación migratoria.
 
-Si tu tarjeta se ha perdido, o si sus 24 meses ya se han agotado, no te quedas sin opciones. [GOV.UK](https://www.gov.uk/evisa/set-up-ukvi-account) acepta otras dos combinaciones al crear una cuenta: un pasaporte válido junto con tu número de solicitud de visado, o un pasaporte válido junto con tu número de BRP. El número de BRP está impreso en la propia tarjeta, así que lo anotaríamos en un lugar seguro mientras todavía tienes la tarjeta en la mano.
+![Pantalla de documentos con un pasaporte británico, una ESTA de Estados Unidos y otros documentos de viaje guardados](https://traveldocumentvault.com/assets/images/story/device/es/01-documents.webp) Busca tu pasaporte guardado en Documentos para comprobar su fecha de caducidad antes de viajar.
 
-Si no tienes ni un pasaporte válido ni un BRP caducado, GOV.UK dice que puedes confirmar tu identidad de otra manera. La página no detalla los pasos y remite al webchat de UK Visas and Immigration, así que ese es el punto de partida.
+## Cómo crear tu cuenta de UKVI
 
-## Hay que denunciar un BRP perdido aunque esté caducado
+Para crear una cuenta de UKVI, necesitas una dirección de correo electrónico y un número de teléfono a los que puedas acceder cada vez que inicies sesión. Prepara tu pasaporte válido y el número de solicitud de visado. Si no tienes ese número, [la guía de UKVI](https://www.gov.uk/evisa/set-up-ukvi-account) indica que puedes usar tu pasaporte válido y el número de tu BRP caducado.
 
-Puede parecer extraño denunciar una tarjeta que ya no funciona, pero GOV.UK dice que debes denunciar un BRP perdido o robado aunque haya caducado. No hacerlo puede acarrear una multa de hasta 1000 £ y que te obliguen a salir del Reino Unido, así que merece la pena dedicarle los pocos minutos que lleva.
+Sigue los pasos para confirmar tu identidad y vincular tu eVisa. La guía ofrece vías alternativas si no puedes usar la aplicación móvil o no tienes un pasaporte válido. El acceso puede tardar hasta 24 horas después de vincular la eVisa.
 
-## Cada hijo necesita su propia cuenta UKVI
+Si no sabes si ya tienes una cuenta, intenta iniciar sesión antes de crear otra. UKVI enumera ejemplos de personas que ya tienen cuenta, como quienes solicitaron acogerse al EU Settlement Scheme.
 
-GOV.UK dice que las personas dependientes necesitan su propia cuenta UKVI para acceder a su eVisa, así que la cuenta de un progenitor no cubre a toda la familia. La cuenta de cada hijo se crea por separado. Aun así, un progenitor puede crear y gestionar la cuenta de un hijo usando su propio número de teléfono y su propia dirección de correo electrónico, lo que mantiene todo en las mismas manos.
+## Cómo crear una cuenta para un menor
 
-Cuando tu hijo cumpla 18 años, los datos de la cuenta deberían pasar a su propio teléfono y correo electrónico. Es una tarea pequeña y fácil de olvidar. Nosotros la anotaríamos junto a la fecha de caducidad de su pasaporte, donde la volverás a ver.
+Cada menor que necesite una eVisa debe tener su propia cuenta de UKVI. Su madre o padre puede abrirla y gestionarla con sus propios datos de teléfono y correo electrónico.
 
-## Para viajar, el pasaporte con el que vuelas tiene que estar en tu cuenta UKVI
+Cuando cumpla 18 años, UKVI aconseja actualizar la cuenta con el teléfono y el correo electrónico del joven.
 
-[GOV.UK](https://www.gov.uk/evisa/travel-with-evisa) es directo sobre esto: tienes que viajar con un pasaporte o documento de viaje válido que hayas añadido a tu cuenta UKVI. Tu eVisa se comprueba cuando sales del Reino Unido y cuando entras, por un agente fronterizo o en los eGates, y cuando haces el check-in con tu transportista para volver al Reino Unido. Esas comprobaciones consultan tu eVisa a través del pasaporte de tu cuenta. Si los datos de tu cuenta no coinciden exactamente con la información de pasajero que le diste al transportista, es posible que no te permita viajar, y también podrías quedarte retenido en la frontera del Reino Unido.
+## Cómo vincular un pasaporte renovado
 
-Antes de un viaje, inicia sesión, confirma que el pasaporte de la cuenta es el que usarás para viajar, y obtén un código para compartir. Un código dura 90 días y se puede usar más de una vez, y una aerolínea o un agente de fronteras puede pedirte que lo muestres. Nosotros lo obtendríamos antes de reservar, no en la cola del aeropuerto.
+Añade el pasaporte renovado a tu cuenta de UKVI antes de viajar con él. [La guía de viaje de GOV.UK](https://www.gov.uk/evisa/travel-with-evisa) explica qué datos se pueden cambiar desde el extranjero. Con un pasaporte biométrico puedes actualizar por internet los datos del pasaporte, tu nombre o tu nacionalidad. Sin él, solo puedes cambiar por tu cuenta el número de pasaporte y su fecha de caducidad.
 
-Si tienes dos nacionalidades, piensa con cuál vas a reservar realmente. Si una de ellas es británica o irlandesa, GOV.UK dice que no necesitas ningún eVisa y puedes viajar con ese pasaporte en su lugar. Una cuenta UKVI puede contener más de un pasaporte, pero el que tiene que estar es el de tu reserva. Los viajeros frecuentes que alternan entre pasaportes según el viaje deberían añadir ambos, y luego comprobar la cuenta antes de cada reserva en lugar de una vez al año.
+Si tienes más de una nacionalidad y viajas con una eVisa, vincula el pasaporte que vas a usar. Si una de ellas es la británica o la irlandesa, no necesitas una eVisa. Consulta [la guía de GOV.UK para personas con doble nacionalidad](https://www.gov.uk/dual-citizenship#travelling-to-the-uk) para saber con qué documentos viajar.
 
-## Un pasaporte renovado debe añadirse antes de viajar con él
+## Si has perdido tu BRP
 
-Si has renovado tu pasaporte, el nuevo tiene que añadirse a tu cuenta antes de volar con él, y GOV.UK dice que puedes actualizar tú mismo el número de pasaporte y la fecha de caducidad en tu cuenta. Con un pasaporte biométrico también puedes actualizar tú mismo tu nombre y nacionalidad; cualquier otro cambio requiere que UK Visas and Immigration lo haga por ti. Si la renovación todavía está por llegar, mi guía sobre [cómo renovar el pasaporte antes de que caduque](https://traveldocumentvault.com/es/blog/renew-passport-before-expiry/) explica cuándo empezar, y el nuevo pasaporte se añade directamente a tu cuenta en cuanto llega.
+Si has perdido la tarjeta y no puedes entrar en tu cuenta, prueba [las opciones de recuperación y asistencia de UKVI](https://www.gov.uk/evisa/travel-with-evisa#get-help). Si tu cuenta usa otro documento para iniciar sesión, comprueba antes del viaje que sigues teniendo acceso a tu eVisa.
 
 Fuentes oficiales
 
@@ -76,28 +78,29 @@ Fuentes oficiales
 - [UK Government: eVisa, what an eVisa is](https://www.gov.uk/evisa)
 - [UK Government: Biometric residence permits (BRPs)](https://www.gov.uk/biometric-residence-permits)
 - [UK Government: viewing your eVisa and getting a share code](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status)
+- [UK Government: updating your details in your UKVI account](https://www.gov.uk/evisa/update-ukvi-account)
 
 ## Preguntas frecuentes
 
-### ¿Necesito una cuenta UKVI si mi BRP ha caducado?
+### ¿Qué cambió en diciembre de 2026 para los BRP caducados?
 
-Sí, si todavía tienes permiso para permanecer en el Reino Unido. GOV.UK dice que necesitas crear una cuenta UKVI para acceder a tu eVisa, que ha sustituido al BRP. Puede que puedas usar tu tarjeta caducada para crearla durante 24 meses después de su fecha de caducidad impresa, o hasta el 31 de diciembre de 2026, lo que ocurra antes.
+UKVI aclaró que un BRP caducado ya no sirve para acreditar tu identidad o situación migratoria ni para solicitar quedarte en el Reino Unido. GOV.UK sigue mencionando el número del BRP en algunos casos para crear una cuenta o iniciar sesión.
 
-### ¿Para qué puedo seguir usando un BRP caducado?
+### ¿Necesito una cuenta de UKVI si mi BRP ha caducado?
 
-Para tres cosas, según GOV.UK: iniciar sesión para consultar tu eVisa y obtener un código para compartir, crear una cuenta UKVI, y solicitar una prórroga de tu permiso de estancia en el Reino Unido.
+Si aún tienes permiso para quedarte en el Reino Unido y necesitas acceder a tu eVisa, usa una cuenta de UKVI. Si es posible que ya tengas una, intenta iniciar sesión primero.
 
-### ¿Puedo crear una cuenta UKVI sin mi BRP?
+### ¿Puedo viajar al Reino Unido con un BRP caducado?
 
-Sí, GOV.UK también acepta un pasaporte válido junto con tu número de solicitud de visado, o un pasaporte válido junto con tu número de BRP. Si no tienes ni un pasaporte válido ni un BRP caducado, dice que puedes confirmar tu identidad de otra manera y remite al webchat de UK Visas and Immigration.
+Un BRP caducado ya no es válido para viajar. Si tienes una eVisa, lleva el pasaporte o documento de viaje válido que figura en tu cuenta de UKVI. Puedes obtener un código para compartir tu situación antes de volar por si te piden una prueba adicional.
 
-### ¿Mis hijos necesitan sus propias cuentas UKVI?
+### ¿Mis hijos necesitan su propia cuenta de UKVI?
 
-Cada hijo necesita su propia cuenta UKVI para acceder a su eVisa, según GOV.UK, así que la cuenta de un progenitor no cubre a toda la familia. Un progenitor puede crear y gestionar la cuenta de un hijo usando su propio número de teléfono y su propia dirección de correo electrónico, y los datos deben actualizarse con los del hijo cuando cumpla 18 años.
+Cada menor que necesite una eVisa debe tener su propia cuenta. Puedes gestionarla con tu número de teléfono y correo electrónico y sustituirlos por los suyos cuando cumpla 18 años.
 
-### ¿Qué necesito para viajar con un eVisa?
+### ¿Qué debo comprobar antes de volar de vuelta al Reino Unido?
 
-Un pasaporte válido que hayas añadido a tu cuenta UKVI, con datos que coincidan exactamente con los que le das a la aerolínea. Tu eVisa se comprueba cuando sales del Reino Unido y cuando entras, por un agente fronterizo o en los eGates, y cuando haces el check-in con tu transportista para volver al Reino Unido. Un código para compartir dura 90 días y se puede usar más de una vez.
+Comprueba que el pasaporte o documento de viaje que vas a utilizar figure en tu cuenta de UKVI y que la eVisa muestre la situación correcta. Compara los datos con los que diste a la compañía de transporte.
 
 ## Artículos Relacionados
 

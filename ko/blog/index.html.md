@@ -36,7 +36,7 @@ Source: https://traveldocumentvault.com/ko/blog/
 
 ##
 
-[여권 규정BRP가 만료됐나요? 마감일 전에 UKVI 계정을 만드세요GOV.UK에 따르면 만료된 BRP는 인쇄된 만료일로부터 24개월, 또는 2026년 12월 31일 중 더 이른 시점까지 사용할 수 있을지도 모릅니다. UKVI 계정을 만드는 방법을 알아보세요.2026년 10월 30일5분 읽기](https://traveldocumentvault.com/ko/blog/uk-brp-expired-evisa-deadline/)
+[여권 규정BRP가 만료됐나요? 크리스마스 여행 전에 eVisa를 확인하세요영국행 비행기를 타기 전에 UKVI 계정에 연결된 여권과 eVisa의 체류 자격을 확인하고 여행용 share code를 받아 두세요.2026년 12월 15일읽는 데 6분](https://traveldocumentvault.com/ko/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 

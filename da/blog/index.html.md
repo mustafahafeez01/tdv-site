@@ -36,7 +36,7 @@ Source: https://traveldocumentvault.com/da/blog/
 
 ##
 
-[PasreglerUdløbet BRP? Opret din UKVI-konto før tidsfristenIfølge GOV.UK kan et udløbet BRP måske bruges i 24 måneder efter den trykte dato eller til 31. december 2026, alt efter hvad der kommer først.30. oktober 20265 min læsning](https://traveldocumentvault.com/da/blog/uk-brp-expired-evisa-deadline/)
+[PasreglerEr dit BRP udløbet? Tjek dit eVisa inden julerejsenTjek passet, der er knyttet til din UKVI-konto, og den viste status på dit eVisa. Hent en delingskode til rejsen, inden du flyver til Storbritannien.15. december 20266 min. læsetid](https://traveldocumentvault.com/da/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 

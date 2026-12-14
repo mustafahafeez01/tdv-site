@@ -36,7 +36,7 @@ Source: https://traveldocumentvault.com/ja/blog/
 
 ##
 
-[旅行書類BRPが期限切れ？期限までにUKVIアカウントを作成しましょうGOV.UKによると、期限切れのBRPは印字された期限日から24か月間、または2026年12月31日までのいずれか早い方まで使える場合があります。UKVIアカウントの作成方法を解説します。渡航用のパスポート登録も確認できます。2026年10月30日読了時間 5分](https://traveldocumentvault.com/ja/blog/uk-brp-expired-evisa-deadline/)
+[旅行書類BRPが期限切れなら、クリスマスの渡航前にeVisaを確認英国に向かう前に、UKVIアカウントに登録したパスポートとeVisaの在留資格を確認し、渡航用のshare codeを取得しましょう。2026年12月15日読了の目安：6分](https://traveldocumentvault.com/ja/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 

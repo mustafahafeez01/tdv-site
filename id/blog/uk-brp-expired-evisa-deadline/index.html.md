@@ -1,73 +1,75 @@
-# BRP Kedaluwarsa? Siapkan Akun UKVI Anda Sebelum Tenggat Waktu
+# BRP kedaluwarsa? Cek eVisa sebelum bepergian saat Natal
 
-> Menurut GOV.UK, BRP kedaluwarsa mungkin masih bisa dipakai 24 bulan setelah tanggal tercetak atau sampai 31 Desember 2026, mana yang lebih dulu.
+> Akan terbang ke Britania Raya dengan eVisa? Periksa paspor yang tertaut dan status imigrasi Anda. Siapkan share code sebelum berangkat.
 
 Source: https://traveldocumentvault.com/id/blog/uk-brp-expired-evisa-deadline/
 
 ---
 
-Sebagian besar pemegang BRP yang kedaluwarsa hanya perlu **membuat akun UKVI**, dan kartunya masih bisa membantu untuk sementara waktu.
+BRP yang sudah kedaluwarsa tidak berlaku untuk perjalanan. Jika Anda memiliki eVisa, bawalah paspor atau dokumen perjalanan yang masih berlaku dan sudah **ditautkan ke akun UKVI Anda**. Siapkan share code untuk perjalanan jika maskapai atau operator transportasi meminta bukti tambahan.
 
 ## Poin Penting
 
-- GOV.UK menyatakan Anda mungkin bisa memakainya selama **24 bulan** setelah tanggal kedaluwarsa tercetak, atau sampai 31 Desember 2026, mana yang lebih dulu.
-- Tidak punya kartu yang masih bisa dipakai? Paspor yang masih berlaku ditambah nomor permohonan visa atau nomor BRP juga bisa membawa Anda masuk.
-- Setiap anak memerlukan **akun sendiri**, yang bisa dikelola orang tua dengan nomor telepon dan email mereka sendiri.
-- Untuk bepergian, paspor yang Anda gunakan harus tercantum di akun UKVI Anda, dengan detail yang sesuai dengan pemesanan Anda.
+- Menurut GOV.UK, BRP yang sudah kedaluwarsa tidak lagi bisa digunakan sebagai bukti identitas atau status imigrasi, atau untuk mengajukan izin tinggal di Britania Raya.
+- UKVI masih mencantumkan **nomor** BRP yang kedaluwarsa sebagai salah satu pilihan untuk masuk ke akun tertentu atau membuat akun dengan paspor yang masih berlaku.
+- Jika bepergian dengan eVisa, tautkan paspor atau dokumen perjalanan yang akan Anda gunakan ke akun UKVI. Pastikan datanya sama dengan yang Anda berikan kepada operator transportasi.
+- Share code berlaku selama **90 hari** dan bisa digunakan lebih dari sekali. Siapkan kodenya sebelum terbang.
 
-![Seorang orang tua dan dua anak di jendela yang disinari matahari, tangannya bersandar pada setumpuk kecil paspor di ambang jendela](https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/cover.jpg)
+![Saat senja, orang tua dan anak melihat pesawat melalui jendela bandara.](https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/cover.jpg)
 
-Jika Anda memegang Biometric Residence Permit (BRP, Izin Tinggal Biometrik Inggris) yang kedaluwarsa dan masih memiliki izin tinggal, GOV.UK meminta Anda membuat akun UK Visas and Immigration (UKVI), menggunakan kartu tersebut untuk membuktikan identitas Anda. Ini cukup sekali duduk, dan kartu yang kedaluwarsa masih berfungsi untuk itu, setidaknya untuk sementara waktu. Status imigrasi Anda tidak berubah. Yang berubah adalah tempat status itu disimpan.
+Jika paspor Anda diperbarui sejak perjalanan terakhir, akun UKVI mungkin masih mencantumkan nomor lama. Periksa akun sebelum meninggalkan Britania Raya untuk liburan Natal.
 
-![Diagram tentang berapa lama BRP yang kedaluwarsa masih bisa dipakai: selama 24 bulan setelah tanggal kedaluwarsa tercetak atau sampai 31 Desember 2026, mana yang lebih dulu. Selama waktu itu masih bisa dipakai untuk masuk dan mendapatkan share code, membuat akun UKVI, atau mengajukan perpanjangan izin tinggal](https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/brp-window-id.jpg) Dua tanggal, dan yang lebih dulu adalah milik Anda.
+Britania Raya telah mengganti izin tinggal biometrik (BRP) dengan eVisa. Jika izin tinggal Anda masih berlaku, [panduan BRP di GOV.UK](https://www.gov.uk/biometric-residence-permits) menjelaskan cara melihat status Anda lewat akun UK Visas and Immigration (UKVI).
 
-[GOV.UK](https://www.gov.uk/biometric-residence-permits) menyatakan semua BRP kini telah kedaluwarsa dan digantikan oleh eVisa (visa elektronik). eVisa adalah [catatan digital identitas dan status imigrasi Anda](https://www.gov.uk/evisa), dan Anda mengaksesnya melalui akun UKVI, bukan membawanya di dompet. Itulah sebabnya akun ini adalah langkah yang penting, untuk Anda dan untuk setiap anggota keluarga Anda yang memegang kartu.
+## Apa yang diubah GOV.UK pada Desember
 
-Kartu yang kedaluwarsa tidak berarti izin tinggal Anda telah berakhir. Instruksi GOV.UK memang ditulis untuk kasus ini: orang yang BRP-nya sudah kedaluwarsa tetapi masih memiliki izin tinggal di Inggris.
+Dalam panduan sebelumnya, GOV.UK menyebut kartu BRP yang kedaluwarsa masih dapat digunakan untuk keperluan tertentu hingga 24 bulan sejak tanggal kedaluwarsa yang tercetak pada kartu, atau paling lambat 31 Desember 2026. Dalam [pembaruan 9 Desember 2026](https://www.gov.uk/government/publications/updates-on-the-move-to-evisas), UKVI menyatakan bahwa kartu yang sudah kedaluwarsa tidak lagi bisa digunakan sebagai bukti identitas atau status imigrasi, atau untuk mengajukan izin tinggal di Britania Raya.
 
-## Batas 24 Bulan pada Kartu Anda Mungkin Tiba Sebelum 31 Desember 2026
+Nomor pada kartu masih berguna dalam beberapa keadaan. Menurut [panduan pembuatan akun UKVI](https://www.gov.uk/evisa/set-up-ukvi-account), Anda dapat menggunakannya sebagai pengganti nomor referensi pengajuan visa jika memiliki paspor yang masih berlaku. [Panduan masuk ke akun](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status) juga mencantumkannya sebagai pilihan jika akun UKVI Anda memang menggunakan nomor tersebut.
 
-Kata-kata GOV.UK dipilih dengan cermat. Anda mungkin bisa memakai BRP yang kedaluwarsa selama 24 bulan setelah tanggal kedaluwarsa yang tercetak di kartu, atau sampai 31 Desember 2026, mana yang lebih dulu. Kata "mungkin" itu adalah tanda hati-hati dari Home Office, bukan dari kami, dan itu alasan bagus untuk tidak menunda sampai minggu terakhir.
+## Dokumen yang perlu dibawa saat bepergian
 
-Banyak orang mendengar tanggal Desember itu dan berhenti berpikir di situ saja. Tanggal yang tercetak di kartu justru yang sering membuat keluarga kecolongan. Ambil tanggal kedaluwarsa di kartu Anda dan tambahkan 24 bulan: jika hasilnya jatuh sebelum 31 Desember 2026, itulah batas waktu Anda yang sesungguhnya, dan mungkin lebih dekat dari yang Anda kira.
+Menurut [panduan perjalanan GOV.UK](https://www.gov.uk/evisa/travel-with-evisa), bawalah paspor atau dokumen perjalanan yang masih berlaku dan tercatat di akun UKVI. Maskapai atau operator transportasi memeriksa eVisa saat Anda check-in untuk kembali ke Britania Raya. eVisa juga diperiksa saat Anda keluar dari atau masuk ke Britania Raya.
 
-Saya akan menyiapkan akun setiap anggota keluarga minggu ini, mulai dari yang memegang kartu dengan tanggal kedaluwarsa tercetak paling tua, karena itu yang kemungkinan besar habis lebih dulu. Sebelum mulai, siapkan tiga hal untuk setiap orang: kartunya (atau paspor yang masih berlaku beserta nomor referensi), nomor telepon dan alamat email untuk akun tersebut, serta paspor yang akan mereka gunakan untuk bepergian selanjutnya. Untuk anak, nomor telepon dan email bisa menggunakan milik Anda. Dengan semua itu di tangan, Anda bisa menyelesaikan akun keluarga satu per satu.
+Pastikan data yang Anda berikan kepada operator transportasi sama persis dengan catatan UKVI. Jika ada perbedaan, pemeriksaan di perbatasan bisa tertunda atau operator bisa menolak memberangkatkan Anda.
 
-## BRP yang Kedaluwarsa Hanya Berguna untuk Tiga Hal
+Operator transportasi atau petugas perbatasan dapat meminta bukti tambahan tentang status Anda. Dapatkan share code untuk perjalanan sebelum berangkat dan siapkan tanggal lahir saat membagikan kode. Kode dapat digunakan kembali sebelum masa berlakunya habis setelah 90 hari.
 
-GOV.UK mencantumkan dengan jelas apa yang masih bisa dilakukan kartu ini. Anda bisa memakainya untuk masuk dan melihat eVisa Anda serta mendapatkan share code (kode berbagi), untuk membuat akun UKVI agar bisa mengakses eVisa Anda, atau untuk mengajukan perpanjangan izin tinggal di Inggris. Tidak satu pun dari penggunaan itu berkaitan dengan melintasi perbatasan.
+## Daftar periksa sebelum terbang saat Natal
 
-Penggunaan ketiga ini mudah terlewat. Jika izin tinggal Anda akan segera memasuki masa perpanjangan, kartu yang kedaluwarsa masih bisa berperan dalam permohonan itu selama kartunya masih dalam masa yang bisa dipakai, yang menjadi alasan lain untuk mengetahui tanggal Anda. Untuk bepergian, GOV.UK mengarahkan Anda ke eVisa dan paspor yang terhubung dengannya, yang akan kita bahas di bawah.
+Luangkan waktu sebelum Natal untuk memeriksa hal-hal berikut bagi setiap orang yang akan bepergian dengan eVisa.
 
-Setelah berhasil masuk, akun inilah cara Anda membuktikan status sehari-hari. [GOV.UK](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status) menyatakan Anda bisa melihat eVisa dan mendapatkan share code untuk membuktikan status imigrasi Anda, misalnya saat mendapat pekerjaan baru atau menyewa rumah. eVisa juga menunjukkan kondisi status Anda, seperti apakah Anda boleh bekerja atau belajar. Ini layak diperiksa meski Anda tidak punya rencana perjalanan.
+1. Masuk ke UKVI dan pastikan akun masing-masing orang mencantumkan paspor atau dokumen perjalanan yang akan digunakannya.
+2. Bandingkan data di UKVI dengan data yang Anda berikan kepada operator transportasi.
+3. Buka eVisa masing-masing orang dan periksa statusnya. Dapatkan share code untuk perjalanan agar siap jika diminta.
 
-## Paspor dan Nomor Referensi Juga Bisa Membuka Akun UKVI
+Sebelum memesan, cocokkan tanggal kedaluwarsa paspor yang akan Anda gunakan dengan tanggal perjalanan. Jika Anda menyimpan paspor di Travel Document Vault, masukkan tanggal yang tertera di paspor dan buka kembali catatan yang tersimpan ketika merencanakan perjalanan. Periksa dokumen yang tertaut dan status imigrasi Anda di akun UKVI.
 
-Jika kartu Anda hilang, atau 24 bulannya sudah habis, masih ada jalan lain. [GOV.UK](https://www.gov.uk/evisa/set-up-ukvi-account) menerima dua kombinasi lain saat Anda membuat akun: paspor yang masih berlaku ditambah nomor permohonan visa Anda, atau paspor yang masih berlaku ditambah nomor BRP Anda. Nomor BRP tercetak di kartu itu sendiri, jadi sebaiknya catat di tempat yang aman selagi kartunya masih di tangan Anda.
+![Layar dokumen yang menampilkan paspor Britania Raya, ESTA Amerika Serikat, dan dokumen perjalanan lain yang tersimpan](https://traveldocumentvault.com/assets/images/story/device/id/01-documents.webp) Buka paspor yang tersimpan di Dokumen untuk memeriksa tanggal kedaluwarsanya sebelum bepergian.
 
-Jika Anda tidak memiliki paspor yang masih berlaku maupun BRP yang kedaluwarsa, GOV.UK menyatakan Anda bisa mengonfirmasi identitas dengan cara lain. Halaman tersebut tidak menjelaskan langkah-langkahnya dan mengarahkan Anda ke webchat UK Visas and Immigration, jadi itulah tempat untuk memulai.
+## Cara membuat akun UKVI
 
-## BRP Kedaluwarsa yang Hilang Tetap Harus Dilaporkan
+Untuk membuat akun UKVI, Anda memerlukan alamat email dan nomor telepon yang bisa diakses setiap kali masuk. Siapkan juga paspor yang masih berlaku dan nomor pengajuan visa. Jika tidak memiliki nomor referensi tersebut, [panduan pembuatan akun UKVI](https://www.gov.uk/evisa/set-up-ukvi-account) menyebut bahwa Anda dapat menggunakan paspor yang masih berlaku bersama nomor BRP yang kedaluwarsa.
 
-Terasa aneh melaporkan kartu yang sudah tidak berfungsi, tetapi GOV.UK menyatakan Anda tetap harus melaporkan BRP yang hilang atau dicuri meskipun sudah kedaluwarsa. Tidak melaporkannya bisa berakibat denda hingga £1.000 dan diharuskan meninggalkan Inggris, jadi ini sepadan dengan beberapa menit yang dibutuhkan.
+Ikuti petunjuk untuk mengonfirmasi identitas dan menautkan eVisa. Halaman pembuatan akun menyediakan langkah alternatif bila Anda tidak dapat menggunakan aplikasi ponsel atau tidak memiliki paspor yang masih berlaku. Setelah ditautkan, eVisa mungkin baru bisa diakses dalam waktu hingga 24 jam.
 
-## Setiap Anak Memerlukan Akun UKVI Sendiri
+Jika ragu apakah sudah punya akun, coba masuk sebelum membuat akun baru. UKVI mencantumkan contoh orang yang sudah memiliki akun, termasuk orang yang pernah mengajukan permohonan melalui EU Settlement Scheme.
 
-GOV.UK menyatakan setiap tanggungan memerlukan akun UKVI sendiri untuk mengakses eVisa mereka, sehingga akun orang tua tidak mencakup seluruh keluarga. Akun setiap anak dibuat secara terpisah. Namun, orang tua bisa membuat dan mengelola akun anak menggunakan nomor telepon dan alamat email mereka sendiri, sehingga semuanya tetap dalam satu kendali.
+## Cara membuat akun untuk anak
 
-Saat anak Anda genap 18 tahun, detail akun sebaiknya dipindahkan ke nomor telepon dan email mereka sendiri. Ini tugas kecil yang mudah terlupakan. Saya akan mencatatnya di sebelah tanggal kedaluwarsa paspor mereka, tempat yang pasti akan Anda lihat lagi.
+Anak yang memerlukan eVisa juga memerlukan akun UKVI sendiri. Orang tua dapat membuat dan mengelola akun itu menggunakan nomor telepon dan alamat email orang tua.
 
-## Untuk Bepergian, Paspor yang Anda Gunakan Harus Tercantum di Akun UKVI Anda
+Saat anak berusia 18 tahun, UKVI menyarankan agar nomor telepon dan alamat email pada akun diganti dengan milik anak.
 
-[GOV.UK](https://www.gov.uk/evisa/travel-with-evisa) tegas soal ini: Anda harus bepergian dengan paspor atau dokumen perjalanan yang masih berlaku dan sudah Anda tambahkan ke akun UKVI Anda. eVisa Anda diperiksa saat Anda meninggalkan dan memasuki Inggris, oleh petugas perbatasan atau di eGates, dan saat Anda check-in dengan operator pengangkut untuk kembali ke Inggris. Pemeriksaan itu melihat eVisa Anda melalui paspor yang ada di akun Anda. Jika detail di akun Anda tidak cocok persis dengan informasi penumpang yang Anda berikan ke operator, operator tersebut mungkin tidak mengizinkan Anda bepergian, dan Anda juga bisa tertahan di perbatasan Inggris.
+## Cara menautkan paspor baru
 
-Sebelum bepergian, masuk ke akun Anda, pastikan paspor di akun adalah yang akan Anda gunakan, dan dapatkan share code. Kode ini berlaku 90 hari dan bisa dipakai lebih dari sekali, dan petugas maskapai atau perbatasan mungkin akan memintanya. Sebaiknya dapatkan kode itu sebelum memesan tiket, bukan saat mengantre di bandara.
+Tambahkan paspor baru ke akun UKVI sebelum menggunakannya untuk bepergian. [Panduan perjalanan GOV.UK](https://www.gov.uk/evisa/travel-with-evisa) menjelaskan data apa saja yang bisa diubah dari luar Britania Raya. Jika memiliki paspor biometrik, Anda dapat memperbarui data paspor, nama, atau kewarganegaraan secara daring. Tanpa paspor biometrik, Anda hanya dapat mengubah sendiri nomor paspor dan tanggal kedaluwarsanya.
 
-Jika Anda memiliki dua kewarganegaraan, pikirkan paspor mana yang akan Anda gunakan saat memesan tiket. Jika salah satunya adalah paspor Inggris atau Irlandia, GOV.UK menyatakan Anda tidak memerlukan eVisa sama sekali dan bisa bepergian dengan paspor itu saja. Akun UKVI bisa menyimpan lebih dari satu paspor, tetapi paspor yang tercantum dalam pemesanan Anda harus ada di akun. Pelancong yang sering bergonta-ganti paspor untuk perjalanan berbeda sebaiknya menambahkan keduanya, lalu memeriksa akun sebelum setiap pemesanan, bukan hanya setahun sekali.
+Jika Anda memiliki lebih dari satu kewarganegaraan dan bepergian dengan eVisa, tautkan paspor yang akan Anda gunakan. Jika salah satu kewarganegaraan Anda adalah Britania Raya atau Irlandia, Anda tidak memerlukan eVisa. Lihat [panduan GOV.UK untuk warga berkewarganegaraan ganda](https://www.gov.uk/dual-citizenship#travelling-to-the-uk) untuk mengetahui dokumen yang perlu dibawa.
 
-## Paspor yang Baru Diperpanjang Harus Ditambahkan Sebelum Anda Bepergian dengannya
+## Jika kartu BRP hilang
 
-Jika Anda sudah memperpanjang paspor, paspor baru itu harus ditambahkan ke akun Anda sebelum Anda terbang dengannya, dan GOV.UK menyatakan Anda bisa memperbarui nomor paspor dan tanggal kedaluwarsa di akun Anda sendiri. Dengan paspor biometrik, Anda juga bisa memperbarui nama dan kewarganegaraan sendiri; perubahan lainnya harus dilakukan oleh UK Visas and Immigration. Jika Anda belum memperpanjang paspor, panduan saya tentang [memperpanjang paspor sebelum kedaluwarsa](https://traveldocumentvault.com/id/blog/renew-passport-before-expiry/) membahas kapan harus memulainya, dan paspor baru langsung ditambahkan ke akun Anda begitu sudah di tangan.
+Jika kartu hilang dan Anda tidak bisa masuk ke akun, gunakan [opsi pemulihan akun dan bantuan UKVI](https://www.gov.uk/evisa/travel-with-evisa#get-help). Jika Anda menggunakan dokumen lain untuk masuk, pastikan eVisa masih bisa diakses sebelum bepergian.
 
 Sumber resmi
 
@@ -76,28 +78,29 @@ Sumber resmi
 - [UK Government: eVisa, what an eVisa is](https://www.gov.uk/evisa)
 - [UK Government: Biometric residence permits (BRPs)](https://www.gov.uk/biometric-residence-permits)
 - [UK Government: viewing your eVisa and getting a share code](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status)
+- [UK Government: updating your details in your UKVI account](https://www.gov.uk/evisa/update-ukvi-account)
 
 ## Pertanyaan yang Sering Diajukan
 
+### Apa yang berubah terkait BRP yang kedaluwarsa pada Desember 2026?
+
+UKVI menegaskan bahwa BRP yang sudah kedaluwarsa tidak lagi bisa digunakan sebagai bukti identitas atau status imigrasi, atau untuk mengajukan izin tinggal di Britania Raya. GOV.UK masih mencantumkan nomor BRP untuk pembuatan akun atau masuk ke akun dalam keadaan tertentu.
+
 ### Apakah saya perlu akun UKVI jika BRP saya sudah kedaluwarsa?
 
-Ya, jika Anda masih memiliki izin tinggal di Inggris. GOV.UK menyatakan Anda perlu membuat akun UKVI untuk mengakses eVisa Anda, yang telah menggantikan BRP. Anda mungkin bisa menggunakan kartu yang kedaluwarsa untuk membuatnya selama 24 bulan setelah tanggal kedaluwarsa tercetak, atau sampai 31 Desember 2026, mana yang lebih dulu.
+Jika Anda masih memiliki izin tinggal di Britania Raya dan perlu mengakses eVisa, gunakan akun UKVI. Coba masuk terlebih dahulu jika Anda mungkin sudah memiliki akun.
 
-### Untuk apa saja BRP yang kedaluwarsa masih bisa digunakan?
+### Apakah saya bisa bepergian ke Britania Raya dengan BRP yang kedaluwarsa?
 
-Tiga hal, menurut GOV.UK: masuk untuk melihat eVisa Anda dan mendapatkan share code, membuat akun UKVI, dan mengajukan perpanjangan izin tinggal di Inggris.
+BRP yang sudah kedaluwarsa tidak berlaku untuk perjalanan. Jika Anda memiliki eVisa, bawalah paspor atau dokumen perjalanan yang masih berlaku dan tercatat di akun UKVI. Anda dapat memperoleh share code sebelum terbang jika nanti diminta menunjukkan bukti tambahan.
 
-### Bisakah saya membuat akun UKVI tanpa BRP saya?
+### Apakah anak saya perlu akun UKVI sendiri?
 
-Ya, GOV.UK juga menerima paspor yang masih berlaku ditambah nomor permohonan visa Anda, atau paspor yang masih berlaku ditambah nomor BRP Anda. Jika Anda tidak memiliki paspor yang masih berlaku maupun BRP yang kedaluwarsa, GOV.UK menyatakan Anda bisa mengonfirmasi identitas dengan cara lain dan mengarahkan Anda ke webchat UK Visas and Immigration.
+Setiap anak yang memerlukan eVisa memerlukan akun sendiri. Anda bisa mengelolanya dengan nomor telepon dan alamat email Anda, lalu menggantinya dengan milik anak ketika ia berusia 18 tahun.
 
-### Apakah anak-anak saya perlu akun UKVI sendiri?
+### Apa yang harus saya periksa sebelum terbang kembali ke Britania Raya?
 
-Setiap anak memerlukan akun UKVI sendiri untuk mengakses eVisa mereka, menurut GOV.UK, sehingga akun orang tua tidak mencakup seluruh keluarga. Orang tua bisa membuat dan mengelola akun anak menggunakan nomor telepon dan alamat email orang tua, dan detailnya harus diperbarui ke milik anak sendiri saat mereka genap 18 tahun.
-
-### Apa yang saya perlukan untuk bepergian dengan eVisa?
-
-Paspor yang masih berlaku dan sudah Anda tambahkan ke akun UKVI Anda, dengan detail yang cocok persis dengan yang Anda berikan ke maskapai. eVisa Anda diperiksa saat Anda meninggalkan dan memasuki Inggris, oleh petugas perbatasan atau di eGates, dan saat Anda check-in dengan operator pengangkut untuk kembali ke Inggris. Share code berlaku 90 hari dan bisa dipakai lebih dari sekali.
+Pastikan paspor atau dokumen perjalanan yang akan Anda gunakan tercatat di akun UKVI dan status yang tertera di eVisa sudah benar. Cocokkan datanya dengan yang Anda berikan kepada operator transportasi.
 
 ## Artikel Terkait
 

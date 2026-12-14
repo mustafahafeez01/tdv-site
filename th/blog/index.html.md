@@ -36,7 +36,7 @@ Source: https://traveldocumentvault.com/th/blog/
 
 ##
 
-[กฎหมายพาสปอร์ตBRP หมดอายุแล้ว? ตั้งบัญชี UKVI ก่อนถึงกำหนดGOV.UK ระบุว่า BRP ที่หมดอายุอาจใช้ได้อีก 24 เดือนนับจากวันที่พิมพ์ไว้ หรือจนถึงวันที่ 31 ธันวาคม 2026 แล้วแต่อย่างไหนถึงก่อน วิธีตั้งค่าบัญชี UKVI ของคุณ30 ตุลาคม 2026อ่าน 5 นาที](https://traveldocumentvault.com/th/blog/uk-brp-expired-evisa-deadline/)
+[กฎหมายพาสปอร์ตBRP หมดอายุแล้ว? ตรวจ eVisa ก่อนเดินทางช่วงคริสต์มาสก่อนบินเข้าสหราชอาณาจักร ตรวจหนังสือเดินทางที่ผูกไว้กับบัญชี UKVI ยืนยันสถานะใน eVisa และขอ share code สำหรับเดินทาง15 ธันวาคม 2026อ่าน 6 นาที](https://traveldocumentvault.com/th/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 

@@ -36,7 +36,7 @@ Source: https://traveldocumentvault.com/es/blog/
 
 ##
 
-[Normas de pasaporte¿BRP caducado? Crea tu cuenta UKVI antes de la fecha límiteSegún GOV.UK, un BRP caducado puede seguir funcionando 24 meses tras su fecha impresa o hasta el 31 de diciembre de 2026, lo que ocurra antes.30 de octubre de 20265 min de lectura](https://traveldocumentvault.com/es/blog/uk-brp-expired-evisa-deadline/)
+[Normas de pasaporte¿BRP caducado? Revisa tu eVisa antes de viajar en NavidadComprueba el pasaporte vinculado a tu cuenta de UKVI y confirma tu situación en la eVisa. Obtén un código de viaje antes de volar al Reino Unido.15 de diciembre de 20266 min de lectura](https://traveldocumentvault.com/es/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 

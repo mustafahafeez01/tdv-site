@@ -36,7 +36,7 @@ Source: https://traveldocumentvault.com/id/blog/
 
 ##
 
-[Aturan PasporBRP Kedaluwarsa? Siapkan Akun UKVI Anda Sebelum Tenggat WaktuMenurut GOV.UK, BRP kedaluwarsa mungkin masih bisa dipakai 24 bulan setelah tanggal tercetak atau sampai 31 Desember 2026, mana yang lebih dulu.30 Oktober 20265 menit baca](https://traveldocumentvault.com/id/blog/uk-brp-expired-evisa-deadline/)
+[Aturan PasporBRP kedaluwarsa? Cek eVisa sebelum bepergian saat NatalSebelum terbang ke Britania Raya, periksa paspor yang tertaut ke akun UKVI, pastikan status pada eVisa benar, dan siapkan share code untuk perjalanan.15 Desember 20266 menit baca](https://traveldocumentvault.com/id/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 

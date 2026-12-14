@@ -69,7 +69,7 @@ Every page listed below is also available as clean markdown: append `index.html.
 - [Proof of Onward Travel: What Actually Counts](https://traveldocumentvault.com/blog/proof-of-onward-travel/index.html.md)
 - [Can You Renew Your Passport Early, Before It Expires?](https://traveldocumentvault.com/blog/renew-passport-before-expiry/index.html.md)
 - [How Long Is an ESTA Valid? What Ends It Early](https://traveldocumentvault.com/blog/how-long-is-esta-valid/index.html.md)
-- [Expired BRP? Set Up Your UKVI Account Before the Deadline](https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/index.html.md)
+- [Expired BRP? Check Your eVisa Before Christmas Travel](https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/index.html.md)
 - [Can You Renew a US Child's Passport? No, You Apply Again](https://traveldocumentvault.com/blog/us-child-passport-renewal-under-16/index.html.md)
 - [Do You Need a Visa for a Layover? Transit Rules Explained](https://traveldocumentvault.com/blog/transit-visa-connecting-flights/index.html.md)
 - [Travelling With a Child Without Both Parents: What to Carry](https://traveldocumentvault.com/blog/travelling-child-without-both-parents/index.html.md)

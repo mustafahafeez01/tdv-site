@@ -36,7 +36,7 @@ Source: https://traveldocumentvault.com/nl/blog/
 
 ##
 
-[PaspoortregelsVerlopen BRP? Zet je UKVI-account op voor de deadlineGOV.UK zegt dat een verlopen BRP nog 24 maanden na de afgedrukte datum kan werken, of tot 31 december 2026, wat het eerst komt. Zet je UKVI-account op.30 oktober 20265 min leestijd](https://traveldocumentvault.com/nl/blog/uk-brp-expired-evisa-deadline/)
+[PaspoortregelsBRP verlopen? Controleer je eVisa voordat je met kerst reistControleer het paspoort dat aan je UKVI-account is gekoppeld en kijk welke status op je eVisa staat. Vraag vóór je vlucht naar het Verenigd Koninkrijk een deelcode voor je reis aan.15 december 20266 min leestijd](https://traveldocumentvault.com/nl/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 

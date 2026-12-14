@@ -36,7 +36,7 @@ Source: https://traveldocumentvault.com/de/blog/
 
 ##
 
-[Reisepass-RegelnAbgelaufener BRP? Richten Sie Ihr UKVI-Konto vor der Frist einLaut GOV.UK funktioniert ein abgelaufener BRP womöglich noch 24 Monate nach dem Ablaufdatum oder bis 31. Dezember 2026, je nachdem, was früher eintritt.30. Oktober 20265 Min. Lesezeit](https://traveldocumentvault.com/de/blog/uk-brp-expired-evisa-deadline/)
+[Reisepass-RegelnBRP abgelaufen? Prüfen Sie vor Ihrer Weihnachtsreise Ihr eVisaPrüfen Sie vor Ihrem Flug ins Vereinigte Königreich den Reisepass im UKVI-Konto und den Status Ihres eVisa. Holen Sie sich einen Freigabecode für die Reise.15. Dezember 20266 Min. Lesezeit](https://traveldocumentvault.com/de/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 
