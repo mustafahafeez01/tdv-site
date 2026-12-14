@@ -146,6 +146,14 @@ Sì, realisticamente. Nome, data di nascita, nazionalità, numero del passaporto
 
 Strutturalmente sono molto simili. Entrambi tengono le foto su server cloud gestiti dal provider e, per impostazione predefinita, le chiavi sono del provider. Advanced Data Protection di Apple (iOS 16.2+) estende la crittografia end-to-end a iCloud Photos quando è attiva, e alza il livello in modo significativo, ma è facoltativa e disattivata per impostazione predefinita. Per entrambe le piattaforme conta soprattutto la password dell'account e se l'autenticazione a due fattori è attiva. Per conservare i passaporti, un'app crittografata dedicata sul dispositivo resta l'opzione più forte su entrambe.
 
+## Come ti aiuta Travel Document Vault
+
+Prima di un viaggio in famiglia, usa Pro per salvare una copia del passaporto nel profilo di ciascun viaggiatore e raccogliere tutte le scadenze.
+
+![Scarica da App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Scarica da Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Articoli correlati
 
 [Organizzazione7 minuti di lettura · 5 feb 2026Come organizzare i documenti di viaggio in famiglia (prima del prossimo viaggio)](https://traveldocumentvault.com/it/blog/how-to-organise-family-travel-documents/)

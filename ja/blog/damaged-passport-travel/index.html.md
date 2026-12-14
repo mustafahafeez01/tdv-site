@@ -121,6 +121,14 @@ Source: https://traveldocumentvault.com/ja/blog/damaged-passport-travel/
 
 現在地や渡航までの日数によって異なり、公表されている処理期間は年間を通じて変動するため、どこか他で見た数字に頼らず、パスポート発給機関の公式サイトで最新の情報を確認してください。より迅速な手続きも一般的に存在しますが、出発日が近づくほど選択肢は狭まり、通常は破損したパスポートと渡航の証明を持って本人が窓口へ出向く必要があります。破損に気づいたその日から手続きを始めてください。
 
+## Travel Document Vaultでできること
+
+再発行されたパスポートが届いたら、有効期限を登録し、更新のリマインダーを受け取れるよう通知を許可します。
+
+![App Storeからダウンロード](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Google Playで取得](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## 関連記事
 
 [緊急7分で読めます · 2026年3月11日海外でパスポートを紛失してしまった場合は、これらの7つの対応を直ちに実施してください](https://traveldocumentvault.com/ja/blog/lost-passport-abroad/)

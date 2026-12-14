@@ -146,6 +146,14 @@ Ya, secara realistis bisa. Nama, tanggal lahir, kewarganegaraan, nomor paspor, d
 
 Secara struktural, keduanya sangat mirip. Keduanya menyimpan foto di server cloud yang dikelola penyedia dan secara default penyedia memegang kuncinya. Advanced Data Protection dari Apple (iOS 16.2+) memperluas enkripsi end-to-end ke iCloud Photos saat diaktifkan, yang benar-benar menaikkan standarnya, tetapi fitur ini bersifat opsional dan tidak aktif secara bawaan. Faktor yang lebih besar untuk kedua platform adalah kata sandi akun Anda dan apakah autentikasi dua faktor aktif. Khusus untuk penyimpanan paspor, aplikasi terenkripsi khusus di perangkat tetap menjadi opsi yang lebih kuat di platform mana pun.
 
+## Cara Travel Document Vault membantu
+
+Sebelum berlibur bersama keluarga, gunakan Pro untuk menyimpan salinan paspor di profil setiap pelancong dan mengumpulkan tanggal kedaluwarsanya di satu tempat.
+
+![Unduh di App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Dapatkan di Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Artikel Terkait
 
 [Perjalanan Keluarga7 menit baca · 5 Feb 2026Cara Mengatur Dokumen Perjalanan Keluarga (Sebelum Perjalanan Berikutnya)](https://traveldocumentvault.com/id/blog/how-to-organise-family-travel-documents/)

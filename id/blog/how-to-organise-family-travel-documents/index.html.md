@@ -157,6 +157,14 @@ Periksa sebelum memesan penerbangan, dan minimal tiga bulan sebelum bepergian. P
 
 Ini mungkin tidak selalu diwajibkan secara hukum, tetapi sangat disarankan. Petugas perbatasan di sebagian negara, seperti Kanada, mungkin meminta surat izin perjalanan anak saat anak bepergian dengan satu orang tua. Tanpa surat ini, Anda mungkin perlu menjawab pertanyaan tambahan. Surat izin harus mencakup detail anak, informasi kontak kedua orang tua, tanggal perjalanan, destinasi, dan tanda tangan orang tua yang tidak ikut, dinotariskan jika memungkinkan.
 
+## Cara Travel Document Vault membantu
+
+Dengan Pro, buat profil untuk setiap anggota keluarga agar Anda tahu paspor siapa yang perlu diperpanjang.
+
+![Unduh di App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Dapatkan di Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Artikel Terkait
 
 [Aturan Paspor8 menit bacaAturan Paspor 6 Bulan: Bisakah Bepergian dengan Sisa Kurang?](https://traveldocumentvault.com/id/blog/passport-expiry-6-month-rule/)

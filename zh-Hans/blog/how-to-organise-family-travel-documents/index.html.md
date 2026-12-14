@@ -157,6 +157,14 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/how-to-organise-family-trav
 
 法律上可能不要求同意信，但我们强烈建议携带。儿童仅与一位家长同行时，[加拿大](https://travel.gc.ca/travelling/children/consent-letter)等一些国家的边检官员可能要求出示儿童旅行同意信。没有同意信，可能需要回答更多问题。该信应包括儿童的详细信息、两位父母的联系信息、旅行日期、目的地和缺席父母的签名——如果可能的话已公证。
 
+## Travel Document Vault 如何帮你
+
+使用 Pro 为每位家人建立个人档案，就能查看谁的护照需要续办。
+
+![在 App Store 上下载](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![在 Google Play 上获取](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## 相关文章
 
 [护照规则7分钟阅读 · 2月1日，20266个月护照规则：哪些国家强制执行](https://traveldocumentvault.com/zh-Hans/blog/passport-expiry-6-month-rule/)

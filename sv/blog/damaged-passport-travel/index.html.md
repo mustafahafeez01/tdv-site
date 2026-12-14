@@ -119,6 +119,14 @@ Informera personalen vid gaten omedelbart och förklara när skadan uppstod. De 
 
 Det beror på var du befinner dig och hur nära din resa är, och publicerade handläggningstider ändras under året, så kontrollera den aktuella siffran på din passmyndighets egen webbplats i stället för att lita på en uppgift någon annanstans ifrån. Snabbare vägar finns oftast, men de blir färre ju närmare avresan du kommer, och kräver vanligtvis att du ansöker personligen med det skadade passet och bevis på din resa. Sätt igång processen samma dag du upptäcker skadan.
 
+## Så hjälper Travel Document Vault
+
+När ditt ersättningspass kommer sparar du utgångsdatumet och tillåter aviseringar om förnyelse.
+
+![Ladda ner från App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Ladda ner från Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Relaterade artiklar
 
 [Nödsituation6 min läsning - april 2026Vad du ska göra om passet blir förlorat eller stulet utomlands](https://traveldocumentvault.com/sv/blog/lost-passport-abroad/)

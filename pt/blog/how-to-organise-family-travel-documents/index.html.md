@@ -157,6 +157,14 @@ Verifique antes de reservar voos — e no mínimo três meses antes de viajar. O
 
 Pode não ser legalmente necessária, mas é recomendado. Agentes fronteiriços de alguns países, como o Canadá, podem pedir uma carta de consentimento de viagem infantil quando uma criança viaja apenas com um dos pais. Sem uma, pode enfrentar perguntas adicionais. A carta deve incluir detalhes da criança, informações de contacto de ambos os pais, datas de viagem, destinos e assinatura do progenitor ausente — notarizada se possível.
 
+## Como o Travel Document Vault ajuda
+
+Com o Pro, crie um perfil para cada familiar e veja que passaportes precisam de renovação.
+
+![Transferir da App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Obter no Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Artigos Relacionados
 
 [Regras de Passaporte7 min de leitura · 1 fev 2026A Regra de 6 Meses do Passaporte: Quais Países A Aplicam](https://traveldocumentvault.com/pt/blog/passport-expiry-6-month-rule/)

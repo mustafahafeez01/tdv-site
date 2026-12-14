@@ -146,6 +146,14 @@ Sí, realista. Tu nombre, fecha de nacimiento, nacionalidad, número de pasaport
 
 A nivel estructural, son muy similares. Ambos almacenan fotos en servidores en la nube gestionados por el proveedor y, por defecto, el proveedor tiene las claves. Advanced Data Protection de Apple (iOS 16.2+) extiende el cifrado de extremo a extremo a iCloud Photos cuando está habilitada, lo que eleva la barra significativamente —pero es opcional y está desactivada de forma predeterminada. El factor más grande para ambas plataformas es tu contraseña de cuenta y si está activa la autenticación de dos factores. Para almacenamiento de pasaporte específicamente, una aplicación cifrada en el dispositivo dedicada sigue siendo la opción más fuerte en cualquier plataforma.
 
+## Cómo te ayuda Travel Document Vault
+
+Antes de un viaje en familia, usa Pro para guardar una copia del pasaporte en el perfil de cada viajero y reunir las fechas de caducidad.
+
+![Descargar en App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Obtenerlo en Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Artículos relacionados
 
 [Organización7 min de lectura · Feb 5, 2026Cómo organizar documentos de viaje familiar (antes de tu próximo viaje)](https://traveldocumentvault.com/es/blog/how-to-organise-family-travel-documents/)

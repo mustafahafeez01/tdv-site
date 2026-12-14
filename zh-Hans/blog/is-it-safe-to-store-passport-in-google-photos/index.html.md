@@ -146,6 +146,14 @@ Android 版 Google 相册的已锁定文件夹会将内容从常规照片列表�
 
 在结构层面上，它们非常相似。两者都将照片存储在由提供商管理的云服务器上，而且默认情况下密钥由提供商掌握。Apple 的 Advanced Data Protection（iOS 16.2+）将端到端加密扩展到 iCloud Photos 时，这确实提高了门槛——但它是可选的，默认关闭。两个平台更大的因素是您的账户密码以及双因素认证是否活跃。对于护照存储具体而言，无论在哪个平台上，专用设备端加密应用都是更强的选择。
 
+## Travel Document Vault 如何帮你
+
+全家出游前，可用 Pro 把护照副本分别保存到每位旅客的档案中，集中查看到期日期。
+
+![在 App Store 上下载](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![在 Google Play 上获取](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## 相关文章
 
 [组织7 分钟阅读 · 2026 年 2 月 5 日如何组织家庭旅行文件（在您下次旅行前）](https://traveldocumentvault.com/zh-Hans/blog/how-to-organise-family-travel-documents/)

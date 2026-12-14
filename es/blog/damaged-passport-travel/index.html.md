@@ -121,6 +121,14 @@ Informa al agente de la puerta de inmediato y explica cuándo ocurrió el daño.
 
 Depende de dónde estés y de cuán cerca esté tu viaje, y los plazos de tramitación publicados cambian a lo largo del año, así que comprueba la cifra actual en el propio sitio de tu autoridad de pasaportes en lugar de fiarte de un número de cualquier otro sitio. Por lo general existen vías más rápidas, pero se reducen a medida que se acerca tu fecha de salida y normalmente requieren que solicites en persona con el pasaporte dañado y el justificante de viaje. Empieza el trámite el mismo día en que notes el daño.
 
+## Cómo te ayuda Travel Document Vault
+
+Cuando recibas tu pasaporte de reemplazo, guarda la fecha de caducidad y permite las notificaciones de renovación.
+
+![Descargar en App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Obtenerlo en Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Artículos Relacionados
 
 [Emergencia7 min de lectura · 11 de marzo de 2026¿Perdiste tu Pasaporte en el Extranjero? Haz Estas 7 Cosas Inmediatamente](https://traveldocumentvault.com/es/blog/lost-passport-abroad/)

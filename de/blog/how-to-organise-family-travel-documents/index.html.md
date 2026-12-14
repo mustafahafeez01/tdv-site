@@ -157,6 +157,14 @@ Bewahren Sie alle Reisepässe zusammen in einer spezialisierten Reisedokumenttas
 
 Es ist möglicherweise nicht rechtlich erforderlich, wird aber dringend empfohlen. Grenzbeamte in manchen Ländern, etwa Kanada, können nach einem Zustimmungsschreiben für Kinderreisen fragen, wenn ein Kind nur mit einem Elternteil reist. Ohne das Schreiben müssen Sie möglicherweise zusätzliche Fragen beantworten. Das Schreiben sollte die Angaben des Kindes, Kontaktinformationen beider Eltern, Reisedaten, Reiseziele und die Unterschrift des abwesenden Elternteils enthalten – beglaubigt, wenn möglich.
 
+## So hilft Travel Document Vault
+
+Mit Pro legst du für jedes Familienmitglied ein Profil an und siehst, welcher Reisepass erneuert werden muss.
+
+![Auf dem App Store herunterladen](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Auf Google Play herunterladen](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Verwandte Artikel
 
 [Reisepassregeln7 min Lesezeit · 1. Feb. 2026Die 6-Monats-Reisepassregel: Welche Länder sie durchsetzen](https://traveldocumentvault.com/de/blog/passport-expiry-6-month-rule/)

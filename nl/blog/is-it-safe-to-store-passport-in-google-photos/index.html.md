@@ -146,6 +146,14 @@ Ja, realistisch gezien wel. Je naam, geboortedatum, nationaliteit, paspoortnumme
 
 Op structureel niveau lijken ze sterk op elkaar. Beide bewaren foto's op cloudservers die door de aanbieder worden beheerd, en standaard heeft de aanbieder de sleutels in handen. Apple's Geavanceerde gegevensbescherming (iOS 16.2+) breidt end-to-end-versleuteling uit naar iCloud-foto's wanneer ingeschakeld, wat de lat aanzienlijk hoger legt – maar het is optioneel en staat standaard uit. De grotere factor voor beide platforms is je accountwachtwoord en of tweestapsverificatie actief is. Specifiek voor paspoortopslag blijft een speciale versleutelde app op je toestel de sterkere optie op beide platforms.
 
+## Zo helpt Travel Document Vault
+
+Bewaar vóór een gezinsreis met Pro een paspoortkopie in het profiel van elke reiziger en houd alle vervaldata bij elkaar.
+
+![Download van de App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Download van Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Gerelateerde artikelen
 
 [Gezinsreizen7 min leestijd · 5 feb. 2026Reisdocumenten van je gezin organiseren (voor je volgende reis)](https://traveldocumentvault.com/nl/blog/how-to-organise-family-travel-documents/)

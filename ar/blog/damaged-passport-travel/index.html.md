@@ -115,6 +115,14 @@ Source: https://traveldocumentvault.com/ar/blog/damaged-passport-travel/
 
 يعتمد ذلك على مكان وجودك ومدى قرب رحلتك، كما أن مدد المعالجة المعلنة تتغير على مدار العام، فتحقق من الرقم الحالي على موقع الجهة المصدرة لجوازك بدل الاعتماد على رقم من مصدر آخر. توجد عادةً مسارات أسرع، لكنها تضيق كلما اقترب موعد السفر، وغالبًا ما تتطلب التقدم شخصيًا ومعك الجواز التالف وإثبات السفر. ابدأ الإجراءات في اليوم الذي تلاحظ فيه التلف.
 
+## كيف يساعدك Travel Document Vault
+
+عند استلام جواز السفر البديل، احفظ تاريخ انتهاء صلاحيته واسمح بإشعارات التذكير بالتجديد.
+
+![نزّل التطبيق من App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![نزّل التطبيق من Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## مقالات ذات صلة
 
 [قواعد جواز السفر6 دقائق للقراءة · أغسطس 2026كيف تقرأ جواز سفرك: أي تاريخ هو المهم فعلًا](https://traveldocumentvault.com/ar/blog/how-to-read-your-passport-dates/)

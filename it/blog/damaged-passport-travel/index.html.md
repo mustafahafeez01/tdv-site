@@ -121,6 +121,14 @@ Informa subito l'agente del gate e spiega quando è avvenuto il danno. Potrebbe 
 
 Dipende da dove ti trovi e da quanto è vicina la partenza, e i tempi di elaborazione pubblicati cambiano nel corso dell'anno, quindi verifica il dato aggiornato direttamente sul sito della tua autorità passaporti, invece di affidarti a un numero trovato altrove. Esistono in genere percorsi più rapidi, ma si riducono man mano che si avvicina la data di partenza e di solito richiedono di presentarsi di persona con il passaporto danneggiato e la prova del viaggio. Avvia la procedura il giorno stesso in cui noti il danno.
 
+## Come ti aiuta Travel Document Vault
+
+Quando ricevi il passaporto sostitutivo, salva la data di scadenza e autorizza le notifiche di rinnovo.
+
+![Scarica da App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Scarica da Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Articoli Correlati
 
 [Emergenza di Viaggio7 min di lettura · 11 marzo 2026Ha perso il passaporto all'estero? Ecco i 7 gesti da fare subito](https://traveldocumentvault.com/it/blog/lost-passport-abroad/)

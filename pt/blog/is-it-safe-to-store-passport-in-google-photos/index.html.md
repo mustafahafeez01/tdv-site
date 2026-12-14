@@ -146,6 +146,14 @@ Sim, realista. O seu nome, data de nascimento, nacionalidade, número de passapo
 
 Ao nível estrutural, são muito semelhantes. Ambos armazenam fotos em servidores de nuvem geridos pelo fornecedor e, por predefinição, o fornecedor detém as chaves. A Advanced Data Protection da Apple (iOS 16.2+) estende a encriptação de ponta a ponta para iCloud Photos quando ativada, o que realmente levanta o nível de forma significativa — mas é opcional e está desativada por predefinição. O fator maior para ambas as plataformas é a sua palavra-passe de conta e se a autenticação de dois fatores está ativa. Para armazenamento de passaporte especificamente, uma aplicação encriptada no dispositivo de propósito construído permanece a opção mais forte em qualquer plataforma.
 
+## Como o Travel Document Vault ajuda
+
+Antes de uma viagem em família, use o Pro para guardar uma cópia do passaporte no perfil de cada viajante e reunir as datas de validade.
+
+![Transferir da App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Obter no Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Artigos Relacionados
 
 [Organização7 min de leitura · 5 fev 2026Como Organizar Documentos de Viagem Familiares (Antes da Sua Próxima Viagem)](https://traveldocumentvault.com/pt/blog/how-to-organise-family-travel-documents/)

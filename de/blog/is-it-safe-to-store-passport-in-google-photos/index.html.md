@@ -146,6 +146,14 @@ Ja, realistisch. Ihr Name, Geburtsdatum, Nationalität, Reisepassnummer und Abla
 
 Auf struktureller Ebene sind sie sehr ähnlich. Beide speichern Fotos auf Cloud-Servern, die vom Anbieter verwaltet werden, standardmäßig hält der Anbieter die Schlüssel. Apples Advanced Data Protection (iOS 16.2+) erweitert die End-to-End-Verschlüsselung auf iCloud Photos, wenn aktiviert, was die Messlatte sinnvoll hebt – aber die Funktion ist optional und standardmäßig deaktiviert. Der größere Faktor bei beiden Plattformen ist Ihr Kontopasswort und ob Zwei-Faktor-Authentifizierung aktiv ist. Für die Reisepass-Speicherung speziell bleibt eine dedizierte lokal verschlüsselte App auf beiden Plattformen die stärkere Option.
 
+## So hilft Travel Document Vault
+
+Speichere vor einer Familienreise mit Pro die Passkopie jeder mitreisenden Person in ihrem Profil, damit du alle Ablaufdaten beisammen hast.
+
+![Auf dem App Store herunterladen](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Auf Google Play herunterladen](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Verwandte Artikel
 
 [Organisation7 Minuten Lesedauer · 5. Februar 2026Familienreisedokumente organisieren (vor Ihrer nächsten Reise)](https://traveldocumentvault.com/de/blog/how-to-organise-family-travel-documents/)

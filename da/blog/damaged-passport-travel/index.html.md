@@ -119,6 +119,14 @@ Underret gateopvarteren med det samme, og forklar hvornår skaden er sket. De ka
 
 Det afhænger af, hvor du befinder dig, og hvor tæt på din rejse du er, og de offentliggjorte sagsbehandlingstider ændrer sig hen over året, så kontroller det aktuelle tal på din pasmyndigheds egen side i stedet for at stole på et tal fra et andet sted. Hurtigere ordninger findes generelt, men de indsnævres, jo tættere du kommer på afrejsedatoen, og kræver som regel, at du møder personligt op med det beskadigede pas og dokumentation for rejsen. Start processen den dag, du opdager skaden.
 
+## Sådan hjælper Travel Document Vault
+
+Når dit erstatningspas kommer, kan du gemme udløbsdatoen og tillade notifikationer om fornyelse.
+
+![Hent fra App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Hent fra Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Relaterede artikler
 
 [Rejsenødsituation6 min læsning · april 2026Hvad du skal gøre, hvis dit pas bliver væk eller stjålet i udlandet](https://traveldocumentvault.com/da/blog/lost-passport-abroad/)

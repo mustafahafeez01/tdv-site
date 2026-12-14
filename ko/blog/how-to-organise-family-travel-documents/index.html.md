@@ -157,6 +157,14 @@ Source: https://traveldocumentvault.com/ko/blog/how-to-organise-family-travel-do
 
 법적으로 필수는 아닐 수 있지만 강력히 권장됩니다. [캐나다](https://travel.gc.ca/travelling/children/consent-letter) 등 일부 국가의 국경 공무원은 아이가 부모 한 명과 여행할 때 아동 여행 동의서를 요청할 수 있습니다. 없으면 추가 질문을 받을 수 있습니다. 동의서에는 자녀의 세부 정보, 양쪽 부모의 연락처, 여행 날짜, 목적지, 부재중 부모의 서명이 포함되어야 하며, 가능하면 공증된 것이 좋습니다.
 
+## Travel Document Vault 활용법
+
+Pro에서 가족마다 프로필을 만들면 누구의 여권을 갱신해야 하는지 확인할 수 있습니다.
+
+![App Store에서 다운로드](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Google Play에서 받기](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## 관련 문서
 
 [여권 규칙읽기 시간 7분 · 2026년 2월 1일6개월 여권 규칙: 어떤 국가에서 시행합니까](https://traveldocumentvault.com/ko/blog/passport-expiry-6-month-rule/)

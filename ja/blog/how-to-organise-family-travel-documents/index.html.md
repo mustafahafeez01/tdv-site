@@ -157,6 +157,14 @@ Source: https://traveldocumentvault.com/ja/blog/how-to-organise-family-travel-do
 
 法律上必須ではないかもしれませんが、強く推奨されています。カナダなど一部の国の国境職員は、子どもが一方の親のみと旅行する場合、児童旅行同意書を求めることがあります。持っていないと、追加の質問を受ける場合があります。手紙には、子どもの詳細、両親の連絡先情報、旅行日時、目的地、および不在の親の署名を含める必要があります。可能な場合は公証されます。
 
+## Travel Document Vaultでできること
+
+Proでは、家族一人ひとりのプロフィールを作成し、誰のパスポートに更新が必要か確認できます。
+
+![App Storeからダウンロード](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Google Playで取得](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## 関連記事
 
 [パスポートルール7分読む · 2026年2月1日6か月パスポートルール。どの国が実行しているか](https://traveldocumentvault.com/ja/blog/passport-expiry-6-month-rule/)

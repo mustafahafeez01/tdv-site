@@ -110,6 +110,14 @@ For a broader look at keeping your travel documents organised and safe, check ou
 
 Open your Google account's security settings today, turn on two-factor authentication if it isn't already on, and swap out any password you've used somewhere else. That's the single change most likely to keep this scan, and everything else in your account, out of someone else's hands.
 
+## How Travel Document Vault helps
+
+Before a family trip, use Pro to save each traveller’s passport copy under their own profile and keep expiry dates together.
+
+![Download on the App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Get it on Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 Keep your own passport and visa dates on your phone, with reminders before they expire.
 
 ![Download on the App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)

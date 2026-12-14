@@ -157,6 +157,14 @@ Tjek før I booker flyet – og som minimum tre måneder før afrejse. Fornyelse
 
 Det er ikke altid et lovkrav, men det anbefales kraftigt. Grænsemyndigheder i nogle lande, for eksempel Canada, kan bede om et samtykkebrev, når et barn rejser med kun én forælder. Uden det kan I få ekstra spørgsmål. Brevet bør indeholde barnets oplysninger, begge forældres kontaktoplysninger, rejsedatoer, destinationer og den fraværende forælders underskrift – notariseret om muligt.
 
+## Sådan hjælper Travel Document Vault
+
+Med Pro kan du oprette en profil til hvert familiemedlem og se, hvis pas der skal fornyes.
+
+![Hent fra App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Hent fra Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Relaterede artikler
 
 [Pasregler8 min læsning · 1. feb. 20266-måneders-reglen for pas: hvilke lande håndhæver den, og sådan undgår du at blive taget på sengen](https://traveldocumentvault.com/da/blog/passport-expiry-6-month-rule/)

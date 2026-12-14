@@ -119,6 +119,14 @@ Source: https://traveldocumentvault.com/ko/blog/damaged-passport-travel/
 
 어디에 있는지, 여행일이 얼마나 임박했는지에 따라 다르고, 공지된 처리 기간도 연중 계속 바뀌므로 다른 어디에서 본 숫자에 의존하지 말고 여권 발급 기관 자체 사이트에서 현재 수치를 확인하세요. 더 빠른 절차가 대체로 존재하지만 출발일이 가까워질수록 선택지가 줄어들고, 대개 손상된 여권과 여행 증빙을 들고 직접 방문해야 합니다. 손상을 발견한 그날 바로 절차를 시작하세요.
 
+## Travel Document Vault 활용법
+
+재발급 여권을 받으면 만료일을 저장하고 갱신 알림을 받을 수 있도록 알림을 허용하세요.
+
+![App Store에서 다운로드](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Google Play에서 받기](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## 관련 기사
 
 [여행 비상 상황7분 읽기 · 2026년 3월 11일해외에서 여권을 잃어버렸을 때 즉시 해야 할 7가지](https://traveldocumentvault.com/ko/blog/lost-passport-abroad/)

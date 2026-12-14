@@ -146,6 +146,14 @@ Oui, réalistement. Votre nom, votre date de naissance, votre nationalité, votr
 
 Au niveau structurel, ils sont très similaires. Les deux stockent les photos sur des serveurs cloud gérés par le fournisseur, qui détient les clés par défaut. Advanced Data Protection d'Apple (iOS 16.2+) étend le chiffrement de bout en bout à iCloud Photos quand il est activé, ce qui élève la barre de façon significative — mais cette option est facultative et désactivée par défaut. Le facteur le plus important pour les deux plateformes est votre mot de passe de compte et si l'authentification à deux facteurs est active. Pour le stockage de passeport spécifiquement, une application chiffrée dédiée sur l'appareil reste l'option la plus forte sur l'une ou l'autre plateforme.
 
+## Comment Travel Document Vault vous aide
+
+Avant un voyage en famille, utilisez Pro pour enregistrer la copie du passeport de chaque voyageur dans son profil et regrouper les dates d’expiration.
+
+![Télécharger sur l'App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![L'obtenir sur Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Articles connexes
 
 [OrganisationTemps de lecture : 7 min - 5 février 2026Comment organiser les documents de voyage familiaux (avant votre prochain voyage)](https://traveldocumentvault.com/fr/blog/how-to-organise-family-travel-documents/)

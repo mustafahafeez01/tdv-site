@@ -119,6 +119,14 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/damaged-passport-travel/
 
 这取决于您所在的地区以及距出行日期还有多久，而官方公布的办理时限会随季节变化，因此请以护照签发机构官网上的最新数字为准，不要参考其他渠道的说法。一般都存在更快的办理途径，但随着出发日期临近，可选择会越来越少，通常还要求您本人携带受损护照和出行证明到场申请。一发现损坏，就应立即启动办理流程。
 
+## Travel Document Vault 如何帮你
+
+收到补发的护照后，保存到期日期，并允许应用发送续办提醒。
+
+![在 App Store 上下载](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![在 Google Play 上获取](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## 相关文章
 
 [旅行紧急情况7分钟阅读 · 2026年3月11日护照在国外丢失？立即采取这7个步骤](https://traveldocumentvault.com/zh-Hans/blog/lost-passport-abroad/)

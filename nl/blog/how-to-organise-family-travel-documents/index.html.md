@@ -157,6 +157,14 @@ Controleer voordat je vluchten boekt – en minimaal drie maanden voor vertrek. 
 
 Het is niet altijd wettelijk verplicht, maar het wordt sterk aangeraden. Grensbeambten in sommige landen, zoals Canada, kunnen om een toestemmingsverklaring vragen wanneer een kind met slechts één ouder reist. Zonder die verklaring kun je extra vragen krijgen. De verklaring moet de gegevens van het kind bevatten, contactgegevens van beide ouders, reisdata, bestemmingen en de handtekening van de afwezige ouder – indien mogelijk notarieel bekrachtigd.
 
+## Zo helpt Travel Document Vault
+
+Maak met Pro een profiel voor elk familielid om te zien welk paspoort verlengd moet worden.
+
+![Download van de App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Download van Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Gerelateerde artikelen
 
 [Paspoortregels8 min leestijd · feb 2026De 6 maanden-paspoortregel: welke landen die hanteren en hoe je nooit voor verrassingen komt te staan](https://traveldocumentvault.com/nl/blog/passport-expiry-6-month-rule/)

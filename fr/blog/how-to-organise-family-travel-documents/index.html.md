@@ -157,6 +157,14 @@ Vérifiez avant de réserver les vols — et au minimum trois mois avant de voya
 
 Vous pourriez ne pas être légalement obligé d'en avoir une, mais c'est fortement recommandé. Les agents frontaliers de certains pays, comme le Canada, peuvent demander une lettre de consentement pour enfants lorsqu'un enfant voyage avec un seul parent. Sans elle, vous pouvez avoir à répondre à davantage de questions. La lettre doit inclure les détails de l'enfant, les coordonnées des deux parents, les dates de voyage, les destinations et la signature du parent absent — idéalement notariée.
 
+## Comment Travel Document Vault vous aide
+
+Avec Pro, créez un profil pour chaque membre de la famille afin de voir quels passeports doivent être renouvelés.
+
+![Télécharger sur l'App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![L'obtenir sur Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Articles associés
 
 [Règles de passeportLecture de 7 min · 1 février 2026La règle du passeport de 6 mois: quels pays l'appliquent](https://traveldocumentvault.com/fr/blog/passport-expiry-6-month-rule/)

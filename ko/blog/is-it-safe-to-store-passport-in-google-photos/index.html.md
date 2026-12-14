@@ -146,6 +146,14 @@ Android용 Google 포토의 잠긴 폴더는 항목을 기본 사진 목록에�
 
 구조적 수준에서는 매우 유사합니다. 둘 다 제공자가 관리하는 클라우드 서버에 사진을 저장하며, 기본 설정에서는 제공자가 키를 보유합니다. Apple의 고급 데이터 보호(iOS 16.2+)는 활성화했을 때 iCloud Photos에 종단 간 암호화를 확대합니다. 이는 표준을 의미 있게 높입니다. 하지만 선택 사항이며 기본적으로 꺼져 있습니다. 더 큰 요인은 두 플랫폼 모두에 대한 계정 비밀번호와 2단계 인증이 활성화되어 있는지입니다. 여권 저장 구체적으로 전용 온디바이스 암호화 앱이 플랫폼과 관계없이 더 강한 선택입니다.
 
+## Travel Document Vault 활용법
+
+가족여행 전 Pro에서 여행자별 프로필에 여권 사본을 저장하면 만료일을 한곳에서 확인할 수 있습니다.
+
+![App Store에서 다운로드](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Google Play에서 받기](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## 관련 기사
 
 [구성7분 읽음 · 2월 5일, 2026가족 여행 문서를 정리하는 방법(다음 여행 전)](https://traveldocumentvault.com/ko/blog/how-to-organise-family-travel-documents/)

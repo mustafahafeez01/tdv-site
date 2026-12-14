@@ -127,6 +127,14 @@ Run this checklist when you book - not the night before you leave. That's what g
 
 If you haven't already, pick the one place the passports will live, and set an expiry reminder today for whichever document is closest to running out.
 
+## How Travel Document Vault helps
+
+With Pro, give each family member a profile so you can see whose passport is due for renewal.
+
+![Download on the App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Get it on Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 Keep your own passport and visa dates on your phone, with reminders before they expire.
 
 ![Download on the App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)

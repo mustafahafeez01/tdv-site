@@ -119,6 +119,14 @@ Informez immédiatement l'agent d'embarquement et expliquez-lui quand le dommage
 
 Cela dépend d'où vous vous trouvez et de la proximité de votre voyage, et les délais de traitement publiés varient au fil de l'année. Vérifiez donc le chiffre actuel directement sur le site de votre autorité des passeports plutôt que de vous fier à un chiffre trouvé ailleurs. Des options plus rapides existent généralement, mais elles se réduisent à mesure que la date de départ approche et exigent habituellement de vous présenter en personne avec le passeport endommagé et une preuve de voyage. Commencez la démarche dès que vous remarquez le dommage.
 
+## Comment Travel Document Vault vous aide
+
+À la réception de votre passeport de remplacement, enregistrez sa date d’expiration et autorisez les notifications de renouvellement.
+
+![Télécharger sur l'App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![L'obtenir sur Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Articles connexes
 
 [Urgence7 min de lecture · 11 mars 2026Vous avez perdu votre passeport à l'étranger. Voici 7 étapes immédiates](https://traveldocumentvault.com/fr/blog/lost-passport-abroad/)

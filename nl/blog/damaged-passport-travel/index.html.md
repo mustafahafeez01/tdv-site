@@ -119,6 +119,14 @@ Meld het direct bij de gate agent en leg uit wanneer de schade is ontstaan. Bij 
 
 Dat hangt af van waar je bent en hoe dicht je vertrekdatum nadert, en gepubliceerde verwerkingstijden schommelen gedurende het jaar, dus controleer het actuele cijfer op de site van je eigen paspoortinstantie in plaats van te vertrouwen op een getal van elders. Snellere routes bestaan doorgaans wel, maar de opties nemen af naarmate je vertrekdatum dichterbij komt, en meestal moet je persoonlijk verschijnen met het beschadigde paspoort en bewijs van je reis. Start het proces op de dag dat je de schade ontdekt.
 
+## Zo helpt Travel Document Vault
+
+Sla zodra je vervangende paspoort binnen is de vervaldatum op en sta meldingen voor verlenging toe.
+
+![Download van de App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Download van Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Gerelateerde artikelen
 
 [Reisnoodgeval6 min leestijd · april 2026Wat te doen als je paspoort in het buitenland kwijt is of gestolen wordt](https://traveldocumentvault.com/nl/blog/lost-passport-abroad/)

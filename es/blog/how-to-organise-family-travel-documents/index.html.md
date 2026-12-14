@@ -157,6 +157,14 @@ Revísalos antes de reservar vuelos —y como mínimo tres meses antes de viajar
 
 Puede que no se requiera legalmente, pero se recomienda firmemente. Los agentes fronterizos de algunos países, como Canadá, pueden pedir una carta de consentimiento cuando un niño viaja con un solo progenitor. Sin ella, puede que te hagan más preguntas. La carta debe incluir los detalles del niño, la información de contacto de ambos padres, fechas de viaje, destinos, y firma del padre ausente —notarizada si es posible.
 
+## Cómo te ayuda Travel Document Vault
+
+Con Pro, crea un perfil para cada familiar y comprueba qué pasaportes necesitan renovarse.
+
+![Descargar en App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Obtenerlo en Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Artículos relacionados
 
 [Reglas de pasaporte7 minutos de lectura · 1 de feb, 2026La regla de 6 meses del pasaporte. Qué países la aplican](https://traveldocumentvault.com/es/blog/passport-expiry-6-month-rule/)

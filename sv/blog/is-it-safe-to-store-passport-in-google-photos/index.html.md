@@ -146,6 +146,14 @@ Ja, realistiskt sett. Namn, födelsedatum, nationalitet, passnummer och utgångs
 
 På en strukturell nivå är de mycket lika. Båda lagrar foton på molnservrar som hanteras av leverantören, och leverantören har nycklarna som standard. Apples Avancerat dataskydd (iOS 16.2 och senare) utökar totalsträckskryptering till iCloud-foton när det aktiveras, vilket höjer ribban rejält – men det är valfritt och avstängt som standard. Den större faktorn för båda plattformarna är ditt kontolösenord och om tvåfaktorsautentisering är aktiverad. Just för passlagring förblir en dedikerad krypterad app på enheten det starkare alternativet oavsett plattform.
 
+## Så hjälper Travel Document Vault
+
+Inför en familjeresa kan du med Pro lägga varje passkopia i resenärens profil och samla alla utgångsdatum.
+
+![Ladda ner från App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Ladda ner från Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Relaterade artiklar
 
 [Familjeresor7 min läsning · 5 feb 2026Så organiserar du familjens resehandlingar (inför nästa resa)](https://traveldocumentvault.com/sv/blog/how-to-organise-family-travel-documents/)

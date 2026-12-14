@@ -146,6 +146,14 @@ Ja, realistisk set. Dit navn, fødselsdato, nationalitet, pasnummer og udløbsda
 
 På et strukturelt niveau ligner de hinanden meget. Begge gemmer billeder på cloud-servere, som udbyderen styrer, og som standard har udbyderen krypteringsnøglerne. Apples Avanceret databeskyttelse (iOS 16.2+) udvider end-to-end-kryptering til iCloud-fotos, når den er slået til, hvilket hæver barren mærkbart – men den er valgfri og slået fra som standard. Den større faktor for begge platforme er dit kontokodeord, og om totrinsgodkendelse er aktiveret. Specifikt til pasopbevaring forbliver en dedikeret krypteret app på enheden det stærkere valg, uanset platform.
 
+## Sådan hjælper Travel Document Vault
+
+Inden en familierejse kan du med Pro gemme en paskopi i hver rejsendes profil og samle udløbsdatoerne.
+
+![Hent fra App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Hent fra Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Relaterede artikler
 
 [Familierejser7 min læsning · 5. feb. 2026Sådan organiserer du familiens rejsedokumenter (inden næste rejse)](https://traveldocumentvault.com/da/blog/how-to-organise-family-travel-documents/)

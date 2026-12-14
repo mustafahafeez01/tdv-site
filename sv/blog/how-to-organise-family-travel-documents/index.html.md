@@ -157,6 +157,14 @@ Kontrollera innan ni bokar flyget – och som minimum tre månader innan avresa.
 
 Det är inte alltid ett lagkrav, men det rekommenderas starkt. Gränspoliser i vissa länder, som Kanada, kan be om ett samtyckesbrev när ett barn reser med bara en förälder. Utan det kan ni få extra frågor. Brevet bör innehålla barnets uppgifter, båda föräldrarnas kontaktinformation, resdatum, destinationer och den frånvarande förälderns underskrift – notariserad om möjligt.
 
+## Så hjälper Travel Document Vault
+
+Med Pro kan du skapa en profil för varje familjemedlem och se vems pass som behöver förnyas.
+
+![Ladda ner från App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Ladda ner från Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Relaterade artiklar
 
 [Passregler8 min läsning · 1 feb 20266-månadersregeln för pass: vilka länder tillämpar den och hur du aldrig blir tagen på sängen](https://traveldocumentvault.com/sv/blog/passport-expiry-6-month-rule/)

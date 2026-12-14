@@ -146,6 +146,14 @@ Android 版 Google フォトのロックされたフォルダに入れた写真�
 
 構造的にはよく似ています。どちらもクラウドサーバーにプロバイダーが管理する写真を保存し、初期設定ではプロバイダーが鍵を保持します。Appleの Advanced Data Protection (iOS 16.2+) は、有効にされた場合、iCloudフォトにエンドツーエンド暗号化を拡張し、これによりセキュリティが大きく向上します。ただし、任意の設定であり、デフォルトではオフです。どちらのプラットフォームでも、より重要な要素はアカウントパスワードの強さと二要素認証が有効かどうかです。パスポート保存については、どちらのプラットフォームでも、専用のオンデバイス暗号化アプリの方がより強力なオプションです。
 
+## Travel Document Vaultでできること
+
+家族旅行の前に、Proで各旅行者のプロフィールにパスポートのコピーを保存しておくと、有効期限をまとめて確認できます。
+
+![App Storeからダウンロード](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Google Playで取得](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## 関連記事
 
 [整理7分読了 · Feb 5, 2026ファミリー旅行文書を整理する方法 (次の旅行の前に)](https://traveldocumentvault.com/ja/blog/how-to-organise-family-travel-documents/)

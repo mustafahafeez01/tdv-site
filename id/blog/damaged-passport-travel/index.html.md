@@ -119,6 +119,14 @@ Segera beri tahu petugas gerbang dan jelaskan kapan kerusakan itu terjadi. Merek
 
 Tergantung di mana Anda berada dan seberapa dekat perjalanan Anda, dan waktu pemrosesan yang dipublikasikan berubah-ubah sepanjang tahun, jadi periksa angka terkini di situs resmi otoritas paspor Anda alih-alih mengandalkan angka dari sumber lain. Jalur yang lebih cepat umumnya tersedia, tetapi semakin sempit seiring mendekatnya tanggal keberangkatan dan biasanya mengharuskan Anda mengajukan permohonan langsung dengan membawa paspor rusak dan bukti perjalanan. Mulai proses ini pada hari Anda menyadari kerusakannya.
 
+## Cara Travel Document Vault membantu
+
+Saat paspor pengganti tiba, simpan tanggal kedaluwarsanya dan izinkan notifikasi pengingat perpanjangan.
+
+![Unduh di App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Dapatkan di Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Artikel Terkait
 
 [Darurat Perjalanan6 menit baca · April 2026Apa yang Harus Dilakukan Jika Paspor Anda Hilang atau Dicuri di Luar Negeri](https://traveldocumentvault.com/id/blog/lost-passport-abroad/)

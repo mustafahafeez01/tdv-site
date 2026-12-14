@@ -157,6 +157,14 @@ Controlla prima di prenotare i voli e almeno tre mesi prima di partire. I rinnov
 
 Potrebbe non essere obbligatoria per legge, ma è fortemente consigliata. Gli agenti di frontiera di alcuni paesi, come il Canada, possono chiedere una lettera di consenso al viaggio del minore quando un bambino viaggia con un solo genitore. Senza una lettera potresti dover rispondere a domande aggiuntive. La lettera dovrebbe contenere i dati del bambino, le informazioni di contatto di entrambi i genitori, le date e le destinazioni del viaggio e la firma del genitore assente — se possibile autenticata da notaio.
 
+## Come ti aiuta Travel Document Vault
+
+Con Pro puoi creare un profilo per ogni familiare e sapere quali passaporti vanno rinnovati.
+
+![Scarica da App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Scarica da Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Articoli correlati
 
 [Regole sui passaporti7 minuti di lettura · 1 febbraio 2026La regola dei 6 mesi per il passaporto: quali paesi la applicano](https://traveldocumentvault.com/it/blog/passport-expiry-6-month-rule/)

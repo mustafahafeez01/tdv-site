@@ -88,6 +88,14 @@ Store your digital copies somewhere encrypted and offline, not Google Photos or 
 
 Once your replacement arrives, you can [track its expiry date alongside the rest of your family’s passports](https://traveldocumentvault.com/blog/family-passport-management/).
 
+## How Travel Document Vault helps
+
+When your replacement passport arrives, save its expiry date and allow notifications for renewal reminders.
+
+![Download on the App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Get it on Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 Keep your own passport and visa dates on your phone, with reminders before they expire.
 
 ![Download on the App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)

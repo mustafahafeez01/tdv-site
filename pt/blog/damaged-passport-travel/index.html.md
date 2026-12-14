@@ -119,6 +119,14 @@ Informe o agente de portão de imediato e explique quando ocorreu o dano. Ele po
 
 Depende de onde está e de quão próxima está a sua viagem, e os prazos de processamento publicados mudam ao longo do ano, por isso confirme o valor atual diretamente no site da sua autoridade de passaportes em vez de confiar num número obtido noutro lugar. Geralmente existem vias mais rápidas, mas estas tornam-se mais limitadas à medida que a data de partida se aproxima e normalmente exigem que se candidate presencialmente com o passaporte danificado e prova da viagem. Comece o processo assim que detetar o dano.
 
+## Como o Travel Document Vault ajuda
+
+Quando receber o passaporte de substituição, guarde a data de validade e permita notificações de renovação.
+
+![Transferir da App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Obter no Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Artigos Relacionados
 
 [Emergência de Viagem7 min de leitura · 11 de março de 2026Perdeu o Seu Passaporte no Estrangeiro? Faça Estas 7 Coisas Imediatamente](https://traveldocumentvault.com/pt/blog/lost-passport-abroad/)

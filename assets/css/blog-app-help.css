@@ -1,0 +1,10 @@
+[data-tdv-app-help] { margin-block: 2rem; border: 1px solid #ccd9e7; border-radius: 1rem; padding: clamp(1rem, 4vw, 1.75rem); background: #f3f7fb; display: grid; align-items: center; gap: 1.25rem; }
+[data-tdv-app-help] h2 { margin-block: 0 .5rem; color: #102b4e; }
+[data-tdv-app-help] p { margin-block: 0 1rem; color: #243f5d; }
+[data-tdv-app-help] figure { margin: 0; display: grid; justify-items: center; }
+[data-tdv-app-help] figure img { display: block; inline-size: min(100%, 10rem); block-size: auto; }
+.tdv-app-help-badges { display: flex; gap: .75rem; flex-wrap: wrap; align-items: center; }
+.tdv-app-help-badges a { display: inline-flex; align-items: center; min-block-size: 44px; }
+.tdv-app-help-badges a:focus-visible { outline: 3px solid #174f91; outline-offset: 4px; border-radius: .25rem; }
+.tdv-app-help-badges img { display: block; width: auto; height: 40px; }
+@media (min-width: 640px) { [data-tdv-app-help] { grid-template-columns: minmax(0, 1fr) minmax(0, .42fr); } }

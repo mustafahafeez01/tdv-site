@@ -157,6 +157,14 @@ Source: https://traveldocumentvault.com/ar/blog/how-to-organise-family-travel-do
 
 قد لا تكون مطلوبة قانونًا، لكن يُنصح بها بشدة. فقد يطلب موظفو الحدود في بعض الدول، ومنها كندا، رسالة موافقة على سفر الطفل عندما يسافر مع أحد والديه فقط. وبدونها قد تواجه أسئلة إضافية. وينبغي أن تتضمن الرسالة بيانات الطفل، ومعلومات التواصل مع الوالدين كليهما، وتواريخ السفر، والوجهات، وتوقيع أحد الوالدين غير المرافق، ويُفضّل توثيقها لدى كاتب عدل إن أمكن.
 
+## كيف يساعدك Travel Document Vault
+
+أنشئ مع Pro ملفًا لكل فرد من العائلة لتعرف جوازات السفر التي يحين موعد تجديدها.
+
+![نزّل التطبيق من App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![نزّل التطبيق من Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## مقالات ذات صلة
 
 [قواعد جواز السفر7 دقائق للقراءة · فبراير 2026قاعدة الأشهر الستة لجواز السفر: أي الدول تطبّقها وكيف تتجنب المفاجأة](https://traveldocumentvault.com/ar/blog/passport-expiry-6-month-rule/)

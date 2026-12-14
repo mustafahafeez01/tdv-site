@@ -121,6 +121,14 @@ Informieren Sie den Gate-Mitarbeiter sofort und erklären Sie, wann der Schaden 
 
 Das hängt von Ihrem Standort und dem Abstand zur Reise ab, und die veröffentlichten Bearbeitungszeiten ändern sich im Jahresverlauf, prüfen Sie also die aktuelle Angabe auf der Website Ihrer Passbehörde, statt sich auf eine Zahl von anderswo zu verlassen. Schnellere Wege gibt es meist, aber sie werden mit näherrückendem Abflugdatum enger und verlangen in der Regel, dass Sie persönlich mit dem beschädigten Pass und einem Reisenachweis erscheinen. Beginnen Sie den Prozess an dem Tag, an dem Sie den Schaden bemerken.
 
+## So hilft Travel Document Vault
+
+Wenn dein Ersatzpass ankommt, speichere das Ablaufdatum und erlaube Benachrichtigungen, damit dich die App rechtzeitig an die Erneuerung erinnert.
+
+![Auf dem App Store herunterladen](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+
+![Auf Google Play herunterladen](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+
 ## Verwandte Artikel
 
 [Reisenotfall7 Min. Lesezeit · 11. März 2026Pass verloren im Ausland? Tun Sie diese 7 Dinge sofort](https://traveldocumentvault.com/de/blog/lost-passport-abroad/)
