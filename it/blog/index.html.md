@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/it/blog/
 
 ##
 
+[Regole sul passaportoBRP scaduto? Controlla il tuo eVisa prima di partire per NataleControlla il passaporto associato all’account UKVI e lo status riportato nell’eVisa. Procurati un codice di condivisione per il viaggio prima di volare nel Regno Unito.15 dicembre 20266 min di lettura](https://traveldocumentvault.com/it/blog/uk-brp-expired-evisa-deadline/)
+
+##
+
 [Regole sul passaportoPassaporto a rischio per Natale: cosa puoi fare prima di partireVoli a Natale? Confronta le procedure urgenti per i passaporti britannici e statunitensi e verifica la validità per la Francia.11 dicembre 20265 min di lettura](https://traveldocumentvault.com/it/blog/christmas-passport-crunch/)
 
 ##
@@ -33,10 +37,6 @@ Source: https://traveldocumentvault.com/it/blog/
 ##
 
 [Regole sul passaportoIl passaporto USA di un minore si rinnova? No, si fa una nuova domandaUn passaporto USA rilasciato prima dei 16 anni non si rinnova: devi richiederlo di nuovo, con entrambi i genitori. Vale 5 anni. Ti spieghiamo cosa cambia a 16 anni.3 novembre 20265 min di lettura](https://traveldocumentvault.com/it/blog/us-child-passport-renewal-under-16/)
-
-##
-
-[Regole sul passaportoBRP scaduto? Controlla il tuo eVisa prima di partire per NataleControlla il passaporto associato all’account UKVI e lo status riportato nell’eVisa. Procurati un codice di condivisione per il viaggio prima di volare nel Regno Unito.15 dicembre 20266 min di lettura](https://traveldocumentvault.com/it/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 

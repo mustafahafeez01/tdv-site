@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/de/blog/
 
 ##
 
+[Reisepass-RegelnBRP abgelaufen? Prüfen Sie vor Ihrer Weihnachtsreise Ihr eVisaPrüfen Sie vor Ihrem Flug ins Vereinigte Königreich den Reisepass im UKVI-Konto und den Status Ihres eVisa. Holen Sie sich einen Freigabecode für die Reise.15. Dezember 20266 Min. Lesezeit](https://traveldocumentvault.com/de/blog/uk-brp-expired-evisa-deadline/)
+
+##
+
 [Reisepass-RegelnPassprobleme vor Weihnachten: Was vor dem Abflug noch möglich istWeihnachtsreise geplant? Prüfen Sie Eilverfahren für britische und US-Pässe und die Passgültigkeit für Frankreich, bevor Sie den Flug buchen.11. Dezember 20265 Min. Lesezeit](https://traveldocumentvault.com/de/blog/christmas-passport-crunch/)
 
 ##
@@ -33,10 +37,6 @@ Source: https://traveldocumentvault.com/de/blog/
 ##
 
 [Reisepass-RegelnKann man den US-Kinderreisepass verlängern? Nein, neu beantragenEin vor dem 16. Geburtstag ausgestellter US-Pass kann nicht verlängert werden. Neuantrag persönlich, mit beiden Eltern. Gültig fünf Jahre.3. November 20265 Min. Lesezeit](https://traveldocumentvault.com/de/blog/us-child-passport-renewal-under-16/)
-
-##
-
-[Reisepass-RegelnBRP abgelaufen? Prüfen Sie vor Ihrer Weihnachtsreise Ihr eVisaPrüfen Sie vor Ihrem Flug ins Vereinigte Königreich den Reisepass im UKVI-Konto und den Status Ihres eVisa. Holen Sie sich einen Freigabecode für die Reise.15. Dezember 20266 Min. Lesezeit](https://traveldocumentvault.com/de/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 

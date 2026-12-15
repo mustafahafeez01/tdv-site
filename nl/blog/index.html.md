@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/nl/blog/
 
 ##
 
+[PaspoortregelsBRP verlopen? Controleer je eVisa voordat je met kerst reistControleer het paspoort dat aan je UKVI-account is gekoppeld en kijk welke status op je eVisa staat. Vraag vóór je vlucht naar het Verenigd Koninkrijk een deelcode voor je reis aan.15 december 20266 min leestijd](https://traveldocumentvault.com/nl/blog/uk-brp-expired-evisa-deadline/)
+
+##
+
 [PaspoortregelsPaspoortproblemen met kerst: wat kun je vóór je vlucht nog regelen?Vlieg je met kerst? Vergelijk de Britse en Amerikaanse spoedprocedures en controleer vóór het boeken of omboeken of je paspoort geldig is voor Frankrijk.11 december 20265 min leestijd](https://traveldocumentvault.com/nl/blog/christmas-passport-crunch/)
 
 ##
@@ -33,10 +37,6 @@ Source: https://traveldocumentvault.com/nl/blog/
 ##
 
 [PaspoortregelsEen Amerikaans kinderpaspoort verlengen? Nee, je vraagt opnieuw aanEen Amerikaans paspoort van vóór de 16e kun je niet verlengen. Je vraagt persoonlijk opnieuw aan, met beide ouders. Vijf jaar geldig, wat op 16 verandert.3 november 20265 min leestijd](https://traveldocumentvault.com/nl/blog/us-child-passport-renewal-under-16/)
-
-##
-
-[PaspoortregelsBRP verlopen? Controleer je eVisa voordat je met kerst reistControleer het paspoort dat aan je UKVI-account is gekoppeld en kijk welke status op je eVisa staat. Vraag vóór je vlucht naar het Verenigd Koninkrijk een deelcode voor je reis aan.15 december 20266 min leestijd](https://traveldocumentvault.com/nl/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 

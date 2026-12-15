@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/es/blog/
 
 ##
 
+[Normas de pasaporte¿BRP caducado? Revisa tu eVisa antes de viajar en NavidadComprueba el pasaporte vinculado a tu cuenta de UKVI y confirma tu situación en la eVisa. Obtén un código de viaje antes de volar al Reino Unido.15 de diciembre de 20266 min de lectura](https://traveldocumentvault.com/es/blog/uk-brp-expired-evisa-deadline/)
+
+##
+
 [Normas de pasaporteProblemas con el pasaporte en Navidad: qué puedes resolver antes de volar¿Vuelas en Navidad? Compara los trámites urgentes del Reino Unido y EE. UU. y comprueba la validez de tu pasaporte para Francia.11 de diciembre de 20265 min de lectura](https://traveldocumentvault.com/es/blog/christmas-passport-crunch/)
 
 ##
@@ -33,10 +37,6 @@ Source: https://traveldocumentvault.com/es/blog/
 ##
 
 [Normas de pasaporte¿Se renueva el pasaporte de un menor en EE. UU.? No, se solicita de nuevoUn pasaporte de EE. UU. emitido antes de los 16 no se puede renovar. Se solicita en persona, con ambos progenitores. Válido cinco años.3 de noviembre de 20265 min de lectura](https://traveldocumentvault.com/es/blog/us-child-passport-renewal-under-16/)
-
-##
-
-[Normas de pasaporte¿BRP caducado? Revisa tu eVisa antes de viajar en NavidadComprueba el pasaporte vinculado a tu cuenta de UKVI y confirma tu situación en la eVisa. Obtén un código de viaje antes de volar al Reino Unido.15 de diciembre de 20266 min de lectura](https://traveldocumentvault.com/es/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 

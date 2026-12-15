@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/id/blog/
 
 ##
 
+[Aturan PasporBRP kedaluwarsa? Cek eVisa sebelum bepergian saat NatalSebelum terbang ke Britania Raya, periksa paspor yang tertaut ke akun UKVI, pastikan status pada eVisa benar, dan siapkan share code untuk perjalanan.15 Desember 20266 menit baca](https://traveldocumentvault.com/id/blog/uk-brp-expired-evisa-deadline/)
+
+##
+
 [Aturan PasporPaspor bermasalah menjelang Natal: apa yang masih bisa diurus sebelum terbang?Terbang saat Natal? Bandingkan layanan paspor mendesak Inggris dan AS serta periksa masa berlaku paspor untuk Prancis.11 Desember 20265 menit baca](https://traveldocumentvault.com/id/blog/christmas-passport-crunch/)
 
 ##
@@ -33,10 +37,6 @@ Source: https://traveldocumentvault.com/id/blog/
 ##
 
 [Aturan PasporPaspor Anak AS Diperpanjang? Tidak, Harus Mengajukan LagiPaspor AS sebelum usia 16 tidak bisa diperpanjang: Anda mengajukan lagi, bersama kedua orang tua. Berlaku lima tahun; apa yang berubah di usia 16.3 November 20265 menit baca](https://traveldocumentvault.com/id/blog/us-child-passport-renewal-under-16/)
-
-##
-
-[Aturan PasporBRP kedaluwarsa? Cek eVisa sebelum bepergian saat NatalSebelum terbang ke Britania Raya, periksa paspor yang tertaut ke akun UKVI, pastikan status pada eVisa benar, dan siapkan share code untuk perjalanan.15 Desember 20266 menit baca](https://traveldocumentvault.com/id/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 

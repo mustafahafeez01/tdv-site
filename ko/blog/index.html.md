@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/ko/blog/
 
 ##
 
+[여권 규정BRP가 만료됐나요? 크리스마스 여행 전에 eVisa를 확인하세요영국행 비행기를 타기 전에 UKVI 계정에 연결된 여권과 eVisa의 체류 자격을 확인하고 여행용 share code를 받아 두세요.2026년 12월 15일읽는 데 6분](https://traveldocumentvault.com/ko/blog/uk-brp-expired-evisa-deadline/)
+
+##
+
 [여권 규정크리스마스 전 여권에 문제가 생겼다면: 출발 전에 할 수 있는 일크리스마스에 비행기를 타나요? 항공권을 예약하거나 변경하기 전에 영국과 미국의 긴급 여권 절차와 프랑스 여행 시 여권 유효기간을 확인하세요.2026년 12월 11일5분 읽기](https://traveldocumentvault.com/ko/blog/christmas-passport-crunch/)
 
 ##
@@ -33,10 +37,6 @@ Source: https://traveldocumentvault.com/ko/blog/
 ##
 
 [여권 규정미국 어린이 여권, 갱신할 수 있나요? 아니요, 다시 신청해야 합니다16세 전에 발급된 미국 여권은 갱신할 수 없습니다. 본인이 직접 방문해 부모 모두와 함께 다시 신청해야 합니다. 5년 유효기간, 동의 규정, 16세가 되면 바뀌는 점을 정리했습니다.2026년 11월 3일5분 읽기](https://traveldocumentvault.com/ko/blog/us-child-passport-renewal-under-16/)
-
-##
-
-[여권 규정BRP가 만료됐나요? 크리스마스 여행 전에 eVisa를 확인하세요영국행 비행기를 타기 전에 UKVI 계정에 연결된 여권과 eVisa의 체류 자격을 확인하고 여행용 share code를 받아 두세요.2026년 12월 15일읽는 데 6분](https://traveldocumentvault.com/ko/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 

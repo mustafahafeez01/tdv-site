@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/fr/blog/
 
 ##
 
+[Règles de passeportBRP expiré ? Vérifiez votre eVisa avant de voyager à NoëlVérifiez le passeport associé à votre compte UKVI et le statut indiqué sur votre eVisa. Obtenez un code de partage avant de prendre l’avion pour le Royaume-Uni.15 décembre 20266 min de lecture](https://traveldocumentvault.com/fr/blog/uk-brp-expired-evisa-deadline/)
+
+##
+
 [Règles de passeportPasseport et départ à Noël : que pouvez-vous encore faire ?Vous partez à Noël ? Comparez les démarches urgentes au Royaume-Uni et aux États-Unis, et vérifiez la validité de votre passeport pour la France.11 décembre 20265 min de lecture](https://traveldocumentvault.com/fr/blog/christmas-passport-crunch/)
 
 ##
@@ -33,10 +37,6 @@ Source: https://traveldocumentvault.com/fr/blog/
 ##
 
 [Règles de passeportRenouveler le passeport d'un enfant américain ? Non, on refait la demandeUn passeport américain délivré avant 16 ans ne peut pas être renouvelé. On refait la demande en personne, avec les deux parents. Valable cinq ans.3 novembre 20265 min de lecture](https://traveldocumentvault.com/fr/blog/us-child-passport-renewal-under-16/)
-
-##
-
-[Règles de passeportBRP expiré ? Vérifiez votre eVisa avant de voyager à NoëlVérifiez le passeport associé à votre compte UKVI et le statut indiqué sur votre eVisa. Obtenez un code de partage avant de prendre l’avion pour le Royaume-Uni.15 décembre 20266 min de lecture](https://traveldocumentvault.com/fr/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 

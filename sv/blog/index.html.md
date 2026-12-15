@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/sv/blog/
 
 ##
 
+[PassreglerHar ditt BRP gått ut? Kontrollera ditt eVisa före julresanKontrollera passet som är kopplat till ditt UKVI-konto och statusen i ditt eVisa. Skaffa en delningskod för resan innan du flyger till Storbritannien.15 december 20266 min läsning](https://traveldocumentvault.com/sv/blog/uk-brp-expired-evisa-deadline/)
+
+##
+
 [PassreglerPassproblem inför jul: vad kan du ordna före flyget?Ska du flyga över jul? Jämför brittiska och amerikanska snabbalternativ och kontrollera passets giltighet för Frankrike.11 december 20265 min läsning](https://traveldocumentvault.com/sv/blog/christmas-passport-crunch/)
 
 ##
@@ -33,10 +37,6 @@ Source: https://traveldocumentvault.com/sv/blog/
 ##
 
 [PassreglerKan ett barns pass i USA förnyas? Nej, du ansöker igenEtt amerikanskt pass utfärdat före 16 år kan inte förnyas. Du ansöker igen personligen, med båda föräldrarna. Fem års giltighet och vad som ändras vid 16.3 november 20265 min läsning](https://traveldocumentvault.com/sv/blog/us-child-passport-renewal-under-16/)
-
-##
-
-[PassreglerHar ditt BRP gått ut? Kontrollera ditt eVisa före julresanKontrollera passet som är kopplat till ditt UKVI-konto och statusen i ditt eVisa. Skaffa en delningskod för resan innan du flyger till Storbritannien.15 december 20266 min läsning](https://traveldocumentvault.com/sv/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 

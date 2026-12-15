@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/ja/blog/
 
 ##
 
+[旅行書類BRPが期限切れなら、クリスマスの渡航前にeVisaを確認英国に向かう前に、UKVIアカウントに登録したパスポートとeVisaの在留資格を確認し、渡航用のshare codeを取得しましょう。2026年12月15日読了の目安：6分](https://traveldocumentvault.com/ja/blog/uk-brp-expired-evisa-deadline/)
+
+##
+
 [旅行書類クリスマス前にパスポートの問題が発覚したら。出発までにできることクリスマスに飛行機で出かける方へ。英国と米国の急ぎの手続きと、フランス入国に必要なパスポートの条件を、航空券の予約や変更の前に確認しましょう。2026年12月11日読了時間 5分](https://traveldocumentvault.com/ja/blog/christmas-passport-crunch/)
 
 ##
@@ -33,10 +37,6 @@ Source: https://traveldocumentvault.com/ja/blog/
 ##
 
 [旅行書類子どもの米国パスポートは更新できる？いいえ、申請し直します16歳未満で発行された米国パスポートは更新できません。本人が窓口で両親とともに再度申請します。5年間の有効期間、同意のルール、16歳での変化を解説します。単独親権の証明や、特別な家庭事情がある場合の準備も紹介します。2026年11月3日読了時間 5分](https://traveldocumentvault.com/ja/blog/us-child-passport-renewal-under-16/)
-
-##
-
-[旅行書類BRPが期限切れなら、クリスマスの渡航前にeVisaを確認英国に向かう前に、UKVIアカウントに登録したパスポートとeVisaの在留資格を確認し、渡航用のshare codeを取得しましょう。2026年12月15日読了の目安：6分](https://traveldocumentvault.com/ja/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 

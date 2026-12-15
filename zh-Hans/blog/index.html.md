@@ -12,6 +12,10 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/
 
 ##
 
+[护照规则BRP已过期？圣诞出行前查好eVisa飞往英国前，核对UKVI账户中关联的护照，确认eVisa上的移民身份，并获取旅行用共享码。2026年12月15日阅读约需6分钟](https://traveldocumentvault.com/zh-Hans/blog/uk-brp-expired-evisa-deadline/)
+
+##
+
 [护照规则圣诞出行遇上护照问题，起飞前还能怎么办？圣诞节要坐飞机？订票或改签前，先比较英国和美国的护照加急方式，并查清护照是否符合赴法国的有效期要求。2026年12月11日5 分钟阅读](https://traveldocumentvault.com/zh-Hans/blog/christmas-passport-crunch/)
 
 ##
@@ -33,10 +37,6 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/
 ##
 
 [护照规则美国儿童护照可以更新吗？不行，要重新申请16岁前签发的美国护照不能更新，只能由本人到现场重新申请，并由父母双方共同办理。本文说明五年有效期、同意规则，以及16岁时的变化。还介绍单独监护权与特殊家庭情况的证明材料，以及家长如何提前整理文件、规划下一次申请。2026年11月3日5 分钟阅读](https://traveldocumentvault.com/zh-Hans/blog/us-child-passport-renewal-under-16/)
-
-##
-
-[护照规则BRP已过期？圣诞出行前查好eVisa飞往英国前，核对UKVI账户中关联的护照，确认eVisa上的移民身份，并获取旅行用共享码。2026年12月15日阅读约需6分钟](https://traveldocumentvault.com/zh-Hans/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 
