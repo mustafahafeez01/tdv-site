@@ -24,7 +24,7 @@
       track.classList.add('is-underway', 'is-landed');
       track.style.setProperty('--story-fill', '1');
       track.style.setProperty('--story-progress', '1');
-      stops.forEach(function (s) { s.classList.add('is-visible', 'is-passed'); });
+      stops.forEach(function (s) { s.classList.add('is-passed'); });
       if (plane) plane.classList.add('is-landed');
       var t = document.querySelector('.story-timer');
       if (t) {
@@ -34,38 +34,6 @@
       }
       return;
     }
-
-    // Reveal each stop as the aircraft draws level with it, once. The plane
-    // is sticky at 38dvh (.story-plane in input.css), so the trigger line
-    // sits 62% up from the bottom of the viewport: 62 = 100 - 38, and if the
-    // sticky offset ever moves this margin moves with it. The old -8% margin
-    // finished the reveal half a screen ahead of the aircraft, which made
-    // the plane read as trailing the reader rather than leading them.
-    // Still one-shot on purpose - a reveal scrubbed against scroll keeps
-    // readers rocking back and forth trying to line the copy up with the
-    // graphic; revealed once, a panel settles and stays.
-    var reveal = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add('is-visible');
-        reveal.unobserve(entry.target);
-      });
-      // Threshold 0 on purpose. A stop is a tall element - a board panel plus a
-      // handset - so any fraction-of-the-element threshold fires late on mobile,
-      // leaving copy sitting half-faded in the middle of the screen.
-    }, { rootMargin: '0px 0px -62% 0px', threshold: 0 });
-
-    stops.forEach(function (stop) {
-      var rect = stop.getBoundingClientRect();
-      // Arriving mid-story - an anchor, a restored scroll position - anything
-      // already behind the aircraft's line shows at once. Everything below it
-      // waits for the plane.
-      if (rect.top < window.innerHeight * 0.38 && rect.bottom > 0) {
-        stop.classList.add('is-visible');
-      } else {
-        reveal.observe(stop);
-      }
-    });
 
     // Resolved once. These elements never change, and querying them from the
     // frame handler cost a tree walk per stop on every frame.
@@ -82,7 +50,7 @@
     var holdingFinish = false;
     var retireTimer = null;
     var ticking = false;
-    var lastY = window.scrollY;
+    var lastY = null;
     var goingBack = false;
     var turnRun = 0;
 
@@ -147,7 +115,8 @@
       // during a short re-read - the hysteresis above is what makes it
       // tolerable, since nothing under 32px of sustained travel moves it.
       var y = window.scrollY;
-      var delta = y - lastY;
+      var delta = lastY === null ? 0 : y - lastY;
+      if (lastY === null) lastY = y;
       if (Math.abs(delta) > 2) {
         var wantBack = delta < 0;
         if (wantBack !== goingBack) {
@@ -230,12 +199,6 @@
       stops.forEach(function (stop, i) {
         var passed = tops[i] <= marker;
         stop.classList.toggle('is-passed', passed);
-        // Backstop for the reveal. The observer is one-shot, and a
-        // same-document jump can carry a stop from below its line to above it
-        // without ever intersecting, which would leave a blank panel above
-        // the aircraft for good. Anything the aircraft has passed is by
-        // definition revealed.
-        if (passed) stop.classList.add('is-visible');
         var sr = signRects[i];
         if (!planeRect || !sr) return;
         stop.classList.toggle('is-under-plane',
@@ -247,36 +210,7 @@
       track.classList.toggle('is-landed', landed);
     }
 
-    // Warm every handset on the first scroll, so a panel never fades in around
-    // an image that has not arrived. A slow reader is the case that exposes it:
-    // the reveal is timed to the aircraft, and lazy loading starts a fetch only
-    // once the image is nearly in view, so the panel can finish its fade with
-    // the handset still blank.
-    //
-    // Deliberately a separate Image() rather than touching the markup. The six
-    // handsets keep their real src and loading="lazy", so the browser's own
-    // heuristic still runs and this can only ever start a fetch EARLIER, never
-    // later - which is exactly how the data-src version of this regressed, by
-    // withholding the URL until script ran and losing to Chrome's own timing on
-    // a slow connection. Warming into the HTTP cache has no such downside: if
-    // the fetch has not finished by the time the lazy image enters view, the
-    // browser simply carries on with the request already in flight.
-    var warmed = false;
-    function warmHandsets() {
-      if (warmed) return;
-      warmed = true;
-      var shots = track.querySelectorAll('img.story-phone');
-      for (var i = 0; i < shots.length; i++) {
-        var src = shots[i].currentSrc || shots[i].getAttribute('src');
-        if (!src) continue;
-        var pre = new Image();
-        pre.decoding = 'async';
-        pre.src = src;
-      }
-    }
-
     function onScroll() {
-      warmHandsets();
       if (ticking) return;
       ticking = true;
       window.requestAnimationFrame(update);
@@ -284,7 +218,24 @@
 
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll, { passive: true });
-    update();
+
+    if (window.location.hash || !('IntersectionObserver' in window)) {
+      update();
+    } else {
+      // The track starts idle at the top of the page. Let its visible layout,
+      // or an earlier scroll event, schedule the first position measurement.
+      var viewport = new IntersectionObserver(function (entries) {
+        if (!entries.some(function (entry) {
+          // A restored position can be below the entire track. Use the
+          // observer's geometry rather than forcing layout at initialization.
+          return entry.isIntersecting || (entry.rootBounds &&
+            entry.boundingClientRect.bottom <= entry.rootBounds.top);
+        })) return;
+        viewport.disconnect();
+        onScroll();
+      });
+      viewport.observe(track);
+    }
   }
 
   if (document.readyState === 'loading') {

@@ -1,10 +1,12 @@
 # Travel Document Vault - Passport & Visa Expiry Reminders
 
-> Passports, visas and IDs encrypted and offline on your phone, the whole family with Pro. Expiry reminders months ahead. Pro is one-time, no subscription.
-
 Source: https://traveldocumentvault.com/
 
 ---
+
+Keep passports, visas, IDs and birth certificates on your phone. Get expiry reminders. Add your family with Pro.
+
+On-device Works offline Whole family See how ten minutes now saves you hours of worry later
 
 The app encrypts your documents on your phone. Pro includes optional encrypted cloud backup.
 

@@ -1,10 +1,12 @@
 # Travel Document Vault | 少一件担心的事
 
-> 将护照、签证和身份证加密保存在手机上，供离线使用，通过 Pro 添加全家成员。提前数月获取到期提醒。Pro 一次性购买，无需订阅。还可按家庭成员整理证件，将证件关联到行程，在出发前查看全家的准备情况和证件到期日。
-
 Source: https://traveldocumentvault.com/zh-Hans/
 
 ---
+
+在手机里保存护照、签证、身份证件和出生证明。证件到期前会提醒您。使用 Pro 还可以添加家人。
+
+仅在设备上 离线可用 全家人 看看现在花十分钟，如何为您省去日后数小时的担忧
 
 应用会在您的手机上加密您的文档。Pro 包含加密云备份功能，您可以按需开启。
 
@@ -20,9 +22,9 @@ Source: https://traveldocumentvault.com/zh-Hans/
 
 少一件担心的事。
 
-![在 App Store 上下载](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![在 App Store 上下载](https://traveldocumentvault.com/assets/images/homepage-badges/zh-Hans/apple.svg)
 
-![在 Google Play 上获取](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![在 Google Play 上获取](https://traveldocumentvault.com/assets/images/homepage-badges/zh-Hans/google.png)
 
 ## 您的文件始终在您身边
 
@@ -254,9 +256,9 @@ Pro 专享
 - 合并 PDF 导出用于打印
 - 批量导出文件
 
-![在 App Store 上下载](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![在 App Store 上下载](https://traveldocumentvault.com/assets/images/homepage-badges/zh-Hans/apple.svg)
 
-![在 Google Play 上获取](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![在 Google Play 上获取](https://traveldocumentvault.com/assets/images/homepage-badges/zh-Hans/google.png)
 
 随时使用您购买时使用的 App Store 或 Google Play 账户恢复购买。
 
@@ -272,6 +274,6 @@ Pro 专享
 
 今晚设置。让应用记住，这样您就不必记住。
 
-![在 App Store 上下载](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![在 App Store 上下载](https://traveldocumentvault.com/assets/images/homepage-badges/zh-Hans/apple.svg)
 
-![在 Google Play 上获取](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![在 Google Play 上获取](https://traveldocumentvault.com/assets/images/homepage-badges/zh-Hans/google.png)

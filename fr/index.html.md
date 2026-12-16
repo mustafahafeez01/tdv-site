@@ -1,10 +1,12 @@
 # Travel Document Vault | Un souci de moins
 
-> Stockez passeports et visas en toute sécurité. Rappels d'expiration, accès hors ligne, chiffrement E2E. Pas de comptes, pas de serveurs.
-
 Source: https://traveldocumentvault.com/fr/
 
 ---
+
+Gardez passeports, visas, pièces d’identité et actes de naissance sur votre téléphone. Recevez des rappels avant expiration. Ajoutez votre famille avec Pro.
+
+Sur l'appareil Fonctionne hors ligne Toute la famille Découvrez comment dix minutes aujourd'hui vous épargnent des heures d'inquiétude
 
 L'application chiffre vos documents sur votre téléphone. Pro inclut une sauvegarde chiffrée dans le cloud, que vous pouvez activer si vous le souhaitez.
 
@@ -20,9 +22,9 @@ Personne ne voit ce travail. Ce soir, vous lui avez donné une place, pour ce vo
 
 Un souci de moins.
 
-![Télécharger sur l'App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Télécharger sur l'App Store](https://traveldocumentvault.com/assets/images/homepage-badges/fr/apple.svg)
 
-![Télécharger sur Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Télécharger sur Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/fr/google.png)
 
 ## Vos Documents Restent Avec Vous
 
@@ -254,9 +256,9 @@ Tout en Gratuit, plus :
 - Export PDF combiné pour l'impression
 - Export de documents par lots
 
-![Télécharger sur l'App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Télécharger sur l'App Store](https://traveldocumentvault.com/assets/images/homepage-badges/fr/apple.svg)
 
-![Télécharger sur Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Télécharger sur Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/fr/google.png)
 
 Restaurez vos achats à tout moment avec le compte App Store ou Google Play avec lequel vous avez acheté.
 
@@ -272,6 +274,6 @@ Est-ce vraiment privé ? Oui. Tout est stocké à 100% sur votre appareil. Nous 
 
 Configurez-le ce soir. Laissez l'application se souvenir pour que vous n'ayez pas à le faire.
 
-![Télécharger sur l'App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Télécharger sur l'App Store](https://traveldocumentvault.com/assets/images/homepage-badges/fr/apple.svg)
 
-![Télécharger sur Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Télécharger sur Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/fr/google.png)

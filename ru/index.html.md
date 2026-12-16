@@ -1,10 +1,12 @@
 # Travel Document Vault | Одной заботой меньше
 
-> Сохраняйте паспорта, визы и удостоверения на телефоне. Получайте напоминания за месяцы вперёд. Приватное, зашифровано, нет аккаунтов, нет серверов.
-
 Source: https://traveldocumentvault.com/ru/
 
 ---
+
+Храните паспорта, визы, удостоверения личности и свидетельства о рождении в телефоне. Получайте напоминания до окончания срока действия. Добавьте членов семьи с Pro.
+
+На устройстве Работает офлайн Вся семья Узнайте, как десять минут сейчас избавят вас от многих часов тревоги потом
 
 Приложение шифрует ваши документы на вашем телефоне. В Pro включено зашифрованное резервное копирование в облако, которое можно включить по желанию.
 
@@ -20,9 +22,9 @@ Source: https://traveldocumentvault.com/ru/
 
 Одной заботой меньше.
 
-![Скачайте в App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Скачайте в App Store](https://traveldocumentvault.com/assets/images/homepage-badges/ru/apple.svg)
 
-![Получите в Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Получите в Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/ru/google.png)
 
 ## Ваши документы остаются с вами
 
@@ -256,9 +258,9 @@ English, Español, Français, Deutsch, Italiano, Português (BR), Português (PT
 - Комбинированный экспорт PDF для печати
 - Массовый экспорт документов
 
-![Скачайте в App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Скачайте в App Store](https://traveldocumentvault.com/assets/images/homepage-badges/ru/apple.svg)
 
-![Получите в Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Получите в Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/ru/google.png)
 
 Восстановите покупки в любое время с помощью учётной записи App Store или Google Play, с которой вы совершали покупки.
 
@@ -274,6 +276,6 @@ English, Español, Français, Deutsch, Italiano, Português (BR), Português (PT
 
 Установите сегодня вечером. Позвольте приложению помнить, чтобы вы не должны были.
 
-![Скачайте в App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Скачайте в App Store](https://traveldocumentvault.com/assets/images/homepage-badges/ru/apple.svg)
 
-![Получите в Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Получите в Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/ru/google.png)

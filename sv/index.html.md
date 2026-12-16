@@ -1,10 +1,12 @@
 # Travel Document Vault | En sak mindre att oroa sig för
 
-> Lagra pass, visum och ID säkert på din telefon. Få utgångspåminnelser månader i förväg. Offline-åtkomst, krypterad säkerhetskopia, inget konto.
-
 Source: https://traveldocumentvault.com/sv/
 
 ---
+
+Spara pass, visum, id-handlingar och födelsebevis i mobilen. Få påminnelser innan handlingarna går ut. Lägg till familjen med Pro.
+
+På enheten Fungerar offline Hela familjen Se hur tio minuter nu sparar dig timmar av oro senare
 
 Appen krypterar dina dokument på din telefon. Pro inkluderar krypterad säkerhetskopiering i molnet som du kan aktivera om du vill.
 
@@ -20,9 +22,9 @@ Ingen ser det här arbetet. Nu har det ett hem, den här resan och alla som komm
 
 En sak mindre att oroa sig för.
 
-![Ladda ned på App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Ladda ned på App Store](https://traveldocumentvault.com/assets/images/homepage-badges/sv/apple.svg)
 
-![Hämta på Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Hämta på Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/sv/google.png)
 
 ## Dina dokument stannar hos dig
 
@@ -246,9 +248,9 @@ Allt i kostnadsfritt plus:
 - Kombinerad PDF-export för utskrift
 - Exportera dokument i batch
 
-![Ladda ned på App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Ladda ned på App Store](https://traveldocumentvault.com/assets/images/homepage-badges/sv/apple.svg)
 
-![Hämta på Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Hämta på Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/sv/google.png)
 
 Återställ köp när som helst med det App Store- eller Google Play-konto du köpte med.
 
@@ -264,6 +266,6 @@ Allt i kostnadsfritt plus:
 
 Ställ in den i kväll. Låt appen komma ihåg så att du inte behöver.
 
-![Ladda ned på App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Ladda ned på App Store](https://traveldocumentvault.com/assets/images/homepage-badges/sv/apple.svg)
 
-![Hämta på Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Hämta på Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/sv/google.png)

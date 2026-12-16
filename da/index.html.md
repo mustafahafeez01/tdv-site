@@ -1,10 +1,12 @@
 # Travel Document Vault | En ting mindre at bekymre sig om
 
-> Pas, visa, id-kort på enheden med udløbspåmindelser. Krypteret sikkerhedskopi til iCloud eller Google Drive. Offline, ingen konti, ingen servere.
-
 Source: https://traveldocumentvault.com/da/
 
 ---
+
+Gem pas, visa, id-kort og fødselsattester på din telefon. Få en påmindelse, inden de udløber. Tilføj familien med Pro.
+
+På enheden Virker offline Hele familien Se, hvordan ti minutter nu sparer dig for timevis af bekymringer senere
 
 Appen krypterer dine dokumenter på din telefon. Pro inkluderer krypteret sikkerhedskopiering i skyen, som du kan aktivere, hvis du ønsker det.
 
@@ -20,9 +22,9 @@ Ingen ser dette arbejde. Nu har det et sted at høre til, denne rejse og alle de
 
 Én ting mindre at bekymre sig om.
 
-![Hent på App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Hent på App Store](https://traveldocumentvault.com/assets/images/homepage-badges/da/apple.svg)
 
-![Hent det på Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Hent det på Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/da/google.png)
 
 ## Dine Dokumenter Forbliver Hos Dig
 
@@ -251,9 +253,9 @@ Alt i Gratis, plus:
 - Samlet PDF-eksport til udskrivning
 - Masseeksport af dokumenter
 
-![Hent på App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Hent på App Store](https://traveldocumentvault.com/assets/images/homepage-badges/da/apple.svg)
 
-![Hent det på Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Hent det på Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/da/google.png)
 
 Gendan køb når som helst med den App Store eller Google Play-konto, du købte med.
 
@@ -269,6 +271,6 @@ Er det virkelig privat? Ja. Alt lagres 100% på din enhed. Vi har ingen adgang t
 
 Sæt det op i aften. Lad appen huske, så du ikke behøver.
 
-![Hent på App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Hent på App Store](https://traveldocumentvault.com/assets/images/homepage-badges/da/apple.svg)
 
-![Hent det på Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Hent det på Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/da/google.png)

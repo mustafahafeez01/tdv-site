@@ -1,10 +1,12 @@
 # Travel Document Vault | 한 가지 걱정이 덜어집니다
 
-> 준비 신호등으로 가족 여행을 계획하세요. 여권, 비자, 신분증을 기기에 저장하세요. 국가별 일수 한도를 추적하세요. 자신의 iCloud 또는 Google Drive에 엔드-투-엔드 암호화된 백업. 계정 없음, 서버 없음.
-
 Source: https://traveldocumentvault.com/ko/
 
 ---
+
+여권, 비자, 신분증, 출생증명서를 휴대폰에 보관하세요. 유효기간이 끝나기 전에 알려 드립니다. Pro에서는 가족도 추가할 수 있습니다.
+
+기기 내 저장 오프라인 사용 온 가족 지금의 10분이 나중의 몇 시간 걱정을 덜어 주는 방법 보기
 
 앱은 휴대폰에서 문서를 암호화합니다. Pro에는 필요에 따라 켤 수 있는 암호화된 클라우드 백업 기능이 포함되어 있습니다.
 
@@ -20,9 +22,9 @@ Source: https://traveldocumentvault.com/ko/
 
 한 가지 걱정이 덜어집니다.
 
-![App Store에서 다운로드](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![App Store에서 다운로드](https://traveldocumentvault.com/assets/images/homepage-badges/ko/apple.svg)
 
-![Google Play에서 받기](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Google Play에서 받기](https://traveldocumentvault.com/assets/images/homepage-badges/ko/google.png)
 
 ## 당신의 문서는 당신과 함께
 
@@ -244,9 +246,9 @@ Travel Document Vault 서버에는 문서가 저장되지 않습니다. 찾을 �
 - 인쇄용 결합된 PDF 내보내기
 - 배치 내보내기 서류
 
-![App Store에서 다운로드](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![App Store에서 다운로드](https://traveldocumentvault.com/assets/images/homepage-badges/ko/apple.svg)
 
-![Google Play에서 받기](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Google Play에서 받기](https://traveldocumentvault.com/assets/images/homepage-badges/ko/google.png)
 
 구매한 App Store 또는 Google Play 계정으로 언제든지 구매를 복원하세요.
 
@@ -262,6 +264,6 @@ Travel Document Vault 서버에는 문서가 저장되지 않습니다. 찾을 �
 
 오늘 밤 설정하세요. 앱이 기억하도록 하여 당신은 할 필요가 없습니다.
 
-![App Store에서 다운로드](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![App Store에서 다운로드](https://traveldocumentvault.com/assets/images/homepage-badges/ko/apple.svg)
 
-![Google Play에서 받기](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Google Play에서 받기](https://traveldocumentvault.com/assets/images/homepage-badges/ko/google.png)

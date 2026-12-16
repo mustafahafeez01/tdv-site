@@ -1,10 +1,12 @@
 # Travel Document Vault | Uma preocupação a menos
 
-> Passaportes, vistos e IDs encriptados offline no telemóvel. Família com Pro, lembretes meses antes de expirar. Pro: compra única, sem subscrição.
-
 Source: https://traveldocumentvault.com/pt/
 
 ---
+
+Guarde passaportes, vistos, documentos de identificação e certidões de nascimento no telemóvel. Receba lembretes antes de expirarem. Adicione a sua família com Pro.
+
+No dispositivo Funciona offline Toda a família Veja como dez minutos agora lhe poupam horas de preocupação mais tarde
 
 A aplicação encripta os seus documentos no seu telemóvel. Pro inclui uma cópia de segurança encriptada na nuvem, que pode ativar se quiser.
 
@@ -20,9 +22,9 @@ Ninguém vê este trabalho. Esta noite deu-lhe um lugar onde viver, esta viagem 
 
 Uma preocupação a menos.
 
-![Descarregue na App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Descarregue na App Store](https://traveldocumentvault.com/assets/images/homepage-badges/pt/apple.svg)
 
-![Obtenha no Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Obtenha no Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/pt/google.png)
 
 ## Os Seus Documentos Ficam Consigo
 
@@ -244,9 +246,9 @@ Tudo do Gratuito, mais:
 - Exportação combinada em PDF para impressão
 - Exportação em lote de documentos
 
-![Descarregue na App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Descarregue na App Store](https://traveldocumentvault.com/assets/images/homepage-badges/pt/apple.svg)
 
-![Obtenha no Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Obtenha no Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/pt/google.png)
 
 Restaure as compras a qualquer momento com a conta App Store ou Google Play que usou para comprar.
 
@@ -262,6 +264,6 @@ Restaure as compras a qualquer momento com a conta App Store ou Google Play que 
 
 Configure esta noite. Deixe a aplicação lembrar-se para que não tenha de o fazer.
 
-![Descarregue na App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Descarregue na App Store](https://traveldocumentvault.com/assets/images/homepage-badges/pt/apple.svg)
 
-![Obtenha no Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Obtenha no Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/pt/google.png)

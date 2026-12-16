@@ -1,10 +1,12 @@
 # Travel Document Vault | Een zorg minder
 
-> Paspoorten, visa en ID’s versleuteld offline op uw telefoon. Gezin met Pro, herinneringen maanden voor verval. Pro: eenmalig, zonder abonnement.
-
 Source: https://traveldocumentvault.com/nl/
 
 ---
+
+Bewaar paspoorten, visa, identiteitsbewijzen en geboorteakten op uw telefoon. Krijg een herinnering vóór de vervaldatum. Voeg uw gezin toe met Pro.
+
+Op apparaat Werkt offline Het hele gezin Zo bespaart u met tien minuten nu later uren aan zorgen
 
 De app versleutelt uw documenten op uw telefoon. Pro bevat versleutelde back-ups in de cloud, die u naar wens kunt inschakelen.
 
@@ -20,9 +22,9 @@ Niemand ziet dit werk. Nu heeft het een vaste plek, deze reis en elke reis daarn
 
 Een zorg minder.
 
-![Download van de App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Download van de App Store](https://traveldocumentvault.com/assets/images/homepage-badges/nl/apple.svg)
 
-![Download van Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Download van Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/nl/google.png)
 
 ## Uw Documenten Blijven Bij U
 
@@ -262,9 +264,9 @@ Alles in Gratis, plus:
 - Gecombineerde PDF-export voor afdrukken
 - Batchexportdocumenten
 
-![Download van de App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Download van de App Store](https://traveldocumentvault.com/assets/images/homepage-badges/nl/apple.svg)
 
-![Download van Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Download van Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/nl/google.png)
 
 Aankopen altijd herstellen met het App Store- of Google Play-account waarmee u hebt gekocht.
 
@@ -280,6 +282,6 @@ Is het echt privé? Ja. Standaard wordt alles op uw apparaat opgeslagen. Wij heb
 
 Stel het vandaag in. Laat de app het onthouden zodat u dat niet hoeft.
 
-![Download van de App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Download van de App Store](https://traveldocumentvault.com/assets/images/homepage-badges/nl/apple.svg)
 
-![Download van Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Download van Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/nl/google.png)

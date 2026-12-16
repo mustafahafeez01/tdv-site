@@ -1,12 +1,12 @@
 # Travel Document Vault | تذكيرات انتهاء الجواز والتأشيرة
 
-> جوازات السفر والتأشيرات والهويات مشفّرة وتعمل دون إنترنت على هاتفك، والعائلة كلها مع Pro. تذكيرات الانتهاء قبل أشهر. Pro شراء لمرة واحدة، بدون اشتراك.
-
 Source: https://traveldocumentvault.com/ar/
 
 ---
 
-09:41
+احتفظ بجوازات السفر والتأشيرات والهويات وشهادات الميلاد على هاتفك. تلقَّ تذكيرات قبل انتهاء الصلاحية، وأضف أفراد عائلتك مع Pro.
+
+على الجهاز يعمل دون إنترنت للعائلة كلها شاهد كيف توفّر لك عشر دقائق الآن ساعات من القلق لاحقًا 09:41
 
 ## الرحلة التي تسبق الرحلة
 
@@ -18,9 +18,9 @@ Source: https://traveldocumentvault.com/ar/
 
 شيء واحد أقل يشغل بالك.
 
-![نزّله من App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![نزّله من App Store](https://traveldocumentvault.com/assets/images/homepage-badges/ar/apple.svg)
 
-![احصل عليه من Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![احصل عليه من Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/ar/google.png)
 
 ## مستنداتك تبقى معك
 
@@ -250,9 +250,9 @@ English, Español, Français, Deutsch, Italiano, Português (BR), Português (PT
 - تصدير PDF مدمج للطباعة
 - تصدير المستندات دفعة واحدة
 
-![نزّله من App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![نزّله من App Store](https://traveldocumentvault.com/assets/images/homepage-badges/ar/apple.svg)
 
-![احصل عليه من Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![احصل عليه من Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/ar/google.png)
 
 استعد مشترياتك في أي وقت بحساب App Store أو Google Play الذي اشتريت به.
 
@@ -268,6 +268,6 @@ English, Español, Français, Deutsch, Italiano, Português (BR), Português (PT
 
 جهّزه الليلة. ودع التطبيق يتذكر بدلًا منك.
 
-![نزّله من App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![نزّله من App Store](https://traveldocumentvault.com/assets/images/homepage-badges/ar/apple.svg)
 
-![احصل عليه من Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![احصل عليه من Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/ar/google.png)

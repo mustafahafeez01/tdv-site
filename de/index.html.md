@@ -1,10 +1,12 @@
 # Travel Document Vault | Eine Sorge weniger
 
-> Pässe, Visa, Ausweise verschlüsselt offline auf Ihrem Telefon. Familie mit Pro, Erinnerungen Monate vor Ablauf. Pro: Einmalkauf ohne Abo.
-
 Source: https://traveldocumentvault.com/de/
 
 ---
+
+Speichern Sie Reisepässe, Visa, Ausweise und Geburtsurkunden auf Ihrem Handy. Lassen Sie sich vor Ablauf erinnern. Mit Pro fügen Sie Ihre Familie hinzu.
+
+Auf dem Gerät Funktioniert offline Die ganze Familie So ersparen Ihnen zehn Minuten heute später stundenlange Sorgen
 
 Die App verschlüsselt Ihre Dokumente auf Ihrem Telefon. Pro enthält ein verschlüsseltes Cloud-Backup, das Sie auf Wunsch aktivieren können.
 
@@ -20,9 +22,9 @@ Niemand sieht diese Arbeit. Jetzt hat sie einen Platz, für diese Reise und jede
 
 Eine Sorge weniger.
 
-![Im App Store laden](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Im App Store laden](https://traveldocumentvault.com/assets/images/homepage-badges/de/apple.svg)
 
-![Bei Google Play erhältlich](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Bei Google Play erhältlich](https://traveldocumentvault.com/assets/images/homepage-badges/de/google.png)
 
 ## Ihre Dokumente bleiben bei Ihnen
 
@@ -254,9 +256,9 @@ Alles in Free, Plus:
 - Kombinierter PDF-Export zum Drucken
 - Batch-Export von Dokumenten
 
-![Im App Store laden](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Im App Store laden](https://traveldocumentvault.com/assets/images/homepage-badges/de/apple.svg)
 
-![Bei Google Play erhältlich](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Bei Google Play erhältlich](https://traveldocumentvault.com/assets/images/homepage-badges/de/google.png)
 
 Stellen Sie Käufe jederzeit mit dem App Store- oder Google Play-Konto wieder her, mit dem Sie gekauft haben.
 
@@ -272,6 +274,6 @@ Ist es wirklich privat? Ja. Alles wird 100% auf Ihrem Gerät gespeichert. Wir ha
 
 Richten Sie es einmal ein. Lassen Sie die App sich merken, damit Sie das nicht tun müssen.
 
-![Im App Store laden](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Im App Store laden](https://traveldocumentvault.com/assets/images/homepage-badges/de/apple.svg)
 
-![Bei Google Play erhältlich](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Bei Google Play erhältlich](https://traveldocumentvault.com/assets/images/homepage-badges/de/google.png)

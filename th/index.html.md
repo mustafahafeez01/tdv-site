@@ -1,10 +1,12 @@
 # Travel Document Vault | หนึ่งเรื่องไม่ต้องกังวล
 
-> เก็บพาสปอร์ต วีซ่า บัตรประจำตัวเข้ารหัสบนโทรศัพท์ ใช้ออฟไลน์ได้ เพิ่มทั้งครอบครัวด้วย Pro เตือนหมดอายุล่วงหน้าหลายเดือน Pro ซื้อครั้งเดียว ไม่เสียค่าสมาชิก
-
 Source: https://traveldocumentvault.com/th/
 
 ---
+
+เก็บหนังสือเดินทาง วีซ่า บัตรประจำตัว และสูติบัตรไว้ในมือถือ รับการเตือนก่อนหมดอายุ และเพิ่มสมาชิกในครอบครัวได้ด้วย Pro
+
+บนอุปกรณ์ ใช้งานออฟไลน์ได้ ทั้งครอบครัว ดูว่าสิบนาทีตอนนี้ช่วยลดความกังวลไปได้อีกหลายชั่วโมงอย่างไร
 
 แอปเข้ารหัสเอกสารของคุณบนโทรศัพท์ของคุณค่ะ Pro มีฟังก์ชันสำรองข้อมูลบนคลาวด์แบบเข้ารหัส ซึ่งคุณเลือกเปิดใช้งานได้ตามต้องการค่ะ
 
@@ -20,9 +22,9 @@ Source: https://traveldocumentvault.com/th/
 
 หนึ่งเรื่องไม่ต้องกังวล
 
-![ดาวน์โหลด App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![ดาวน์โหลด App Store](https://traveldocumentvault.com/assets/images/homepage-badges/th/apple.svg)
 
-![ดาวน์โหลดจาก Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![ดาวน์โหลดจาก Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/th/google.png)
 
 ## เอกสารของคุณอยู่กับคุณ
 
@@ -254,9 +256,9 @@ Wi-Fi สนามบินที่ไม่มั่นคง ไม่มี�
 - ส่งออก PDF รวมสำหรับพิมพ์
 - ส่งออกเอกสารเป็นชุด
 
-![ดาวน์โหลด App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![ดาวน์โหลด App Store](https://traveldocumentvault.com/assets/images/homepage-badges/th/apple.svg)
 
-![ดาวน์โหลดจาก Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![ดาวน์โหลดจาก Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/th/google.png)
 
 กู้คืนการซื้อได้ทุกเมื่อด้วยบัญชี App Store หรือ Google Play ที่คุณซื้อด้วย
 
@@ -272,6 +274,6 @@ Wi-Fi สนามบินที่ไม่มั่นคง ไม่มี�
 
 ตั้งค่าคืนนี้ ให้แอปจดจำแทนคุณ
 
-![ดาวน์โหลดจาก App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![ดาวน์โหลดจาก App Store](https://traveldocumentvault.com/assets/images/homepage-badges/th/apple.svg)
 
-![ดาวน์โหลดจาก Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![ดาวน์โหลดจาก Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/th/google.png)

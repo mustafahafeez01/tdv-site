@@ -1,10 +1,12 @@
 # Travel Document Vault | Una cosa in meno di cui preoccuparsi
 
-> Passaporti, visti e ID cifrati offline sul telefono; famiglia con Pro. Promemoria mesi prima della scadenza. Pro: acquisto una tantum, senza abbonamento.
-
 Source: https://traveldocumentvault.com/it/
 
 ---
+
+Tieni passaporti, visti, documenti d’identità e certificati di nascita sul telefono. Ricevi promemoria prima della scadenza. Aggiungi la tua famiglia con Pro.
+
+Sul dispositivo Funziona offline Tutta la famiglia Scopri come dieci minuti oggi ti fanno risparmiare ore di preoccupazioni domani
 
 L'app crittografa i tuoi documenti sul tuo telefono. Pro include un backup crittografato nel cloud che puoi attivare se lo desideri.
 
@@ -20,9 +22,9 @@ Nessuno vede questo lavoro. Ora ha un posto dove stare, per questo viaggio e per
 
 Una cosa in meno di cui preoccuparsi.
 
-![Scarica su App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Scarica su App Store](https://traveldocumentvault.com/assets/images/homepage-badges/it/apple.svg)
 
-![Disponibile su Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Disponibile su Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/it/google.png)
 
 ## I Tuoi Documenti Restano con Te
 
@@ -254,9 +256,9 @@ Tutto in Gratuito, più:
 - Esportazione PDF combinata per la stampa
 - Esportazione batch di documenti
 
-![Scarica su App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Scarica su App Store](https://traveldocumentvault.com/assets/images/homepage-badges/it/apple.svg)
 
-![Disponibile su Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Disponibile su Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/it/google.png)
 
 Ripristina gli acquisti in qualsiasi momento con l'account App Store o Google Play che hai usato per l'acquisto.
 
@@ -272,6 +274,6 @@ Ripristina gli acquisti in qualsiasi momento con l'account App Store o Google Pl
 
 Configuralo stasera. Lascia che sia l'app a ricordare, così non devi farlo tu.
 
-![Scarica su App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Scarica su App Store](https://traveldocumentvault.com/assets/images/homepage-badges/it/apple.svg)
 
-![Disponibile su Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Disponibile su Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/it/google.png)

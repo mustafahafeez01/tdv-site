@@ -1,10 +1,12 @@
 # Travel Document Vault | Однією турботою менше
 
-> Зберігайте паспорти, візи й посвідчення зашифровано на пристрої; з Pro — для всієї родини. Офлайн, без акаунта, з нагадуваннями за кілька місяців.
-
 Source: https://traveldocumentvault.com/uk/
 
 ---
+
+Зберігайте паспорти, візи, посвідчення особи й свідоцтва про народження на телефоні. Отримуйте нагадування до завершення строку дії. Додавайте рідних із Pro.
+
+На пристрої Працює офлайн Уся родина Дізнайтеся, як десять хвилин зараз позбавлять Вас годин тривоги згодом
 
 Застосунок шифрує Ваші документи на Вашому телефоні. Pro включає зашифроване резервне копіювання в хмару, яке Ви можете ввімкнути за бажанням.
 
@@ -20,9 +22,9 @@ Source: https://traveldocumentvault.com/uk/
 
 Однією турботою менше.
 
-![Завантажте в App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Завантажте в App Store](https://traveldocumentvault.com/assets/images/homepage-badges/uk/apple.svg)
 
-![Завантажте в Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Завантажте в Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/uk/google.png)
 
 ## Ваші документи залишаються з вами
 
@@ -260,9 +262,9 @@ Pro
 - Комбінований експорт PDF для друку
 - Пакетний експорт документів
 
-![Завантажте в App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Завантажте в App Store](https://traveldocumentvault.com/assets/images/homepage-badges/uk/apple.svg)
 
-![Завантажте в Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Завантажте в Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/uk/google.png)
 
 Відновіть покупки будь-коли з акаунтом App Store або Google Play, з якого Ви купували.
 
@@ -278,6 +280,6 @@ Pro
 
 Дайте застосунку пам'ятати, щоб Вам не довелося.
 
-![Завантажте в App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Завантажте в App Store](https://traveldocumentvault.com/assets/images/homepage-badges/uk/apple.svg)
 
-![Завантажте в Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Завантажте в Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/uk/google.png)

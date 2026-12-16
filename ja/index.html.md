@@ -1,10 +1,12 @@
 # Travel Document Vault | 心配事がひとつ減る
 
-> パスポート、ビザ、IDをスマートフォン上で暗号化してオフラインで保管。Proなら家族全員を追加できます。有効期限の数ヶ月前からリマインダーが届きます。Proはサブスクリプションなしの一回払いです。家族別に整理できます。
-
 Source: https://traveldocumentvault.com/ja/
 
 ---
+
+パスポートやビザ、身分証明書、出生証明書をスマートフォンに。期限が近づくとお知らせします。Pro なら家族の分もまとめて管理できます。
+
+オンデバイス オフラインで使える 家族全員 いまの10分が、あとで何時間もの心配を減らす理由を見る
 
 アプリはスマートフォン上で書類を暗号化します。Proには、必要に応じて有効にできる暗号化クラウドバックアップが含まれています。
 
@@ -20,9 +22,9 @@ Source: https://traveldocumentvault.com/ja/
 
 心配事がひとつ減ります。
 
-![App Storeでダウンロード](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![App Storeでダウンロード](https://traveldocumentvault.com/assets/images/homepage-badges/ja/apple.svg)
 
-![Google Playで入手](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Google Playで入手](https://traveldocumentvault.com/assets/images/homepage-badges/ja/google.png)
 
 ## 書類はあなたの手元に残ります
 
@@ -254,9 +256,9 @@ Pro限定
 - 印刷用の結合PDF エクスポート
 - バッチエクスポート書類
 
-![App Storeでダウンロード](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![App Storeでダウンロード](https://traveldocumentvault.com/assets/images/homepage-badges/ja/apple.svg)
 
-![Google Playで入手](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Google Playで入手](https://traveldocumentvault.com/assets/images/homepage-badges/ja/google.png)
 
 購入したときに使用した App Store または Google Play アカウントでいつでも購入を復元できます。
 
@@ -272,6 +274,6 @@ Pro限定
 
 5分でセットアップ完了。アプリが覚えてくれるので、お客様は覚えておく必要がありません。
 
-![App Storeでダウンロード](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![App Storeでダウンロード](https://traveldocumentvault.com/assets/images/homepage-badges/ja/apple.svg)
 
-![Google Playで入手](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Google Playで入手](https://traveldocumentvault.com/assets/images/homepage-badges/ja/google.png)

@@ -1,10 +1,12 @@
 # Travel Document Vault | Una cosa menos de la que preocuparse
 
-> Pasaportes, visas e IDs cifrados y sin conexión en tu teléfono; familia con Pro. Avisos con meses de antelación. Pro: pago único, sin suscripción.
-
 Source: https://traveldocumentvault.com/es/
 
 ---
+
+Guarda pasaportes, visados, documentos de identidad y certificados de nacimiento en tu móvil. Recibe avisos antes de que caduquen. Añade a tu familia con Pro.
+
+En el dispositivo Funciona sin conexión Toda la familia Descubre cómo diez minutos ahora te ahorran horas de preocupación después
 
 La aplicación cifra tus documentos en tu teléfono. Pro incluye una copia de seguridad cifrada en la nube que puedes activar si lo deseas.
 
@@ -20,9 +22,9 @@ Nadie ve este trabajo. Ahora tiene un lugar propio, para este viaje y para todos
 
 Una cosa menos de la que preocuparse.
 
-![Descargar en App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Descargar en App Store](https://traveldocumentvault.com/assets/images/homepage-badges/es/apple.svg)
 
-![Obtenerlo en Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Obtenerlo en Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/es/google.png)
 
 ## Tus Documentos Se Quedan Contigo
 
@@ -251,9 +253,9 @@ Todo en Gratuito, más:
 - Exportación de PDF combinada para impresión
 - Exportación por lotes de documentos
 
-![Descargar en App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Descargar en App Store](https://traveldocumentvault.com/assets/images/homepage-badges/es/apple.svg)
 
-![Obtenerlo en Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Obtenerlo en Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/es/google.png)
 
 Restaura las compras en cualquier momento con la cuenta de App Store o Google Play con la que compraste.
 
@@ -269,6 +271,6 @@ Restaura las compras en cualquier momento con la cuenta de App Store o Google Pl
 
 Cinco minutos esta noche. Deja que la app lo recuerde todo por ti.
 
-![Descargar en App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Descargar en App Store](https://traveldocumentvault.com/assets/images/homepage-badges/es/apple.svg)
 
-![Obtenerlo en Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Obtenerlo en Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/es/google.png)

@@ -1,10 +1,12 @@
 # Travel Document Vault | Paspor Aman, Offline Selalu
 
-> Paspor, visa, KTP terenkripsi dan offline di ponsel. Keluarga dengan Pro. Pengingat berbulan-bulan sebelum kedaluwarsa. Pro sekali bayar, tanpa langganan.
-
 Source: https://traveldocumentvault.com/id/
 
 ---
+
+Simpan paspor, visa, kartu identitas, dan akta kelahiran di ponsel Anda. Dapatkan pengingat sebelum masa berlaku habis. Tambahkan anggota keluarga dengan Pro.
+
+Di perangkat Bisa offline Seluruh keluarga Lihat bagaimana sepuluh menit sekarang menghemat berjam-jam kekhawatiran nanti
 
 Aplikasi mengenkripsi dokumen Anda di ponsel Anda. Pro mencakup pencadangan terenkripsi ke cloud yang dapat Anda aktifkan jika diinginkan.
 
@@ -20,9 +22,9 @@ Tidak ada yang melihat kerja ini. Kini semuanya punya tempat sendiri, untuk perj
 
 Satu hal lagi yang tidak perlu dikhawatirkan.
 
-![Unduh di App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Unduh di App Store](https://traveldocumentvault.com/assets/images/homepage-badges/id/apple.svg)
 
-![Dapatkan di Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Dapatkan di Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/id/google.png)
 
 ## Dokumen Anda Tetap Bersama Anda
 
@@ -250,9 +252,9 @@ Semua yang gratis, plus:
 - Ekspor PDF gabungan untuk pencetakan
 - Ekspor dokumen batch
 
-![Unduh di App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Unduh di App Store](https://traveldocumentvault.com/assets/images/homepage-badges/id/apple.svg)
 
-![Dapatkan di Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Dapatkan di Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/id/google.png)
 
 Pulihkan pembelian kapan saja dengan akun App Store atau Google Play tempat Anda membeli.
 
@@ -268,6 +270,6 @@ Apakah benar-benar pribadi? Ya. Secara default, semuanya disimpan hanya di peran
 
 Atur malam ini. Biarkan aplikasi mengingat sehingga Anda tidak perlu.
 
-![Unduh di App Store](https://traveldocumentvault.com/assets/images/app-store-badge-black.svg)
+![Unduh di App Store](https://traveldocumentvault.com/assets/images/homepage-badges/id/apple.svg)
 
-![Dapatkan di Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
+![Dapatkan di Google Play](https://traveldocumentvault.com/assets/images/homepage-badges/id/google.png)
