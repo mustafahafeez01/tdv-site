@@ -15,20 +15,6 @@ Source: https://traveldocumentvault.com/ko/blog/emergency-passport-vs-standard-p
 
 ![영사관 대기실에 앉아 있는 부모와 아이의 뒷모습. 부모의 손에는 닫힌 여행용 책자가 들려 있습니다](https://traveldocumentvault.com/blog/emergency-passport-vs-standard-passport/cover.jpg)
 
-자막을 제공하는 영어 영상
-
-영어 대본 읽기
-
-Lost your passport abroad and flying soon? Ask the passport authority what it can issue before you travel.
-
-A UK emergency travel document usually covers one single or return journey, through a maximum of five countries.
-
-A US emergency passport may be valid for up to one year. Ask the US embassy or consulate about local timing.
-
-An EU emergency travel document covers one journey, usually to your EU country of nationality or residence.
-
-Before you book, check departure, transit and entry rules for your route. Rules can change. Confirm with the authority that handles your case.
-
 ## 내 여정에 맞는 서류 확인하기
 
 리스본에 체류하는 영국 국민이라고 가정해 보겠습니다. 목요일에 여권을 잃어버렸고 영국행 직항편은 일요일에 출발합니다. [분실 사실을 바로 신고하고](https://www.gov.uk/report-a-lost-or-stolen-passport) 영국 긴급여행증명서 발급 안내를 따르세요. 온라인 신청 요건을 충족하면 영사관을 먼저 방문하지 않고 신청할 수 있습니다.

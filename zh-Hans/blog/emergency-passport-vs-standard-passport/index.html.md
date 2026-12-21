@@ -15,20 +15,6 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/emergency-passport-vs-stand
 
 ![一位家长和孩子背对镜头坐在领事馆的等候室里，家长手里拿着一本合上的旅行证件](https://traveldocumentvault.com/blog/emergency-passport-vs-standard-passport/cover.jpg)
 
-带字幕的英语视频
-
-阅读英文文字稿
-
-Lost your passport abroad and flying soon? Ask the passport authority what it can issue before you travel.
-
-A UK emergency travel document usually covers one single or return journey, through a maximum of five countries.
-
-A US emergency passport may be valid for up to one year. Ask the US embassy or consulate about local timing.
-
-An EU emergency travel document covers one journey, usually to your EU country of nationality or residence.
-
-Before you book, check departure, transit and entry rules for your route. Rules can change. Confirm with the authority that handles your case.
-
 ## 确认哪种证件适用于你的行程
 
 假设你是身在里斯本的英国公民，周四发现护照遗失，而直飞英国的航班周日就要起飞。请[尽快申报遗失](https://www.gov.uk/report-a-lost-or-stolen-passport)，并按英国紧急旅行证件服务的指引办理。符合在线申请条件的话，无需先去领事馆。

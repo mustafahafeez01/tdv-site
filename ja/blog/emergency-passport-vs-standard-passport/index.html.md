@@ -15,20 +15,6 @@ Source: https://traveldocumentvault.com/ja/blog/emergency-passport-vs-standard-p
 
 ![領事館の待合室に座る親子の後ろ姿。親は閉じた渡航用の冊子を手にしている](https://traveldocumentvault.com/blog/emergency-passport-vs-standard-passport/cover.jpg)
 
-英語の動画（字幕付き）
-
-英語の文字起こしを読む
-
-Lost your passport abroad and flying soon? Ask the passport authority what it can issue before you travel.
-
-A UK emergency travel document usually covers one single or return journey, through a maximum of five countries.
-
-A US emergency passport may be valid for up to one year. Ask the US embassy or consulate about local timing.
-
-An EU emergency travel document covers one journey, usually to your EU country of nationality or residence.
-
-Before you book, check departure, transit and entry rules for your route. Rules can change. Confirm with the authority that handles your case.
-
 ## 旅程に合う書類を確認する
 
 英国籍の人がリスボンに滞在しているとします。木曜日にパスポートをなくし、英国への直行便は日曜日です。[すぐに紛失を届け出て](https://www.gov.uk/report-a-lost-or-stolen-passport)、英国の緊急渡航文書の案内に従ってください。オンライン申請の条件を満たしていれば、最初に領事館へ出向く必要はありません。

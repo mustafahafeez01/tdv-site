@@ -15,20 +15,6 @@ Source: https://traveldocumentvault.com/fr/blog/emergency-passport-vs-standard-p
 
 ![Un parent et un enfant, vus de dos, sont assis dans une salle d’attente consulaire. Le parent tient un titre de voyage fermé.](https://traveldocumentvault.com/blog/emergency-passport-vs-standard-passport/cover.jpg)
 
-Vidéo en anglais avec sous-titres
-
-Lire la transcription en anglais
-
-Lost your passport abroad and flying soon? Ask the passport authority what it can issue before you travel.
-
-A UK emergency travel document usually covers one single or return journey, through a maximum of five countries.
-
-A US emergency passport may be valid for up to one year. Ask the US embassy or consulate about local timing.
-
-An EU emergency travel document covers one journey, usually to your EU country of nationality or residence.
-
-Before you book, check departure, transit and entry rules for your route. Rules can change. Confirm with the authority that handles your case.
-
 ## Quel document peut couvrir votre trajet ?
 
 Imaginez que vous êtes ressortissant britannique à Lisbonne. Vous perdez votre passeport le jeudi et votre vol direct pour le Royaume-Uni part le dimanche. [Signalez rapidement la perte](https://www.gov.uk/report-a-lost-or-stolen-passport) et suivez les consignes du service britannique chargé des titres de voyage d’urgence. Si vous remplissez les conditions de la demande en ligne, vous pouvez déposer votre dossier sans vous rendre d’abord au consulat.
