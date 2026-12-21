@@ -54,6 +54,8 @@ Ved en kort rejse fra Storbritannien til Frankrig på et almindeligt britisk sta
 
 Er dit britiske pas mistet eller stjålet, skal du spærre det, før du søger om et nyt. Er det beskadiget, så tjek erstatningsproceduren, før du bestiller. 1 Week Fast Track kan gælde for visse erstatningspas i Storbritannien.
 
+[Nødpas eller almindeligt pas](https://traveldocumentvault.com/da/blog/emergency-passport-vs-standard-passport/)
+
 [GOV.UK · Lost or stolen passport](https://www.gov.uk/report-a-lost-or-stolen-passport)
 
 ## Hvis du allerede er i udlandet

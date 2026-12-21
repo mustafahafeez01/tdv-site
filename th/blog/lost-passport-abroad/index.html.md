@@ -56,6 +56,8 @@ Source: https://traveldocumentvault.com/th/blog/lost-passport-abroad/
 
 สถานทูตของคุณจะออก[เอกสารเดินทางฉุกเฉิน](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport) (emergency travel document หรือ ETD) หรือพาสปอร์ตฉุกเฉิน ซึ่งมักใช้ได้เพียงเที่ยวเดียวสำหรับเดินทางกลับบ้าน ระยะเวลาดำเนินการขึ้นอยู่กับสถานทูตแต่ละแห่งและความเร่งด่วนของกรณีคุณ จึงควรสอบถามตอนโทรติดต่อ
 
+[หนังสือเดินทางฉุกเฉินต่างจากหนังสือเดินทางปกติอย่างไร](https://traveldocumentvault.com/th/blog/emergency-passport-vs-standard-passport/)
+
 สิ่งที่มักต้องเตรียม (ควรยืนยันกับสถานทูตก่อนเดินทางไป):
 
 - ใบแจ้งความพร้อมหมายเลขคดี หากสถานทูตของคุณขอ

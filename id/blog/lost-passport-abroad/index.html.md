@@ -56,6 +56,8 @@ Telepon dulu sebelum datang langsung. Sebagian kedutaan mengharuskan janji temu 
 
 Kedutaan Anda menerbitkan [dokumen perjalanan darurat](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport) (emergency travel document, ETD) atau paspor darurat, biasanya hanya berlaku untuk satu kali perjalanan pulang. Waktu prosesnya tergantung pada kantor kedutaan dan seberapa mendesak kasus Anda, jadi tanyakan saat Anda menelepon.
 
+[Paspor darurat atau paspor biasa](https://traveldocumentvault.com/id/blog/emergency-passport-vs-standard-passport/)
+
 Yang biasanya Anda perlukan (konfirmasikan dengan kedutaan Anda sebelum datang):
 
 - Laporan polisi dengan nomor kasus, jika kedutaan Anda memintanya

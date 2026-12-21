@@ -54,6 +54,8 @@ Travel Document Vaultでパスポートの記録を開くか、新しく追加�
 
 英国旅券を紛失したり盗まれたりしたら、再申請の前に無効化してください。破損の場合は、予約する前に再発行の案内を確認します。英国国内での再発行には、条件を満たせば1 Week Fast Trackを利用できる場合があります。
 
+[緊急旅券と通常のパスポートの違い](https://traveldocumentvault.com/ja/blog/emergency-passport-vs-standard-passport/)
+
 [GOV.UK · Lost or stolen passport](https://www.gov.uk/report-a-lost-or-stolen-passport)
 
 ## すでに海外にいる場合

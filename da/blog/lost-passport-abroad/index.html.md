@@ -56,6 +56,8 @@ Ring, før du besøger dem. Nogle ambassader kræver en aftale for nødpastjenes
 
 Din ambassade udsteder et [nødpas](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport) (emergency travel document, ETD), som regel kun gyldigt til én rejse hjem. Sagsbehandlingstiden afhænger af ambassaden og af, hvor akut din sag er, så spørg, når du ringer.
 
+[Nødpas eller almindeligt pas](https://traveldocumentvault.com/da/blog/emergency-passport-vs-standard-passport/)
+
 Hvad du normalt skal bruge (bekræft med din ambassade, før du møder op):
 
 - Politianmeldelse med sagsnummer, hvis din ambassade spørger om en

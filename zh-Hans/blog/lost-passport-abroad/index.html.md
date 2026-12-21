@@ -56,6 +56,8 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/lost-passport-abroad/
 
 您的大使馆签发[紧急旅行证件](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport)（ETD）或紧急护照，通常仅对单程回家有效。所需时间因使馆和您的情况的紧急程度而异——致电时请询问。
 
+[紧急护照和普通护照有何区别](https://traveldocumentvault.com/zh-Hans/blog/emergency-passport-vs-standard-passport/)
+
 通常需要的内容（在访问前向大使馆确认）：
 
 - 带有案例号的警方报告（如果您的使领馆要求提供）

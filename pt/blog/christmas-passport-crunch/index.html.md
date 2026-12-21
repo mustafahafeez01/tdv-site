@@ -54,6 +54,8 @@ Abra ou crie o registo do passaporte no Travel Document Vault. Introduza a data 
 
 Se perdeu o passaporte britânico ou este foi roubado, cancele-o antes de pedir outro. Se estiver danificado, consulte o processo de substituição antes de reservar. O 1 Week Fast Track pode abranger certas substituições no Reino Unido.
 
+[Passaporte de emergência ou passaporte normal](https://traveldocumentvault.com/pt/blog/emergency-passport-vs-standard-passport/)
+
 [GOV.UK · Lost or stolen passport](https://www.gov.uk/report-a-lost-or-stolen-passport)
 
 ## Se já estiver no estrangeiro

@@ -20,6 +20,10 @@ Source: https://traveldocumentvault.com/fr/blog/
 
 ##
 
+[Voyages d’urgencePasseport d’urgence ou passeport ordinaire : lequel vous permettra de rentrer ?Comparez les titres de voyage d’urgence britanniques et européens, les passeports d’urgence américains et les passeports ordinaires. Validité, tarifs et délais.10 décembre 20267 min de lecture](https://traveldocumentvault.com/fr/blog/emergency-passport-vs-standard-passport/)
+
+##
+
 [Documents de voyage en familleVol perturbé pendant les fêtes ? Les justificatifs à garder pour votre demandeVol retardé ou annulé pendant les fêtes de fin d’année ? Gardez cette liste sur votre téléphone pour savoir quoi enregistrer avant de partir, à la porte d’embarquement et après.5 décembre 20267 min de lecture](https://traveldocumentvault.com/fr/blog/festive-flight-delay-documents/)
 
 ##

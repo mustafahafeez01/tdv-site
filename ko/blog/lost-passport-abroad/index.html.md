@@ -56,6 +56,8 @@ Source: https://traveldocumentvault.com/ko/blog/lost-passport-abroad/
 
 대사관은 [긴급 여행 증명서(ETD)](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport) 또는 긴급 여권을 발급하며, 보통 귀국을 위한 일회용으로 유효합니다. 소요 시간은 공관과 사안의 긴급성에 따라 다르므로 전화할 때 확인하세요.
 
+[긴급여권과 일반여권의 차이](https://traveldocumentvault.com/ko/blog/emergency-passport-vs-standard-passport/)
+
 일반적으로 필요한 것입니다 (방문하기 전에 대사관에 확인하세요):
 
 - 사건 번호가 있는 경찰 신고(대사관이 요구하는 경우)

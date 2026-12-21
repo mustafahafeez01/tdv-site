@@ -56,6 +56,8 @@ Call before you visit. Some embassies require an appointment for emergency passp
 
 Your embassy issues an [emergency travel document](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport) (ETD) or emergency passport, typically valid for a single journey home. Turnaround depends on the post and on how urgent your case is, so ask when you call.
 
+[Emergency passport vs standard passport](https://traveldocumentvault.com/blog/emergency-passport-vs-standard-passport/)
+
 What you will typically need (confirm with your embassy before visiting):
 
 - Police report with case number, if your embassy asks for one

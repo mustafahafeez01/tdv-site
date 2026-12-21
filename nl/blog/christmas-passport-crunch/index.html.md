@@ -54,6 +54,8 @@ Open of voeg je paspoort toe in Travel Document Vault. Sla de vervaldatum uit he
 
 Meld verlies of diefstal van je Britse paspoort en laat het ongeldig verklaren voordat je een nieuw aanvraagt. Controleer bij schade de vervangingsprocedure voordat je boekt. 1 Week Fast Track kan geschikt zijn voor bepaalde vervangingen in het VK.
 
+[Noodpaspoort of gewoon paspoort](https://traveldocumentvault.com/nl/blog/emergency-passport-vs-standard-passport/)
+
 [GOV.UK · Lost or stolen passport](https://www.gov.uk/report-a-lost-or-stolen-passport)
 
 ## Als je al in het buitenland bent

@@ -20,6 +20,10 @@ Source: https://traveldocumentvault.com/blog/
 
 ##
 
+[Emergency TravelEmergency Passport vs Standard Passport: Which One Gets You Home?Compare UK and EU emergency travel documents, US emergency passports and standard passports. Check how long they last, what they cost and when to apply.December 10, 20267 min read](https://traveldocumentvault.com/blog/emergency-passport-vs-standard-passport/)
+
+##
+
 [Family Travel DocumentsFlight Disrupted Over the Festive Period? What to Keep for a ClaimFlight delayed or cancelled over the festive period? Keep this three-stage evidence checklist on your phone: what to save before leaving, at the gate, and after.5 December 20267 min read](https://traveldocumentvault.com/blog/festive-flight-delay-documents/)
 
 ##

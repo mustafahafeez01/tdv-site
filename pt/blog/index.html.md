@@ -20,6 +20,10 @@ Source: https://traveldocumentvault.com/pt/blog/
 
 ##
 
+[Viagens de emergênciaPassaporte de emergência ou normal: qual permite voltar para casa?Compare documentos de emergência britânicos, títulos provisórios da UE, passaportes de emergência dos EUA e passaportes normais. Veja validade, taxas e prazos.10 de dezembro de 20267 min de leitura](https://traveldocumentvault.com/pt/blog/emergency-passport-vs-standard-passport/)
+
+##
+
 [Documentos de viagem em famíliaVoo atrasado ou cancelado durante as festas? Que comprovativos guardar para reclamarO seu voo atrasou-se ou foi cancelado durante as festas de fim de ano? Guarde no telemóvel esta lista de comprovativos para consultar antes de sair, na porta de embarque e depois.5 de dezembro de 20267 min de leitura](https://traveldocumentvault.com/pt/blog/festive-flight-delay-documents/)
 
 ##

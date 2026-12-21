@@ -56,6 +56,8 @@ Source: https://traveldocumentvault.com/ja/blog/lost-passport-abroad/
 
 大使館は[緊急旅行書類（ETD）](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport)または緊急パスポートを発行します。通常、帰国のための片道旅行に有効です。所要時間は在外公館や案件の緊急性によって異なるため、電話するときに確認してください。
 
+[緊急旅券と通常のパスポートの違い](https://traveldocumentvault.com/ja/blog/emergency-passport-vs-standard-passport/)
+
 通常必要なもの（訪問前に大使館に確認してください）：
 
 - ケース番号付きの警察届（大使館が求める場合）

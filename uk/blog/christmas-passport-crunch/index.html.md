@@ -54,6 +54,8 @@ Source: https://traveldocumentvault.com/uk/blog/christmas-passport-crunch/
 
 Якщо британський паспорт втрачено чи викрадено, анулюйте його перед поданням заяви на новий. Якщо документ пошкоджено, перевірте порядок заміни до бронювання. 1 Week Fast Track може підійти для окремих випадків заміни у Великій Британії.
 
+[Екстрений і звичайний закордонні паспорти](https://traveldocumentvault.com/uk/blog/emergency-passport-vs-standard-passport/)
+
 [GOV.UK · Lost or stolen passport](https://www.gov.uk/report-a-lost-or-stolen-passport)
 
 ## Якщо ви вже за кордоном

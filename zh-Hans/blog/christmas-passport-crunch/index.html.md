@@ -54,6 +54,8 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/christmas-passport-crunch/
 
 英国护照遗失或被盗时，应先注销再申请补发。如果护照破损，订票前查看换发办法。在英国办理符合条件的换发时，可能可以使用 1 Week Fast Track。
 
+[紧急护照和普通护照有何区别](https://traveldocumentvault.com/zh-Hans/blog/emergency-passport-vs-standard-passport/)
+
 [GOV.UK · Lost or stolen passport](https://www.gov.uk/report-a-lost-or-stolen-passport)
 
 ## 如果已经在国外

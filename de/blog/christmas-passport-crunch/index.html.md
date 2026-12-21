@@ -54,6 +54,8 @@ Für einen Kurzaufenthalt vom Vereinigten Königreich nach Frankreich mit einem 
 
 Melden Sie einen verlorenen oder gestohlenen britischen Pass zur Annullierung, bevor Sie Ersatz beantragen. Bei Beschädigung prüfen Sie das Ersatzverfahren vor der Buchung. 1 Week Fast Track kommt für bestimmte Ersatzanträge im Vereinigten Königreich infrage.
 
+[Notreisepass oder regulärer Reisepass](https://traveldocumentvault.com/de/blog/emergency-passport-vs-standard-passport/)
+
 [GOV.UK · Lost or stolen passport](https://www.gov.uk/report-a-lost-or-stolen-passport)
 
 ## Wenn Sie schon im Ausland sind

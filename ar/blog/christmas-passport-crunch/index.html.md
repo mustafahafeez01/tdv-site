@@ -54,6 +54,8 @@ Source: https://traveldocumentvault.com/ar/blog/christmas-passport-crunch/
 
 إذا ضاع جوازك البريطاني أو سُرق فألغِه قبل طلب بديل. وإذا كان تالفاً، فراجع إجراءات الاستبدال قبل الحجز. وقد تتاح خدمة 1 Week Fast Track لبعض حالات الاستبدال داخل المملكة المتحدة.
 
+[جواز سفر الطوارئ والجواز العادي](https://traveldocumentvault.com/ar/blog/emergency-passport-vs-standard-passport/)
+
 [GOV.UK · Lost or stolen passport](https://www.gov.uk/report-a-lost-or-stolen-passport)
 
 ## إذا كنت خارج البلد بالفعل

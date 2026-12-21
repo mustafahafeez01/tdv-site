@@ -56,6 +56,8 @@ Source: https://traveldocumentvault.com/ar/blog/lost-passport-abroad/
 
 تصدر سفارتك [وثيقة سفر طارئة](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport) (ETD) أو جواز سفر طارئًا، وتصلح عادةً لرحلة واحدة إلى الوطن. تتوقف مدة الإنجاز على البعثة ومدى استعجال حالتك، فاسأل عنها حين تتصل.
 
+[جواز سفر الطوارئ والجواز العادي](https://traveldocumentvault.com/ar/blog/emergency-passport-vs-standard-passport/)
+
 ما ستحتاج إليه عادةً (تأكد من سفارتك قبل الزيارة):
 
 - بلاغ الشرطة برقم القضية، إن طلبته سفارتك

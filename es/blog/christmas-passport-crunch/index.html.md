@@ -54,6 +54,8 @@ Abre o añade la ficha de tu pasaporte en Travel Document Vault. Introduce la fe
 
 Si pierdes el pasaporte británico o te lo roban, cancélalo antes de pedir otro. Si está dañado, consulta el procedimiento de sustitución antes de reservar. 1 Week Fast Track puede servir para ciertas sustituciones en el Reino Unido.
 
+[Pasaporte de emergencia o pasaporte ordinario](https://traveldocumentvault.com/es/blog/emergency-passport-vs-standard-passport/)
+
 [GOV.UK · Lost or stolen passport](https://www.gov.uk/report-a-lost-or-stolen-passport)
 
 ## Si ya estás en el extranjero

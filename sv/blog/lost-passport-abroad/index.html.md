@@ -56,6 +56,8 @@ Ring innan du besöker dem. Vissa ambassader kräver tidsbokning för nödpasstj
 
 Din ambassad utfärdar ett [nödpass (emergency travel document, ETD)](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport), vanligtvis giltigt för en enda resa hem. Handläggningstiden beror på ambassaden och hur brådskande ditt ärende är, så fråga när du ringer.
 
+[Nödpass eller vanligt pass](https://traveldocumentvault.com/sv/blog/emergency-passport-vs-standard-passport/)
+
 Vad du vanligtvis behöver (bekräfta med din ambassad innan du besöker den):
 
 - Polisanmälan med ärendenummer, om din ambassad begär det

@@ -20,6 +20,10 @@ Source: https://traveldocumentvault.com/ja/blog/
 
 ##
 
+[緊急渡航緊急旅券と通常のパスポート：帰国にはどちらが必要？英国とEUの緊急渡航文書、米国の緊急旅券、通常のパスポートを比較。各書類の有効期間、費用、申請時期を確認できます。2026年12月10日読了目安：7分](https://traveldocumentvault.com/ja/blog/emergency-passport-vs-standard-passport/)
+
+##
+
 [家族旅行の書類年末年始のフライトが遅延・欠航したら、請求に備えて何を残す？年末年始の便が遅延・欠航したら、このチェックリストをスマートフォンに保存。出発前、搭乗口、その後に残しておきたい書類が分かります。2026年12月5日読了の目安：7分](https://traveldocumentvault.com/ja/blog/festive-flight-delay-documents/)
 
 ##

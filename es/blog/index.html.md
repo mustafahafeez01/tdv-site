@@ -20,6 +20,10 @@ Source: https://traveldocumentvault.com/es/blog/
 
 ##
 
+[Viajes de emergenciaPasaporte de emergencia o pasaporte ordinario: ¿cuál te permite volver a casa?Compara el documento británico, el salvoconducto de la UE, el pasaporte de emergencia estadounidense y los pasaportes ordinarios. Consulta vigencia, tasas y plazos.10 de diciembre de 20267 min de lectura](https://traveldocumentvault.com/es/blog/emergency-passport-vs-standard-passport/)
+
+##
+
 [Documentos para viajar en familia¿Problemas con tu vuelo durante las fiestas? Qué guardar para reclamar¿Tu vuelo se retrasa o se cancela durante las fiestas de fin de año? Guarda esta lista en el móvil para saber qué conservar antes de salir, en la puerta de embarque y después.5 de diciembre de 20267 min de lectura](https://traveldocumentvault.com/es/blog/festive-flight-delay-documents/)
 
 ##

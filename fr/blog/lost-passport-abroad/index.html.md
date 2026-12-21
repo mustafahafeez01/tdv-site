@@ -56,6 +56,8 @@ Appelez avant de vous déplacer. Certaines ambassades exigent un rendez-vous pou
 
 Votre ambassade délivre un [document de voyage d'urgence (DTU)](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport) ou un passeport d'urgence, généralement valable pour un seul voyage vers la maison. Le délai de délivrance dépend du poste consulaire et de l'urgence de votre situation, alors renseignez-vous lorsque vous appelez.
 
+[Passeport d’urgence ou passeport ordinaire](https://traveldocumentvault.com/fr/blog/emergency-passport-vs-standard-passport/)
+
 Ce dont vous aurez généralement besoin (confirmez avec votre ambassade avant de visiter):
 
 - Rapport de police avec numéro de dossier, si votre ambassade en demande un

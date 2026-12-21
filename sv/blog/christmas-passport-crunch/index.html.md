@@ -54,6 +54,8 @@ Vid en kort resa från Storbritannien till Frankrike med ett vanligt pass för b
 
 Anmäl och spärra ett förlorat eller stulet brittiskt pass innan du ansöker om ett nytt. Är passet skadat, kolla hur det ersätts innan du bokar. 1 Week Fast Track kan gälla vissa ersättningspass i Storbritannien.
 
+[Nödpass eller vanligt pass](https://traveldocumentvault.com/sv/blog/emergency-passport-vs-standard-passport/)
+
 [GOV.UK · Lost or stolen passport](https://www.gov.uk/report-a-lost-or-stolen-passport)
 
 ## Om du redan är utomlands

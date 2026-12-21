@@ -20,6 +20,10 @@ Source: https://traveldocumentvault.com/nl/blog/
 
 ##
 
+[Reizen in noodgevallenNoodpaspoort of gewoon paspoort: welk document brengt je thuis?Vergelijk Britse en EU-noodreisdocumenten, Amerikaanse noodpaspoorten en gewone paspoorten. Bekijk de geldigheid, kosten en wanneer je een aanvraag doet.10 december 20267 min. leestijd](https://traveldocumentvault.com/nl/blog/emergency-passport-vs-standard-passport/)
+
+##
+
 [Reisdocumenten voor het gezinVlucht vertraagd of geannuleerd rond de feestdagen? Bewaar dit voor je claimIs je vlucht rond de feestdagen vertraagd of geannuleerd? Gebruik de checklist voor bewijsstukken die je vóór vertrek, bij de gate en daarna kunt bewaren.5 december 20267 min leestijd](https://traveldocumentvault.com/nl/blog/festive-flight-delay-documents/)
 
 ##

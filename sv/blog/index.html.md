@@ -20,6 +20,10 @@ Source: https://traveldocumentvault.com/sv/blog/
 
 ##
 
+[Resor i nödsituationerNödpass eller vanligt pass: Vilket dokument tar dig hem?Jämför brittiska nödresehandlingar, EU:s provisoriska resehandlingar, amerikanska nödpass och vanliga pass. Läs om giltighet, avgifter och när du behöver ansöka.10 december 20267 minuters läsning](https://traveldocumentvault.com/sv/blog/emergency-passport-vs-standard-passport/)
+
+##
+
 [Resehandlingar för familjenFörsenat eller inställt flyg under helgerna? Spara detta för ett ersättningskravBlev flyget försenat eller inställt under helgerna? Ha checklistan i telefonen så att du vet vad du ska spara före avresa, vid gaten och efteråt.5 december 20267 min läsning](https://traveldocumentvault.com/sv/blog/festive-flight-delay-documents/)
 
 ##

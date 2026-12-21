@@ -56,6 +56,8 @@ Llama antes de visitar. Algunas embajadas requieren cita previa para servicios d
 
 Tu embajada emite un [documento de viaje de emergencia](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport) (DTU) o pasaporte de emergencia, típicamente válido para un viaje único a casa. El tiempo de emisión depende de la sede y de la urgencia de tu caso, así que pregunta cuando llames.
 
+[Pasaporte de emergencia o pasaporte ordinario](https://traveldocumentvault.com/es/blog/emergency-passport-vs-standard-passport/)
+
 Qué típicamente necesitarás (confirma con tu embajada antes de visitar):
 
 - Denuncia policial con número de caso, si tu embajada la pide

@@ -56,6 +56,8 @@ Contacte antes de visitar. Algumas embaixadas exigem marcação para serviços d
 
 A sua embaixada emite um [documento de viagem de emergência (DVE)](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport) ou passaporte de emergência, normalmente válido para uma única viagem para casa. O tempo de emissão depende da sede e da urgência do seu caso, por isso pergunte quando ligar.
 
+[Passaporte de emergência ou passaporte normal](https://traveldocumentvault.com/pt/blog/emergency-passport-vs-standard-passport/)
+
 O que normalmente vai precisar (confirme com a sua embaixada antes de visitar):
 
 - Relatório de polícia com número de caso, se a sua embaixada o pedir

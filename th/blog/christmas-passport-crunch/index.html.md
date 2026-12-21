@@ -54,6 +54,8 @@ Source: https://traveldocumentvault.com/th/blog/christmas-passport-crunch/
 
 หากหนังสือเดินทางสหราชอาณาจักรสูญหายหรือถูกขโมย ให้ยกเลิกเล่มก่อนขอใหม่ หากชำรุด ให้ตรวจขั้นตอนเปลี่ยนเล่มก่อนจอง บริการ 1 Week Fast Track อาจใช้กับการเปลี่ยนเล่มบางกรณีในสหราชอาณาจักรได้
 
+[หนังสือเดินทางฉุกเฉินต่างจากหนังสือเดินทางปกติอย่างไร](https://traveldocumentvault.com/th/blog/emergency-passport-vs-standard-passport/)
+
 [GOV.UK · Lost or stolen passport](https://www.gov.uk/report-a-lost-or-stolen-passport)
 
 ## หากอยู่ต่างประเทศแล้ว

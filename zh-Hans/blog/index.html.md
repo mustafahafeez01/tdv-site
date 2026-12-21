@@ -20,6 +20,10 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/
 
 ##
 
+[紧急出行紧急护照和普通护照：回国该办哪一种？比较英国和欧盟紧急旅行证件、美国紧急护照与普通护照，了解各自的有效期、费用和申请时机。2026年12月10日阅读约需7分钟](https://traveldocumentvault.com/zh-Hans/blog/emergency-passport-vs-standard-passport/)
+
+##
+
 [家庭旅行证件节日期间航班延误或取消？索赔时该留哪些凭证航班在节日期间延误或取消？把这份清单保存在手机上，出发前、在登机口或事后都能查到要留什么。2026 年 12 月 5 日阅读约需 7 分钟](https://traveldocumentvault.com/zh-Hans/blog/festive-flight-delay-documents/)
 
 ##

@@ -56,6 +56,8 @@ Rufen Sie an, bevor Sie besuchen. Manche Botschaften verlangen einen Termin für
 
 Ihre Botschaft stellt ein [Notfallreisedokument (ETD)](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport) oder einen Notfallpass aus, normalerweise gültig für eine einfache Heimreise. Die Bearbeitungszeit hängt von der Vertretung und der Dringlichkeit Ihres Falls ab, fragen Sie danach, wenn Sie anrufen.
 
+[Notreisepass oder regulärer Reisepass](https://traveldocumentvault.com/de/blog/emergency-passport-vs-standard-passport/)
+
 Was Sie normalerweise brauchen (bestätigen Sie dies mit Ihrer Botschaft, bevor Sie besuchen):
 
 - Polizeibericht mit Aktenzeichen, falls Ihre Botschaft danach fragt

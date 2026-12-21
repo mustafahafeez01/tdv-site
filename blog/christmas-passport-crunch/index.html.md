@@ -56,6 +56,8 @@ In Travel Document Vault, open your passport record or add one. Enter the expiry
 
 If your UK passport is lost or stolen, cancel it before applying for a replacement. If it's damaged, check the replacement instructions before you book a flight. You may be able to use 1 Week Fast Track for an eligible replacement in the UK.
 
+[Emergency passport vs standard passport](https://traveldocumentvault.com/blog/emergency-passport-vs-standard-passport/)
+
 [GOV.UK · Lost or stolen passport](https://www.gov.uk/report-a-lost-or-stolen-passport)
 
 ## Ask your consulate about an emergency document

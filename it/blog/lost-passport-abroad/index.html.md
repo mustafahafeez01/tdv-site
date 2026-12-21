@@ -56,6 +56,8 @@ Chiama prima di andare. Alcune ambasciate richiedono un appuntamento per il pass
 
 La tua ambasciata rilascia un [documento di viaggio d'emergenza](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport) (ETD) o passaporto di emergenza, generalmente valido per un singolo viaggio di ritorno a casa. Il tempo di rilascio dipende dalla sede e dall'urgenza del tuo caso, quindi chiedilo quando telefoni.
 
+[Passaporto di emergenza o passaporto ordinario](https://traveldocumentvault.com/it/blog/emergency-passport-vs-standard-passport/)
+
 Quello che probabilmente ti serve (conferma con l'ambasciata prima di andarci):
 
 - Denuncia alla polizia con numero di pratica, se la tua ambasciata la richiede

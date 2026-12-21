@@ -20,6 +20,10 @@ Source: https://traveldocumentvault.com/it/blog/
 
 ##
 
+[Viaggi di emergenzaPassaporto di emergenza o ordinario: con quale puoi tornare a casa?Confronta i documenti di emergenza britannici, quelli provvisori dell’UE e i passaporti di emergenza statunitensi con quelli ordinari. Verifica validità, costi e tempi.10 dicembre 20267 min di lettura](https://traveldocumentvault.com/it/blog/emergency-passport-vs-standard-passport/)
+
+##
+
 [Documenti di viaggio per la famigliaVolo in ritardo o cancellato durante le feste? Cosa conservare per il reclamoVolo in ritardo o cancellato durante le feste di fine anno? Tieni sul telefono questa lista per sapere cosa salvare prima di partire, al gate e dopo.5 dicembre 20267 min di lettura](https://traveldocumentvault.com/it/blog/festive-flight-delay-documents/)
 
 ##

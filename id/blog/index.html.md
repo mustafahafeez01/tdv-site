@@ -20,6 +20,10 @@ Source: https://traveldocumentvault.com/id/blog/
 
 ##
 
+[Perjalanan daruratPaspor darurat atau paspor biasa: mana yang bisa membawa Anda pulang?Bandingkan dokumen perjalanan darurat Inggris Raya dan Uni Eropa, paspor darurat Amerika Serikat, dan paspor biasa. Periksa masa berlaku, biaya, dan waktu pengajuan.10 Desember 2026Waktu baca 7 menit](https://traveldocumentvault.com/id/blog/emergency-passport-vs-standard-passport/)
+
+##
+
 [Dokumen Perjalanan KeluargaPenerbangan Tertunda atau Dibatalkan Saat Liburan Akhir Tahun? Ini Bukti untuk KlaimPenerbangan tertunda atau dibatalkan saat liburan akhir tahun? Simpan daftar ini di ponsel untuk tahu apa yang perlu disimpan sebelum berangkat, di gate, dan setelahnya.5 Desember 20267 menit baca](https://traveldocumentvault.com/id/blog/festive-flight-delay-documents/)
 
 ##

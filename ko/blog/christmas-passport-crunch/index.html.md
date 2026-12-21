@@ -54,6 +54,8 @@ Travel Document Vault에서 여권 기록을 열거나 추가하세요. 항공�
 
 영국 여권을 분실했거나 도난당했다면 재발급을 신청하기 전에 무효 처리하세요. 훼손됐다면 항공편을 예약하기 전에 재발급 절차를 확인하세요. 영국 내에서 요건을 충족하는 일부 재발급에는 1 Week Fast Track을 이용할 수 있습니다.
 
+[긴급여권과 일반여권의 차이](https://traveldocumentvault.com/ko/blog/emergency-passport-vs-standard-passport/)
+
 [GOV.UK · Lost or stolen passport](https://www.gov.uk/report-a-lost-or-stolen-passport)
 
 ## 이미 해외에 있는 경우

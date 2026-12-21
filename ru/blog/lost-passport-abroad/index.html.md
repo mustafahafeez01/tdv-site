@@ -56,6 +56,8 @@ Source: https://traveldocumentvault.com/ru/blog/lost-passport-abroad/
 
 Ваше посольство выдаёт [временный проездной документ (emergency travel document, ETD)](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport) или экстренный паспорт, обычно действительный только для одной поездки домой. Сроки оформления зависят от конкретного посольства и от того, насколько срочный у вас случай, поэтому уточните это по телефону.
 
+[Экстренный или обычный загранпаспорт](https://traveldocumentvault.com/ru/blog/emergency-passport-vs-standard-passport/)
+
 Что обычно понадобится (уточните у посольства перед визитом):
 
 - Заявление из полиции с номером дела, если ваше посольство его требует

@@ -20,6 +20,10 @@ Source: https://traveldocumentvault.com/ko/blog/
 
 ##
 
+[긴급 여행긴급여권과 일반여권, 귀국하려면 어느 쪽이 필요할까요?영국과 EU의 긴급여행증명서, 미국 긴급여권, 일반여권을 비교합니다. 유효기간과 비용, 신청 시기를 확인하세요.2026년 12월 10일읽는 데 7분](https://traveldocumentvault.com/ko/blog/emergency-passport-vs-standard-passport/)
+
+##
+
 [가족 여행 서류연말연시 항공편 지연·결항, 비용 청구에 대비해 챙길 자료연말연시에 항공편이 지연되거나 결항됐나요? 출발 전, 탑승구, 비용을 지불한 뒤에 무엇을 보관해야 하는지 휴대전화로 확인하세요.2026년 12월 5일읽는 데 약 7분](https://traveldocumentvault.com/ko/blog/festive-flight-delay-documents/)
 
 ##

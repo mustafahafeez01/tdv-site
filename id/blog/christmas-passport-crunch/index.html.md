@@ -54,6 +54,8 @@ Buka atau tambahkan catatan paspor di Travel Document Vault. Masukkan tanggal ke
 
 Jika paspor Britania Raya hilang atau dicuri, batalkan sebelum mengajukan pengganti. Jika rusak, baca prosedur penggantian sebelum memesan. 1 Week Fast Track bisa digunakan untuk penggantian tertentu di Britania Raya.
 
+[Paspor darurat atau paspor biasa](https://traveldocumentvault.com/id/blog/emergency-passport-vs-standard-passport/)
+
 [GOV.UK · Lost or stolen passport](https://www.gov.uk/report-a-lost-or-stolen-passport)
 
 ## Jika sudah berada di luar negeri

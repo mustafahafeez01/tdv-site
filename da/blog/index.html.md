@@ -20,6 +20,10 @@ Source: https://traveldocumentvault.com/da/blog/
 
 ##
 
+[Rejser i nødsituationerNødpas eller almindeligt pas: Hvilket dokument får dig hjem?Sammenlign britiske og europæiske nødrejsedokumenter, amerikanske nødpas og almindelige pas. Se gyldighed, pris, og hvornår du skal søge.10. december 20267 minutters læsning](https://traveldocumentvault.com/da/blog/emergency-passport-vs-standard-passport/)
+
+##
+
 [Familiens rejsedokumenterForsinket eller aflyst fly i højtiden? Gem dette til dit kravEr flyet forsinket eller aflyst i højtiden? Gem tjeklisten på telefonen, så du ved, hvad du skal gemme før afrejse, ved gaten og bagefter.5. december 20267 min. læsetid](https://traveldocumentvault.com/da/blog/festive-flight-delay-documents/)
 
 ##

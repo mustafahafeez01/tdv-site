@@ -56,6 +56,8 @@ Bel voordat je langsgaat. Sommige ambassades vereisen een afspraak voor noodpasp
 
 Je ambassade geeft een [noodpaspoort](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport) (emergency travel document, ETD) uit, meestal geldig voor één enkele reis naar huis. De doorlooptijd hangt af van de post en van hoe dringend je zaak is, dus vraag ernaar als je belt.
 
+[Noodpaspoort of gewoon paspoort](https://traveldocumentvault.com/nl/blog/emergency-passport-vs-standard-passport/)
+
 Wat je meestal nodig hebt (bevestig dit met je ambassade voordat je langsgaat):
 
 - Proces-verbaal met zaaknummer, als je ambassade erom vraagt

@@ -54,6 +54,8 @@ Ouvrez la fiche de votre passeport dans Travel Document Vault, ou créez-en une.
 
 Si votre passeport britannique est perdu ou volé, annulez-le avant d’en demander un autre. S’il est endommagé, vérifiez la procédure de remplacement avant de réserver. 1 Week Fast Track peut convenir pour certains remplacements au Royaume-Uni.
 
+[Passeport d’urgence ou passeport ordinaire](https://traveldocumentvault.com/fr/blog/emergency-passport-vs-standard-passport/)
+
 [GOV.UK · Lost or stolen passport](https://www.gov.uk/report-a-lost-or-stolen-passport)
 
 ## Vous êtes déjà à l’étranger
