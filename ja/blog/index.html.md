@@ -12,15 +12,15 @@ Source: https://traveldocumentvault.com/ja/blog/
 
 ##
 
+[緊急渡航緊急旅券と通常のパスポート：帰国にはどちらが必要？英国とEUの緊急渡航文書、米国の緊急旅券、通常のパスポートを比較。各書類の有効期間、費用、申請時期を確認できます。2026年12月21日読了目安：7分](https://traveldocumentvault.com/ja/blog/emergency-passport-vs-standard-passport/)
+
+##
+
 [旅行書類BRPが期限切れなら、クリスマスの渡航前にeVisaを確認英国に向かう前に、UKVIアカウントに登録したパスポートとeVisaの在留資格を確認し、渡航用のshare codeを取得しましょう。2026年12月15日読了の目安：6分](https://traveldocumentvault.com/ja/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 
 [旅行書類クリスマス前にパスポートの問題が発覚したら。出発までにできることクリスマスに飛行機で出かける方へ。英国と米国の急ぎの手続きと、フランス入国に必要なパスポートの条件を、航空券の予約や変更の前に確認しましょう。2026年12月11日読了時間 5分](https://traveldocumentvault.com/ja/blog/christmas-passport-crunch/)
-
-##
-
-[緊急渡航緊急旅券と通常のパスポート：帰国にはどちらが必要？英国とEUの緊急渡航文書、米国の緊急旅券、通常のパスポートを比較。各書類の有効期間、費用、申請時期を確認できます。2026年12月10日読了目安：7分](https://traveldocumentvault.com/ja/blog/emergency-passport-vs-standard-passport/)
 
 ##
 

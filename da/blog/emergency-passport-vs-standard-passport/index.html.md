@@ -51,6 +51,8 @@ USA kan udstede et nødpas med begrænset gyldighed. [Det amerikanske udenrigsmi
 
 Myndighederne oplyste disse gebyrer og behandlingstider, da vi tjekkede dem den 12. december 2026. Tiderne for almindelige britiske og amerikanske pas gælder ved ansøgning i hjemlandet.
 
+[Hvor lang tid tager en pasfornyelse? (USA, Storbritannien, Australien, Canada)](https://traveldocumentvault.com/da/blog/how-long-does-passport-renewal-take/)
+
 | Dokument | Sædvanlig behandlingstid | Gebyr | Gyldighed |
 |---|---|---|---|
 | Britisk nødrejsedokument | Normalt klar til afhentning eller afsendt 2 arbejdsdage efter ansøgning og betaling ([GOV.UK](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport/how-to-apply)) | 125 britiske pund, som ikke refunderes | Normalt én enkeltrejse eller returrejse gennem højst 5 lande |
@@ -95,7 +97,7 @@ Søg på ambassaden eller konsulatet for det EU-land, der hjælper dig. Medbring
 
 Børn under 16 år skal have en aftale for at få et britisk nødrejsedokument. Se [samtykkeerklæringen på GOV.UK](https://www.gov.uk/government/publications/letter-of-consent-form-for-child-applying-for-an-emergency-travel-document), hvis en person med forældremyndighed ikke kan deltage i samtalen, eller barnet skal rejse uden nogen med forældremyndighed.
 
-Har du gemt en paskopi i Travel Document Vault før afrejse, kan du åbne den offline for at se nummer eller udløbsdato, hvis ansøgningen spørger efter det. Følg udstederens vejledning om den nødvendige dokumentation og de originale rejsedokumenter.
+Har du gemt en paskopi i [Travel Document Vault](https://traveldocumentvault.com/da/) før afrejse, kan du åbne den offline for at se nummer eller udløbsdato, hvis ansøgningen spørger efter det. Følg udstederens vejledning om den nødvendige dokumentation og de originale rejsedokumenter.
 
 ## Et midlertidigt pas kan dække over flere dokumenter
 
@@ -156,10 +158,10 @@ Reglerne på GOV.UK gælder for britiske statsborgere i udlandet, der skal rejse
 
 ## Relaterede artikler
 
-[Har du mistet dit pas i udlandet? Gør disse syv ting med det samme](https://traveldocumentvault.com/da/blog/lost-passport-abroad/)
+[Rejseforbereder7 min. læsning · marts 2026Har du mistet dit pas i udlandet? Gør disse syv ting med det samme](https://traveldocumentvault.com/da/blog/lost-passport-abroad/)
 
-[Kan du rejse med et beskadiget pas?](https://traveldocumentvault.com/da/blog/damaged-passport-travel/)
+[Rejsenødsituationer7 min læsning · juli 2026Kan du rejse med et beskadiget pas?](https://traveldocumentvault.com/da/blog/damaged-passport-travel/)
 
-[Hvor lang tid tager en pasfornyelse? (USA, Storbritannien, Australien, Canada)](https://traveldocumentvault.com/da/blog/how-long-does-passport-renewal-take/)
+[Fornyelse7 min. læsning · februar 2026Hvor lang tid tager en pasfornyelse? (USA, Storbritannien, Australien, Canada)](https://traveldocumentvault.com/da/blog/how-long-does-passport-renewal-take/)
 
-[Er dit pas udløbet? Sådan gør du, trin for trin](https://traveldocumentvault.com/da/blog/passport-expired-what-to-do/)
+[Fornyelse9 min. læsning · marts 2026Er dit pas udløbet? Sådan gør du, trin for trin](https://traveldocumentvault.com/da/blog/passport-expired-what-to-do/)

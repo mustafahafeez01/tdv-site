@@ -51,6 +51,8 @@ El [Servicio Europeo de Acción Exterior](https://www.eeas.europa.eu/eeas/new-eu
 
 Estos son los plazos y las tasas que publicaban las autoridades cuando los consultamos el 12 de diciembre de 2026. Los plazos que figuran abajo para el pasaporte ordinario británico y estadounidense corresponden a solicitudes dentro del respectivo país.
 
+[¿Cuánto tiempo tarda la renovación de pasaporte? (EE.UU., Reino Unido, Australia, Canadá)](https://traveldocumentvault.com/es/blog/how-long-does-passport-renewal-take/)
+
 | Documento | Plazo habitual | Tasa | Vigencia |
 |---|---|---|---|
 | Documento de viaje de emergencia británico | Suele estar listo para recoger o para su envío 2 días laborables después de presentar y pagar la solicitud ([GOV.UK](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport/how-to-apply)) | 125 £, no reembolsables | Normalmente un trayecto de ida o de ida y vuelta, con un máximo de 5 países |
@@ -95,7 +97,7 @@ Solicita el documento en la embajada o consulado del Estado miembro de la UE que
 
 Los menores de 16 años necesitan una cita para obtener un documento de viaje de emergencia británico. Consulta el [formulario de consentimiento de GOV.UK](https://www.gov.uk/government/publications/letter-of-consent-form-for-child-applying-for-an-emergency-travel-document) si alguna persona con responsabilidad parental no podrá asistir a la entrevista o si el menor viajará sin ninguna persona que tenga esa responsabilidad.
 
-Si guardaste una copia de tu pasaporte en Travel Document Vault antes de salir, puedes abrirla sin conexión para consultar el número o la fecha de caducidad si te los piden. Revisa las indicaciones de la autoridad emisora para saber qué justificantes y documentos de viaje originales debes presentar.
+Si guardaste una copia de tu pasaporte en [Travel Document Vault](https://traveldocumentvault.com/es/) antes de salir, puedes abrirla sin conexión para consultar el número o la fecha de caducidad si te los piden. Revisa las indicaciones de la autoridad emisora para saber qué justificantes y documentos de viaje originales debes presentar.
 
 ## Pasaporte temporal: un nombre para varios documentos
 
@@ -156,10 +158,10 @@ Los requisitos de GOV.UK se aplican a quienes tienen nacionalidad británica, se
 
 ## Artículos relacionados
 
-[¿Perdiste tu Pasaporte en el Extranjero? Haz Estas 7 Cosas Inmediatamente](https://traveldocumentvault.com/es/blog/lost-passport-abroad/)
+[Preparación de Viaje7 min de lectura · marzo de 2026¿Perdiste tu Pasaporte en el Extranjero? Haz Estas 7 Cosas Inmediatamente](https://traveldocumentvault.com/es/blog/lost-passport-abroad/)
 
-[¿Puedes Viajar con un Pasaporte Dañado?](https://traveldocumentvault.com/es/blog/damaged-passport-travel/)
+[Emergencias de Viaje7 min de lectura · julio de 2026¿Puedes Viajar con un Pasaporte Dañado?](https://traveldocumentvault.com/es/blog/damaged-passport-travel/)
 
-[¿Cuánto tiempo tarda la renovación de pasaporte? (EE.UU., Reino Unido, Australia, Canadá)](https://traveldocumentvault.com/es/blog/how-long-does-passport-renewal-take/)
+[Renovación7 min de lectura · febrero de 2026¿Cuánto tiempo tarda la renovación de pasaporte? (EE.UU., Reino Unido, Australia, Canadá)](https://traveldocumentvault.com/es/blog/how-long-does-passport-renewal-take/)
 
-[¿Pasaporte Caducado? Aquí está Exactamente Qué Hacer (Paso a Paso)](https://traveldocumentvault.com/es/blog/passport-expired-what-to-do/)
+[Renovación9 min de lectura · marzo de 2026¿Pasaporte Caducado? Aquí está Exactamente Qué Hacer (Paso a Paso)](https://traveldocumentvault.com/es/blog/passport-expired-what-to-do/)

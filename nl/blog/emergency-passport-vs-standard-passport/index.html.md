@@ -51,6 +51,8 @@ De [Europese Dienst voor extern optreden](https://www.eeas.europa.eu/eeas/new-eu
 
 Deze tarieven en doorlooptijden stonden bij de autoriteiten vermeld toen we ze op 12 december 2026 controleerden. De tijden voor gewone Britse en Amerikaanse paspoorten gelden voor aanvragen in het land zelf.
 
+[Hoe lang duurt een paspoortverlenging? (VS, VK, Australië, Canada)](https://traveldocumentvault.com/nl/blog/how-long-does-passport-renewal-take/)
+
 | Document | Gebruikelijke doorlooptijd | Kosten | Geldigheid |
 |---|---|---|---|
 | Brits noodreisdocument | Doorgaans 2 werkdagen na indiening en betaling klaar om op te halen of verzonden ([GOV.UK](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport/how-to-apply)) | £125, geen terugbetaling | Meestal één enkele reis of retourreis via maximaal 5 landen |
@@ -95,7 +97,7 @@ Dien de aanvraag in bij de ambassade of het consulaat van de EU-lidstaat die je 
 
 Voor een Brits noodreisdocument heeft een kind jonger dan 16 jaar een afspraak nodig. Bekijk het [toestemmingsformulier op GOV.UK](https://www.gov.uk/government/publications/letter-of-consent-form-for-child-applying-for-an-emergency-travel-document) als iemand met ouderlijk gezag niet bij het gesprek aanwezig zal zijn of als het kind reist zonder iemand met ouderlijk gezag.
 
-Heb je vóór vertrek een kopie van je paspoort opgeslagen in Travel Document Vault, dan kun je die offline openen om het nummer of de vervaldatum op te zoeken als je die voor de aanvraag nodig hebt. Volg de instructies van de uitgevende instantie voor de vereiste bewijsstukken en originele reisdocumenten.
+Heb je vóór vertrek een kopie van je paspoort opgeslagen in [Travel Document Vault](https://traveldocumentvault.com/nl/), dan kun je die offline openen om het nummer of de vervaldatum op te zoeken als je die voor de aanvraag nodig hebt. Volg de instructies van de uitgevende instantie voor de vereiste bewijsstukken en originele reisdocumenten.
 
 ## Een tijdelijk paspoort kan verschillende documenten betekenen
 
@@ -156,10 +158,10 @@ De regels van GOV.UK gelden voor Britse staatsburgers in het buitenland die binn
 
 ## Verwante artikelen
 
-[Paspoort verloren in het buitenland? Doe deze zeven dingen meteen](https://traveldocumentvault.com/nl/blog/lost-passport-abroad/)
+[Reisvoorbereiding7 min leestijd · maart 2026Paspoort verloren in het buitenland? Doe deze zeven dingen meteen](https://traveldocumentvault.com/nl/blog/lost-passport-abroad/)
 
-[Kun je reizen met een beschadigd paspoort?](https://traveldocumentvault.com/nl/blog/damaged-passport-travel/)
+[Reisnoodgevallen7 min leestijd · juli 2026Kun je reizen met een beschadigd paspoort?](https://traveldocumentvault.com/nl/blog/damaged-passport-travel/)
 
-[Hoe lang duurt een paspoortverlenging? (VS, VK, Australië, Canada)](https://traveldocumentvault.com/nl/blog/how-long-does-passport-renewal-take/)
+[Verlenging7 min leestijd · februari 2026Hoe lang duurt een paspoortverlenging? (VS, VK, Australië, Canada)](https://traveldocumentvault.com/nl/blog/how-long-does-passport-renewal-take/)
 
-[Paspoort verlopen? Dit moet je precies doen, stap voor stap](https://traveldocumentvault.com/nl/blog/passport-expired-what-to-do/)
+[Verlenging9 min leestijd · maart 2026Paspoort verlopen? Dit moet je precies doen, stap voor stap](https://traveldocumentvault.com/nl/blog/passport-expired-what-to-do/)

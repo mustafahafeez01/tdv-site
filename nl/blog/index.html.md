@@ -12,15 +12,15 @@ Source: https://traveldocumentvault.com/nl/blog/
 
 ##
 
+[Reizen in noodgevallenNoodpaspoort of gewoon paspoort: welk document brengt je thuis?Vergelijk Britse en EU-noodreisdocumenten, Amerikaanse noodpaspoorten en gewone paspoorten. Bekijk de geldigheid, kosten en wanneer je een aanvraag doet.21 december 20267 min. leestijd](https://traveldocumentvault.com/nl/blog/emergency-passport-vs-standard-passport/)
+
+##
+
 [PaspoortregelsBRP verlopen? Controleer je eVisa voordat je met kerst reistControleer het paspoort dat aan je UKVI-account is gekoppeld en kijk welke status op je eVisa staat. Vraag vóór je vlucht naar het Verenigd Koninkrijk een deelcode voor je reis aan.15 december 20266 min leestijd](https://traveldocumentvault.com/nl/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 
 [PaspoortregelsPaspoortproblemen met kerst: wat kun je vóór je vlucht nog regelen?Vlieg je met kerst? Vergelijk de Britse en Amerikaanse spoedprocedures en controleer vóór het boeken of omboeken of je paspoort geldig is voor Frankrijk.11 december 20265 min leestijd](https://traveldocumentvault.com/nl/blog/christmas-passport-crunch/)
-
-##
-
-[Reizen in noodgevallenNoodpaspoort of gewoon paspoort: welk document brengt je thuis?Vergelijk Britse en EU-noodreisdocumenten, Amerikaanse noodpaspoorten en gewone paspoorten. Bekijk de geldigheid, kosten en wanneer je een aanvraag doet.10 december 20267 min. leestijd](https://traveldocumentvault.com/nl/blog/emergency-passport-vs-standard-passport/)
 
 ##
 

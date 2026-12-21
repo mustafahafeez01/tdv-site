@@ -51,6 +51,8 @@ Laut [Europäischem Auswärtigen Dienst](https://www.eeas.europa.eu/eeas/new-eu-
 
 Diese Gebühren und Bearbeitungszeiten gaben die Behörden bei unserer Prüfung am 12. Dezember 2026 an. Die Angaben für reguläre britische und US-amerikanische Reisepässe gelten für Anträge im jeweiligen Inland.
 
+[Wie lange dauert eine Reisepasserneuerung? (USA, UK, Australien, Kanada)](https://traveldocumentvault.com/de/blog/how-long-does-passport-renewal-take/)
+
 | Dokument | Übliche Bearbeitungszeit | Gebühr | Gültigkeit |
 |---|---|---|---|
 | Britisches Notfallreisedokument | Normalerweise 2 Werktage nach Einreichung und Zahlung abholbereit oder verschickt ([GOV.UK](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport/how-to-apply)) | £125, keine Erstattung | Meist eine Hinreise oder eine Hin- und Rückreise durch bis zu 5 Länder |
@@ -95,7 +97,7 @@ Stellen Sie den Antrag bei der Botschaft oder dem Konsulat des EU-Mitgliedstaats
 
 Für ein britisches Notfallreisedokument braucht ein Kind unter 16 Jahren einen Termin. Prüfen Sie das [Einwilligungsformular auf GOV.UK](https://www.gov.uk/government/publications/letter-of-consent-form-for-child-applying-for-an-emergency-travel-document), wenn eine sorgeberechtigte Person beim Gespräch fehlt oder das Kind ohne eine sorgeberechtigte Begleitperson reist.
 
-Wenn Sie vor der Abreise eine Passkopie in Travel Document Vault gespeichert haben, können Sie sie offline öffnen, um Nummer oder Ablaufdatum für den Antrag nachzusehen. Halten Sie sich bei den erforderlichen Nachweisen und Originalreisedokumenten an die Hinweise der ausstellenden Behörde.
+Wenn Sie vor der Abreise eine Passkopie in [Travel Document Vault](https://traveldocumentvault.com/de/) gespeichert haben, können Sie sie offline öffnen, um Nummer oder Ablaufdatum für den Antrag nachzusehen. Halten Sie sich bei den erforderlichen Nachweisen und Originalreisedokumenten an die Hinweise der ausstellenden Behörde.
 
 ## Vorläufiger Reisepass ist kein einheitliches Dokument
 
@@ -156,10 +158,10 @@ Die Regeln von GOV.UK gelten für britische Staatsangehörige im Ausland, die in
 
 ## Artikel zum Thema
 
-[Pass verloren im Ausland? Tun Sie diese 7 Dinge sofort](https://traveldocumentvault.com/de/blog/lost-passport-abroad/)
+[Reisevorbereitung7 Min. Lesezeit · März 2026Pass verloren im Ausland? Tun Sie diese 7 Dinge sofort](https://traveldocumentvault.com/de/blog/lost-passport-abroad/)
 
-[Kann man mit einem beschädigten Reisepass reisen?](https://traveldocumentvault.com/de/blog/damaged-passport-travel/)
+[Reisenotfälle7 Min. Lesedauer · Juli 2026Kann man mit einem beschädigten Reisepass reisen?](https://traveldocumentvault.com/de/blog/damaged-passport-travel/)
 
-[Wie lange dauert eine Reisepasserneuerung? (USA, UK, Australien, Kanada)](https://traveldocumentvault.com/de/blog/how-long-does-passport-renewal-take/)
+[Verlängerung7 Min. Lesezeit · Februar 2026Wie lange dauert eine Reisepasserneuerung? (USA, UK, Australien, Kanada)](https://traveldocumentvault.com/de/blog/how-long-does-passport-renewal-take/)
 
-[Reisepass abgelaufen? So gehen Sie vor (Schritt für Schritt)](https://traveldocumentvault.com/de/blog/passport-expired-what-to-do/)
+[Verlängerung9 Min. Lesezeit · März 2026Reisepass abgelaufen? So gehen Sie vor (Schritt für Schritt)](https://traveldocumentvault.com/de/blog/passport-expired-what-to-do/)

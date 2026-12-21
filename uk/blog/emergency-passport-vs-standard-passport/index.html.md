@@ -51,6 +51,8 @@ Before you book, check departure, transit and entry rules for your route. Rules 
 
 Збори та строки в таблиці наведено за даними, які ми перевірили 12 грудня 2026 року. Зазначені строки оформлення звичайних паспортів Великої Британії та США стосуються заяв, поданих у відповідній країні.
 
+[Скільки часу займає поновлення паспорта? (США, Велика Британія, Австралія, Канада)](https://traveldocumentvault.com/uk/blog/how-long-does-passport-renewal-take/)
+
 | Документ | Звичайний строк оформлення | Збір | Строк дії або маршрут |
 |---|---|---|---|
 | Екстрений проїзний документ Великої Британії | Зазвичай готовий до отримання або відправлення через 2 робочі дні після подання заяви й оплати ([GOV.UK](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport/how-to-apply)) | 125 фунтів, збір не повертають | Зазвичай одна поїздка в один бік або туди й назад через щонайбільше 5 країн |
@@ -95,7 +97,7 @@ Before you book, check departure, transit and entry rules for your route. Rules 
 
 Для оформлення екстреного проїзного документа Великої Британії дитині до 16 років потрібна співбесіда. Перегляньте [форму згоди на GOV.UK](https://www.gov.uk/government/publications/letter-of-consent-form-for-child-applying-for-an-emergency-travel-document), якщо будь-хто з осіб, які несуть батьківську відповідальність, не буде на співбесіді або дитина їде без супроводу будь-кого з таких осіб.
 
-Якщо перед виїздом ви зберегли копію паспорта в Travel Document Vault, її можна відкрити офлайн і знайти номер або дату закінчення дії, якщо ці дані знадобляться для заяви. Які підтвердження й оригінали проїзних документів потрібні, уточніть в органі видачі.
+Якщо перед виїздом ви зберегли копію паспорта в [Travel Document Vault](https://traveldocumentvault.com/uk/), її можна відкрити офлайн і знайти номер або дату закінчення дії, якщо ці дані знадобляться для заяви. Які підтвердження й оригінали проїзних документів потрібні, уточніть в органі видачі.
 
 ## «Тимчасовим паспортом» називають різні документи
 
@@ -156,10 +158,10 @@ Before you book, check departure, transit and entry rules for your route. Rules 
 
 ## Схожі статті
 
-[Втратили паспорт за кордоном? Зробіть ці сім кроків негайно](https://traveldocumentvault.com/uk/blog/lost-passport-abroad/)
+[Підготовка до подорожі7 хв читання · березень 2026 р.Втратили паспорт за кордоном? Зробіть ці сім кроків негайно](https://traveldocumentvault.com/uk/blog/lost-passport-abroad/)
 
-[Чи можна подорожувати з пошкодженим паспортом?](https://traveldocumentvault.com/uk/blog/damaged-passport-travel/)
+[Надзвичайні ситуації в подорожі7 хв читання · липень 2026 р.Чи можна подорожувати з пошкодженим паспортом?](https://traveldocumentvault.com/uk/blog/damaged-passport-travel/)
 
-[Скільки часу займає поновлення паспорта? (США, Велика Британія, Австралія, Канада)](https://traveldocumentvault.com/uk/blog/how-long-does-passport-renewal-take/)
+[Поновлення7 хв читання · лютий 2026 р.Скільки часу займає поновлення паспорта? (США, Велика Британія, Австралія, Канада)](https://traveldocumentvault.com/uk/blog/how-long-does-passport-renewal-take/)
 
-[Паспорт прострочено? Що робити — покроково](https://traveldocumentvault.com/uk/blog/passport-expired-what-to-do/)
+[Поновлення9 хв читання · березень 2026 р.Паспорт прострочено? Що робити — покроково](https://traveldocumentvault.com/uk/blog/passport-expired-what-to-do/)

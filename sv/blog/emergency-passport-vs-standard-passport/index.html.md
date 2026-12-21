@@ -51,6 +51,8 @@ USA kan utfärda ett nödpass med begränsad giltighet. Enligt [USA:s utrikesdep
 
 Det här är de avgifter och handläggningstider som myndigheterna angav när vi kontrollerade dem den 12 december 2026. Tiderna för vanliga brittiska och amerikanska pass gäller när du ansöker i respektive land.
 
+[Hur lång tid tar en passförnyelse? (USA, Storbritannien, Australien, Kanada)](https://traveldocumentvault.com/sv/blog/how-long-does-passport-renewal-take/)
+
 | Dokument | Normal handläggningstid | Avgift | Giltighet |
 |---|---|---|---|
 | Brittisk nödresehandling | Normalt klar att hämta eller skickad 2 arbetsdagar efter att du har lämnat in och betalat ansökan ([GOV.UK](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport/how-to-apply)) | 125 brittiska pund, utan återbetalning | Normalt en enkelresa eller en tur- och returresa genom högst 5 länder |
@@ -95,7 +97,7 @@ Ansök på ambassaden eller konsulatet för det EU-land som hjälper dig. Ta med
 
 Barn under 16 år behöver ett möte för att få en brittisk nödresehandling. Läs [samtyckesformuläret på GOV.UK](https://www.gov.uk/government/publications/letter-of-consent-form-for-child-applying-for-an-emergency-travel-document) om någon som har vårdnadsansvar inte kommer till intervjun eller om barnet reser utan någon som har vårdnadsansvar.
 
-Om du sparade en passkopia i Travel Document Vault före resan kan du öppna den offline och se passnumret eller utgångsdatumet om det efterfrågas i ansökan. Följ utfärdarens anvisningar om vilka underlag och resehandlingar i original du behöver.
+Om du sparade en passkopia i [Travel Document Vault](https://traveldocumentvault.com/sv/) före resan kan du öppna den offline och se passnumret eller utgångsdatumet om det efterfrågas i ansökan. Följ utfärdarens anvisningar om vilka underlag och resehandlingar i original du behöver.
 
 ## Tillfälliga pass kan se olika ut
 
@@ -156,10 +158,10 @@ Reglerna på GOV.UK gäller brittiska medborgare utomlands som behöver resa ino
 
 ## Relaterade artiklar
 
-[Tappade du passet utomlands? Gör de här sju sakerna direkt](https://traveldocumentvault.com/sv/blog/lost-passport-abroad/)
+[Reseforbereder7 min läsning · mars 2026Tappade du passet utomlands? Gör de här sju sakerna direkt](https://traveldocumentvault.com/sv/blog/lost-passport-abroad/)
 
-[Kan du resa med ett skadat pass?](https://traveldocumentvault.com/sv/blog/damaged-passport-travel/)
+[Nödsituationer på resa7 min läsning · juli 2026Kan du resa med ett skadat pass?](https://traveldocumentvault.com/sv/blog/damaged-passport-travel/)
 
-[Hur lång tid tar en passförnyelse? (USA, Storbritannien, Australien, Kanada)](https://traveldocumentvault.com/sv/blog/how-long-does-passport-renewal-take/)
+[Förnyelse7 min läsning · februari 2026Hur lång tid tar en passförnyelse? (USA, Storbritannien, Australien, Kanada)](https://traveldocumentvault.com/sv/blog/how-long-does-passport-renewal-take/)
 
-[Har passet gått ut? Så gör du, steg för steg](https://traveldocumentvault.com/sv/blog/passport-expired-what-to-do/)
+[Förnyelse9 min läsning · mars 2026Har passet gått ut? Så gör du, steg för steg](https://traveldocumentvault.com/sv/blog/passport-expired-what-to-do/)

@@ -12,15 +12,15 @@ Source: https://traveldocumentvault.com/es/blog/
 
 ##
 
+[Viajes de emergenciaPasaporte de emergencia o pasaporte ordinario: ¿cuál te permite volver a casa?Compara el documento británico, el salvoconducto de la UE, el pasaporte de emergencia estadounidense y los pasaportes ordinarios. Consulta vigencia, tasas y plazos.21 de diciembre de 20267 min de lectura](https://traveldocumentvault.com/es/blog/emergency-passport-vs-standard-passport/)
+
+##
+
 [Normas de pasaporte¿BRP caducado? Revisa tu eVisa antes de viajar en NavidadComprueba el pasaporte vinculado a tu cuenta de UKVI y confirma tu situación en la eVisa. Obtén un código de viaje antes de volar al Reino Unido.15 de diciembre de 20266 min de lectura](https://traveldocumentvault.com/es/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 
 [Normas de pasaporteProblemas con el pasaporte en Navidad: qué puedes resolver antes de volar¿Vuelas en Navidad? Compara los trámites urgentes del Reino Unido y EE. UU. y comprueba la validez de tu pasaporte para Francia.11 de diciembre de 20265 min de lectura](https://traveldocumentvault.com/es/blog/christmas-passport-crunch/)
-
-##
-
-[Viajes de emergenciaPasaporte de emergencia o pasaporte ordinario: ¿cuál te permite volver a casa?Compara el documento británico, el salvoconducto de la UE, el pasaporte de emergencia estadounidense y los pasaportes ordinarios. Consulta vigencia, tasas y plazos.10 de diciembre de 20267 min de lectura](https://traveldocumentvault.com/es/blog/emergency-passport-vs-standard-passport/)
 
 ##
 

@@ -51,6 +51,8 @@ Before you book, check departure, transit and entry rules for your route. Rules 
 
 Эти сборы и сроки были указаны ведомствами на момент нашей проверки 12 декабря 2026 года. Сроки для обычных британских и американских паспортов относятся к заявлениям, поданным внутри соответствующей страны.
 
+[Сколько времени занимает продление паспорта? (США, Великобритания, Австралия, Канада)](https://traveldocumentvault.com/ru/blog/how-long-does-passport-renewal-take/)
+
 | Документ | Обычный срок | Сбор | Срок действия |
 |---|---|---|---|
 | Британский экстренный проездной документ | Обычно готов к выдаче или отправляется через 2 рабочих дня после подачи и оплаты заявления ([GOV.UK](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport/how-to-apply)) | 125 фунтов стерлингов, без возврата | Обычно одна поездка в одну сторону или туда и обратно через не более чем 5 стран |
@@ -95,7 +97,7 @@ Before you book, check departure, transit and entry rules for your route. Rules 
 
 Для получения британского экстренного проездного документа ребёнку младше 16 лет нужна встреча. Посмотрите [форму согласия на GOV.UK](https://www.gov.uk/government/publications/letter-of-consent-form-for-child-applying-for-an-emergency-travel-document), если кто-либо из лиц с родительскими правами и обязанностями пропустит собеседование или ребёнок поедет без сопровождающего с такими правами и обязанностями.
 
-Если перед отъездом вы сохранили копию паспорта в Travel Document Vault, вы можете открыть её без интернета, чтобы посмотреть номер или срок действия, если они понадобятся для заявления. Какие подтверждения и оригиналы проездных документов потребуются, уточните по инструкциям ведомства, которое их выдаёт.
+Если перед отъездом вы сохранили копию паспорта в [Travel Document Vault](https://traveldocumentvault.com/ru/), вы можете открыть её без интернета, чтобы посмотреть номер или срок действия, если они понадобятся для заявления. Какие подтверждения и оригиналы проездных документов потребуются, уточните по инструкциям ведомства, которое их выдаёт.
 
 ## Временный паспорт — общее название для разных документов
 
@@ -156,10 +158,10 @@ Before you book, check departure, transit and entry rules for your route. Rules 
 
 ## Статьи по теме
 
-[Потеряли паспорт за границей? Сделайте эти семь шагов немедленно](https://traveldocumentvault.com/ru/blog/lost-passport-abroad/)
+[Подготовка к путешествию7 мин чтения · март 2026 г.Потеряли паспорт за границей? Сделайте эти семь шагов немедленно](https://traveldocumentvault.com/ru/blog/lost-passport-abroad/)
 
-[Можно ли путешествовать с повреждённым паспортом?](https://traveldocumentvault.com/ru/blog/damaged-passport-travel/)
+[Экстренные ситуации в поездке7 мин чтения · июль 2026 г.Можно ли путешествовать с повреждённым паспортом?](https://traveldocumentvault.com/ru/blog/damaged-passport-travel/)
 
-[Сколько времени занимает продление паспорта? (США, Великобритания, Австралия, Канада)](https://traveldocumentvault.com/ru/blog/how-long-does-passport-renewal-take/)
+[Продление7 мин чтения · февраль 2026 г.Сколько времени занимает продление паспорта? (США, Великобритания, Австралия, Канада)](https://traveldocumentvault.com/ru/blog/how-long-does-passport-renewal-take/)
 
-[Паспорт просрочен? Что делать — пошаговая инструкция](https://traveldocumentvault.com/ru/blog/passport-expired-what-to-do/)
+[Продление9 мин чтения · март 2026 г.Паспорт просрочен? Что делать — пошаговая инструкция](https://traveldocumentvault.com/ru/blog/passport-expired-what-to-do/)

@@ -51,6 +51,8 @@ O [Serviço Europeu para a Ação Externa](https://www.eeas.europa.eu/eeas/new-e
 
 Estas eram as taxas e os prazos divulgados pelas autoridades em 12 de dezembro de 2026, quando fizemos a consulta. Os prazos abaixo para passaportes normais britânicos e americanos aplicam-se a pedidos feitos no respetivo país.
 
+[Quanto Tempo Demora a Renovação de Passaporte? (EUA, UK, Austrália, Canadá)](https://traveldocumentvault.com/pt/blog/how-long-does-passport-renewal-take/)
+
 | Documento | Prazo habitual | Taxa | Validade |
 |---|---|---|---|
 | Documento de viagem de emergência britânico | Normalmente fica disponível para levantamento ou é enviado 2 dias úteis após a apresentação e o pagamento do pedido ([GOV.UK](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport/how-to-apply)) | £125, sem reembolso | Em geral, uma viagem de ida ou de ida e volta, passando por até 5 países |
@@ -95,7 +97,7 @@ Faça o pedido na embaixada ou no consulado do Estado-membro da UE que presta a 
 
 Os menores de 16 anos precisam de marcar uma entrevista para obter um documento de viagem de emergência britânico. Consulte o [formulário de consentimento do GOV.UK](https://www.gov.uk/government/publications/letter-of-consent-form-for-child-applying-for-an-emergency-travel-document) se alguém com responsabilidade parental não puder participar na entrevista ou se a criança viajar sem qualquer pessoa com essa responsabilidade.
 
-Se guardou uma cópia do passaporte no Travel Document Vault antes de sair, abra a aplicação sem ligação à Internet para consultar o número ou a data de validade se o pedido exigir esses dados. Verifique as orientações da autoridade emissora sobre os comprovativos e documentos de viagem originais necessários.
+Se guardou uma cópia do passaporte no [Travel Document Vault](https://traveldocumentvault.com/pt/) antes de sair, abra a aplicação sem ligação à Internet para consultar o número ou a data de validade se o pedido exigir esses dados. Verifique as orientações da autoridade emissora sobre os comprovativos e documentos de viagem originais necessários.
 
 ## Passaporte temporário: um nome para vários documentos
 
@@ -156,10 +158,10 @@ As regras do GOV.UK aplicam-se a cidadãos britânicos no estrangeiro que precis
 
 ## Artigos relacionados
 
-[Perdeu o Seu Passaporte no Estrangeiro? Faça Estas 7 Coisas Imediatamente](https://traveldocumentvault.com/pt/blog/lost-passport-abroad/)
+[Preparação de Viagem7 min de leitura · março de 2026Perdeu o Seu Passaporte no Estrangeiro? Faça Estas 7 Coisas Imediatamente](https://traveldocumentvault.com/pt/blog/lost-passport-abroad/)
 
-[Pode Viajar com um Passaporte Danificado?](https://traveldocumentvault.com/pt/blog/damaged-passport-travel/)
+[Emergências de Viagem7 min de leitura · julho de 2026Pode Viajar com um Passaporte Danificado?](https://traveldocumentvault.com/pt/blog/damaged-passport-travel/)
 
-[Quanto Tempo Demora a Renovação de Passaporte? (EUA, UK, Austrália, Canadá)](https://traveldocumentvault.com/pt/blog/how-long-does-passport-renewal-take/)
+[Renovação7 min de leitura · fevereiro de 2026Quanto Tempo Demora a Renovação de Passaporte? (EUA, UK, Austrália, Canadá)](https://traveldocumentvault.com/pt/blog/how-long-does-passport-renewal-take/)
 
-[Passaporte Expirado? Eis Exatamente O Que Fazer (Passo a Passo)](https://traveldocumentvault.com/pt/blog/passport-expired-what-to-do/)
+[Renovação9 min de leitura · março de 2026Passaporte Expirado? Eis Exatamente O Que Fazer (Passo a Passo)](https://traveldocumentvault.com/pt/blog/passport-expired-what-to-do/)

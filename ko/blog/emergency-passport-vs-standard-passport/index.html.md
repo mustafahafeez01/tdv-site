@@ -51,6 +51,8 @@ Before you book, check departure, transit and entry rules for your route. Rules 
 
 비용과 소요 시간은 2026년 12월 12일 각 당국의 안내에서 확인했습니다. 아래에 적힌 영국과 미국의 일반여권 소요 시간은 각각 국내에서 신청하는 경우에 해당합니다.
 
+[패스포트 갱신에 걸리는 시간은 얼마나 될까요? (미국, 영국, 호주, 캐나다)](https://traveldocumentvault.com/ko/blog/how-long-does-passport-renewal-take/)
+
 | 서류 | 일반적인 소요 시간 | 비용 | 유효기간 및 사용 범위 |
 |---|---|---|---|
 | 영국 긴급여행증명서 | 일반적으로 신청서 제출과 결제를 마친 뒤 영업일 기준 2일 후에 수령 가능하거나 발송됨([GOV.UK](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport/how-to-apply)) | 125파운드, 환불 불가 | 보통 최대 5개국을 거치는 편도 또는 왕복 여정 1회 |
@@ -95,7 +97,7 @@ EU 증명서는 여정을 마치는 데 필요한 기간에 2일을 더해 발�
 
 16세 미만의 아동이 영국 긴급여행증명서를 신청하려면 면담이 필요합니다. 부모로서의 법적 책임을 지는 사람 중 누군가가 면담에 참석하지 못하거나, 그러한 보호자 없이 아동이 여행하는 경우 [GOV.UK 동의서](https://www.gov.uk/government/publications/letter-of-consent-form-for-child-applying-for-an-emergency-travel-document)를 확인하세요.
 
-출발 전 Travel Document Vault에 여권 사본을 저장했다면, 신청 과정에서 여권 번호나 만료일이 필요할 때 오프라인으로 열어 확인할 수 있습니다. 필요한 증빙과 여행 서류의 원본은 발급 기관 안내를 확인하세요.
+출발 전 [Travel Document Vault](https://traveldocumentvault.com/ko/)에 여권 사본을 저장했다면, 신청 과정에서 여권 번호나 만료일이 필요할 때 오프라인으로 열어 확인할 수 있습니다. 필요한 증빙과 여행 서류의 원본은 발급 기관 안내를 확인하세요.
 
 ## ‘임시여권’이라는 이름이 가리키는 여러 서류
 
@@ -156,10 +158,10 @@ GOV.UK의 요건은 해외에 있는 영국 국민으로서 6주 이내에 이�
 
 ## 관련 글
 
-[해외에서 여권을 잃어버렸을 때 즉시 해야 할 7가지](https://traveldocumentvault.com/ko/blog/lost-passport-abroad/)
+[여행 준비7분 읽기 · 2026년 3월해외에서 여권을 잃어버렸을 때 즉시 해야 할 7가지](https://traveldocumentvault.com/ko/blog/lost-passport-abroad/)
 
-[손상된 여권으로 여행할 수 있을까요?](https://traveldocumentvault.com/ko/blog/damaged-passport-travel/)
+[여행 비상 상황7분 읽기 · 2026년 7월손상된 여권으로 여행할 수 있을까요?](https://traveldocumentvault.com/ko/blog/damaged-passport-travel/)
 
-[패스포트 갱신에 걸리는 시간은 얼마나 될까요? (미국, 영국, 호주, 캐나다)](https://traveldocumentvault.com/ko/blog/how-long-does-passport-renewal-take/)
+[갱신7분 읽기 · 2026년 2월패스포트 갱신에 걸리는 시간은 얼마나 될까요? (미국, 영국, 호주, 캐나다)](https://traveldocumentvault.com/ko/blog/how-long-does-passport-renewal-take/)
 
-[여권이 만료되었나요? 정확히 어떻게 해야 하는지 단계별로 알아보기](https://traveldocumentvault.com/ko/blog/passport-expired-what-to-do/)
+[갱신9분 읽기 · 2026년 3월여권이 만료되었나요? 정확히 어떻게 해야 하는지 단계별로 알아보기](https://traveldocumentvault.com/ko/blog/passport-expired-what-to-do/)

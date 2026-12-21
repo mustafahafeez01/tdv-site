@@ -51,6 +51,8 @@ Amerika Serikat dapat menerbitkan paspor darurat dengan masa berlaku terbatas. [
 
 Berikut biaya dan waktu yang dicantumkan oleh otoritas terkait saat kami memeriksanya pada 12 Desember 2026. Waktu untuk paspor biasa Inggris Raya dan AS dalam tabel berlaku untuk permohonan yang diajukan di masing-masing negara.
 
+[Berapa Lama Perpanjangan Paspor? (AS, Inggris, Australia, Kanada)](https://traveldocumentvault.com/id/blog/how-long-does-passport-renewal-take/)
+
 | Dokumen | Waktu yang lazim | Biaya | Masa berlaku |
 |---|---|---|---|
 | Dokumen perjalanan darurat Inggris Raya | Biasanya siap diambil atau dikirim 2 hari kerja setelah permohonan diajukan dan dibayar ([GOV.UK](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport/how-to-apply)) | £125, tidak dapat dikembalikan | Biasanya satu perjalanan sekali jalan atau pulang-pergi, melalui maksimal 5 negara |
@@ -95,7 +97,7 @@ Ajukan permohonan ke kedutaan atau konsulat negara anggota Uni Eropa yang member
 
 Anak di bawah 16 tahun perlu mengikuti janji temu untuk mendapat dokumen perjalanan darurat Inggris Raya. Periksa [formulir persetujuan GOV.UK](https://www.gov.uk/government/publications/letter-of-consent-form-for-child-applying-for-an-emergency-travel-document) jika ada orang yang memiliki tanggung jawab hukum sebagai orang tua dan tidak bisa hadir saat wawancara, atau jika anak akan bepergian tanpa didampingi siapa pun yang memiliki tanggung jawab tersebut.
 
-Jika sudah menyimpan salinan paspor di Travel Document Vault sebelum berangkat, buka salinannya secara luring untuk melihat nomor atau tanggal kedaluwarsa jika diminta dalam permohonan. Ikuti petunjuk pihak penerbit mengenai bukti dan dokumen perjalanan asli yang diperlukan.
+Jika sudah menyimpan salinan paspor di [Travel Document Vault](https://traveldocumentvault.com/id/) sebelum berangkat, buka salinannya secara luring untuk melihat nomor atau tanggal kedaluwarsa jika diminta dalam permohonan. Ikuti petunjuk pihak penerbit mengenai bukti dan dokumen perjalanan asli yang diperlukan.
 
 ## Paspor sementara: satu istilah untuk beberapa dokumen
 
@@ -156,10 +158,10 @@ Aturan GOV.UK berlaku bagi warga negara Inggris Raya yang berada di luar negeri,
 
 ## Artikel terkait
 
-[Paspor Hilang di Luar Negeri? Lakukan Tujuh Hal Ini Segera](https://traveldocumentvault.com/id/blog/lost-passport-abroad/)
+[Persiapan Perjalanan7 mnt baca · Maret 2026Paspor Hilang di Luar Negeri? Lakukan Tujuh Hal Ini Segera](https://traveldocumentvault.com/id/blog/lost-passport-abroad/)
 
-[Bisakah Anda Bepergian dengan Paspor yang Rusak?](https://traveldocumentvault.com/id/blog/damaged-passport-travel/)
+[Darurat Perjalanan7 menit baca · Juli 2026Bisakah Anda Bepergian dengan Paspor yang Rusak?](https://traveldocumentvault.com/id/blog/damaged-passport-travel/)
 
-[Berapa Lama Perpanjangan Paspor? (AS, Inggris, Australia, Kanada)](https://traveldocumentvault.com/id/blog/how-long-does-passport-renewal-take/)
+[Pembaruan7 mnt baca · Februari 2026Berapa Lama Perpanjangan Paspor? (AS, Inggris, Australia, Kanada)](https://traveldocumentvault.com/id/blog/how-long-does-passport-renewal-take/)
 
-[Paspor Kedaluwarsa? Ini yang Harus Anda Lakukan, Langkah demi Langkah](https://traveldocumentvault.com/id/blog/passport-expired-what-to-do/)
+[Pembaruan9 mnt baca · Maret 2026Paspor Kedaluwarsa? Ini yang Harus Anda Lakukan, Langkah demi Langkah](https://traveldocumentvault.com/id/blog/passport-expired-what-to-do/)

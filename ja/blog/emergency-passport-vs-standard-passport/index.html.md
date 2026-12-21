@@ -51,6 +51,8 @@ Before you book, check departure, transit and entry rules for your route. Rules 
 
 費用と所要日数は2026年12月12日に当局の案内で確認したものです。以下の英国と米国の通常のパスポートの所要日数は、それぞれの国内で申請する場合です。
 
+[パスポート更新にかかる期間は。(米国、英国、オーストラリア、カナダ)](https://traveldocumentvault.com/ja/blog/how-long-does-passport-renewal-take/)
+
 | 書類 | 通常の所要日数 | 費用 | 有効期間・範囲 |
 |---|---|---|---|
 | 英国の緊急渡航文書 | 通常、申請を提出して支払いを済ませてから2営業日で受け取り可能、または発送（[GOV.UK](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport/how-to-apply)） | 125ポンド、返金なし | 通常は最大5か国を通る片道または往復1回 |
@@ -95,7 +97,7 @@ EUの文書は、旅程を終えるのに必要な期間に2日を加えた日�
 
 16歳未満の子どもが英国の緊急渡航文書を申請する場合は、面談が必要です。親権などの法的責任を持つ人のうち誰かが面談に参加しない場合、またはそのような人が誰も子どもの渡航に同行しない場合は、[GOV.UKの同意書](https://www.gov.uk/government/publications/letter-of-consent-form-for-child-applying-for-an-emergency-travel-document)を確認してください。
 
-出発前にパスポートのコピーを Travel Document Vault に保存していれば、申請時に番号や有効期限が必要になった場合にオフラインで確認できます。必要な証明書類や渡航文書の原本については、発行当局の案内に従ってください。
+出発前にパスポートのコピーを [Travel Document Vault](https://traveldocumentvault.com/ja/) に保存していれば、申請時に番号や有効期限が必要になった場合にオフラインで確認できます。必要な証明書類や渡航文書の原本については、発行当局の案内に従ってください。
 
 ## 「臨時パスポート」が指す書類はさまざま
 
@@ -156,10 +158,10 @@ GOV.UKによると、英国籍で海外におり、6週間以内に渡航する�
 
 ## 関連記事
 
-[海外でパスポートを紛失してしまった場合は、これらの7つの対応を直ちに実施してください](https://traveldocumentvault.com/ja/blog/lost-passport-abroad/)
+[旅行準備7 分読み · 2026年3月海外でパスポートを紛失してしまった場合は、これらの7つの対応を直ちに実施してください](https://traveldocumentvault.com/ja/blog/lost-passport-abroad/)
 
-[破損したパスポートで搭乗できる？ルールと対処法](https://traveldocumentvault.com/ja/blog/damaged-passport-travel/)
+[緊急旅行読了時間 7分 · 2026年7月破損したパスポートで搭乗できる？ルールと対処法](https://traveldocumentvault.com/ja/blog/damaged-passport-travel/)
 
-[パスポート更新にかかる期間は。(米国、英国、オーストラリア、カナダ)](https://traveldocumentvault.com/ja/blog/how-long-does-passport-renewal-take/)
+[更新7 分読み · 2026年2月パスポート更新にかかる期間は。(米国、英国、オーストラリア、カナダ)](https://traveldocumentvault.com/ja/blog/how-long-does-passport-renewal-take/)
 
-[パスポートが失効している場合: 具体的な対処方法（ステップバイステップ）](https://traveldocumentvault.com/ja/blog/passport-expired-what-to-do/)
+[更新9 分読み · 2026年3月パスポートが失効している場合: 具体的な対処方法（ステップバイステップ）](https://traveldocumentvault.com/ja/blog/passport-expired-what-to-do/)

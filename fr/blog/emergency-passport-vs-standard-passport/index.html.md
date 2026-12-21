@@ -51,6 +51,8 @@ Le [Service européen pour l’action extérieure](https://www.eeas.europa.eu/ee
 
 Voici les tarifs et délais indiqués par les autorités lors de notre vérification du 12 décembre 2026. Les délais ci-dessous pour les passeports ordinaires britanniques et américains concernent les demandes déposées dans le pays de délivrance.
 
+[Combien de temps prend le renouvellement de passeport ? (États-Unis, Royaume-Uni, Australie, Canada)](https://traveldocumentvault.com/fr/blog/how-long-does-passport-renewal-take/)
+
 | Document | Délai habituel | Tarif | Validité |
 |---|---|---|---|
 | Titre de voyage d’urgence britannique | Généralement prêt à être retiré ou envoyé 2 jours ouvrés après le dépôt et le paiement de la demande ([GOV.UK](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport/how-to-apply)) | 125 £, non remboursables | Généralement un seul aller simple ou aller-retour, dans 5 pays au maximum |
@@ -95,7 +97,7 @@ Déposez votre demande auprès de l’ambassade ou du consulat de l’État memb
 
 Un enfant de moins de 16 ans doit avoir un rendez-vous pour obtenir un titre de voyage d’urgence britannique. Consultez le [formulaire de consentement de GOV.UK](https://www.gov.uk/government/publications/letter-of-consent-form-for-child-applying-for-an-emergency-travel-document) si une personne exerçant l’autorité parentale ne pourra pas assister à l’entretien ou si l’enfant voyage sans aucune personne qui exerce cette autorité.
 
-Si vous avez enregistré une copie de votre passeport dans Travel Document Vault avant votre départ, ouvrez-la hors ligne pour retrouver le numéro ou la date d’expiration si on vous les demande. Consultez les consignes de l’autorité compétente pour savoir quels justificatifs et documents de voyage originaux apporter.
+Si vous avez enregistré une copie de votre passeport dans [Travel Document Vault](https://traveldocumentvault.com/fr/) avant votre départ, ouvrez-la hors ligne pour retrouver le numéro ou la date d’expiration si on vous les demande. Consultez les consignes de l’autorité compétente pour savoir quels justificatifs et documents de voyage originaux apporter.
 
 ## Passeport temporaire : un nom pour plusieurs documents
 
@@ -156,10 +158,10 @@ Les règles de GOV.UK s’appliquent aux ressortissants britanniques à l’étr
 
 ## Articles connexes
 
-[Vous avez perdu votre passeport à l'étranger. Voici 7 étapes immédiates](https://traveldocumentvault.com/fr/blog/lost-passport-abroad/)
+[Préparation de voyage7 min de lecture · mars 2026Vous avez perdu votre passeport à l'étranger. Voici 7 étapes immédiates](https://traveldocumentvault.com/fr/blog/lost-passport-abroad/)
 
-[Peut-on voyager avec un passeport endommagé ?](https://traveldocumentvault.com/fr/blog/damaged-passport-travel/)
+[Urgences de voyage7 min de lecture · juillet 2026Peut-on voyager avec un passeport endommagé ?](https://traveldocumentvault.com/fr/blog/damaged-passport-travel/)
 
-[Combien de temps prend le renouvellement de passeport ? (États-Unis, Royaume-Uni, Australie, Canada)](https://traveldocumentvault.com/fr/blog/how-long-does-passport-renewal-take/)
+[Renouvellement7 min de lecture · février 2026Combien de temps prend le renouvellement de passeport ? (États-Unis, Royaume-Uni, Australie, Canada)](https://traveldocumentvault.com/fr/blog/how-long-does-passport-renewal-take/)
 
-[Passeport Expiré ? Voici Exactement Quoi Faire (Étape par Étape)](https://traveldocumentvault.com/fr/blog/passport-expired-what-to-do/)
+[Renouvellement9 min de lecture · mars 2026Passeport Expiré ? Voici Exactement Quoi Faire (Étape par Étape)](https://traveldocumentvault.com/fr/blog/passport-expired-what-to-do/)

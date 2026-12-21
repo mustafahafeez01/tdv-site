@@ -51,6 +51,8 @@ Before you book, check departure, transit and entry rules for your route. Rules 
 
 以下费用和时间来自我们于2026年12月12日查阅的官方指引。表中英国和美国普通护照的办理时间仅适用于各自国内申请。
 
+[护照更新需要多长时间？（美国、英国、澳大利亚、加拿大）](https://traveldocumentvault.com/zh-Hans/blog/how-long-does-passport-renewal-take/)
+
 | 证件 | 通常办理时间 | 费用 | 有效期或适用范围 |
 |---|---|---|---|
 | 英国紧急旅行证件 | 通常在提交申请并缴费后2个工作日可领取或寄出（[GOV.UK](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport/how-to-apply)） | 125英镑，不予退款 | 通常限一次单程或往返旅行，最多途经5个国家 |
@@ -95,7 +97,7 @@ Before you book, check departure, transit and entry rules for your route. Rules 
 
 未满16岁儿童申请英国紧急旅行证件需要参加面谈。如果任何负有父母责任的人不参加面谈，或孩子出行时没有任何负有父母责任的人陪同，请查看[GOV.UK 同意书](https://www.gov.uk/government/publications/letter-of-consent-form-for-child-applying-for-an-emergency-travel-document)。
 
-如果出发前已在 Travel Document Vault 中保存护照副本，申请时需要护照号码或有效期的话，可以离线打开查看。请按签发机构的指引准备所需证明和旅行证件原件。
+如果出发前已在 [Travel Document Vault](https://traveldocumentvault.com/zh-Hans/) 中保存护照副本，申请时需要护照号码或有效期的话，可以离线打开查看。请按签发机构的指引准备所需证明和旅行证件原件。
 
 ## “临时护照”可能指不同证件
 
@@ -156,10 +158,10 @@ GOV.UK 的有关规定适用于身在境外、需要在6周内出行且来不及
 
 ## 相关文章
 
-[护照在国外丢失？立即采取这7个步骤](https://traveldocumentvault.com/zh-Hans/blog/lost-passport-abroad/)
+[旅行准备7 分钟读完 · 2026年3月护照在国外丢失？立即采取这7个步骤](https://traveldocumentvault.com/zh-Hans/blog/lost-passport-abroad/)
 
-[护照损坏还能出行吗？](https://traveldocumentvault.com/zh-Hans/blog/damaged-passport-travel/)
+[旅行紧急情况7 分钟阅读 · 2026年7月护照损坏还能出行吗？](https://traveldocumentvault.com/zh-Hans/blog/damaged-passport-travel/)
 
-[护照更新需要多长时间？（美国、英国、澳大利亚、加拿大）](https://traveldocumentvault.com/zh-Hans/blog/how-long-does-passport-renewal-take/)
+[更新7 分钟读完 · 2026年2月护照更新需要多长时间？（美国、英国、澳大利亚、加拿大）](https://traveldocumentvault.com/zh-Hans/blog/how-long-does-passport-renewal-take/)
 
-[护照过期了？这是你要做的（分步指南）](https://traveldocumentvault.com/zh-Hans/blog/passport-expired-what-to-do/)
+[更新9 分钟读完 · 2026年3月护照过期了？这是你要做的（分步指南）](https://traveldocumentvault.com/zh-Hans/blog/passport-expired-what-to-do/)

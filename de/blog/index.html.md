@@ -12,15 +12,15 @@ Source: https://traveldocumentvault.com/de/blog/
 
 ##
 
+[Reisen im NotfallNotreisepass oder regulärer Reisepass: Mit welchem Dokument kommen Sie nach Hause?Britische Notfallreisedokumente, EU-Rückkehrausweis und US-Notreisepass im Vergleich zum regulären Reisepass: Gültigkeit, Gebühren und Antragstellung.21. Dezember 20267 Min. Lesezeit](https://traveldocumentvault.com/de/blog/emergency-passport-vs-standard-passport/)
+
+##
+
 [Reisepass-RegelnBRP abgelaufen? Prüfen Sie vor Ihrer Weihnachtsreise Ihr eVisaPrüfen Sie vor Ihrem Flug ins Vereinigte Königreich den Reisepass im UKVI-Konto und den Status Ihres eVisa. Holen Sie sich einen Freigabecode für die Reise.15. Dezember 20266 Min. Lesezeit](https://traveldocumentvault.com/de/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 
 [Reisepass-RegelnPassprobleme vor Weihnachten: Was vor dem Abflug noch möglich istWeihnachtsreise geplant? Prüfen Sie Eilverfahren für britische und US-Pässe und die Passgültigkeit für Frankreich, bevor Sie den Flug buchen.11. Dezember 20265 Min. Lesezeit](https://traveldocumentvault.com/de/blog/christmas-passport-crunch/)
-
-##
-
-[Reisen im NotfallNotreisepass oder regulärer Reisepass: Mit welchem Dokument kommen Sie nach Hause?Britische Notfallreisedokumente, EU-Rückkehrausweis und US-Notreisepass im Vergleich zum regulären Reisepass: Gültigkeit, Gebühren und Antragstellung.10. Dezember 20267 Min. Lesezeit](https://traveldocumentvault.com/de/blog/emergency-passport-vs-standard-passport/)
 
 ##
 

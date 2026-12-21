@@ -12,15 +12,15 @@ Source: https://traveldocumentvault.com/ko/blog/
 
 ##
 
+[긴급 여행긴급여권과 일반여권, 귀국하려면 어느 쪽이 필요할까요?영국과 EU의 긴급여행증명서, 미국 긴급여권, 일반여권을 비교합니다. 유효기간과 비용, 신청 시기를 확인하세요.2026년 12월 21일읽는 데 7분](https://traveldocumentvault.com/ko/blog/emergency-passport-vs-standard-passport/)
+
+##
+
 [여권 규정BRP가 만료됐나요? 크리스마스 여행 전에 eVisa를 확인하세요영국행 비행기를 타기 전에 UKVI 계정에 연결된 여권과 eVisa의 체류 자격을 확인하고 여행용 share code를 받아 두세요.2026년 12월 15일읽는 데 6분](https://traveldocumentvault.com/ko/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 
 [여권 규정크리스마스 전 여권에 문제가 생겼다면: 출발 전에 할 수 있는 일크리스마스에 비행기를 타나요? 항공권을 예약하거나 변경하기 전에 영국과 미국의 긴급 여권 절차와 프랑스 여행 시 여권 유효기간을 확인하세요.2026년 12월 11일5분 읽기](https://traveldocumentvault.com/ko/blog/christmas-passport-crunch/)
-
-##
-
-[긴급 여행긴급여권과 일반여권, 귀국하려면 어느 쪽이 필요할까요?영국과 EU의 긴급여행증명서, 미국 긴급여권, 일반여권을 비교합니다. 유효기간과 비용, 신청 시기를 확인하세요.2026년 12월 10일읽는 데 7분](https://traveldocumentvault.com/ko/blog/emergency-passport-vs-standard-passport/)
 
 ##
 

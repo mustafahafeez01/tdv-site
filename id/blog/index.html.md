@@ -12,15 +12,15 @@ Source: https://traveldocumentvault.com/id/blog/
 
 ##
 
+[Perjalanan daruratPaspor darurat atau paspor biasa: mana yang bisa membawa Anda pulang?Bandingkan dokumen perjalanan darurat Inggris Raya dan Uni Eropa, paspor darurat Amerika Serikat, dan paspor biasa. Periksa masa berlaku, biaya, dan waktu pengajuan.21 Desember 2026Waktu baca 7 menit](https://traveldocumentvault.com/id/blog/emergency-passport-vs-standard-passport/)
+
+##
+
 [Aturan PasporBRP kedaluwarsa? Cek eVisa sebelum bepergian saat NatalSebelum terbang ke Britania Raya, periksa paspor yang tertaut ke akun UKVI, pastikan status pada eVisa benar, dan siapkan share code untuk perjalanan.15 Desember 20266 menit baca](https://traveldocumentvault.com/id/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 
 [Aturan PasporPaspor bermasalah menjelang Natal: apa yang masih bisa diurus sebelum terbang?Terbang saat Natal? Bandingkan layanan paspor mendesak Inggris dan AS serta periksa masa berlaku paspor untuk Prancis.11 Desember 20265 menit baca](https://traveldocumentvault.com/id/blog/christmas-passport-crunch/)
-
-##
-
-[Perjalanan daruratPaspor darurat atau paspor biasa: mana yang bisa membawa Anda pulang?Bandingkan dokumen perjalanan darurat Inggris Raya dan Uni Eropa, paspor darurat Amerika Serikat, dan paspor biasa. Periksa masa berlaku, biaya, dan waktu pengajuan.10 Desember 2026Waktu baca 7 menit](https://traveldocumentvault.com/id/blog/emergency-passport-vs-standard-passport/)
 
 ##
 

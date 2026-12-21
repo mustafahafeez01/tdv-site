@@ -51,6 +51,8 @@ Before you book, check departure, transit and entry rules for your route. Rules 
 
 ค่าธรรมเนียมและระยะเวลาด้านล่างอ้างอิงจากข้อมูลที่ตรวจสอบกับหน่วยงานทางการเมื่อวันที่ 12 ธันวาคม 2026 ระยะเวลาสำหรับหนังสือเดินทางปกติของสหราชอาณาจักรและสหรัฐฯ เป็นระยะเวลาสำหรับการยื่นในประเทศนั้น ๆ
 
+[การต่ออายุพาสปอร์ตใช้เวลานานแค่ไหน (สหรัฐฯ สหราชอาณาจักร ออสเตรเลีย แคนาดา)](https://traveldocumentvault.com/th/blog/how-long-does-passport-renewal-take/)
+
 | เอกสาร | ระยะเวลาโดยทั่วไป | ค่าธรรมเนียม | อายุหรือขอบเขตการใช้งาน |
 |---|---|---|---|
 | เอกสารเดินทางฉุกเฉินของสหราชอาณาจักร | โดยทั่วไปพร้อมให้รับหรือจัดส่งหลังยื่นคำขอและชำระเงินแล้ว 2 วันทำการ ([GOV.UK](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport/how-to-apply)) | 125 ปอนด์ ไม่คืนเงิน | โดยทั่วไปใช้เดินทางได้หนึ่งครั้งแบบเที่ยวเดียวหรือไปกลับ ผ่านได้ไม่เกิน 5 ประเทศ |
@@ -95,7 +97,7 @@ Before you book, check departure, transit and entry rules for your route. Rules 
 
 เด็กอายุต่ำกว่า 16 ปีต้องนัดสัมภาษณ์เพื่อขอเอกสารเดินทางฉุกเฉินของสหราชอาณาจักร ให้ตรวจสอบ[แบบฟอร์มยินยอมของ GOV.UK](https://www.gov.uk/government/publications/letter-of-consent-form-for-child-applying-for-an-emergency-travel-document) หากผู้มีอำนาจปกครองคนใดไม่ได้เข้าร่วมการสัมภาษณ์ หรือหากเด็กเดินทางโดยไม่มีผู้มีอำนาจปกครองร่วมเดินทาง
 
-หากคุณบันทึกสำเนาหนังสือเดินทางไว้ใน Travel Document Vault ก่อนออกเดินทาง คุณสามารถเปิดดูแบบออฟไลน์เพื่อค้นหาหมายเลขหรือวันหมดอายุหากต้องใช้ในคำขอ ตรวจสอบคำแนะนำของหน่วยงานผู้ออกเอกสารว่าต้องใช้หลักฐานและเอกสารเดินทางฉบับจริงใดบ้าง
+หากคุณบันทึกสำเนาหนังสือเดินทางไว้ใน [Travel Document Vault](https://traveldocumentvault.com/th/) ก่อนออกเดินทาง คุณสามารถเปิดดูแบบออฟไลน์เพื่อค้นหาหมายเลขหรือวันหมดอายุหากต้องใช้ในคำขอ ตรวจสอบคำแนะนำของหน่วยงานผู้ออกเอกสารว่าต้องใช้หลักฐานและเอกสารเดินทางฉบับจริงใดบ้าง
 
 ## คำว่า “หนังสือเดินทางชั่วคราว” อาจหมายถึงเอกสารหลายประเภท
 
@@ -156,10 +158,10 @@ Before you book, check departure, transit and entry rules for your route. Rules 
 
 ## บทความที่เกี่ยวข้อง
 
-[พาสปอร์ตหายในต่างประเทศ ทำ 7 อย่างนี้ทันที](https://traveldocumentvault.com/th/blog/lost-passport-abroad/)
+[การเตรียมการเดินทางอ่าน 7 นาที · มีนาคม 2569พาสปอร์ตหายในต่างประเทศ ทำ 7 อย่างนี้ทันที](https://traveldocumentvault.com/th/blog/lost-passport-abroad/)
 
-[เดินทางด้วยพาสปอร์ตชำรุดได้ไหม](https://traveldocumentvault.com/th/blog/damaged-passport-travel/)
+[เหตุฉุกเฉินระหว่างเดินทางอ่าน 7 นาที · กรกฎาคม 2569เดินทางด้วยพาสปอร์ตชำรุดได้ไหม](https://traveldocumentvault.com/th/blog/damaged-passport-travel/)
 
-[การต่ออายุพาสปอร์ตใช้เวลานานแค่ไหน (สหรัฐฯ สหราชอาณาจักร ออสเตรเลีย แคนาดา)](https://traveldocumentvault.com/th/blog/how-long-does-passport-renewal-take/)
+[การต่ออายุอ่าน 7 นาที · กุมภาพันธ์ 2569การต่ออายุพาสปอร์ตใช้เวลานานแค่ไหน (สหรัฐฯ สหราชอาณาจักร ออสเตรเลีย แคนาดา)](https://traveldocumentvault.com/th/blog/how-long-does-passport-renewal-take/)
 
-[พาสปอร์ตหมดอายุ ต้องทำอย่างไร ทีละขั้นตอน](https://traveldocumentvault.com/th/blog/passport-expired-what-to-do/)
+[การต่ออายุอ่าน 9 นาที · มีนาคม 2569พาสปอร์ตหมดอายุ ต้องทำอย่างไร ทีละขั้นตอน](https://traveldocumentvault.com/th/blog/passport-expired-what-to-do/)

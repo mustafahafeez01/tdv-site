@@ -51,6 +51,8 @@ Before you book, check departure, transit and entry rules for your route. Rules 
 
 هذه الرسوم والمدد هي التي أعلنتها الجهات الرسمية عند التحقّق في 12 ديسمبر 2026. ومدد الجوازات العادية البريطانية والأمريكية أدناه تخص الطلبات المقدمة داخل كل بلد.
 
+[كم يستغرق تجديد جواز السفر؟ (الولايات المتحدة والمملكة المتحدة وأستراليا وكندا)](https://traveldocumentvault.com/ar/blog/how-long-does-passport-renewal-take/)
+
 | الوثيقة | المدة المعتادة | الرسوم | الصلاحية |
 |---|---|---|---|
 | وثيقة سفر طارئة بريطانية | تكون عادةً جاهزة للاستلام أو تُرسَل بعد يومَي عمل من تقديم الطلب ودفع الرسوم ([GOV.UK](https://www.gov.uk/travel-urgently-from-abroad-without-uk-passport/how-to-apply)) | 125 جنيهًا إسترلينيًا غير قابلة للاسترداد | عادةً لرحلة ذهاب فقط أو ذهاب وعودة عبر 5 دول على الأكثر |
@@ -95,7 +97,7 @@ Before you book, check departure, transit and entry rules for your route. Rules 
 
 يحتاج الطفل دون 16 عامًا إلى موعد للحصول على وثيقة سفر طارئة بريطانية. راجع [نموذج الموافقة على موقع GOV.UK](https://www.gov.uk/government/publications/letter-of-consent-form-for-child-applying-for-an-emergency-travel-document) إذا كان أيّ ممن يتحملون المسؤولية الأبوية سيغيب عن المقابلة، أو إذا كان الطفل سيسافر من دون أي شخص يتحمل هذه المسؤولية.
 
-إذا حفظت نسخة من جوازك في Travel Document Vault قبل المغادرة، يمكنك فتحها بلا اتصال للرجوع إلى رقم الجواز أو تاريخ انتهاء صلاحيته إذا طلبهما نموذج التقديم. راجع تعليمات جهة الإصدار لمعرفة الإثباتات والوثائق الأصلية المطلوبة.
+إذا حفظت نسخة من جوازك في [Travel Document Vault](https://traveldocumentvault.com/ar/) قبل المغادرة، يمكنك فتحها بلا اتصال للرجوع إلى رقم الجواز أو تاريخ انتهاء صلاحيته إذا طلبهما نموذج التقديم. راجع تعليمات جهة الإصدار لمعرفة الإثباتات والوثائق الأصلية المطلوبة.
 
 ## اسم «جواز السفر المؤقت» قد يشير إلى وثائق مختلفة
 
@@ -156,10 +158,10 @@ Before you book, check departure, transit and entry rules for your route. Rules 
 
 ## مقالات ذات صلة
 
-[فقدت جواز سفرك في الخارج؟ افعل هذه الأمور السبعة فورًا](https://traveldocumentvault.com/ar/blog/lost-passport-abroad/)
+[التحضير للسفر7 دقائق للقراءة · مارس 2026فقدت جواز سفرك في الخارج؟ افعل هذه الأمور السبعة فورًا](https://traveldocumentvault.com/ar/blog/lost-passport-abroad/)
 
-[هل يمكنك السفر بجواز سفر تالف؟](https://traveldocumentvault.com/ar/blog/damaged-passport-travel/)
+[طوارئ السفر7 دقائق للقراءة · يوليو 2026هل يمكنك السفر بجواز سفر تالف؟](https://traveldocumentvault.com/ar/blog/damaged-passport-travel/)
 
-[كم يستغرق تجديد جواز السفر؟ (الولايات المتحدة والمملكة المتحدة وأستراليا وكندا)](https://traveldocumentvault.com/ar/blog/how-long-does-passport-renewal-take/)
+[التجديد7 دقائق للقراءة · فبراير 2026كم يستغرق تجديد جواز السفر؟ (الولايات المتحدة والمملكة المتحدة وأستراليا وكندا)](https://traveldocumentvault.com/ar/blog/how-long-does-passport-renewal-take/)
 
-[انتهت صلاحية جواز سفرك؟ إليك ما يجب فعله بالضبط (خطوة بخطوة)](https://traveldocumentvault.com/ar/blog/passport-expired-what-to-do/)
+[التجديد9 دقائق للقراءة · مارس 2026انتهت صلاحية جواز سفرك؟ إليك ما يجب فعله بالضبط (خطوة بخطوة)](https://traveldocumentvault.com/ar/blog/passport-expired-what-to-do/)
