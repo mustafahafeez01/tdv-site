@@ -2,14 +2,81 @@
  * Homepage scroll story.
  *
  * The plane's travel is handled entirely by `position: sticky` in CSS, so this
- * file never positions anything. Its only jobs are to set the rail's progress
- * as a unitless 0-1 custom property (consumed by a compositor-only scaleY) and
- * to toggle state classes as the plane passes each stop.
+ * file sets the rail's progress as a unitless 0-1 custom property and toggles
+ * state classes as the plane passes each stop. The first stop can also play
+ * one decorative heading animation.
  *
  * Under prefers-reduced-motion it applies the resolved end state and returns
  * before any listener is attached, so there is no scroll work at all.
  */
 (function () {
+  function measureLetters(text, bounds) {
+    var range = document.createRange();
+    return Array.from(text.data, function (character, index) {
+      if (character === ' ') return null;
+      range.setStart(text, index);
+      range.setEnd(text, index + 1);
+      var box = range.getBoundingClientRect();
+      return {
+        character: character,
+        left: box.left - bounds.left,
+        top: box.top - bounds.top,
+        width: box.width,
+        height: box.height
+      };
+    }).filter(Boolean);
+  }
+
+  function buildLetterReels(surface, letters, ink) {
+    var tiles = document.createDocumentFragment();
+    var lastReel = null;
+    var order = 0;
+
+    letters.forEach(function (letter) {
+      var cell = document.createElement('span');
+      cell.className = 'story-flap-cell';
+      cell.style.left = letter.left + 'px';
+      cell.style.top = letter.top + 'px';
+      cell.style.width = letter.width + 'px';
+      cell.style.height = letter.height + 'px';
+
+      var character = letter.character;
+      if (/[A-Za-z]/.test(character)) {
+        var reel = document.createElement('span');
+        reel.className = 'story-flap-reel';
+        reel.style.setProperty('--flap-order', order++);
+        var lower = character.toLowerCase();
+        var bank = /[fijlrst]/.test(lower) ? 'fijlrst' : 'acenosuvz';
+        bank = bank.replace(lower, '');
+        var offset = character.charCodeAt(0) % bank.length;
+        var alternates = [0, 1, 2].map(function (step) {
+          var alternate = bank[(offset + step) % bank.length];
+          return character === lower ? alternate : alternate.toUpperCase();
+        });
+        [character].concat(alternates, character).forEach(function (glyph, index) {
+          var face = document.createElement('span');
+          face.textContent = glyph;
+          if (ink && index > 0 && index < 4) {
+            var metrics = ink.measureText(glyph);
+            var width = Math.max(metrics.width, metrics.actualBoundingBoxLeft + metrics.actualBoundingBoxRight);
+            if (width > letter.width) face.style.transform = 'scaleX(' + letter.width / width + ')';
+          }
+          reel.appendChild(face);
+        });
+        cell.appendChild(reel);
+        lastReel = reel;
+      } else {
+        cell.classList.add('is-flap-punctuation');
+        cell.textContent = character;
+      }
+      tiles.appendChild(cell);
+    });
+
+    surface.style.setProperty('--flap-last-order', order - 1);
+    surface.appendChild(tiles);
+    return lastReel;
+  }
+
   function init() {
     var track = document.querySelector('.story-track');
     if (!track) return;
@@ -33,6 +100,81 @@
         if (v) v.textContent = '10:00';
       }
       return;
+    }
+
+    var heading = stops[0].querySelector('[data-story-flap]');
+    var flapSurface = heading && heading.lastElementChild;
+    var letterMode = heading && heading.dataset.storyFlap === 'letters';
+    var lastReel = null;
+    var flapWidth;
+    var flapObserver;
+    var flapMotion = window.matchMedia('(prefers-reduced-motion: no-preference)');
+    var flapPending = flapSurface && flapMotion.addEventListener &&
+      window.CSS && CSS.supports('transform', 'perspective(12rem) rotateX(30deg)') &&
+      CSS.supports('contain', 'paint');
+
+    // Scroll restoration can cross the heading after the first frame.
+    var navigation = window.performance && performance.getEntriesByType &&
+      performance.getEntriesByType('navigation')[0];
+    if (navigation && (navigation.type === 'reload' || navigation.type === 'back_forward')) {
+      flapPending = false;
+    }
+
+    // An initial deep link can scroll smoothly past this stop without a gesture.
+    if (flapPending && window.location.hash) {
+      var fragment = window.location.hash.slice(1);
+      try { fragment = decodeURIComponent(fragment); } catch (error) { /* Keep the literal ID. */ }
+      var destination = document.getElementById(fragment);
+      if (destination && (destination.contains(heading) ||
+        (heading.compareDocumentPosition(destination) & Node.DOCUMENT_POSITION_FOLLOWING))) {
+        flapPending = false;
+      }
+    }
+
+    function settleFlap() {
+      heading.classList.remove('is-story-flapping');
+      heading.removeEventListener('animationend', finishFlap);
+      flapMotion.removeEventListener('change', settleFlap);
+      window.removeEventListener('pagehide', settleFlap);
+      window.removeEventListener('resize', settleOnWidthChange);
+      flapObserver.disconnect();
+      flapSurface.replaceChildren();
+    }
+
+    function settleOnWidthChange() {
+      if (window.innerWidth !== flapWidth) settleFlap();
+    }
+
+    function startFlap(text, letters, ink) {
+      if (letterMode) {
+        lastReel = buildLetterReels(flapSurface, letters, ink);
+        if (!lastReel) {
+          flapSurface.replaceChildren();
+          return;
+        }
+      } else {
+        ['story-flap-leaf--top', 'story-flap-leaf--bottom'].forEach(function (sideClass) {
+          var leaf = document.createElement('span');
+          leaf.className = 'story-flap-leaf ' + sideClass;
+          leaf.textContent = text.data;
+          flapSurface.appendChild(leaf);
+        });
+      }
+      flapWidth = window.innerWidth;
+      flapObserver = new MutationObserver(settleFlap);
+      flapObserver.observe(heading, {childList: true, characterData: true, subtree: true});
+      heading.addEventListener('animationend', finishFlap);
+      flapMotion.addEventListener('change', settleFlap);
+      window.addEventListener('pagehide', settleFlap);
+      window.addEventListener('resize', settleOnWidthChange);
+      heading.classList.add('is-story-flapping');
+    }
+
+    function finishFlap(event) {
+      if (event.target === lastReel ||
+        (event.target.parentNode === flapSurface && event.animationName === 'story-flap')) {
+        settleFlap();
+      }
     }
 
     // Resolved once. These elements never change, and querying them from the
@@ -116,6 +258,34 @@
       // tolerable, since nothing under 32px of sustained travel moves it.
       var y = window.scrollY;
       var delta = lastY === null ? 0 : y - lastY;
+      var playFlap = false;
+      var text;
+      var letters;
+      var ink;
+      if (flapPending && rect.top < window.innerHeight && tops[0] <= marker) {
+        // The plane can mark the stop passed before the heading enters view.
+        // Keep it pending below the viewport and settle if already skipped.
+        var headingRect = heading.getBoundingClientRect();
+        var inViewport = headingRect.top >= 0 && headingRect.bottom <= window.innerHeight &&
+          headingRect.left >= 0 && headingRect.right <= window.innerWidth;
+        var visible = inViewport && heading.contains(document.elementFromPoint(
+          headingRect.left + headingRect.width / 2, headingRect.top + headingRect.height / 2));
+        if (visible || headingRect.bottom <= 0) flapPending = false;
+        playFlap = visible && delta > 0 && flapMotion.matches && !document.hidden;
+        if (playFlap) {
+          text = heading.firstChild;
+          // Translation can replace the text node or detach the decorative surface.
+          playFlap = text && text.nodeType === Node.TEXT_NODE && text.nextSibling === flapSurface &&
+            flapSurface.parentNode === heading && (!letterMode ||
+              (/^[A-Za-z ,]{1,60}$/.test(text.data) && /[A-Za-z]/.test(text.data)));
+        }
+        if (playFlap && letterMode) {
+          letters = measureLetters(text, headingRect);
+          var font = getComputedStyle(heading);
+          ink = document.createElement('canvas').getContext('2d');
+          if (ink) ink.font = font.fontWeight + ' ' + font.fontSize + ' ' + font.fontFamily;
+        }
+      }
       if (lastY === null) lastY = y;
       if (Math.abs(delta) > 2) {
         var wantBack = delta < 0;
@@ -204,6 +374,8 @@
         stop.classList.toggle('is-under-plane',
           sr.bottom > planeRect.top && sr.top < planeRect.bottom);
       });
+
+      if (playFlap) startFlap(text, letters, ink);
 
       var landed = progress >= 0.999;
       if (plane) plane.classList.toggle('is-landed', landed);
