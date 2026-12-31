@@ -1,75 +1,66 @@
-# Er dit BRP udløbet? Tjek dit eVisa inden julerejsen
-
-> Flyver du til Storbritannien med et eVisa? Tjek det tilknyttede pas og din opholdsstatus, og hent en delingskode til rejsen, inden du flyver.
+# Er dit britiske BRP udløbet? Det kan du gøre, og sådan bruger du dit eVisa
 
 Source: https://traveldocumentvault.com/da/blog/uk-brp-expired-evisa-deadline/
 
 ---
 
-Et udløbet BRP er ikke længere gyldigt til rejser. Har du et eVisa, skal du rejse med et gyldigt pas eller rejsedokument, der er **knyttet til din UKVI-konto**. Hent en delingskode til rejsen, hvis dit transportselskab beder om ekstra dokumentation.
+Log ind for at [tjekke dit eVisa](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status). Inden du rejser, skal du sikre dig, at din konto hos UK Visas and Immigration (UKVI) viser **det gyldige pas eller rejsedokument, du tager med**. Du kan ikke rejse med et udløbet biometrisk opholdskort (BRP).
 
-## Vigtigste punkter
+## Det vigtigste
 
-- Ifølge GOV.UK kan du ikke længere bruge et udløbet BRP som dokumentation for din identitet eller opholdsstatus eller til at søge om at blive i Storbritannien.
-- UKVI angiver stadig **nummeret** på et udløbet BRP som en mulighed for nogle kontohavere, der skal logge ind, eller når du opretter en konto med et gyldigt pas.
-- Rejser du med et eVisa, skal du knytte dit nuværende pas eller rejsedokument til din UKVI-konto. Tjek, at oplysningerne stemmer med dem, du gav transportselskabet.
-- En delingskode gælder i **90 dage** og kan bruges flere gange. Hent den, inden du flyver.
+- Tjek din opholdsstatus i dit eVisa. Et udløbet BRP kan ikke bruges til at dokumentere din identitet eller opholdsstatus eller til at søge om eller forlænge en opholdstilladelse.
+- Tjek, at oplysningerne på din UKVI-konto og i dit eVisa stemmer overens med dem, du giver transportøren. En delingskode til rejser giver dig ekstra dokumentation, hvis nogen beder om den.
+- Hvis du opretter en UKVI-konto uden et visumansøgningsnummer, kan du bruge et gyldigt pas og nummeret fra dit udløbne BRP.
 
-![En forælder og et barn ser på et fly gennem et lufthavnsvindue i skumringen.](https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/cover.jpg)
+![En forælder og to børn ser ud over en by gennem et vindue.](https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/cover-cream-767.jpg)
 
-Hvis du har fornyet dit pas siden sidste rejse, kan det gamle pasnummer stadig stå på UKVI-kontoen. Tjek kontoen, inden du rejser ud af Storbritannien til jul.
+## Hvad et udløbet BRP betyder for din opholdsstatus
 
-Storbritannien har erstattet biometriske opholdstilladelser (BRP) med eVisa. Har du stadig tilladelse til at opholde dig i landet, forklarer [GOV.UK's vejledning om BRP](https://www.gov.uk/biometric-residence-permits), hvordan du ser din status på din konto hos UK Visas and Immigration (UKVI).
+[Alle BRP’er er udløbet](https://www.gov.uk/biometric-residence-permits) og erstattet af eVisaer. Har du stadig tilladelse til at opholde dig i Storbritannien, så [log ind og se dit eVisa](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status) for at tjekke, hvornår tilladelsen udløber. Datoen på dit BRP var kortets udløbsdato. Opholdstilladelsen kan have en anden slutdato.
 
-## Hvad GOV.UK ændrede i december
+Dit eVisa er en digital registrering af din identitet og opholdsstatus. Ifølge de [aktuelle BRP-regler på GOV.UK](https://www.gov.uk/biometric-residence-permits) kan et udløbet kort ikke bruges som bevis for identitet eller opholdsstatus eller til at søge om eller forlænge en opholdstilladelse i Storbritannien.
 
-GOV.UK angav tidligere en frist på op til 24 måneder fra datoen på det udløbne BRP, dog senest til 31. december 2026. Det var den tidligere vejledning for visse anvendelser af kortet. I [opdateringen den 9. december 2026](https://www.gov.uk/government/publications/updates-on-the-move-to-evisas) oplyser UKVI, at det udløbne kort ikke længere kan bruges som dokumentation for identitet eller opholdsstatus eller til at søge om at blive i Storbritannien.
+I [det britiske indenrigsministeriums ændringshistorik](https://www.gov.uk/guidance/indefinite-leave-to-remain-in-the-uk-your-rights-and-status#full-publication-update-history) angiver opslaget fra 8. juni 2026 den tidligere frist: 24 måneder efter den trykte udløbsdato eller til 31. december 2026, alt efter hvad der kom først. Opdateringen fra 9. december 2026 bekræftede, at udløbne BRP’er ikke længere kunne bruges til at bevise identitet eller opholdsstatus.
 
-Kortnummeret kan stadig bruges i nogle tilfælde. Ifølge [UKVI's vejledning om at oprette en konto](https://www.gov.uk/evisa/set-up-ukvi-account) kan det erstatte referencen på din visumansøgning, hvis du har et gyldigt pas. [Vejledningen til login](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status) nævner det også, hvis det er det nummer, du bruger på din UKVI-konto.
+## Hvad du skal have med på rejsen
 
-## Hvilke dokumenter skal du have med på rejsen?
+Tag det gyldige pas eller rejsedokument med, som du har tilføjet til din UKVI-konto. Ifølge [grænsevejledningen på GOV.UK](https://www.gov.uk/uk-border-control/before-you-leave-for-the-uk) kan du ikke længere rejse med et BRP. Hvis dine UKVI-oplysninger og passageroplysninger ikke stemmer overens, kan transportøren nægte dig at rejse, eller du kan blive forsinket ved den britiske grænse.
 
-Ifølge [rejsevejledningen på GOV.UK](https://www.gov.uk/evisa/travel-with-evisa) skal du medbringe det gyldige pas eller rejsedokument, der er registreret på din UKVI-konto. Dit transportselskab tjekker dit eVisa, når du tjekker ind for at rejse tilbage til Storbritannien. De britiske myndigheder tjekker det også ved ud- og indrejse.
+En transportør eller grænsemedarbejder kan bede om ekstra dokumentation. Du kan få en delingskode til rejser, inden du tager af sted. [Ifølge GOV.UK er koden gyldig i 90 dage](https://www.gov.uk/evisa/travel-with-evisa#if-youre-asked-to-show-additional-proof-of-your-immigration-status) og kan bruges flere gange. Hav din fødselsdato klar, når du giver koden videre.
 
-Tjek, at de oplysninger, du gav transportselskabet, svarer præcist til dem på din UKVI-konto. Hvis de ikke stemmer, kan du blive forsinket ved grænsen, eller selskabet kan afvise at lade dig rejse.
+## Din tjekliste før afrejse
 
-Transportselskabet eller grænsepersonalet kan bede om ekstra dokumentation for din opholdsstatus. Hent en delingskode til rejsen, inden du tager af sted, og hav din fødselsdato klar, når du deler koden. Koden kan bruges flere gange, indtil den udløber efter 90 dage.
+Hvis du rejser med familien, så tjek følgende for hver person, der bruger et eVisa:
 
-## Din tjekliste før afrejse til jul
+1. Åbn personens eVisa, og tjek, at den viste opholdsstatus er korrekt.
+2. Tjek, at det gyldige pas eller rejsedokument, personen tager med, står på personens UKVI-konto.
+3. Sammenlign oplysningerne hos UKVI med de passageroplysninger, du har givet transportøren.
 
-Sæt tid af før jul til at gennemgå disse punkter for alle, der rejser med et eVisa.
+Hvis et pas er blevet fornyet siden sidste rejse, så tjek dokumentnummeret, før du bestiller. Det gemte pas nedenfor viser, hvor lang tid der er til udløb. Åbn posten i Travel Document Vault for at se udløbsdatoen.
 
-1. Log ind hos UKVI, og tjek, at passet eller rejsedokumentet, som hver rejsende bruger, står på den pågældendes konto.
-2. Sammenlign oplysningerne hos UKVI med dem, du gav transportselskabet.
-3. Åbn hvert eVisa, og tjek den viste status. Hent en delingskode til rejsen, så du har den klar, hvis nogen beder om den.
+![Dokumentlisten viser, at det gemte danske pas udløber om 7 måneder.](https://traveldocumentvault.com/assets/images/story/device/da/01-documents.webp) Dokumentlisten i Travel Document Vault viser, hvor lang tid der er til, at det gemte pas udløber.
 
-Inden du booker, skal du sammenligne udløbsdatoen for det pas, du vil bruge, med dine rejsedatoer. Hvis du gemmer pas i Travel Document Vault, skal du indtaste datoen fra passet og åbne den gemte post igen, når du planlægger rejsen. Tjek på din UKVI-konto, hvilket dokument der er tilknyttet, og hvilken immigrationsstatus der står.
+## Sådan opretter du din UKVI-konto
 
-![Dokumentvisning med et britisk pas, en amerikansk ESTA og andre gemte rejsedokumenter](https://traveldocumentvault.com/assets/images/story/device/da/01-documents.webp) Find dit gemte pas under Dokumenter, så du kan tjekke udløbsdatoen inden rejsen.
+Hvis du er usikker på, om du allerede har en UKVI-konto, så prøv at logge ind, før du opretter en ny. Brug BRP-nummeret til at logge ind, hvis du brugte det til at oprette kontoen. Hvis du siden har opdateret kontoen med dine pasoplysninger, skal du bruge pasnummeret.
 
-## Sådan opretter du en UKVI-konto
+For at oprette en konto skal du have en e-mailadresse og et telefonnummer, du stadig har adgang til. [GOV.UK’s vejledning til kontooprettelse](https://www.gov.uk/evisa/set-up-ukvi-account) kræver et gyldigt pas og et visumansøgningsnummer. Det kan være nummeret på onlineformularen (GWF) eller et unikt ansøgningsnummer (UAN). Hvis du ikke har nogen af delene, kan du bruge et gyldigt pas og nummeret fra dit udløbne BRP.
 
-For at oprette en UKVI-konto skal du bruge en mailadresse og et telefonnummer, du har adgang til, hver gang du logger ind. Hav dit gyldige pas og nummeret på din visumansøgning klar. Hvis du ikke har ansøgningsnummeret, kan du ifølge [UKVI's vejledning om at oprette en konto](https://www.gov.uk/evisa/set-up-ukvi-account) bruge dit gyldige pas sammen med nummeret på dit udløbne BRP.
+Følg UKVI’s vejledning for at bekræfte din identitet og tilknytte kontoen til dit eVisa. På siden kan du også se, hvordan du bekræfter din identitet på en anden måde, hvis du ikke har et gyldigt pas eller ikke kan bruge en smartphone eller appen.
 
-Følg anvisningerne for at bekræfte din identitet og knytte dit eVisa til kontoen. På siden er der andre muligheder, hvis du ikke kan bruge appen på en smartphone, eller hvis du ikke har et gyldigt pas. Der kan gå op til 24 timer, fra dit eVisa er tilknyttet, til du kan få adgang til det.
+## UKVI-konti til børn
 
-Hvis du er i tvivl om, hvorvidt du allerede har en konto, så prøv at logge ind, inden du opretter en. UKVI giver eksempler på, hvem der allerede har en konto, blandt andet personer, der har søgt under EU Settlement Scheme.
+Børn, der slutter sig til dig i Storbritannien som medfølgende familiemedlemmer, skal have deres egen UKVI-konto for at få adgang til deres eVisa. Du kan administrere et barns konto med dit eget telefonnummer og din egen e-mailadresse.
 
-## Opret en konto til et barn
+Når de fylder 18 år, anbefaler UKVI at opdatere kontoen med deres egne kontaktoplysninger.
 
-Et barn, der har brug for et eVisa, skal have sin egen UKVI-konto. En forælder kan oprette og administrere den med sit eget telefonnummer og sin egen mailadresse.
+## Sådan tilknytter du et fornyet pas
 
-Når dit barn fylder 18, anbefaler UKVI, at du opdaterer kontoen med barnets eget telefonnummer og egen mailadresse.
+Inden du rejser med et fornyet pas, skal du [tilføje det til din UKVI-konto](https://www.gov.uk/evisa/update-ukvi-account). Du kan ikke ændre pas eller rejsedokument i kontoen, mens du venter på en afgørelse om en visumansøgning. Hvis du allerede er i udlandet, så se [GOV.UK’s vejledning i at opdatere oplysninger uden for Storbritannien](https://www.gov.uk/evisa/travel-with-evisa#if-your-passport-or-personal-details-change-when-youre-outside-the-uk). Trinnene afhænger af, hvilke oplysninger der er ændret, og om du har et biometrisk pas.
 
-## Sådan knytter du dit nye pas til kontoen
+## Her får du hjælp til dit eVisa
 
-Tilføj dit nye pas på UKVI-kontoen, inden du rejser med det. [Rejsevejledningen på GOV.UK](https://www.gov.uk/evisa/travel-with-evisa) forklarer, hvilke oplysninger du kan ændre fra udlandet. Med et biometrisk pas kan du opdatere pasoplysninger, navn eller statsborgerskab online. Uden et biometrisk pas kan du selv kun ændre pasnummer og udløbsdato.
-
-Har du flere statsborgerskaber og rejser med et eVisa, skal du tilknytte det pas, du vil rejse med. Er du blandt andet britisk eller irsk statsborger, behøver du ikke et eVisa. Se [GOV.UK’s vejledning til personer med dobbelt statsborgerskab](https://www.gov.uk/dual-citizenship#travelling-to-the-uk) for at finde ud af, hvilke dokumenter du skal rejse med.
-
-## Hvis du har mistet dit BRP
-
-Har du mistet kortet og kan ikke komme ind på kontoen, så brug [UKVI's muligheder for at gendanne adgangen eller få hjælp](https://www.gov.uk/evisa/travel-with-evisa#get-help). Bruger du et andet dokument til at logge ind, så tjek inden rejsen, om du stadig kan få adgang til dit eVisa.
+Hvis du ikke længere har adgang til den telefon eller e-mailadresse, du brugte til at logge ind, så følg [UKVI’s vejledning til at gendanne kontoen](https://www.gov.uk/evisa/travel-with-evisa#get-help). Hvis du kan logge ind, men ikke kan se dit eVisa, så tjek, om du har gjort opsætningen af din UKVI-konto færdig og knyttet kontoen til dit eVisa. Hvis du stadig ikke kan se det 24 timer efter tilknytningen, skal du [anmelde en fejl](https://www.gov.uk/evisa/report-error-evisa#if-you-cannot-view-your-evisa). Hvis du stadig venter på en visumafgørelse, så vent på afgørelsen, før du bruger fejlmeldingen. Ved andre spørgsmål om kontoen eller eVisa henviser GOV.UK også til UKVI’s webchat.
 
 Officielle kilder
 
@@ -79,28 +70,35 @@ Officielle kilder
 - [UK Government: Biometric residence permits (BRPs)](https://www.gov.uk/biometric-residence-permits)
 - [UK Government: viewing your eVisa and getting a share code](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status)
 - [UK Government: updating your details in your UKVI account](https://www.gov.uk/evisa/update-ukvi-account)
+- [UK Government: before you leave for the UK](https://www.gov.uk/uk-border-control/before-you-leave-for-the-uk)
+- [Home Office: guidance history for indefinite leave to remain](https://www.gov.uk/guidance/indefinite-leave-to-remain-in-the-uk-your-rights-and-status#full-publication-update-history)
+- [UK Government: reporting an error with your eVisa](https://www.gov.uk/evisa/report-error-evisa#if-you-cannot-view-your-evisa)
 
 ## Ofte stillede spørgsmål
 
-### Hvad ændrede sig for udløbne BRP i december 2026?
-
-UKVI præciserede, at et udløbet BRP ikke længere kan bruges som dokumentation for identitet eller opholdsstatus eller til at søge om at blive i Storbritannien. GOV.UK angiver stadig BRP-nummeret som en mulighed ved oprettelse af en konto eller login i visse tilfælde.
-
-### Skal jeg have en UKVI-konto, hvis mit BRP er udløbet?
-
-Hvis du stadig har tilladelse til at opholde dig i Storbritannien og har brug for adgang til dit eVisa, skal du bruge en UKVI-konto. Prøv at logge ind først, hvis du måske allerede har en konto.
-
 ### Kan jeg rejse til Storbritannien med et udløbet BRP?
 
-Et udløbet BRP er ikke længere gyldigt til at rejse med. Hvis du har et eVisa, skal du medbringe det gyldige pas eller rejsedokument, der står på din UKVI-konto. Du kan hente en delingskode, inden du flyver, hvis du bliver bedt om ekstra dokumentation.
+Du kan ikke rejse med et udløbet BRP. Hvis du bruger eVisa, så tag det gyldige pas eller rejsedokument med, som du har tilføjet til din UKVI-konto.
 
-### Har mine børn brug for hver deres UKVI-konto?
+### Kan jeg dokumentere min opholdsstatus med et udløbet BRP?
 
-Hvert barn, der har brug for et eVisa, skal have sin egen konto. Du kan administrere den med dit telefonnummer og din mailadresse og ændre kontaktoplysningerne til barnets egne, når barnet fylder 18.
+Du kan ikke bruge et udløbet BRP til at dokumentere opholdsstatus eller identitet. Log ind på din UKVI-konto for at se dit eVisa og få en delingskode, når du har brug for den.
 
-### Hvad skal jeg tjekke, inden jeg flyver tilbage til Storbritannien?
+### Kan jeg oprette en UKVI-konto med mit udløbne BRP-nummer?
 
-Tjek, at passet eller rejsedokumentet, du vil bruge, er registreret på din UKVI-konto, og at dit eVisa viser den korrekte status. Sammenlign oplysningerne med dem, du gav transportselskabet.
+Hvis du hverken har et nummer på onlineformularen (GWF) eller et unikt ansøgningsnummer (UAN), kan du oprette en UKVI-konto med et gyldigt pas og nummeret fra dit udløbne BRP.
+
+### Hvor længe gælder en delingskode til rejser?
+
+En delingskode til rejser gælder i 90 dage og kan bruges flere gange. Du kan få en kode inden afrejse, hvis transportøren eller en grænsemedarbejder beder om ekstra dokumentation.
+
+### Skal børn have deres egen UKVI-konto?
+
+Børn, der slutter sig til dig i Storbritannien som medfølgende familiemedlemmer, skal have deres egen UKVI-konto for at kunne se deres eVisa. Du kan administrere deres konti for dem.
+
+### Hvor kan jeg se, hvornår mit gemte pas udløber?
+
+Dokumentlisten i Travel Document Vault viser, hvor lang tid der er til udløb. Åbn posten for passet for at se udløbsdatoen.
 
 ## Relaterede artikler
 

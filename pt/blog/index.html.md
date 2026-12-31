@@ -12,11 +12,11 @@ Source: https://traveldocumentvault.com/pt/blog/
 
 ##
 
-[Viagens de emergênciaPassaporte de emergência ou normal: qual permite voltar para casa?Compare documentos de emergência britânicos, títulos provisórios da UE, passaportes de emergência dos EUA e passaportes normais. Veja validade, taxas e prazos.21 de dezembro de 20267 min de leitura](https://traveldocumentvault.com/pt/blog/emergency-passport-vs-standard-passport/)
+[Regras de PassaporteBRP britânico vencido? O que fazer e como usar o eVisaSeu BRP britânico venceu? Confira o eVisa, vincule seu documento de viagem e saiba quando pode usar o número do BRP antigo na conta da UKVI.Atualizado em 31 de dezembro de 20265 min de leitura](https://traveldocumentvault.com/pt/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 
-[Regras de PassaporteBRP expirado? Consulte o seu eVisa antes de viajar no NatalAntes de voar para o Reino Unido, verifique o passaporte associado à conta UKVI, confirme o estatuto indicado no eVisa e obtenha um código de partilha para viajar.15 de dezembro de 20266 min de leitura](https://traveldocumentvault.com/pt/blog/uk-brp-expired-evisa-deadline/)
+[Viagens de emergênciaPassaporte de emergência ou normal: qual permite voltar para casa?Compare documentos de emergência britânicos, títulos provisórios da UE, passaportes de emergência dos EUA e passaportes normais. Veja validade, taxas e prazos.21 de dezembro de 20267 min de leitura](https://traveldocumentvault.com/pt/blog/emergency-passport-vs-standard-passport/)
 
 ##
 

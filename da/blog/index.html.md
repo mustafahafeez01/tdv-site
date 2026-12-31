@@ -12,11 +12,11 @@ Source: https://traveldocumentvault.com/da/blog/
 
 ##
 
-[Rejser i nødsituationerNødpas eller almindeligt pas: Hvilket dokument får dig hjem?Sammenlign britiske og europæiske nødrejsedokumenter, amerikanske nødpas og almindelige pas. Se gyldighed, pris, og hvornår du skal søge.21. december 20267 minutters læsning](https://traveldocumentvault.com/da/blog/emergency-passport-vs-standard-passport/)
+[PasreglerEr dit britiske BRP udløbet? Det kan du gøre, og sådan bruger du dit eVisaEr dit britiske BRP udløbet? Tjek dit eVisa, tilknyt dit rejsedokument, og se, hvornår du kan bruge dit gamle BRP-nummer.Opdateret 31. december 20265 min. læsetid](https://traveldocumentvault.com/da/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 
-[PasreglerEr dit BRP udløbet? Tjek dit eVisa inden julerejsenTjek passet, der er knyttet til din UKVI-konto, og den viste status på dit eVisa. Hent en delingskode til rejsen, inden du flyver til Storbritannien.15. december 20266 min. læsetid](https://traveldocumentvault.com/da/blog/uk-brp-expired-evisa-deadline/)
+[Rejser i nødsituationerNødpas eller almindeligt pas: Hvilket dokument får dig hjem?Sammenlign britiske og europæiske nødrejsedokumenter, amerikanske nødpas og almindelige pas. Se gyldighed, pris, og hvornår du skal søge.21. december 20267 minutters læsning](https://traveldocumentvault.com/da/blog/emergency-passport-vs-standard-passport/)
 
 ##
 

@@ -1,75 +1,66 @@
-# BRP verlopen? Controleer je eVisa voordat je met kerst reist
-
-> Vlieg je met een eVisa naar het Verenigd Koninkrijk? Controleer je gekoppelde paspoort en verblijfsstatus. Vraag vóór vertrek een deelcode aan.
+# Britse BRP verlopen? Dit kun je doen en zo gebruik je je eVisa
 
 Source: https://traveldocumentvault.com/nl/blog/uk-brp-expired-evisa-deadline/
 
 ---
 
-Met een verlopen BRP kun je niet meer reizen. Heb je een eVisa, reis dan met een geldig paspoort of reisdocument dat **aan je UKVI-account gekoppeld is**. Vraag een deelcode voor je reis aan voor het geval je vervoerder extra bewijs vraagt.
+Log in om [je eVisa te controleren](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status). Controleer voor vertrek of in je account bij UK Visas and Immigration (UKVI) **het geldige paspoort of reisdocument dat je meeneemt** staat. Je kunt niet reizen met een verlopen biometrische verblijfskaart (BRP).
 
-## Belangrijkste punten
+## De belangrijkste punten
 
-- Volgens GOV.UK kun je met een verlopen BRP je identiteit of verblijfsstatus niet meer aantonen en er geen aanvraag mee indienen om in het Verenigd Koninkrijk te blijven.
-- UKVI noemt het **nummer** van een verlopen BRP nog wel als optie om in bepaalde gevallen in te loggen of met een geldig paspoort een account aan te maken.
-- Reis je met een eVisa, koppel dan je huidige paspoort of reisdocument aan je UKVI-account. Controleer of de gegevens overeenkomen met de gegevens die je aan je vervoerder hebt doorgegeven.
-- Een deelcode is **90 dagen** geldig en kun je vaker gebruiken. Vraag er vóór je vlucht een aan.
+- Controleer je verblijfsstatus in je eVisa. Een verlopen BRP kun je niet gebruiken om je identiteit of verblijfsstatus aan te tonen of om een verblijfsvergunning aan te vragen of te verlengen.
+- Controleer of de gegevens in je UKVI-account en eVisa overeenkomen met de gegevens die je aan je vervoerder geeft. Met een deelcode voor reizen kun je op verzoek extra bewijs tonen.
+- Als je zonder visumaanvraagnummer een UKVI-account aanmaakt, kun je een geldig paspoort en je verlopen BRP-nummer gebruiken.
 
-![Een ouder en een kind kijken in de schemering door een raam van de luchthaven naar een vliegtuig.](https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/cover.jpg)
+![Een ouder en twee kinderen kijken door een raam uit over de stad.](https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/cover-cream-767.jpg)
 
-Heb je je paspoort sinds je vorige reis vernieuwd? Dan staat het oude nummer mogelijk nog in je UKVI-account. Controleer het account voordat je met kerst uit het Verenigd Koninkrijk vertrekt.
+## Wat een verlopen BRP voor je verblijfsstatus betekent
 
-Het Verenigd Koninkrijk heeft biometrische verblijfskaarten (BRP’s) vervangen door eVisa’s. Als je nog toestemming hebt om er te verblijven, lees je in [de BRP-richtlijn van GOV.UK](https://www.gov.uk/biometric-residence-permits) hoe je je status bekijkt in je account bij UK Visas and Immigration (UKVI).
+[Alle BRP’s zijn verlopen](https://www.gov.uk/biometric-residence-permits) en vervangen door eVisa’s. Mag je nog steeds in het Verenigd Koninkrijk verblijven, [log dan in om je eVisa te bekijken](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status) en controleer wanneer je toestemming eindigt. De datum op je BRP was de vervaldatum van de kaart. Je verblijfsvergunning kan op een andere datum aflopen.
 
-## Wat GOV.UK in december heeft gewijzigd
+Je eVisa is een digitaal overzicht van je identiteit en verblijfsstatus. Volgens de [actuele BRP-richtlijnen op GOV.UK](https://www.gov.uk/biometric-residence-permits) kun je een verlopen kaart niet gebruiken als bewijs van identiteit of verblijfsstatus, of om een verblijfsvergunning voor het Verenigd Koninkrijk aan te vragen of te verlengen.
 
-GOV.UK noemde eerder een termijn van maximaal 24 maanden na de vervaldatum op de verlopen BRP, tot uiterlijk 31 december 2026. Die termijn gold volgens de eerdere richtlijn voor bepaalde toepassingen. In de [update van 9 december 2026](https://www.gov.uk/government/publications/updates-on-the-move-to-evisas) zegt UKVI dat je met de verlopen kaart je identiteit of verblijfsstatus niet meer kunt aantonen en er geen aanvraag mee kunt indienen om in het Verenigd Koninkrijk te blijven.
+De vermelding van 8 juni 2026 in het [wijzigingsoverzicht van het Britse ministerie van Binnenlandse Zaken](https://www.gov.uk/guidance/indefinite-leave-to-remain-in-the-uk-your-rights-and-status#full-publication-update-history) geeft de oude termijn: 24 maanden na de vervaldatum op de kaart of tot 31 december 2026 als die datum eerder viel. De update van 9 december 2026 bevestigde dat verlopen BRP’s niet langer dienden als bewijs van identiteit of verblijfsstatus.
 
-Het kaartnummer kan nog wel van pas komen. Volgens [de uitleg over het aanmaken van een UKVI-account](https://www.gov.uk/evisa/set-up-ukvi-account) kun je het met een geldig paspoort gebruiken in plaats van het nummer van je visumaanvraag. Ook [de inloginstructies](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status) noemen het als optie, als je UKVI-account dat nummer gebruikt.
+## Welke documenten je meeneemt op reis
 
-## Wat je meeneemt op reis
+Neem het geldige paspoort of reisdocument mee dat je hebt toegevoegd aan je UKVI-account. Volgens de [grensrichtlijnen op GOV.UK](https://www.gov.uk/uk-border-control/before-you-leave-for-the-uk) kun je niet meer reizen op een BRP. Als de UKVI-gegevens en de passagiersgegevens verschillen, kan de vervoerder je weigeren of kun je vertraging oplopen aan de Britse grens.
 
-Neem volgens [het reisadvies op GOV.UK](https://www.gov.uk/evisa/travel-with-evisa) het geldige paspoort of reisdocument mee dat in je UKVI-account staat. Je vervoerder controleert je eVisa bij het inchecken voor je terugreis naar het Verenigd Koninkrijk. De Britse autoriteiten controleren het ook als je het land verlaat of binnenkomt.
+Een vervoerder of grensbeambte kan om aanvullend bewijs vragen. Je kunt voor vertrek een deelcode voor reizen opvragen. [Volgens GOV.UK is de code 90 dagen geldig](https://www.gov.uk/evisa/travel-with-evisa#if-youre-asked-to-show-additional-proof-of-your-immigration-status) en kun je die vaker gebruiken. Houd je geboortedatum bij de hand wanneer je de code geeft.
 
-Controleer of de gegevens die je aan je vervoerder hebt doorgegeven precies overeenkomen met die in je UKVI-account. Een verschil kan voor vertraging aan de grens zorgen of ertoe leiden dat de vervoerder je niet laat reizen.
+## Je checklist voor vertrek
 
-Je vervoerder of een grensbeambte kan extra bewijs van je verblijfsstatus vragen. Vraag vóór vertrek een deelcode voor je reis aan en houd je geboortedatum bij de hand als je de code deelt. Je kunt hem opnieuw gebruiken totdat hij na 90 dagen verloopt.
+Reis je met je gezin, voer deze controles dan uit voor iedereen die een eVisa gebruikt:
 
-## De checklist voor je kerstvlucht
+1. Open het eVisa van die persoon en controleer of de verblijfsstatus klopt.
+2. Controleer of het geldige paspoort of reisdocument voor de reis in het UKVI-account van die persoon staat.
+3. Vergelijk de UKVI-gegevens met de passagiersgegevens die je aan de vervoerder hebt gegeven.
 
-Maak vóór kerst tijd voor deze controles voor iedereen die met een eVisa reist.
+Is een paspoort sinds je vorige reis vernieuwd? Controleer het documentnummer voordat je boekt. Bij het opgeslagen paspoort hieronder zie je hoelang het nog geldig is. Open het document in Travel Document Vault om de vervaldatum te zien.
 
-1. Log in bij UKVI en controleer of in elk account het paspoort of reisdocument staat waarmee die persoon reist.
-2. Vergelijk de gegevens in UKVI met die welke je aan je vervoerder hebt doorgegeven.
-3. Open elk eVisa en controleer de getoonde status. Vraag een deelcode voor de reis aan voor het geval iemand erom vraagt.
+![Documentenlijst waarin staat dat het opgeslagen Nederlandse paspoort nog 2 jaar geldig is.](https://traveldocumentvault.com/assets/images/story/device/nl/01-documents.webp) In de documentenlijst van Travel Document Vault zie je hoelang het opgeslagen paspoort nog geldig is.
 
-Vergelijk vóór het boeken de vervaldatum van het paspoort dat je wilt gebruiken met je reisdata. Bewaar je paspoorten in Travel Document Vault, voer dan de datum uit het paspoort in en open de opgeslagen gegevens opnieuw tijdens het plannen. Controleer in je UKVI-account welk document gekoppeld is en welke immigratiestatus er staat.
+## Zo maak je een UKVI-account aan
 
-![Documentenscherm met een Brits paspoort, een ESTA voor de VS en andere opgeslagen reisdocumenten](https://traveldocumentvault.com/assets/images/story/device/nl/01-documents.webp) Open je opgeslagen paspoort in Documenten om vóór vertrek de vervaldatum te controleren.
+Weet je niet zeker of je al een UKVI-account hebt, probeer dan in te loggen voordat je er een aanmaakt. Heb je je account met je BRP aangemaakt, dan kun je inloggen met dat nummer. Heb je daarna je paspoortgegevens toegevoegd, gebruik dan je paspoortnummer.
 
-## Hoe je een UKVI-account aanmaakt
+Zorg dat je toegang hebt tot het e-mailadres en telefoonnummer die je voor je nieuwe account gebruikt. De [instructies voor het aanmaken van een account op GOV.UK](https://www.gov.uk/evisa/set-up-ukvi-account) vragen om een geldig paspoort en een visumaanvraagnummer. Dat is een nummer van het online formulier (GWF) of een uniek aanvraagnummer (UAN). Heb je geen van beide, dan kun je een geldig paspoort en je verlopen BRP-nummer gebruiken.
 
-Voor een UKVI-account heb je een e-mailadres en telefoonnummer nodig waar je telkens bij kunt als je inlogt. Houd je geldige paspoort en het nummer van je visumaanvraag bij de hand. Heb je dat nummer niet, dan mag je volgens [de uitleg van UKVI](https://www.gov.uk/evisa/set-up-ukvi-account) je geldige paspoort met het nummer van je verlopen BRP gebruiken.
+Volg de UKVI-instructies om je identiteit te bevestigen en je account aan je eVisa te koppelen. Op de aanmeldpagina staat ook hoe je je identiteit anders kunt bevestigen als je geen geldig paspoort hebt of geen smartphone of app kunt gebruiken.
 
-Volg de instructies om je identiteit te bevestigen en je eVisa te koppelen. De pagina geeft alternatieve stappen als je de smartphone-app niet kunt gebruiken of geen geldig paspoort hebt. Nadat je je eVisa hebt gekoppeld, kan het tot 24 uur duren voordat je het kunt bekijken.
+## UKVI-accounts voor kinderen
 
-Weet je niet zeker of je al een account hebt? Probeer eerst in te loggen. UKVI geeft voorbeelden van mensen die al een account hebben, onder wie mensen die een aanvraag hebben gedaan via het EU Settlement Scheme.
+Kinderen die als afhankelijke gezinsleden bij je in het Verenigd Koninkrijk komen wonen, hebben een eigen UKVI-account nodig om hun eVisa te bekijken. Je kunt het account van een kind beheren met je eigen telefoonnummer en e-mailadres.
 
-## Een account voor een kind aanmaken
+Wanneer ze 18 worden, adviseert UKVI om hun eigen contactgegevens in het account te zetten.
 
-Een kind dat een eVisa nodig heeft, heeft een eigen UKVI-account nodig. Een ouder kan het account aanmaken en beheren met het eigen telefoonnummer en e-mailadres.
+## Zo koppel je een vernieuwd paspoort
 
-Als je kind 18 wordt, adviseert UKVI om het telefoonnummer en e-mailadres in het account te vervangen door die van je kind.
+[Voeg je vernieuwde paspoort toe aan je UKVI-account](https://www.gov.uk/evisa/update-ukvi-account) voordat je ermee reist. Zolang je op een beslissing over een visumaanvraag wacht, kun je het paspoort of reisdocument in het account niet wijzigen. Ben je al in het buitenland, lees dan de [instructies van GOV.UK voor het wijzigen van gegevens buiten het Verenigd Koninkrijk](https://www.gov.uk/evisa/travel-with-evisa#if-your-passport-or-personal-details-change-when-youre-outside-the-uk). De stappen hangen af van wat er is gewijzigd en of je een biometrisch paspoort hebt.
 
-## Hoe je een vernieuwd paspoort koppelt
+## Waar je hulp krijgt bij je eVisa
 
-Voeg je vernieuwde paspoort toe aan je UKVI-account voordat je ermee reist. In [het reisadvies op GOV.UK](https://www.gov.uk/evisa/travel-with-evisa) lees je welke gegevens je vanuit het buitenland kunt wijzigen. Met een biometrisch paspoort kun je de paspoortgegevens, je naam of je nationaliteit online aanpassen. Zonder biometrisch paspoort kun je alleen zelf het paspoortnummer en de vervaldatum wijzigen.
-
-Heb je meer dan één nationaliteit en reis je met een eVisa? Koppel dan het paspoort waarmee je reist. Heb je de Britse of Ierse nationaliteit, dan heb je geen eVisa nodig. Lees in [de richtlijn van GOV.UK over dubbele nationaliteit](https://www.gov.uk/dual-citizenship#travelling-to-the-uk) welke documenten je nodig hebt.
-
-## Als je je BRP kwijt bent
-
-Ben je je kaart kwijt en kun je niet bij je account, bekijk dan [de mogelijkheden voor accountherstel en hulp van UKVI](https://www.gov.uk/evisa/travel-with-evisa#get-help). Gebruik je een ander document om in te loggen, controleer dan vóór vertrek of je je eVisa nog kunt bekijken.
+Heb je geen toegang meer tot de telefoon of het e-mailadres waarmee je inlogde, volg dan de [instructies van UKVI om je account te herstellen](https://www.gov.uk/evisa/travel-with-evisa#get-help). Kun je wel inloggen maar zie je je eVisa niet, controleer dan of je het UKVI-account volledig hebt ingesteld en aan het eVisa hebt gekoppeld. Zie je het 24 uur na het koppelen nog steeds niet, [meld dan een fout](https://www.gov.uk/evisa/report-error-evisa#if-you-cannot-view-your-evisa). Wacht je nog op een beslissing over een visumaanvraag, gebruik de meldservice dan pas na de beslissing. Voor andere vragen over je account of eVisa verwijst GOV.UK ook naar de webchat van UKVI.
 
 Officiële bronnen
 
@@ -79,28 +70,35 @@ Officiële bronnen
 - [UK Government: Biometric residence permits (BRPs)](https://www.gov.uk/biometric-residence-permits)
 - [UK Government: viewing your eVisa and getting a share code](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status)
 - [UK Government: updating your details in your UKVI account](https://www.gov.uk/evisa/update-ukvi-account)
+- [UK Government: before you leave for the UK](https://www.gov.uk/uk-border-control/before-you-leave-for-the-uk)
+- [Home Office: guidance history for indefinite leave to remain](https://www.gov.uk/guidance/indefinite-leave-to-remain-in-the-uk-your-rights-and-status#full-publication-update-history)
+- [UK Government: reporting an error with your eVisa](https://www.gov.uk/evisa/report-error-evisa#if-you-cannot-view-your-evisa)
 
 ## Veelgestelde vragen
 
-### Wat is er in december 2026 veranderd voor verlopen BRP’s?
-
-UKVI heeft verduidelijkt dat je een verlopen BRP niet meer kunt gebruiken als bewijs van je identiteit of verblijfsstatus, of om aan te vragen in het Verenigd Koninkrijk te mogen blijven. GOV.UK noemt het BRP-nummer nog wel voor bepaalde situaties bij het aanmaken van een account of het inloggen.
-
-### Heb ik een UKVI-account nodig als mijn BRP verlopen is?
-
-Heb je nog toestemming om in het Verenigd Koninkrijk te verblijven en wil je je eVisa bekijken, gebruik dan een UKVI-account. Probeer eerst in te loggen als je mogelijk al een account hebt.
-
 ### Kan ik met een verlopen BRP naar het Verenigd Koninkrijk reizen?
 
-Een verlopen BRP is niet meer geldig om mee te reizen. Heb je een eVisa, neem dan het geldige paspoort of reisdocument mee dat in je UKVI-account staat. Je kunt vóór je vlucht een deelcode aanvragen als extra bewijs.
+Je kunt niet reizen met een verlopen BRP. Gebruik je een eVisa, neem dan het geldige paspoort of reisdocument mee dat je aan je UKVI-account hebt toegevoegd.
 
-### Hebben mijn kinderen een eigen UKVI-account nodig?
+### Kan ik met een verlopen BRP mijn verblijfsstatus aantonen?
 
-Elk kind dat een eVisa nodig heeft, heeft een eigen account nodig. Je kunt het met jouw telefoonnummer en e-mailadres beheren. Als je kind 18 wordt, kun je die gegevens vervangen door die van je kind.
+Met een verlopen BRP kun je je verblijfsstatus of identiteit niet aantonen. Log in op je UKVI-account om je eVisa te bekijken en indien nodig een deelcode op te vragen.
 
-### Wat controleer ik voordat ik terugvlieg naar het Verenigd Koninkrijk?
+### Kan ik met mijn verlopen BRP-nummer een UKVI-account aanmaken?
 
-Controleer of het paspoort of reisdocument waarmee je reist in je UKVI-account staat en of je eVisa de juiste status toont. Vergelijk de gegevens met wat je aan je vervoerder hebt doorgegeven.
+Heb je geen nummer van het online formulier (GWF) of uniek aanvraagnummer (UAN), dan kun je met een geldig paspoort en je verlopen BRP-nummer een UKVI-account aanmaken.
+
+### Hoelang is een deelcode voor reizen geldig?
+
+Een deelcode voor reizen is 90 dagen geldig en je kunt die vaker gebruiken. Vraag de code voor vertrek op voor het geval je vervoerder of een grensbeambte om aanvullend bewijs vraagt.
+
+### Hebben kinderen een eigen UKVI-account nodig?
+
+Kinderen die als afhankelijke gezinsleden bij je in het Verenigd Koninkrijk komen wonen, hebben een eigen UKVI-account nodig voor hun eVisa. Je kunt hun account namens hen beheren.
+
+### Waar zie ik wanneer mijn opgeslagen paspoort verloopt?
+
+De documentenlijst in Travel Document Vault laat zien hoelang het paspoort nog geldig is. Open het opgeslagen paspoort om de vervaldatum te zien.
 
 ## Gerelateerde artikelen
 

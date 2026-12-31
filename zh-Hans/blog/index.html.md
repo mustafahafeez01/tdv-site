@@ -12,11 +12,11 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/
 
 ##
 
-[紧急出行紧急护照和普通护照：回国该办哪一种？比较英国和欧盟紧急旅行证件、美国紧急护照与普通护照，了解各自的有效期、费用和申请时机。2026年12月21日阅读约需7分钟](https://traveldocumentvault.com/zh-Hans/blog/emergency-passport-vs-standard-passport/)
+[护照规则英国 BRP 过期了？接下来该怎么做，如何使用电子签证如果你的英国 BRP 已过期，请核对电子签证，关联旅行证件，并了解什么时候可以用旧 BRP 号码访问 UKVI 账户。更新于 2026 年 12 月 31 日阅读约 5 分钟](https://traveldocumentvault.com/zh-Hans/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 
-[护照规则BRP已过期？圣诞出行前查好eVisa飞往英国前，核对UKVI账户中关联的护照，确认eVisa上的移民身份，并获取旅行用共享码。2026年12月15日阅读约需6分钟](https://traveldocumentvault.com/zh-Hans/blog/uk-brp-expired-evisa-deadline/)
+[紧急出行紧急护照和普通护照：回国该办哪一种？比较英国和欧盟紧急旅行证件、美国紧急护照与普通护照，了解各自的有效期、费用和申请时机。2026年12月21日阅读约需7分钟](https://traveldocumentvault.com/zh-Hans/blog/emergency-passport-vs-standard-passport/)
 
 ##
 

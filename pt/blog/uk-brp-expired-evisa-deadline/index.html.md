@@ -1,75 +1,66 @@
-# BRP expirado? Consulte o seu eVisa antes de viajar no Natal
-
-> Vai voar para o Reino Unido com um eVisa? Verifique o passaporte associado e o seu estatuto. Obtenha um código de partilha antes de partir.
+# BRP britânico vencido? O que fazer e como usar o eVisa
 
 Source: https://traveldocumentvault.com/pt/blog/uk-brp-expired-evisa-deadline/
 
 ---
 
-Um BRP expirado já não serve para viajar. Se tem um eVisa, viaje com um passaporte ou documento de viagem válido **associado à sua conta UKVI**. Obtenha um código de partilha para viajar, caso a transportadora peça um comprovativo adicional.
+Entre na conta para [conferir seu eVisa](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status). Antes de viajar, verifique se a conta da UK Visas and Immigration (UKVI) mostra **o passaporte ou documento de viagem válido que você vai levar**. Você não pode viajar com um cartão de residência biométrico (BRP) vencido.
 
-## Pontos-chave
+## Pontos principais
 
-- Segundo o GOV.UK, um BRP expirado já não serve para comprovar a identidade ou o estatuto de imigração, nem para pedir autorização para ficar no Reino Unido.
-- A UKVI continua a indicar o **número** do BRP expirado como opção para iniciar sessão em algumas contas ou para criar uma conta com um passaporte válido.
-- Se viajar com um eVisa, associe o passaporte ou documento de viagem atual à sua conta UKVI. Confirme que os dados coincidem com os que forneceu à transportadora.
-- Um código de partilha é válido por **90 dias** e pode ser usado mais do que uma vez. Obtenha um antes do voo.
+- Confira sua situação migratória no eVisa. Um BRP vencido não serve para comprovar identidade ou situação migratória nem para solicitar ou prorrogar uma permissão de permanência.
+- Confira se os dados da conta da UKVI e do eVisa correspondem aos que você informou à transportadora. Um código de compartilhamento para viagem serve como comprovante adicional caso seja solicitado.
+- Se você está criando uma conta da UKVI sem referência de pedido de visto, pode usar um passaporte válido e o número do BRP vencido.
 
-![Ao anoitecer, um adulto e o seu filho observam um avião pela janela de um aeroporto.](https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/cover.jpg)
+![Uma pessoa adulta e duas crianças observam a cidade pela janela.](https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/cover-cream-767.jpg)
 
-Se renovou o passaporte desde a última viagem, a conta UKVI pode ainda mostrar o número antigo. Vale a pena verificá-la antes de sair do Reino Unido no Natal.
+## O que um BRP vencido significa para sua situação migratória
 
-O Reino Unido substituiu os títulos de residência biométricos (BRP) pelos eVisas. Se ainda tem autorização para ficar no país, as [orientações do GOV.UK sobre os BRP](https://www.gov.uk/biometric-residence-permits) explicam como consultar o seu estatuto na conta do serviço de vistos e imigração do Reino Unido (UK Visas and Immigration, UKVI).
+[Todos os BRPs venceram](https://www.gov.uk/biometric-residence-permits) e foram substituídos pelos eVisas. Se a sua permissão de permanência no Reino Unido ainda estiver válida, [entre para acessar seu eVisa](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status) e confira quando a permissão termina. A data impressa no BRP era a de vencimento do cartão. A permissão pode terminar em outra data.
 
-## O que o GOV.UK alterou em dezembro
+Seu eVisa é um registro digital da sua identidade e situação migratória. As [orientações atuais do GOV.UK sobre o BRP](https://www.gov.uk/biometric-residence-permits) dizem que o cartão vencido não serve para comprovar identidade ou situação migratória nem para solicitar ou prorrogar a permissão de permanência no Reino Unido.
 
-O GOV.UK indicava anteriormente um prazo de até 24 meses a partir da data impressa no BRP expirado, que terminava, o mais tardar, em 31 de dezembro de 2026. Essa orientação aplicava-se a determinadas utilizações do cartão. Na [atualização de 9 de dezembro de 2026](https://www.gov.uk/government/publications/updates-on-the-move-to-evisas), a UKVI esclarece que o cartão expirado já não serve para comprovar a identidade ou o estatuto de imigração, nem para pedir autorização para ficar no Reino Unido.
+A entrada de 8 de junho de 2026 no [histórico das orientações do Home Office](https://www.gov.uk/guidance/indefinite-leave-to-remain-in-the-uk-your-rights-and-status#full-publication-update-history) registra o limite anterior: 24 meses a partir do vencimento impresso no cartão ou até 31 de dezembro de 2026, o que viesse primeiro. A atualização de 9 de dezembro de 2026 confirmou que os BRPs vencidos não podiam mais comprovar identidade ou situação migratória.
 
-O número do cartão ainda pode ser útil em alguns casos. O [guia da UKVI para criar uma conta](https://www.gov.uk/evisa/set-up-ukvi-account) apresenta-o como alternativa à referência do pedido de visto, se tiver um passaporte válido. As [instruções para iniciar sessão](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status) também o indicam, se for esse o número usado na sua conta UKVI.
+## O que levar na viagem
 
-## Que documentos levar em viagem
+Leve o passaporte ou documento de viagem válido que você adicionou à conta da UKVI. As [orientações de fronteira do GOV.UK](https://www.gov.uk/uk-border-control/before-you-leave-for-the-uk) dizem que o BRP não pode mais ser usado para viajar. Se os dados da UKVI e os dados do passageiro não coincidirem, a transportadora pode impedir a viagem ou você pode ter atrasos na fronteira britânica.
 
-Segundo as [orientações de viagem do GOV.UK](https://www.gov.uk/evisa/travel-with-evisa), deve levar o passaporte ou documento de viagem válido que consta na sua conta UKVI. A transportadora verifica o eVisa no check-in para o regresso ao Reino Unido. As autoridades britânicas também o verificam à saída e à entrada no país.
+A transportadora ou um agente de fronteira pode pedir um comprovante adicional. Você pode gerar um código de compartilhamento para viagem antes de partir. [Segundo o GOV.UK, ele vale por 90 dias](https://www.gov.uk/evisa/travel-with-evisa#if-youre-asked-to-show-additional-proof-of-your-immigration-status) e pode ser usado mais de uma vez. Tenha sua data de nascimento à mão ao informar o código.
 
-Confirme que os dados que forneceu à transportadora correspondem exatamente aos da sua conta UKVI. Uma divergência pode causar atrasos na fronteira ou levar a transportadora a recusar o embarque.
+## Sua lista de verificação antes de viajar
 
-A transportadora ou o agente de fronteira pode pedir um comprovativo adicional do seu estatuto. Obtenha um código de partilha para viajar antes de sair e tenha a sua data de nascimento à mão quando o partilhar. Pode reutilizar o código antes de caducar, ao fim de 90 dias.
+Se você vai viajar com a família, faça estas verificações para cada pessoa que usa eVisa:
 
-## A sua lista de verificação antes do voo de Natal
+1. Abra o eVisa da pessoa e confira se a situação migratória está correta.
+2. Verifique se a conta da UKVI contém o passaporte ou documento de viagem válido que ela vai levar.
+3. Compare os dados da UKVI com os que você informou à transportadora para essa pessoa.
 
-Reserve algum tempo antes do Natal para fazer estas verificações para todas as pessoas que viajam com um eVisa.
+Se algum passaporte foi renovado desde a última viagem, confira o número do documento antes de reservar. O exemplo abaixo mostra quanto tempo falta para o passaporte salvo vencer. Abra o registro no Travel Document Vault para ver a data de vencimento.
 
-1. Inicie sessão na UKVI e confirme que a conta indica o passaporte ou documento de viagem que cada pessoa vai usar.
-2. Compare os dados na UKVI com os que forneceu à transportadora.
-3. Abra cada eVisa e confirme o estatuto apresentado. Gere um código de partilha para viajar e tenha-o à mão caso lho peçam.
+![Lista de documentos que mostra um passaporte português salvo válido por 2 anos.](https://traveldocumentvault.com/assets/images/story/device/pt/01-documents.webp) A lista de documentos do Travel Document Vault mostra quanto tempo falta para o passaporte salvo vencer.
 
-Antes de reservar, compare a data de validade do passaporte que pretende usar com as datas da viagem. Se guardar os seus passaportes no Travel Document Vault, registe a data indicada no passaporte e volte a abrir a ficha durante os preparativos. Confirme na sua conta UKVI qual o documento associado e qual o seu estatuto de imigração.
+## Como criar uma conta da UKVI
 
-![Ecrã de documentos com um passaporte britânico, uma autorização ESTA dos EUA e outros documentos de viagem guardados](https://traveldocumentvault.com/assets/images/story/device/pt/01-documents.webp) Encontre o passaporte guardado em Documentos para verificar a data de validade antes de viajar.
+Se você não sabe se já tem uma conta da UKVI, tente entrar antes de criar outra. Se usou o BRP para criar a conta, pode entrar com esse número. Se depois atualizou a conta com os dados do passaporte, use o número do passaporte.
 
-## Como criar uma conta UKVI
+Para criar uma conta, tenha um endereço de e-mail e um número de telefone aos quais ainda tenha acesso. As [instruções do GOV.UK para criar a conta](https://www.gov.uk/evisa/set-up-ukvi-account) pedem um passaporte válido e uma referência do pedido de visto. Pode ser o número do formulário online (GWF) ou o número único do pedido (UAN). Se não tiver nenhum dos dois, use um passaporte válido e o número do BRP vencido.
 
-Para criar uma conta UKVI, precisa de um endereço de email e de um número de telefone que possa usar sempre que iniciar sessão. Tenha à mão o passaporte válido e o número do pedido de visto. Se não tiver essa referência, o [guia da UKVI para criar uma conta](https://www.gov.uk/evisa/set-up-ukvi-account) indica que pode usar o passaporte válido juntamente com o número do BRP expirado.
+Siga as instruções da UKVI para confirmar sua identidade e vincular a conta ao eVisa. A página explica outro modo de comprovar a identidade se você não tem passaporte válido ou não consegue usar um smartphone ou o aplicativo.
 
-Siga as instruções para confirmar a sua identidade e associar o eVisa. A página apresenta alternativas para quem não pode usar a aplicação no telemóvel ou não tem um passaporte válido. Depois de associar o eVisa, o acesso pode demorar até 24 horas.
+## Contas da UKVI para crianças
 
-Se não sabe se já tem uma conta, tente iniciar sessão antes de criar outra. A UKVI dá exemplos de pessoas que já têm conta, incluindo quem apresentou um pedido no âmbito do EU Settlement Scheme.
+Crianças que vão se juntar a você no Reino Unido como dependentes precisam da própria conta da UKVI para acessar seus eVisas. Você pode gerenciar a conta da criança usando seu telefone e e-mail.
 
-## Como criar uma conta para uma criança
+Quando completarem 18 anos, a UKVI recomenda atualizar a conta com os dados de contato da própria pessoa.
 
-Uma criança que precise de um eVisa precisa da sua própria conta UKVI. Um dos pais pode criá-la e geri-la com o seu próprio número de telefone e endereço de email.
+## Como vincular um passaporte renovado
 
-Quando o seu filho ou filha completar 18 anos, a UKVI recomenda que atualize a conta com o número de telefone e o endereço de email dele ou dela.
+Antes de viajar com um passaporte renovado, [adicione-o à sua conta da UKVI](https://www.gov.uk/evisa/update-ukvi-account). Enquanto aguarda a decisão sobre um pedido de visto, você não pode alterar o passaporte nem o documento de viagem na conta. Se já estiver no exterior, consulte as [instruções do GOV.UK para atualizar seus dados fora do Reino Unido](https://www.gov.uk/evisa/travel-with-evisa#if-your-passport-or-personal-details-change-when-youre-outside-the-uk). Os passos dependem dos dados que mudaram e de o passaporte ser biométrico ou não.
 
-## Como associar um passaporte renovado
+## Onde obter ajuda com o eVisa
 
-Adicione o novo passaporte à sua conta UKVI antes de viajar com ele. As [orientações de viagem do GOV.UK](https://www.gov.uk/evisa/travel-with-evisa) explicam que dados pode alterar a partir do estrangeiro. Com um passaporte biométrico, pode atualizar os dados do passaporte, o nome ou a nacionalidade online. Sem um passaporte biométrico, só pode alterar por sua conta o número do passaporte e a data de validade.
-
-Se tiver mais do que uma nacionalidade e viajar com um eVisa, associe o passaporte que vai usar. Se uma das suas nacionalidades for britânica ou irlandesa, não precisa de um eVisa. Consulte [as orientações do GOV.UK para quem tem dupla nacionalidade](https://www.gov.uk/dual-citizenship#travelling-to-the-uk) para saber com que documentos viajar.
-
-## Se perdeu o BRP
-
-Se perdeu o cartão e não consegue aceder à conta, consulte as [opções de recuperação de conta e apoio da UKVI](https://www.gov.uk/evisa/travel-with-evisa#get-help). Se usa outro documento para iniciar sessão, confirme antes de viajar que ainda consegue consultar o eVisa.
+Se perdeu o acesso ao telefone ou e-mail que usava para entrar, siga as [instruções da UKVI para recuperar a conta](https://www.gov.uk/evisa/travel-with-evisa#get-help). Se consegue entrar, mas não vê o eVisa, confira se terminou de configurar a conta da UKVI e se a vinculou ao eVisa. Se continuar sem ver o eVisa 24 horas após a vinculação, [informe um erro](https://www.gov.uk/evisa/report-error-evisa#if-you-cannot-view-your-evisa). Se ainda aguarda uma decisão sobre o visto, aguarde a decisão antes de usar esse serviço. Para outras dúvidas sobre a conta ou o eVisa, o GOV.UK também indica o chat da UKVI.
 
 Fontes oficiais
 
@@ -79,28 +70,35 @@ Fontes oficiais
 - [UK Government: Biometric residence permits (BRPs)](https://www.gov.uk/biometric-residence-permits)
 - [UK Government: viewing your eVisa and getting a share code](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status)
 - [UK Government: updating your details in your UKVI account](https://www.gov.uk/evisa/update-ukvi-account)
+- [UK Government: before you leave for the UK](https://www.gov.uk/uk-border-control/before-you-leave-for-the-uk)
+- [Home Office: guidance history for indefinite leave to remain](https://www.gov.uk/guidance/indefinite-leave-to-remain-in-the-uk-your-rights-and-status#full-publication-update-history)
+- [UK Government: reporting an error with your eVisa](https://www.gov.uk/evisa/report-error-evisa#if-you-cannot-view-your-evisa)
 
-## Perguntas Frequentes
+## Perguntas frequentes
 
-### O que mudou para os BRP expirados em dezembro de 2026?
+### Posso viajar para o Reino Unido com um BRP vencido?
 
-A UKVI esclareceu que um BRP expirado já não serve para comprovar a identidade ou o estatuto de imigração, nem para pedir autorização para ficar no Reino Unido. O GOV.UK ainda indica o número do BRP para alguns casos de criação de conta ou início de sessão.
+Você não pode usar um BRP vencido para viajar. Se usa um eVisa, leve o passaporte ou documento de viagem válido que adicionou à conta da UKVI.
 
-### Preciso de uma conta UKVI se o meu BRP expirou?
+### Posso usar um BRP vencido para comprovar minha situação migratória?
 
-Se ainda tem autorização para ficar no Reino Unido e precisa de consultar o seu eVisa, use uma conta UKVI. Se não tem a certeza de já ter uma conta, tente primeiro iniciar sessão.
+Um BRP vencido não serve como prova da sua situação migratória ou identidade. Entre na sua conta da UKVI para consultar o eVisa e gerar um código de compartilhamento quando precisar.
 
-### Posso viajar para o Reino Unido com um BRP expirado?
+### Posso criar uma conta da UKVI com o número do meu BRP vencido?
 
-Um BRP expirado já não é válido para viajar. Se tem um eVisa, leve o passaporte ou documento de viagem válido que consta na sua conta UKVI. Pode obter um código de partilha antes do voo, caso lhe peçam um comprovativo adicional.
+Se não tiver número de formulário online (GWF) nem número único do pedido (UAN), você pode usar um passaporte válido e o número do BRP vencido para criar sua conta da UKVI.
 
-### Os meus filhos precisam de contas UKVI próprias?
+### Quanto tempo vale um código de compartilhamento para viagem?
 
-Cada criança que precise de um eVisa precisa da sua própria conta. Pode geri-la com o seu número de telefone e endereço de email e, quando a criança completar 18 anos, substituí-los pelos contactos dela.
+Ele vale por 90 dias e pode ser usado mais de uma vez. Gere um código antes da viagem caso a transportadora ou um agente de fronteira peça um comprovante adicional.
 
-### O que devo verificar antes de regressar ao Reino Unido de avião?
+### Crianças precisam da própria conta da UKVI?
 
-Confirme que o passaporte ou documento de viagem que pretende usar consta na sua conta UKVI e que o eVisa apresenta o estatuto correto. Compare os dados com os que forneceu à transportadora.
+Crianças que vão se juntar a você no Reino Unido como dependentes precisam da própria conta da UKVI para acessar seus eVisas. Você pode gerenciar a conta em nome delas.
+
+### Onde vejo quando meu passaporte salvo vence?
+
+A lista de documentos do Travel Document Vault mostra quanto tempo falta para vencer. Abra o registro do passaporte para ver a data de vencimento.
 
 ## Artigos Relacionados
 

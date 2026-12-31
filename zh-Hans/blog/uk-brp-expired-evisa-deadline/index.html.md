@@ -1,75 +1,66 @@
-# BRP已过期？圣诞出行前查好eVisa
-
-> 持eVisa飞往英国？出发前，核对已关联的护照和移民身份，再获取旅行用共享码。
+# 英国 BRP 过期了？接下来该怎么做，如何使用电子签证
 
 Source: https://traveldocumentvault.com/zh-Hans/blog/uk-brp-expired-evisa-deadline/
 
 ---
 
-过期的BRP不能用于旅行。如果你持有eVisa，请携带**已关联到UKVI账户**的有效护照或旅行证件。出发前可先获取旅行用共享码，以备承运方要求提供额外证明。
+登录后[查看你的电子签证（eVisa）](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status)。出行前，确认英国签证与移民局（UKVI）账户中登记的是**你将携带的有效护照或旅行证件**。你不能使用过期的生物识别居留许可卡（BRP）出行。
 
-## 关键要点
+## 要点
 
-- GOV.UK说明，过期的BRP已不能用来证明身份或移民身份，也不能用来申请在英国停留。
-- UKVI仍将过期BRP的**号码**列为部分用户可用的登录凭据，也允许持有效护照的人在创建账户时使用这个号码。
-- 持eVisa出行时，把这次使用的护照或旅行证件关联到UKVI账户，并核对账户里的资料与交给承运方的资料是否一致。
-- 共享码的有效期为**90天**，期间可以多次使用。建议出发前先获取。
+- 在电子签证上核对你的移民身份。过期 BRP 既不能证明身份或移民身份，也不能用于申请或延长居留许可。
+- 核对 UKVI 账户和电子签证上的信息，确保与提交给承运方的信息一致。如被要求提供额外证明，可以出示旅行用途的共享码。
+- 如果你没有签证申请编号，可以用有效护照和过期 BRP 的号码创建 UKVI 账户。
 
-![黄昏时分，一位家长和孩子透过机场的窗户看着一架飞机。](https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/cover.jpg)
+![一位家长和两个孩子从窗边眺望城市。](https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/cover-cream-767.jpg)
 
-如果上次出行后换发了护照，UKVI账户里可能还留着旧号码。圣诞期间离开英国前，不妨先登录核对。
+## BRP 过期对你的移民身份意味着什么
 
-英国已用eVisa取代生物识别居留许可（BRP）。如果你的英国居留许可仍然有效，[GOV.UK的BRP指南](https://www.gov.uk/biometric-residence-permits)介绍了如何通过英国签证与移民局（UKVI）账户查看移民身份。
+[所有 BRP 都已过期](https://www.gov.uk/biometric-residence-permits)，现已由电子签证取代。如果你的英国居留许可仍然有效，[登录查看电子签证](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status)，确认许可何时到期。BRP 上印的是卡片的有效期，居留许可的到期日可能不同。
 
-## GOV.UK在12月更新了哪些说明
+电子签证是你的身份和移民身份的数字记录。[GOV.UK 现行的 BRP 指南](https://www.gov.uk/biometric-residence-permits)指出，过期卡片不能用于证明身份或移民身份，也不能用于申请或延长英国居留许可。
 
-GOV.UK以往的指南曾说明，从BRP上印的到期日算起，这张卡在最长24个月内仍可用于某些用途，最迟不超过2026年12月31日。UKVI在[2026年12月9日的更新](https://www.gov.uk/government/publications/updates-on-the-move-to-evisas)中说明，过期卡片已经不能用来证明身份或移民身份，也不能用来申请在英国停留。
+[英国内政部指南的更新记录](https://www.gov.uk/guidance/indefinite-leave-to-remain-in-the-uk-your-rights-and-status#full-publication-update-history)中，2026 年 6 月 8 日的条目提到，以前的期限为卡面有效期届满后 24 个月或截至 2026 年 12 月 31 日，以较早者为准。2026 年 12 月 9 日的更新确认，过期 BRP 已不能用作身份或移民身份证明。
 
-卡上的号码仍有一些用途。根据[UKVI的账户创建指南](https://www.gov.uk/evisa/set-up-ukvi-account)，持有效护照的人可用BRP号码代替签证申请编号。[登录指南](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status)也说明，如果你的UKVI账户使用的正是这个号码，它可以用来登录。
+## 出行时携带哪些证件
 
-## 出行要带什么证件
+携带已添加到 UKVI 账户的有效护照或旅行证件。[GOV.UK 的英国边境指南](https://www.gov.uk/uk-border-control/before-you-leave-for-the-uk)指出，BRP 已不能用于旅行。如果 UKVI 账户资料与旅客信息不一致，承运方可能拒绝让你乘坐，或你可能在英国边境遇到延误。
 
-根据[GOV.UK的旅行指南](https://www.gov.uk/evisa/travel-with-evisa)，请携带UKVI账户中登记的有效护照或旅行证件。办理返回英国的值机手续时，承运方会核查你的eVisa。英国出入境时也会核查。
+承运方或边境人员可能要求额外证明。出发前可以获取旅行用途的共享码。[GOV.UK 说明共享码的有效期为 90 天](https://www.gov.uk/evisa/travel-with-evisa#if-youre-asked-to-show-additional-proof-of-your-immigration-status)，可重复使用。提供共享码时，请准备好你的出生日期。
 
-请核对你交给承运方的资料，确保与UKVI记录完全一致。资料不符，可能导致边检查验延误，也可能被承运方拒绝搭乘。
+## 出行前的检查清单
 
-承运方或边检人员可能要求你提供额外的移民身份证明。出发前先获取旅行用共享码，出示时也要准备好出生日期。共享码的有效期为90天，过期前可以重复使用。
+如果与家人同行，请为每一位使用电子签证的家庭成员完成以下检查：
 
-## 圣诞出行检查清单
+1. 打开对方的电子签证，确认显示的移民身份正确。
+2. 确认对方的 UKVI 账户已登记其将携带的有效护照或旅行证件。
+3. 核对 UKVI 账户资料与已经提交给承运方的旅客信息。
 
-圣诞出行前留一点时间，替每位持eVisa出行的人逐项核对。
+如果上次旅行后有人换发了护照，请在预订前核对证件号码。下图展示了已保存护照还剩多久到期。在 Travel Document Vault 中打开该记录即可查看到期日期。
 
-1. 登录UKVI，确认每个人将使用的护照或旅行证件都已登记在各自的账户中。
-2. 将UKVI账户里的信息与交给承运方的信息逐项核对。
-3. 打开每个人的eVisa，核对显示的移民身份。生成旅行用共享码，以备查验。
+![证件列表显示，已保存的中国护照还有 2 年有效期。](https://traveldocumentvault.com/assets/images/story/device/zh-Hans/01-documents.webp) Travel Document Vault 的证件列表会显示已保存的护照还有多久到期。
 
-预订前，请把计划使用的护照有效期与行程日期对照。如果你用 Travel Document Vault 保存护照，请录入护照上注明的到期日期，并在规划行程时重新打开已保存的记录。请在 UKVI 账户中核对已关联的证件及你的移民身份。
+## 如何创建 UKVI 账户
 
-![证件页面显示已保存的英国护照、美国ESTA及其他旅行证件](https://traveldocumentvault.com/assets/images/story/device/zh-Hans/01-documents.webp) 出行前，在“证件”中打开已保存的护照，查看到期日期。
+如果不确定自己是否已有 UKVI 账户，先尝试登录，再决定是否创建。如果你原来用 BRP 创建账户，可以用该号码登录。如果此后已在账户中更新护照信息，请使用护照号码。
 
-## 如何创建UKVI账户
+创建账户时，请准备仍能使用的电子邮箱地址和电话号码。[GOV.UK 的账户创建指南](https://www.gov.uk/evisa/set-up-ukvi-account)要求提供有效护照和签证申请编号，可以是在线申请表编号（GWF）或唯一申请编号（UAN）。如果两种编号都没有，可以使用有效护照和过期 BRP 的号码。
 
-创建UKVI账户时，你需要一个每次登录都能使用的电子邮箱和电话号码。先准备好有效护照和签证申请编号。如果没有这个编号，[UKVI的账户创建指南](https://www.gov.uk/evisa/set-up-ukvi-account)说明，可以改用有效护照和过期BRP上的号码。
+按照 UKVI 的说明确认身份，并将账户与电子签证关联。如果没有有效护照，或者无法使用智能手机或应用，账户创建指南也提供了其他身份确认方式。
 
-按照指示核验身份并关联eVisa。如果不能使用手机应用，或没有有效护照，账户创建页面也列出了其他步骤。关联后，最多可能要等24小时才能查看eVisa。
+## 儿童的 UKVI 账户
 
-如果不确定自己是否已有账户，先试着登录，再考虑创建。UKVI列举了已拥有账户的人，其中包括曾通过欧盟定居计划（EU Settlement Scheme）提交申请的人。
+作为受抚养家属赴英国与你团聚的儿童，需要自己的 UKVI 账户来访问电子签证。你可以用自己的电话号码和电子邮箱管理孩子的账户。
 
-## 怎样为孩子创建账户
+孩子年满 18 岁时，UKVI 建议将账户中的联系方式更新为孩子本人的信息。
 
-需要eVisa的儿童要有自己的UKVI账户。父母可以用自己的电话号码和电子邮箱为孩子创建和管理账户。
+## 如何绑定换发的护照
 
-孩子年满18岁时，UKVI建议把账户里的电话号码和电子邮箱改成孩子本人的。
+使用换发的护照出行前，请先[将其添加到你的 UKVI 账户](https://www.gov.uk/evisa/update-ukvi-account)。等待签证申请结果期间，你无法在账户中更改护照或旅行证件。如果你已经在英国境外，请查看[GOV.UK 关于从英国境外更新资料的说明](https://www.gov.uk/evisa/travel-with-evisa#if-your-passport-or-personal-details-change-when-youre-outside-the-uk)。具体步骤取决于哪些信息发生变化，以及你的护照是否为生物识别护照。
 
-## 如何关联新护照
+## 遇到电子签证问题去哪里求助
 
-如果换发了护照，请在持新护照出行前将它添加到UKVI账户。[GOV.UK的旅行指南](https://www.gov.uk/evisa/travel-with-evisa)列出了人在境外时可以更新的资料。如果持有生物识别护照，可以在线更新护照资料、姓名或国籍。如果没有这种护照，自行更新的范围仅限护照号码和有效期。
-
-如果你有多个国籍，并使用 eVisa 出行，请关联本次出行使用的护照。如果你拥有英国或爱尔兰国籍，则无需 eVisa。出行需要哪些证件，请参阅 [GOV.UK 的双重国籍人士指南](https://www.gov.uk/dual-citizenship#travelling-to-the-uk)。
-
-## BRP遗失怎么办
-
-如果卡片遗失后无法登录，可以查看[UKVI的账户恢复和求助指引](https://www.gov.uk/evisa/travel-with-evisa#get-help)。如果你的账户使用其他证件登录，出发前请确认仍能查看eVisa。
+如果无法再使用原来登录时使用的电话或邮箱，请按照[UKVI 的账户恢复说明](https://www.gov.uk/evisa/travel-with-evisa#get-help)操作。如果能登录却看不到电子签证，请确认你已完成 UKVI 账户设置，并将账户与电子签证关联。如果关联后 24 小时仍无法查看，请[报告错误](https://www.gov.uk/evisa/report-error-evisa#if-you-cannot-view-your-evisa)。如果还在等待签证申请结果，请等结果出来后再使用错误报告服务。关于账户或电子签证的其他问题，GOV.UK 也提供 UKVI 在线聊天的入口。
 
 官方资料来源
 
@@ -79,28 +70,35 @@ GOV.UK以往的指南曾说明，从BRP上印的到期日算起，这张卡在�
 - [UK Government: Biometric residence permits (BRPs)](https://www.gov.uk/biometric-residence-permits)
 - [UK Government: viewing your eVisa and getting a share code](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status)
 - [UK Government: updating your details in your UKVI account](https://www.gov.uk/evisa/update-ukvi-account)
+- [UK Government: before you leave for the UK](https://www.gov.uk/uk-border-control/before-you-leave-for-the-uk)
+- [Home Office: guidance history for indefinite leave to remain](https://www.gov.uk/guidance/indefinite-leave-to-remain-in-the-uk-your-rights-and-status#full-publication-update-history)
+- [UK Government: reporting an error with your eVisa](https://www.gov.uk/evisa/report-error-evisa#if-you-cannot-view-your-evisa)
 
 ## 常见问题
 
-### 2026年12月，过期BRP的用途有什么变化？
+### 可以用过期 BRP 前往英国吗？
 
-UKVI明确说明，过期的BRP已不能用来证明身份或移民身份，也不能用来申请在英国停留。GOV.UK仍说明，在部分创建账户或登录的情形下，可以使用BRP号码。
+不能用过期 BRP 出行。如果你使用电子签证，请携带已添加到 UKVI 账户的有效护照或旅行证件。
 
-### BRP过期后还需要UKVI账户吗？
+### 可以用过期 BRP 证明移民身份吗？
 
-如果你仍获准在英国停留且需要查看eVisa，请使用UKVI账户。如果可能已经有账户，先试着登录。
+过期 BRP 不能证明你的移民身份或身份。登录 UKVI 账户查看电子签证，并在需要时获取共享码。
 
-### 可以用过期的BRP前往英国吗？
+### 能用过期 BRP 号码创建 UKVI 账户吗？
 
-过期的BRP不能用于旅行。如果你持有eVisa，请携带UKVI账户中列出的有效护照或旅行证件。你可以在起飞前获取共享码，以备有人要求提供额外证明。
+如果既没有在线申请表编号（GWF），也没有唯一申请编号（UAN），可以用有效护照和过期 BRP 的号码创建 UKVI 账户。
 
-### 孩子需要自己的UKVI账户吗？
+### 旅行用途的共享码有效期是多久？
 
-每个需要eVisa的孩子都需要自己的账户。你可以用自己的电话号码和电子邮箱代为管理，等孩子年满18岁再换成孩子本人的联系方式。
+共享码有效期为 90 天，可重复使用。你可以在出发前获取一个，以备承运方或边境人员要求额外证明。
 
-### 飞回英国前要检查什么？
+### 儿童需要自己的 UKVI 账户吗？
 
-确认你将使用的护照或旅行证件已登记在UKVI账户中，并核对eVisa显示的移民身份是否正确。然后与交给承运方的资料逐项比对。
+作为受抚养家属赴英国与你团聚的儿童，需要自己的 UKVI 账户来访问电子签证。你可以代为管理他们的账户。
+
+### 在哪里查看已保存的护照何时到期？
+
+Travel Document Vault 的证件列表显示距到期还有多久。打开已保存的护照记录即可查看到期日期。
 
 ## 相关文章
 

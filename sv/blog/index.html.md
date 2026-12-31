@@ -12,11 +12,11 @@ Source: https://traveldocumentvault.com/sv/blog/
 
 ##
 
-[Resor i nödsituationerNödpass eller vanligt pass: Vilket dokument tar dig hem?Jämför brittiska nödresehandlingar, EU:s provisoriska resehandlingar, amerikanska nödpass och vanliga pass. Läs om giltighet, avgifter och när du behöver ansöka.21 december 20267 minuters läsning](https://traveldocumentvault.com/sv/blog/emergency-passport-vs-standard-passport/)
+[PassreglerHar ditt brittiska BRP gått ut? Så gör du och så använder du ditt eVisaHar ditt brittiska BRP gått ut? Kontrollera ditt eVisa, koppla din resehandling och se när ditt gamla BRP-nummer kan hjälpa dig.Uppdaterad 31 december 20265 min läsning](https://traveldocumentvault.com/sv/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 
-[PassreglerHar ditt BRP gått ut? Kontrollera ditt eVisa före julresanKontrollera passet som är kopplat till ditt UKVI-konto och statusen i ditt eVisa. Skaffa en delningskod för resan innan du flyger till Storbritannien.15 december 20266 min läsning](https://traveldocumentvault.com/sv/blog/uk-brp-expired-evisa-deadline/)
+[Resor i nödsituationerNödpass eller vanligt pass: Vilket dokument tar dig hem?Jämför brittiska nödresehandlingar, EU:s provisoriska resehandlingar, amerikanska nödpass och vanliga pass. Läs om giltighet, avgifter och när du behöver ansöka.21 december 20267 minuters läsning](https://traveldocumentvault.com/sv/blog/emergency-passport-vs-standard-passport/)
 
 ##
 

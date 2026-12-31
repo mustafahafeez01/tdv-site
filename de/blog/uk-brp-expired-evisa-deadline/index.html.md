@@ -1,75 +1,66 @@
-# BRP abgelaufen? Prüfen Sie vor Ihrer Weihnachtsreise Ihr eVisa
-
-> Mit eVisa ins Vereinigte Königreich? Prüfen Sie den verknüpften Pass und Ihren Status. Holen Sie vor dem Flug einen Freigabecode für die Reise.
+# Britische BRP-Karte abgelaufen? Was jetzt zu tun ist und wie du dein eVisa nutzt
 
 Source: https://traveldocumentvault.com/de/blog/uk-brp-expired-evisa-deadline/
 
 ---
 
-Ein abgelaufener BRP ist für Reisen nicht mehr gültig. Wenn Sie ein eVisa haben, reisen Sie mit einem gültigen Reisepass oder Reisedokument, das **in Ihrem UKVI-Konto hinterlegt ist**. Holen Sie sich einen Freigabecode für die Reise, falls Ihr Beförderungsunternehmen einen zusätzlichen Nachweis verlangt.
+Melde dich an, um [dein eVisa zu prüfen](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status). Vergewissere dich vor der Reise, dass in deinem Konto bei UK Visas and Immigration (UKVI) **der gültige Reisepass oder das gültige Reisedokument für deine Reise** hinterlegt ist. Mit einer abgelaufenen biometrischen Aufenthaltskarte (BRP) kannst du nicht reisen.
 
-## Wichtigste Erkenntnisse
+## Das Wichtigste auf einen Blick
 
-- Laut GOV.UK können Sie einen abgelaufenen BRP weder als Nachweis Ihrer Identität oder Ihres Aufenthaltsstatus noch für einen Antrag auf weiteren Aufenthalt im Vereinigten Königreich verwenden.
-- Die **Nummer** des abgelaufenen BRP nennt UKVI weiterhin als Option für manche Anmeldungen oder für die Kontoerstellung mit einem gültigen Reisepass.
-- Wenn Sie mit einem eVisa reisen, hinterlegen Sie Ihren aktuellen Reisepass oder Ihr Reisedokument im UKVI-Konto. Prüfen Sie, ob die Daten mit denen übereinstimmen, die Sie Ihrem Beförderungsunternehmen gegeben haben.
-- Ein Freigabecode gilt **90 Tage** und lässt sich mehrfach verwenden. Holen Sie ihn vor dem Abflug.
+- Prüfe deinen Aufenthaltsstatus im eVisa. Mit einer abgelaufenen BRP-Karte kannst du weder deine Identität noch deinen Status nachweisen oder eine Aufenthaltserlaubnis beantragen oder verlängern.
+- Prüfe, ob die Daten im UKVI-Konto und im eVisa mit deinen Angaben beim Beförderungsunternehmen übereinstimmen. Ein Freigabecode für die Reise dient bei Bedarf als zusätzlicher Nachweis.
+- Wenn du ein UKVI-Konto ohne Visumantragsnummer einrichtest, kannst du einen gültigen Reisepass und deine abgelaufene BRP-Nummer verwenden.
 
-![Ein Elternteil und ein Kind schauen in der Abenddämmerung durch ein Flughafenfenster auf ein Flugzeug.](https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/cover.jpg)
+![Ein Elternteil und zwei Kinder blicken aus einem Fenster auf eine Stadt.](https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/cover-cream-767.jpg)
 
-Wenn Sie Ihren Reisepass seit der letzten Reise erneuert haben, kann im UKVI-Konto noch die alte Nummer stehen. Prüfen Sie das Konto, bevor Sie über Weihnachten aus dem Vereinigten Königreich ausreisen.
+## Was ein abgelaufener BRP für deinen Aufenthaltsstatus bedeutet
 
-Das Vereinigte Königreich hat biometrische Aufenthaltstitel (BRP) durch eVisas ersetzt. Wenn Sie weiterhin eine Aufenthaltserlaubnis haben, erfahren Sie in den [BRP-Hinweisen auf GOV.UK](https://www.gov.uk/biometric-residence-permits), wie Sie Ihren Status im Konto der britischen Einwanderungsbehörde UK Visas and Immigration (UKVI) einsehen.
+[Alle BRP-Karten sind abgelaufen](https://www.gov.uk/biometric-residence-permits) und wurden durch eVisas ersetzt. Wenn du weiterhin eine Aufenthaltserlaubnis für das Vereinigte Königreich hast, [melde dich an und ruf dein eVisa auf](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status), um zu prüfen, wann die Erlaubnis endet. Das aufgedruckte Datum war das Ablaufdatum der BRP-Karte. Deine Aufenthaltserlaubnis kann an einem anderen Tag enden.
 
-## Was GOV.UK im Dezember geändert hat
+Dein eVisa ist ein digitaler Nachweis deiner Identität und deines Aufenthaltsstatus. Laut den [aktuellen BRP-Hinweisen auf GOV.UK](https://www.gov.uk/biometric-residence-permits) kannst du eine abgelaufene Karte weder als Identitäts- oder Statusnachweis noch zur Beantragung oder Verlängerung einer Aufenthaltserlaubnis verwenden.
 
-Früher nannte GOV.UK für bestimmte Verwendungen der Karte eine Frist von bis zu 24 Monaten ab dem auf dem abgelaufenen BRP angegebenen Datum, längstens bis zum 31. Dezember 2026. In der [Aktualisierung vom 9. Dezember 2026](https://www.gov.uk/government/publications/updates-on-the-move-to-evisas) erklärt UKVI, dass die abgelaufene Karte weder als Identitäts- oder Statusnachweis noch für einen Antrag auf weiteren Aufenthalt im Vereinigten Königreich verwendet werden kann.
+Der Eintrag vom 8. Juni 2026 im [Änderungsverlauf des Home Office](https://www.gov.uk/guidance/indefinite-leave-to-remain-in-the-uk-your-rights-and-status#full-publication-update-history) nennt die frühere Frist: 24 Monate nach Ablauf der Karte oder bis zum 31. Dezember 2026, je nachdem, welcher Zeitpunkt früher lag. Die Aktualisierung vom 9. Dezember 2026 bestätigte, dass abgelaufene BRP-Karten nicht mehr als Nachweis der Identität oder des Aufenthaltsstatus dienen.
 
-Die Kartennummer bleibt in bestimmten Fällen verwendbar. Die [UKVI-Anleitung zur Kontoerstellung](https://www.gov.uk/evisa/set-up-ukvi-account) nennt sie als Alternative zum Aktenzeichen des Visumantrags, wenn Sie einen gültigen Reisepass haben. In den [Anmeldehinweisen](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status) ist sie ebenfalls aufgeführt, sofern Ihr UKVI-Konto diese Nummer verwendet.
+## Welche Dokumente du auf die Reise mitnehmen solltest
 
-## Welche Unterlagen Sie auf der Reise brauchen
+Nimm den gültigen Reisepass oder das gültige Reisedokument mit, das du in deinem UKVI-Konto hinterlegt hast. Laut den [Grenzhinweisen von GOV.UK](https://www.gov.uk/uk-border-control/before-you-leave-for-the-uk) kannst du nicht mehr mit einer BRP-Karte reisen. Stimmen deine UKVI-Daten nicht mit den Passagierdaten überein, kann dir das Beförderungsunternehmen die Mitreise verweigern oder es kann zu Verzögerungen an der britischen Grenze kommen.
 
-Laut den [Reisehinweisen auf GOV.UK](https://www.gov.uk/evisa/travel-with-evisa) müssen Sie den gültigen Reisepass oder das gültige Reisedokument mitnehmen, das in Ihrem UKVI-Konto hinterlegt ist. Ihr Beförderungsunternehmen prüft das eVisa beim Check-in für die Rückreise ins Vereinigte Königreich. Auch die britischen Behörden prüfen es bei der Aus- und Einreise.
+Das Beförderungsunternehmen oder Grenzpersonal kann einen zusätzlichen Nachweis verlangen. Du kannst vor der Abreise einen Freigabecode für die Reise abrufen. [Laut GOV.UK ist er 90 Tage gültig](https://www.gov.uk/evisa/travel-with-evisa#if-youre-asked-to-show-additional-proof-of-your-immigration-status) und mehrfach verwendbar. Halte dein Geburtsdatum bereit, wenn du den Code weitergibst.
 
-Prüfen Sie, ob die Angaben für Ihr Beförderungsunternehmen genau mit denen bei UKVI übereinstimmen. Abweichungen können zu Verzögerungen an der Grenze führen oder dazu, dass das Unternehmen Sie nicht mitnimmt.
+## Deine Checkliste vor der Reise
 
-Das Beförderungsunternehmen oder das Grenzpersonal kann einen zusätzlichen Nachweis Ihres Aufenthaltsstatus verlangen. Holen Sie vor der Abreise einen Freigabecode für die Reise und halten Sie bei der Weitergabe Ihr Geburtsdatum bereit. Sie können den Code innerhalb seiner Gültigkeit von 90 Tagen mehrfach verwenden.
+Wenn du mit deiner Familie reist, prüfe für jede Person mit eVisa Folgendes:
 
-## Ihre Checkliste vor dem Weihnachtsflug
+1. Ruf das eVisa der Person auf und prüfe, ob der Aufenthaltsstatus stimmt.
+2. Prüfe, ob im UKVI-Konto der gültige Reisepass oder das Reisedokument für die Reise hinterlegt ist.
+3. Vergleiche die UKVI-Daten mit den Angaben, die du dem Beförderungsunternehmen für diese Person gemacht hast.
 
-Nehmen Sie sich vor Weihnachten Zeit für diese Prüfungen. Sie gelten für alle Mitreisenden mit eVisa.
+Wenn seit deiner letzten Reise ein Reisepass erneuert wurde, prüfe die Dokumentnummer vor der Buchung. Beim unten gezeigten Pass siehst du, wie lange er noch gültig ist. Öffne den Eintrag in Travel Document Vault, um das Ablaufdatum zu sehen.
 
-1. Melden Sie sich bei UKVI an und prüfen Sie, ob im Konto der Reisepass oder das Reisedokument steht, das die jeweilige Person auf der Reise nutzt.
-2. Vergleichen Sie die UKVI-Daten mit den Angaben für Ihr Beförderungsunternehmen.
-3. Rufen Sie jedes eVisa auf und prüfen Sie den angezeigten Status. Erstellen Sie einen Freigabecode für die Reise, falls Sie danach gefragt werden.
+![Dokumentenliste mit einem gespeicherten deutschen Reisepass, der noch 2 Jahre gültig ist.](https://traveldocumentvault.com/assets/images/story/device/de/01-documents.webp) In der Dokumentenliste von Travel Document Vault siehst du, wie lange der gespeicherte Reisepass noch gültig ist.
 
-Vergleiche vor der Buchung das Ablaufdatum des Reisepasses, den du verwenden willst, mit deinen Reisedaten. Wenn du Reisepässe in Travel Document Vault hinterlegst, übernimm das Ablaufdatum aus dem Pass und öffne den gespeicherten Eintrag bei der Planung erneut. Prüfe in deinem UKVI-Konto, welches Dokument verknüpft ist und welchen Aufenthaltsstatus du hast.
+## So richtest du dein UKVI-Konto ein
 
-![Dokumentenansicht mit einem britischen Reisepass, einer US-ESTA und weiteren gespeicherten Reiseunterlagen](https://traveldocumentvault.com/assets/images/story/device/de/01-documents.webp) Öffne deinen gespeicherten Reisepass unter „Dokumente“, um sein Ablaufdatum vor der Reise zu prüfen.
+Wenn du nicht weißt, ob du schon ein UKVI-Konto hast, versuche dich anzumelden, bevor du ein neues Konto anlegst. Hast du dein Konto mit deinem BRP angelegt, kannst du dich mit dieser Nummer anmelden. Wenn du später deine Passdaten hinterlegt hast, verwende deine Reisepassnummer.
 
-## So richten Sie Ihr UKVI-Konto ein
+Halte eine E-Mail-Adresse und eine Telefonnummer bereit, auf die du noch Zugriff hast. Laut [Einrichtungsanleitung auf GOV.UK](https://www.gov.uk/evisa/set-up-ukvi-account) brauchst du einen gültigen Reisepass und eine Visumantragsnummer. Das ist entweder eine GWF-Nummer (Global Web Form) oder eine eindeutige Antragsnummer (UAN). Wenn du keine der beiden hast, kannst du einen gültigen Reisepass und die Nummer deines abgelaufenen BRP verwenden.
 
-Für ein UKVI-Konto brauchen Sie eine E-Mail-Adresse und eine Telefonnummer, die Sie bei jeder Anmeldung nutzen können. Halten Sie Ihren gültigen Reisepass und die Nummer Ihres Visumantrags bereit. Fehlt die Antragsnummer, können Sie laut [UKVI-Anleitung zur Kontoerstellung](https://www.gov.uk/evisa/set-up-ukvi-account) Ihren gültigen Reisepass zusammen mit der Nummer Ihres abgelaufenen BRP verwenden.
+Befolge die UKVI-Anleitung, um deine Identität zu bestätigen und dein Konto mit deinem eVisa zu verknüpfen. Die Einrichtungsseite erklärt auch, wie du deine Identität ohne gültigen Reisepass oder ohne Smartphone oder App bestätigen kannst.
 
-Folgen Sie der Anleitung, um Ihre Identität zu bestätigen und Ihr eVisa zu verknüpfen. Die Seite nennt Alternativen für Personen ohne gültigen Reisepass oder ohne Zugang zur Smartphone-App. Nach der Verknüpfung kann es bis zu 24 Stunden dauern, bis Sie auf Ihr eVisa zugreifen können.
+## UKVI-Konten für Kinder
 
-Wenn Sie nicht sicher sind, ob Sie schon ein Konto haben, versuchen Sie zuerst, sich anzumelden. UKVI nennt Beispiele für Personen, die bereits ein Konto haben, darunter Menschen, die einen Antrag im Rahmen des EU Settlement Scheme gestellt haben.
+Kinder, die als Familienangehörige zu dir ins Vereinigte Königreich ziehen, brauchen ein eigenes UKVI-Konto, um auf ihr eVisa zuzugreifen. Du kannst das Konto eines Kindes mit deiner eigenen Telefonnummer und E-Mail-Adresse verwalten.
 
-## Ein Konto für Ihr Kind einrichten
+Wenn die Kinder 18 werden, empfiehlt UKVI, ihre eigenen Kontaktdaten im Konto zu hinterlegen.
 
-Ein Kind, das ein eVisa braucht, benötigt ein eigenes UKVI-Konto. Ein Elternteil kann es mit der eigenen Telefonnummer und E-Mail-Adresse einrichten und verwalten.
+## So verknüpfst du einen erneuerten Reisepass
 
-Wenn Ihr Kind 18 Jahre alt wird, empfiehlt UKVI, im Konto die Telefonnummer und E-Mail-Adresse des Kindes einzutragen.
+Bevor du mit einem erneuerten Reisepass reist, [hinterlege ihn in deinem UKVI-Konto](https://www.gov.uk/evisa/update-ukvi-account). Solange eine Entscheidung über einen Visumantrag aussteht, kannst du im Konto deinen Reisepass oder dein Reisedokument nicht ändern. Bist du schon im Ausland, lies die [Hinweise auf GOV.UK zur Datenänderung von außerhalb des Vereinigten Königreichs](https://www.gov.uk/evisa/travel-with-evisa#if-your-passport-or-personal-details-change-when-youre-outside-the-uk). Die Schritte hängen davon ab, welche Angaben sich geändert haben und ob du einen biometrischen Reisepass hast.
 
-## Einen neuen Reisepass im Konto hinterlegen
+## Wo du Hilfe zu deinem eVisa bekommst
 
-Hinterlegen Sie den neuen Reisepass vor der Reise in Ihrem UKVI-Konto. Die [Reisehinweise auf GOV.UK](https://www.gov.uk/evisa/travel-with-evisa) erklären, welche Angaben Sie aus dem Ausland ändern können. Mit einem biometrischen Reisepass können Sie Passdaten, Namen oder Staatsangehörigkeit online aktualisieren. Ohne einen solchen Pass können Sie nur Passnummer und Ablaufdatum selbst ändern.
-
-Wenn Sie mehrere Staatsangehörigkeiten haben und ein eVisa nutzen, hinterlegen Sie den Pass, mit dem Sie reisen. Wenn Sie unter anderem die britische oder irische Staatsangehörigkeit haben, brauchen Sie kein eVisa. In den [Hinweisen von GOV.UK für Doppelstaatsangehörige](https://www.gov.uk/dual-citizenship#travelling-to-the-uk) steht, welche Dokumente Sie für die Reise benötigen.
-
-## Wenn Sie Ihre BRP-Karte verloren haben
-
-Wenn Sie Ihre Karte verloren haben und keinen Zugang zum Konto haben, nutzen Sie die [Hilfe von UKVI zur Wiederherstellung des Kontozugangs](https://www.gov.uk/evisa/travel-with-evisa#get-help). Verwenden Sie ein anderes Dokument zur Anmeldung, prüfen Sie vor der Reise, ob Sie Ihr eVisa weiterhin einsehen können.
+Wenn du keinen Zugriff mehr auf die Telefonnummer oder E-Mail-Adresse für die Anmeldung hast, folge der [UKVI-Anleitung zur Kontowiederherstellung](https://www.gov.uk/evisa/travel-with-evisa#get-help). Kannst du dich anmelden, siehst aber dein eVisa nicht, prüfe, ob du dein UKVI-Konto vollständig eingerichtet und mit dem eVisa verknüpft hast. Wenn du das eVisa auch 24 Stunden nach der Verknüpfung nicht siehst, [melde den Fehler](https://www.gov.uk/evisa/report-error-evisa#if-you-cannot-view-your-evisa). Wartest du noch auf eine Visumentscheidung, nutze den Meldedienst erst nach der Entscheidung. Für andere Fragen zum Konto oder eVisa verweist GOV.UK auch auf den UKVI-Webchat.
 
 Offizielle Quellen
 
@@ -79,28 +70,35 @@ Offizielle Quellen
 - [UK Government: Biometric residence permits (BRPs)](https://www.gov.uk/biometric-residence-permits)
 - [UK Government: viewing your eVisa and getting a share code](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status)
 - [UK Government: updating your details in your UKVI account](https://www.gov.uk/evisa/update-ukvi-account)
+- [UK Government: before you leave for the UK](https://www.gov.uk/uk-border-control/before-you-leave-for-the-uk)
+- [Home Office: guidance history for indefinite leave to remain](https://www.gov.uk/guidance/indefinite-leave-to-remain-in-the-uk-your-rights-and-status#full-publication-update-history)
+- [UK Government: reporting an error with your eVisa](https://www.gov.uk/evisa/report-error-evisa#if-you-cannot-view-your-evisa)
 
-## Häufig gestellte Fragen
-
-### Was hat sich im Dezember 2026 für abgelaufene BRP geändert?
-
-UKVI hat klargestellt, dass Sie einen abgelaufenen BRP weder als Nachweis Ihrer Identität oder Ihres Aufenthaltsstatus noch für einen Antrag auf weiteren Aufenthalt im Vereinigten Königreich verwenden können. In bestimmten Fällen führt GOV.UK die BRP-Nummer weiterhin für die Kontoerstellung und Anmeldung auf.
-
-### Brauche ich ein UKVI-Konto, wenn mein BRP abgelaufen ist?
-
-Wenn Sie weiterhin eine Aufenthaltserlaubnis für das Vereinigte Königreich haben und auf Ihr eVisa zugreifen möchten, nutzen Sie ein UKVI-Konto. Versuchen Sie zuerst, sich anzumelden, falls Sie schon eines haben könnten.
+## Häufige Fragen
 
 ### Kann ich mit einem abgelaufenen BRP ins Vereinigte Königreich reisen?
 
-Ein abgelaufener BRP ist für Reisen nicht mehr gültig. Wenn Sie ein eVisa haben, nehmen Sie den gültigen Reisepass oder das gültige Reisedokument mit, das in Ihrem UKVI-Konto hinterlegt ist. Sie können vor dem Flug einen Freigabecode holen, falls ein zusätzlicher Nachweis verlangt wird.
+Du kannst einen abgelaufenen BRP nicht für die Reise verwenden. Wenn du ein eVisa nutzt, nimm den gültigen Reisepass oder das gültige Reisedokument mit, das du in deinem UKVI-Konto hinterlegt hast.
 
-### Brauchen meine Kinder jeweils ein eigenes UKVI-Konto?
+### Kann ich meinen Aufenthaltsstatus mit einem abgelaufenen BRP nachweisen?
 
-Jedes Kind, das ein eVisa braucht, benötigt ein eigenes Konto. Sie können es mit Ihrer Telefonnummer und E-Mail-Adresse verwalten und beim 18. Geburtstag auf die Kontaktdaten des Kindes umstellen.
+Mit einem abgelaufenen BRP kannst du weder deinen Aufenthaltsstatus noch deine Identität nachweisen. Melde dich bei deinem UKVI-Konto an, um dein eVisa anzusehen und bei Bedarf einen Freigabecode abzurufen.
 
-### Was sollte ich vor meinem Rückflug ins Vereinigte Königreich prüfen?
+### Kann ich mit meiner abgelaufenen BRP-Nummer ein UKVI-Konto einrichten?
 
-Prüfen Sie, ob der Reisepass oder das Reisedokument, das Sie verwenden wollen, im UKVI-Konto hinterlegt ist und ob Ihr eVisa den richtigen Status anzeigt. Vergleichen Sie die Daten mit Ihren Angaben für das Beförderungsunternehmen.
+Wenn du weder eine GWF-Nummer (Global Web Form) noch eine eindeutige Antragsnummer (UAN) hast, kannst du einen gültigen Reisepass und die Nummer deines abgelaufenen BRP verwenden.
+
+### Wie lange gilt ein Freigabecode für die Reise?
+
+Ein Freigabecode für die Reise ist 90 Tage gültig und mehrfach verwendbar. Du kannst ihn vor der Reise abrufen, falls das Beförderungsunternehmen oder Grenzpersonal einen zusätzlichen Nachweis verlangt.
+
+### Brauchen Kinder ein eigenes UKVI-Konto?
+
+Kinder, die als Familienangehörige zu dir ins Vereinigte Königreich ziehen, brauchen ein eigenes UKVI-Konto für ihr eVisa. Du kannst ihre Konten für sie verwalten.
+
+### Wo sehe ich, wann mein gespeicherter Reisepass abläuft?
+
+Die Dokumentenliste in Travel Document Vault zeigt dir, wie lange er noch gültig ist. Öffne den Eintrag, um das Ablaufdatum zu sehen.
 
 ## Verwandte Artikel
 

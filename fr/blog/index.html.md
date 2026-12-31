@@ -12,11 +12,11 @@ Source: https://traveldocumentvault.com/fr/blog/
 
 ##
 
-[Voyages d’urgencePasseport d’urgence ou passeport ordinaire : lequel vous permettra de rentrer ?Comparez les titres de voyage d’urgence britanniques et européens, les passeports d’urgence américains et les passeports ordinaires. Validité, tarifs et délais.21 décembre 20267 min de lecture](https://traveldocumentvault.com/fr/blog/emergency-passport-vs-standard-passport/)
+[Règles de passeportBRP britannique expiré : que faire et comment utiliser votre eVisa ?BRP britannique expiré ? Vérifiez votre eVisa, associez votre document de voyage et voyez quand utiliser votre ancien numéro de BRP.Mis à jour le 31 décembre 20265 min de lecture](https://traveldocumentvault.com/fr/blog/uk-brp-expired-evisa-deadline/)
 
 ##
 
-[Règles de passeportBRP expiré ? Vérifiez votre eVisa avant de voyager à NoëlVérifiez le passeport associé à votre compte UKVI et le statut indiqué sur votre eVisa. Obtenez un code de partage avant de prendre l’avion pour le Royaume-Uni.15 décembre 20266 min de lecture](https://traveldocumentvault.com/fr/blog/uk-brp-expired-evisa-deadline/)
+[Voyages d’urgencePasseport d’urgence ou passeport ordinaire : lequel vous permettra de rentrer ?Comparez les titres de voyage d’urgence britanniques et européens, les passeports d’urgence américains et les passeports ordinaires. Validité, tarifs et délais.21 décembre 20267 min de lecture](https://traveldocumentvault.com/fr/blog/emergency-passport-vs-standard-passport/)
 
 ##
 

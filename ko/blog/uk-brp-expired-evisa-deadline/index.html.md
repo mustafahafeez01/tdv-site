@@ -1,75 +1,66 @@
-# BRP가 만료됐나요? 크리스마스 여행 전에 eVisa를 확인하세요
-
-> eVisa로 영국에 가시나요? 출발 전에 연결된 여권과 체류 자격을 확인하고 여행용 share code를 받아 두세요.
+# 영국 BRP가 만료됐다면? 필요한 절차와 eVisa 사용법
 
 Source: https://traveldocumentvault.com/ko/blog/uk-brp-expired-evisa-deadline/
 
 ---
 
-만료된 BRP는 여행에 사용할 수 없습니다. eVisa가 있다면 **UKVI 계정에 연결한** 유효한 여권이나 여행증명서를 가져가세요. 항공사 등 운송업체가 추가 증명을 요청할 때를 대비해 여행용 share code도 받아 두세요.
+로그인해 [eVisa를 확인하세요](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status). 여행 전 영국 비자·이민국(UKVI) 계정에 **가져갈 유효한 여권이나 여행 서류**가 등록되어 있는지 확인하세요. 만료된 생체정보 체류허가증(BRP)으로는 여행할 수 없습니다.
 
-## 주요 내용 요약
+## 핵심 내용
 
-- GOV.UK에 따르면 만료된 BRP는 신원이나 체류 자격을 증명하거나 영국 체류 허가를 신청하는 데 더 이상 사용할 수 없습니다.
-- UKVI는 만료된 BRP **번호**를 일부 계정의 로그인에 쓰거나, 유효한 여권과 함께 계정을 만드는 데 쓸 수 있다고 안내합니다.
-- eVisa로 여행한다면 이번에 사용할 여권이나 여행증명서를 UKVI 계정에 연결하고, 운송업체에 제공한 정보와 일치하는지 확인하세요.
-- share code는 **90일** 동안 유효하고 여러 번 사용할 수 있으니 출발 전에 받아 두세요.
+- eVisa에서 체류 자격을 확인하세요. 만료된 BRP는 신원이나 체류 자격 증명에 쓸 수 없으며, 체류 허가를 신청하거나 연장할 때도 사용할 수 없습니다.
+- UKVI 계정과 eVisa의 정보가 항공사 등 운송업체에 제공한 정보와 일치하는지 확인하세요. 여행용 공유 코드로 필요한 경우 추가 증명을 제시할 수 있습니다.
+- 비자 신청 번호 없이 UKVI 계정을 만드는 경우 유효한 여권과 만료된 BRP 번호를 사용할 수 있습니다.
 
-![해 질 무렵, 부모와 아이가 공항 창문 너머로 비행기를 바라보고 있다.](https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/cover.jpg)
+![부모 한 명과 아이 두 명이 창으로 도시를 바라보고 있습니다.](https://traveldocumentvault.com/blog/uk-brp-expired-evisa-deadline/cover-cream-767.jpg)
 
-지난 여행 이후 여권을 갱신했다면 UKVI 계정에 이전 여권 번호가 남아 있을 수 있습니다. 크리스마스에 영국을 떠나기 전에 계정을 확인해 두세요.
+## BRP가 만료되면 체류 자격은 어떻게 되나요?
 
-영국은 생체정보 체류허가증(BRP)을 eVisa로 대체했습니다. 체류 허가가 아직 유효한 경우 [GOV.UK의 BRP 안내](https://www.gov.uk/biometric-residence-permits)에서 영국 비자·이민국(UKVI) 계정으로 체류 자격을 확인하는 방법을 볼 수 있습니다.
+[모든 BRP가 만료됐으며](https://www.gov.uk/biometric-residence-permits) eVisa로 대체됐습니다. 영국 체류 허가가 아직 유효하다면 [로그인해 eVisa를 열고](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status) 허가가 언제 끝나는지 확인하세요. BRP에 인쇄된 날짜는 카드의 만료일입니다. 체류 허가의 종료일과 다를 수 있습니다.
 
-## GOV.UK의 12월 변경 사항
+eVisa는 신원과 체류 자격을 담은 디지털 기록입니다. [GOV.UK의 최신 BRP 안내](https://www.gov.uk/biometric-residence-permits)에 따르면 만료된 카드로 신원이나 체류 자격을 입증하거나 영국 체류 허가를 신청 또는 연장할 수 없습니다.
 
-GOV.UK의 이전 안내에서는 만료된 BRP를 일부 용도로 사용할 수 있는 기간을 카드에 표시된 만료일부터 최대 24개월, 늦어도 2026년 12월 31일까지로 설명했습니다. UKVI는 [2026년 12월 9일 업데이트](https://www.gov.uk/government/publications/updates-on-the-move-to-evisas)에서 만료된 카드를 신원이나 체류 자격 증명 또는 영국 체류 허가 신청에 더 이상 사용할 수 없다고 밝혔습니다.
-
-카드 번호는 여전히 쓸 수 있는 경우가 있습니다. [UKVI 계정 생성 안내](https://www.gov.uk/evisa/set-up-ukvi-account)에 따르면 유효한 여권이 있을 때 비자 신청 참조 번호 대신 BRP 번호를 쓸 수 있습니다. [로그인 안내](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status)에도 UKVI 계정이 해당 번호를 사용하는 경우 로그인에 쓸 수 있다고 나와 있습니다.
+[영국 내무부 안내의 업데이트 기록](https://www.gov.uk/guidance/indefinite-leave-to-remain-in-the-uk-your-rights-and-status#full-publication-update-history)에서 2026년 6월 8일 자 항목은 종전 기한을 카드에 인쇄된 만료일로부터 24개월 또는 2026년 12월 31일 중 더 이른 날로 명시합니다. 2026년 12월 9일 업데이트에서는 만료된 BRP를 신원이나 체류 자격 증명에 더는 사용할 수 없다고 확인했습니다.
 
 ## 여행할 때 가져갈 서류
 
-[GOV.UK 여행 안내](https://www.gov.uk/evisa/travel-with-evisa)에 따라 UKVI 계정에 등록한 유효한 여권이나 여행증명서를 가져가세요. 영국으로 돌아가는 편에 체크인할 때 운송업체가 eVisa를 확인합니다. 영국에서 출국하거나 영국에 입국할 때도 eVisa를 확인합니다.
+UKVI 계정에 추가한 유효한 여권이나 여행 서류를 가져가세요. [GOV.UK의 국경 안내](https://www.gov.uk/uk-border-control/before-you-leave-for-the-uk)에 따르면 BRP는 더는 여행에 쓸 수 없습니다. UKVI 정보와 승객 정보가 다르면 운송업체에서 탑승을 거부하거나 영국 국경에서 절차가 지연될 수 있습니다.
 
-운송업체에 제공한 정보가 UKVI 기록과 정확히 일치하는지 확인하세요. 정보가 다르면 국경 심사가 지연되거나 운송업체가 탑승을 거부할 수 있습니다.
+운송업체나 국경 담당자가 추가 증명을 요청할 수 있습니다. 출발 전에 여행용 공유 코드를 받을 수 있습니다. [GOV.UK에 따르면 유효 기간은 90일](https://www.gov.uk/evisa/travel-with-evisa#if-youre-asked-to-show-additional-proof-of-your-immigration-status)이고 여러 번 사용할 수 있습니다. 코드를 제공할 때 생년월일도 알려줄 수 있도록 준비하세요.
 
-운송업체나 국경 심사관이 체류 자격의 추가 증명을 요청할 수 있습니다. 출발 전에 여행용 share code를 받아 두고, 코드를 제시할 때 생년월일도 알려 줄 수 있도록 준비하세요. 코드는 90일 후 만료되기 전까지 재사용할 수 있습니다.
+## 여행 전 확인 목록
 
-## 크리스마스 여행 전 체크리스트
+가족과 여행한다면 eVisa를 사용하는 사람마다 다음을 확인하세요.
 
-크리스마스 전에 시간을 내어 eVisa로 여행하는 사람마다 다음 사항을 확인하세요.
+1. 각자의 eVisa를 열어 체류 자격이 정확한지 확인하세요.
+2. 가져갈 유효한 여권이나 여행 서류가 각자의 UKVI 계정에 등록되어 있는지 확인하세요.
+3. UKVI 정보와 운송업체에 제공한 승객 정보를 대조하세요.
 
-1. UKVI에 로그인해 각 여행자가 사용할 여권이나 여행증명서가 해당 계정에 등록됐는지 확인합니다.
-2. UKVI 정보와 운송업체에 제공한 정보를 비교합니다.
-3. 각자의 eVisa를 열어 표시된 체류 자격을 확인합니다. 요청에 대비해 여행용 share code도 받아 둡니다.
+지난 여행 이후에 여권을 갱신했다면 예약 전에 서류 번호를 확인하세요. 아래 예시에서는 저장한 여권의 만료까지 남은 기간을 확인할 수 있습니다. Travel Document Vault에서 기록을 열면 만료일을 볼 수 있습니다.
 
-예약하기 전에 사용할 여권의 만료일을 여행 일정과 비교하세요. Travel Document Vault에 여권을 보관한다면 여권에 적힌 만료일을 입력하고 여행을 계획할 때 저장한 기록을 다시 열어 보세요. UKVI 계정에서 연결된 서류와 본인의 이민 신분을 확인하세요.
+![저장한 대한민국 여권이 6개월 후 만료된다고 표시된 문서 목록.](https://traveldocumentvault.com/assets/images/story/device/ko/01-documents.webp) Travel Document Vault의 문서 목록에서 저장한 여권이 만료될 때까지 남은 기간을 확인할 수 있습니다.
 
-![영국 여권, 미국 ESTA 등 저장된 여행 서류가 표시된 문서 화면](https://traveldocumentvault.com/assets/images/story/device/ko/01-documents.webp) 여행 전에 문서에서 저장한 여권을 열어 만료일을 확인하세요.
+## UKVI 계정 만드는 방법
 
-## UKVI 계정 만드는 법
+UKVI 계정이 있는지 확실하지 않다면 새로 만들기 전에 로그인해 보세요. BRP로 계정을 만들었다면 해당 번호로 로그인할 수 있습니다. 그 후 계정에 여권 정보를 등록했다면 여권 번호를 사용하세요.
 
-UKVI 계정을 만들려면 로그인할 때마다 사용할 수 있는 이메일 주소와 전화번호가 필요합니다. 유효한 여권과 비자 신청 번호도 준비하세요. 비자 신청 번호가 없다면 [UKVI 계정 생성 안내](https://www.gov.uk/evisa/set-up-ukvi-account)에 따라 유효한 여권과 만료된 BRP 번호를 사용할 수 있습니다.
+계정을 만들려면 아직 사용할 수 있는 이메일 주소와 전화번호를 준비하세요. [GOV.UK의 계정 설정 안내](https://www.gov.uk/evisa/set-up-ukvi-account)에 따르면 유효한 여권과 비자 신청 번호가 필요합니다. 온라인 신청 양식 번호(GWF)나 고유 신청 번호(UAN)를 사용합니다. 둘 다 없다면 유효한 여권과 만료된 BRP 번호를 사용할 수 있습니다.
 
-안내에 따라 본인 확인을 마치고 eVisa를 연결하세요. 스마트폰 앱을 사용할 수 없거나 유효한 여권이 없는 경우 계정 생성 안내에 대체 절차가 나와 있습니다. eVisa를 연결한 뒤 열람할 수 있게 되기까지 최대 24시간이 걸릴 수 있습니다.
+UKVI 안내에 따라 본인 확인을 하고 계정을 eVisa와 연결하세요. 유효한 여권이 없거나 스마트폰 또는 앱을 사용할 수 없다면 계정 설정 페이지에서 다른 본인 확인 방법을 확인하세요.
 
-이미 계정이 있는지 확실하지 않다면 새 계정을 만들기 전에 먼저 로그인을 시도하세요. UKVI는 EU 정착 제도(EU Settlement Scheme)에 신청한 사람 등을 기존 계정 보유자의 예로 들고 있습니다.
+## 어린이의 UKVI 계정
 
-## 자녀의 계정 만들기
+부양가족 자격으로 영국에 합류하는 어린이는 eVisa에 접속할 수 있도록 각자 UKVI 계정이 필요합니다. 보호자의 전화번호와 이메일 주소를 사용해 어린이의 계정을 관리할 수 있습니다.
 
-eVisa가 필요한 자녀에게는 본인 명의의 UKVI 계정이 필요합니다. 부모는 자신의 전화번호와 이메일 주소로 자녀의 계정을 만들고 관리할 수 있습니다.
+어린이가 만 18세가 되면 본인의 연락처로 계정을 업데이트하라고 UKVI는 안내합니다.
 
-자녀가 만 18세가 되면 계정의 연락처를 자녀 본인의 전화번호와 이메일 주소로 변경하라고 UKVI는 안내합니다.
+## 갱신한 여권을 연결하는 방법
 
-## 갱신한 여권 연결하기
+갱신한 여권으로 여행하기 전에 [UKVI 계정에 새 여권을 추가하세요](https://www.gov.uk/evisa/update-ukvi-account). 비자 신청 결과를 기다리는 동안에는 계정에서 여권이나 여행 서류를 변경할 수 없습니다. 이미 해외에 있다면 [영국 밖에서 정보를 변경하는 GOV.UK 안내](https://www.gov.uk/evisa/travel-with-evisa#if-your-passport-or-personal-details-change-when-youre-outside-the-uk)를 확인하세요. 변경된 정보와 생체정보 여권 소지 여부에 따라 절차가 달라집니다.
 
-갱신한 여권으로 여행하기 전에 새 여권을 UKVI 계정에 추가하세요. 영국 밖에서 변경할 수 있는 정보는 [GOV.UK 여행 안내](https://www.gov.uk/evisa/travel-with-evisa)에서 확인할 수 있습니다. 전자여권이 있으면 여권 정보, 이름 또는 국적을 온라인으로 갱신할 수 있습니다. 전자여권이 없으면 본인이 변경할 수 있는 항목은 여권 번호와 만료일뿐입니다.
+## eVisa에 관해 어디서 도움을 받을 수 있나요?
 
-국적이 둘 이상이고 eVisa로 여행한다면 여행에 사용할 여권을 연결하세요. 영국이나 아일랜드 국적을 가지고 있다면 eVisa가 필요하지 않습니다. 여행에 필요한 서류는 [GOV.UK의 이중국적자 안내](https://www.gov.uk/dual-citizenship#travelling-to-the-uk)에서 확인하세요.
-
-## BRP를 분실한 경우
-
-카드를 분실했고 계정에도 로그인할 수 없다면 [UKVI 계정 복구 및 지원 안내](https://www.gov.uk/evisa/travel-with-evisa#get-help)를 확인하세요. 계정에 로그인할 때 다른 서류를 사용한다면 여행 전에 eVisa를 계속 열람할 수 있는지 확인해 두세요.
+로그인에 사용하던 전화번호나 이메일에 접근할 수 없다면 [UKVI의 계정 복구 안내](https://www.gov.uk/evisa/travel-with-evisa#get-help)를 따르세요. 로그인할 수 있지만 eVisa가 보이지 않는다면 UKVI 계정 설정을 완료했고 eVisa와 연결했는지 확인하세요. 연결 후 24시간이 지나도 보이지 않으면 [오류를 신고하세요](https://www.gov.uk/evisa/report-error-evisa#if-you-cannot-view-your-evisa). 아직 비자 신청 결과를 기다리고 있다면 결과가 나온 뒤 신고 서비스를 이용하세요. 계정이나 eVisa에 관한 다른 질문은 GOV.UK에서 안내하는 UKVI 웹 채팅을 이용할 수 있습니다.
 
 공식 출처
 
@@ -79,28 +70,35 @@ eVisa가 필요한 자녀에게는 본인 명의의 UKVI 계정이 필요합니�
 - [UK Government: Biometric residence permits (BRPs)](https://www.gov.uk/biometric-residence-permits)
 - [UK Government: viewing your eVisa and getting a share code](https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status)
 - [UK Government: updating your details in your UKVI account](https://www.gov.uk/evisa/update-ukvi-account)
+- [UK Government: before you leave for the UK](https://www.gov.uk/uk-border-control/before-you-leave-for-the-uk)
+- [Home Office: guidance history for indefinite leave to remain](https://www.gov.uk/guidance/indefinite-leave-to-remain-in-the-uk-your-rights-and-status#full-publication-update-history)
+- [UK Government: reporting an error with your eVisa](https://www.gov.uk/evisa/report-error-evisa#if-you-cannot-view-your-evisa)
 
 ## 자주 묻는 질문
 
-### 2026년 12월, 만료된 BRP에 관한 안내가 어떻게 바뀌었나요?
-
-UKVI는 만료된 BRP를 신원이나 체류 자격 증명 또는 영국 체류 허가 신청에 더 이상 사용할 수 없다고 명확히 했습니다. GOV.UK는 일부 계정 생성이나 로그인에 BRP 번호를 사용할 수 있다고 계속 안내합니다.
-
-### BRP가 만료됐는데 UKVI 계정이 필요한가요?
-
-영국 체류 허가가 아직 유효하고 eVisa를 열람해야 한다면 UKVI 계정을 사용하세요. 이미 계정이 있을 수 있다면 먼저 로그인해 보세요.
-
 ### 만료된 BRP로 영국에 갈 수 있나요?
 
-만료된 BRP는 여행에 사용할 수 없습니다. eVisa가 있다면 UKVI 계정에 등록된 유효한 여권이나 여행증명서를 가져가세요. 추가 증명을 요청받을 때를 대비해 출발 전에 share code를 받아 둘 수 있습니다.
+만료된 BRP는 여행에 사용할 수 없습니다. eVisa를 사용한다면 UKVI 계정에 등록한 유효한 여권이나 여행 서류를 가져가세요.
 
-### 자녀마다 별도의 UKVI 계정이 필요한가요?
+### 만료된 BRP로 체류 자격을 증명할 수 있나요?
 
-eVisa가 필요한 자녀마다 별도 계정이 필요합니다. 부모의 전화번호와 이메일 주소로 관리하고, 자녀가 만 18세가 되면 자녀 본인의 연락처로 변경할 수 있습니다.
+만료된 BRP로는 체류 자격이나 신원을 증명할 수 없습니다. UKVI 계정에 로그인해 eVisa를 확인하고 필요할 때 공유 코드를 받으세요.
 
-### 영국행 비행기를 타기 전에 무엇을 확인해야 하나요?
+### 만료된 BRP 번호로 UKVI 계정을 만들 수 있나요?
 
-사용할 여권이나 여행증명서가 UKVI 계정에 등록됐는지, eVisa에 정확한 체류 자격이 표시되는지 확인하세요. 운송업체에 전달한 정보와도 비교해 보세요.
+온라인 신청 양식 번호(GWF)와 고유 신청 번호(UAN)가 모두 없다면 유효한 여권과 만료된 BRP 번호로 UKVI 계정을 만들 수 있습니다.
+
+### 여행용 공유 코드의 유효 기간은 얼마인가요?
+
+90일 동안 유효하고 여러 번 사용할 수 있습니다. 운송업체나 국경 담당자가 추가 증명을 요청할 때를 대비해 여행 전에 받을 수 있습니다.
+
+### 어린이도 각자 UKVI 계정이 있어야 하나요?
+
+부양가족 자격으로 영국에 합류하는 어린이는 eVisa에 접속하려면 각자 UKVI 계정이 필요합니다. 보호자가 대신 관리할 수 있습니다.
+
+### 저장한 여권의 만료일은 어디에서 확인하나요?
+
+Travel Document Vault의 문서 목록에는 여권 만료까지 남은 기간이 표시됩니다. 저장한 여권 기록을 열면 만료일을 확인할 수 있습니다.
 
 ## 관련 기사
 
