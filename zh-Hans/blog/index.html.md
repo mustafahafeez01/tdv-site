@@ -120,7 +120,7 @@ Source: https://traveldocumentvault.com/zh-Hans/blog/
 
 ##
 
-[签证和入境ETIAS：您需要的文件和申请方式 ETIAS 为前往欧洲的免签旅客推出。以下是谁需要它、需要提交哪些文件、最常见的拒绝原因及如何处理拒绝。 2026年5月8日8分钟阅读](https://traveldocumentvault.com/zh-Hans/blog/etias-documents-2026/)
+[签证和入境ETIAS 申请材料与出行准备ETIAS 尚未开放申请。了解要准备哪本护照、哪些联系信息和行程信息，以及到哪里确认正式启用日期。2026年5月8日阅读约需 4 分钟](https://traveldocumentvault.com/zh-Hans/blog/etias-documents-2026/)
 
 ##
 

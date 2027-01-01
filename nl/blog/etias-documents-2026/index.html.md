@@ -1,137 +1,86 @@
-# ETIAS: welke documenten je nodig hebt en hoe je aanvraagt
-
-> Wat ETIAS vraagt: paspoort minstens 3 maanden geldig, een e-mailadres. Voor het VK, de VS en Canada.
+# Documenten voor ETIAS en hoe je je reis voorbereidt
 
 Source: https://traveldocumentvault.com/nl/blog/etias-documents-2026/
 
 ---
 
-**ETIAS is een digitale reistoestemming** voor reizigers uit het VK, de VS en Canada – nodig voor visumvrije toegang tot het Schengengebied zodra het verplicht wordt
+**Wacht tot het officiële aanvraagloket opengaat.** Op 31 december 2026 neemt het Europees reisinformatie- en -autorisatiesysteem (ETIAS) nog geen aanvragen aan. Controleer alvast je paspoort en raadpleeg vóór vertrek de [officiële ETIAS-website van de Europese Unie](https://travel-europe.europa.eu/en/etias).
 
 ## Belangrijkste punten
 
-- **Je hebt een paspoort nodig dat nog meer dan 3 maanden geldig is** na je vertrekdatum, plus een e-mailadres om aan te vragen. Het paspoort moet ook in de afgelopen tien jaar zijn afgegeven.
-- De verwerkingstijd varieert, zeker vlak na de lancering; **vraag ruim op tijd aan** en raadpleeg de officiële EU-website voor actuele informatie
-- Check de [officiële EU-website](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en) voor de actuele kosten; **onder de 18 en boven de 70 betaal je niets**, maar je hebt nog steeds een goedkeuring nodig
-- **Twijfels over de betrouwbaarheid van je antwoorden kunnen tot weigering leiden, dus vermeld alles, ook als het al lang geleden is**
+- **Je kunt nog geen aanvraag indienen.** De Commissie mikt momenteel op het tweede kwartaal van 2027 (april tot en met juni). De Europese Unie maakt de precieze startdatum apart bekend.
+- **Controleer het paspoort waarmee je gaat reizen.** Kijk of de afgifte- en vervaldatum passen bij je reis, ook voor de paspoorten van de kinderen.
+- **Leg de gegevens voor de aanvraag klaar.** Zorg dat je je e-mailadres, reisgegevens en een betaalkaart bij de hand hebt als je moet betalen.
 
-![Een paspoort op een koningsblauwe achtergrond met een losse boog van gouden sterren en vage gestippelde routelijnen, die aan reizen door Europa doen denken](https://traveldocumentvault.com/blog/etias-documents-2026/cover.jpg)
+![Schets in potlood en aquarel van een ouder en kind op een treinperron, met een goudkleurig paspoort](https://traveldocumentvault.com/blog/etias-documents-2026/cover-a.jpg)
 
-Je hebt een gezinsreis naar Italië geboekt en hoort dat ETIAS eraan komt – een nieuwe digitale toestemmingsplicht voor visumvrije bezoekers die naar Europa reizen. Deze gids legt uit wat ETIAS is, welke documenten je nodig hebt en hoe de aanvraag werkt, zodat je voorbereid bent voordat je bij het formulier komt.
+## Wanneer kun je ETIAS aanvragen?
 
-Het European Travel Information and Authorisation System (ETIAS) is geen [visum](https://traveldocumentvault.com/nl/blog/visa-vs-passport/) – het is een [digitale voorafgaande toestemming](https://travel-europe.europa.eu/en/etias) voor bezoekers uit visumvrije landen. Ben je burger van het VK, de VS of Canada, dan registreer je je doorgaans aan de grens via [het inreis-uitreissysteem (EES)](https://travel-europe.europa.eu/en/ees), met een foto en vingerafdrukken bij de eerste binnenkomst, en ga je door de grenscontrole. Zodra ETIAS verplicht wordt, gaat dat proces online – je vraagt vooraf toestemming aan.
+In haar [mededeling van 1 december 2026](https://home-affairs.ec.europa.eu/document/download/d918b3e6-038f-4746-994a-c01d8a9ee818_en#page=11) voorziet de Europese Commissie de start van het systeem in het tweede kwartaal van 2027 (april tot en met juni). Volgens de reisinformatie van de Europese Unie zijn de aanvragen nog gesloten en wordt de precieze startdatum enkele maanden vooraf bekendgemaakt.
 
-## Wat is ETIAS en wie heeft het nodig?
+Als een website aanbiedt je aanvraag nu al te behandelen, wacht dan met het delen van je paspoortgegevens of betalen totdat de officiële dienst open is.
 
-ETIAS is een digitaal toestemmingssysteem dat de grensveiligheid en het reisbeheer in het Schengengebied moet versterken. Het geldt voor burgers van visumvrije landen – landen waarvan onderdanen nu zonder visum naar Europa kunnen reizen voor kort verblijf. Dat geldt onder meer voor het VK, de VS, Canada, Australië, Nieuw-Zeeland en tientallen andere landen.
+De start van het systeem en de ingangsdatum van de verplichting zijn twee verschillende momenten. Controleer de officiële stand van zaken kort voor vertrek opnieuw, vooral als je rond een overgangsmoment reist. [Artikel 83 van de EU-verordening](https://eur-lex.europa.eu/eli/reg/2018/1240/2026-06-12/eng) bepaalt dat het systeem de eerste zes maanden vrijwillig is, met een mogelijke verlenging. Daarna volgt een respijtperiode met een beperkte uitzondering bij de eerste grensovergang na de overgangsperiode voor wie ervoor in aanmerking komt en aan de overige toegangsvoorwaarden voldoet.
 
-Heb je al een visum, zoals een Schengen-langverblijfvisum, een Brits gezinsvisum of een andere verblijfsvergunning, dan heb je geen ETIAS nodig – dat geldt ook voor EU-burgers en onderdanen van Noorwegen, IJsland en Liechtenstein. Kinderen onder de 18 en volwassenen boven de 70 zijn vrijgesteld van de kosten, maar hebben nog steeds kosteloos een goedkeuring nodig.
+## Controleer of ETIAS voor je reis geldt
 
-**ETIAS raakt** een breed scala aan reizigers: individuele vakantiegangers, gezinnen die apart aanvragen voor elk lid, en digital nomads die herhaalde korte verblijven plannen. Vergeet niet dat iedereen in je gezin een eigen ETIAS-aanvraag nodig heeft – ook kinderen en ouderen, die een goedkeuring nodig hebben, ook al zijn ze vrijgesteld van de kosten. Heeft je gezin een mix van visa en visumvrije paspoorten, zie ETIAS dan als een vraag per persoon, niet voor de hele boeking.
+Het Europees reisinformatie- en -autorisatiesysteem (ETIAS) is een voorafgaande reistoestemming voor reizigers zonder visumplicht die aan de voorwaarden voldoen en kort in deelnemende Europese landen verblijven. Raadpleeg de [EU-richtlijnen over wie een aanvraag moet doen](https://travel-europe.europa.eu/etias/about-etias/who-should-apply) om na te gaan wat geldt voor de nationaliteit in je paspoort, je bestemming en eventuele vrijstellingen. Als je normaal een visum nodig hebt voor je reis, controleer dan apart de visumvereisten.
 
-## Controleer eerst de marge van drie maanden op je paspoort
+Controleer de huidige toegangsvoorwaarden op je bestemming, ook als je de reistoestemming nog niet kunt aanvragen. Het [inreis-uitreissysteem (EES)](https://travel-europe.europa.eu/dam/jcr%3A578477d1-2e2d-4546-80c5-040570ae2bbc/Leaflet-A5_en.pdf#page=1) registreert de grensovergangen van reizigers op wie het van toepassing is. Het is sinds 10 april 2026 volledig operationeel in de landen die het gebruiken.
 
-In tegenstelling tot traditionele visa vereist ETIAS geen fysieke documenten – je vraagt volledig online aan. Je moet echter wel bepaalde informatie klaar hebben voordat je aan het aanvraagformulier begint.
+## Controleer het paspoort dat je wilt meenemen
 
-**Je paspoort** moet nog meer dan drie maanden geldig zijn na je beoogde vertrekdatum uit Europa en in de afgelopen tien jaar zijn afgegeven. Het is een makkelijke valkuil: een paspoort dat op 30 december verloopt, lijkt prima voor een reis die op 1 december eindigt, maar de EU vraagt om meer dan drie maanden geldigheid na vertrek. Daarnaast moet het een reisdocument zijn dat wordt erkend door de landen die je bezoekt.
+**Gebruik het paspoort dat je wilt meenemen** voor elke reiziger, ook voor kinderen. Volgens de [veelgestelde vragen van de Europese Unie voor reizigers](https://travel-europe.europa.eu/en/etias/faq) moet het document erkend zijn door de landen die je wilt bezoeken, maximaal tien jaar oud zijn en nog meer dan drie maanden geldig zijn na je geplande vertrek uit de deelnemende landen. Voor sommige familieleden van EU-onderdanen die aan de voorwaarden voldoen gelden andere documentregels. Raadpleeg de officiële richtlijnen als dit mogelijk voor jou geldt.
 
-Je moet ook **een e-mailadres** opgeven, dat tegelijk dient als login om de aanvraag te volgen. ETIAS stuurt alle statusupdates, goedkeuringen en afwijzingen naar deze inbox, dus gebruik een adres dat je regelmatig checkt. Deelt je gezin e-mailaccounts, dan is het de moeite waard om voor elke reiziger een eigen adres aan te maken, zodat belangrijke meldingen niet gemist worden.
+Kijk naar de afgifte- en vervaldatum voordat je je reis vastlegt. Als je vóór de reis je paspoort vernieuwt, dien de aanvraag dan met het nieuwe paspoort in zodra het loket opengaat. De toestemming is gekoppeld aan het paspoort waarmee je de aanvraag doet en is maximaal drie jaar geldig of totdat het paspoort verloopt als dat eerder gebeurt.
 
-Tijdens de aanvraag wordt gevraagd naar **eerdere strafrechtelijke veroordelingen**, reizen naar oorlogs- of conflictgebieden en eventuele terugkeerbesluiten. Geef consistente antwoorden om problemen bij het controleren van je gegevens te helpen voorkomen.
+## Verzamel de gegevens waar het formulier om vraagt
 
-ETIAS vraagt ook naar **veiligheids- en persoonsgegevens** – je volledige naam, geboortedatum, geboorteplaats, nationaliteit en contactgegevens – naast vragen over eventuele strafrechtelijke veroordelingen of een terugkeerbesluit. Eerlijkheid is hier belangrijk: fouten of onjuiste informatie kunnen leiden tot weigering, intrekking of nietigverklaring van een toestemming.
+Houd een geldig reisdocument en een e-mailadres waar je toegang toe hebt bij de hand. Leg ook een betaalkaart klaar als je moet betalen. De [EU-checklist voor de aanvraag](https://travel-europe.europa.eu/en/etias/faq) noemt persoonlijke gegevens, contact- en paspoortgegevens en informatie over het land waar je het eerst wilt verblijven. Volg de aanwijzingen op het formulier bij vragen over je achtergrond of het adres op je bestemming.
 
-De EU noemt in de lijst met gevraagde formuliergegevens je opleidingsniveau en huidige beroep, geen inkomensbewijs.
+## Gebruik de officiële aanvraagprocedure zodra die opengaat
 
-Veel aanvragers denken ten onrechte dat ze vaccinatiebewijzen, hotelboekingen of retourvluchten nodig hebben. ETIAS vereist dit niet in de aanvraagfase. Bij grenscontrole kun je ze nodig hebben, maar ETIAS-goedkeuring hangt er niet van af.
+Volgens de Europese Unie kun je een aanvraag doen via de officiële ETIAS-website of de officiële mobiele app. Neem de gegevens over uit het paspoort dat je meeneemt en controleer het opgegeven e-mailadres op de beslissing of een verzoek om aanvullende informatie. Houd rekening met extra tijd voor een verzoek om documenten of een gesprek. De EU adviseert om de toestemming vóór het kopen van tickets of het boeken van hotels te regelen als de verplichting voor je reis geldt.
 
-## Vermeld elk land dat je wilt bezoeken op het formulier
+Neem het paspoort mee dat je voor de aanvraag hebt gebruikt. Een geldige toestemming biedt geen garantie op toegang. De grensautoriteiten controleren nog steeds of je aan de toegangsvoorwaarden voldoet.
 
-Zodra je je gegevens hebt verzameld, is de aanvraag zelf eenvoudig. Bezoek het officiële ETIAS-portaal en start een nieuwe aanvraag.
+## Bereid voor elk kind een aparte aanvraag voor
 
-Het formulier vraagt naar je persoonsgegevens (naam, geboortedatum, nationaliteit), paspoortgegevens (nummer en geldigheidsdatum) en je reisplannen (beoogde bestemming en verblijfsduur). Wees precies: ga je drie landen bezoeken, vermeld dan alle drie. Weet je de exacte data niet, gebruik dan een geschatte maandperiode – het is inconsistentie die tot afwijzing leidt, niet een schatting.
+Iemand met ouderlijk gezag of wettelijke voogdij doet de aanvraag voor een kind jonger dan 18. De EU vermeldt [aanvraagkosten van € 20](https://travel-europe.europa.eu/en/etias/faq). Aanvragers jonger dan 18 of ouder dan 70 hoeven die kosten niet te betalen. Controleer per reiziger wat geldt, want een vrijstelling van de kosten neemt de verplichting om toestemming te krijgen niet weg.
 
-Beantwoord elke vraag nauwkeurig.
+## Officiële bronnen
 
-Tot slot controleer je je gegevens, betaal je de kosten die bij het afrekenen worden getoond (gratis als je onder de 18 of boven de 70 bent) en verstuur je de aanvraag. Er wordt meteen een bevestigingsnummer aangemaakt, en je aanvraag komt in de verwerkingswachtrij.
-
-## Vraag zo vroeg aan als redelijkerwijs kan
-
-De Europese Commissie publiceert actuele richtlijnen over de verwerkingstijd op haar officiële website, en het loont de moeite dit te checken voordat je ervan uitgaat dat je genoeg tijd hebt. Grote vraag vlak na de lancering, vertragingen bij achtergrondcontroles en het herstellen van een afwijzing kunnen allemaal de wachttijd verlengen, dus vraag zo vroeg mogelijk aan voor je reis. Vraag aan zodra je reisdata vaststaan, niet in de week voor vertrek.
-
-Een aanvraag wordt goedgekeurd of geweigerd, of de autoriteiten vragen om meer informatie.
-
-Een **goedkeuring** betekent dat je een digitale ETIAS krijgt gekoppeld aan je paspoortnummer – er is niets om af te drukken of mee te nemen, want het systeem herkent je automatisch aan de grens. Je goedkeuring blijft drie jaar geldig, of tot je paspoort verloopt, wat zich het eerst voordoet.
-
-Een **verzoek om meer informatie** kan volgen op onvolledige of tegenstrijdige antwoorden, zoals ontbrekende reisdata, tegenstrijdige werkgeschiedenis of onduidelijke antwoorden. De EU geeft je 10 extra dagen om de gevraagde informatie aan te leveren, dus reageer snel.
-
-Bij een **weigering** ontvang je de redenen en heb je recht op bezwaar, dat wordt behandeld door de autoriteiten van het land dat de aanvraag heeft geweigerd. Je kunt ook opnieuw aanvragen: volgens de EU leidt een eerdere weigering niet automatisch tot weigering van een nieuwe aanvraag.
-
-## Vermeld alles, ook oude veroordelingen
-
-Eén punt verdient aandacht voordat je de aanvraag indient.
-
-**Niet-vermeld strafblad:** heb je een strafblad en vermeld je dit niet, maar ontdekt ETIAS dit bij een achtergrondcontrole, dan kan je aanvraag worden geweigerd. Vermeld het altijd, ook als de veroordeling oud is of in je thuisland is uitgewist, want Europese autoriteiten kunnen de gegevens nog steeds bewaren. Twijfels over de betrouwbaarheid van je gegevens zijn een genoemde weigeringsgrond, dus vermeld alles.
-
-Controleer je gegevens zorgvuldig voordat je de aanvraag verstuurt en beantwoord elke vraag nauwkeurig.
-
-## Kinderen moeten ook aanvragen, ook zonder kosten
-
-Kinderen onder de 18 betalen de ETIAS-kosten niet, maar moeten wel toestemming aanvragen, waarbij ouders namens hen aanvragen.
-
-Gezinnen moeten voor elke persoon een aparte aanvraag indienen, niet één gezamenlijke gezinsaanvraag.
-
-Word je geweigerd en moet je toch reizen, dan kun je bezwaar maken of opnieuw aanvragen.
-
-![Diagram dat EES en ETIAS vergelijkt: EES gebeurt aan de grens met vingerafdrukken en foto, zonder aanvraag, en wordt stap voor stap ingevoerd; ETIAS gebeurt voordat je vliegt, wordt online aangevraagd tegen een klein bedrag, en is nog niet verplicht zonder vastgestelde datum; je hebt uiteindelijk beide nodig, en geen van beide is een visum](https://traveldocumentvault.com/blog/etias-documents-2026/ees-vs-etias-figure-nl.jpg) Twee verschillende poorten: EES registreert je bij aankomst, ETIAS geeft je vooraf toestemming voor vertrek.
-
-## Je paspoort en verzekering blijven belangrijk na ETIAS
-
-Een ETIAS-goedkeuring vervangt niet je paspoort, je reisverzekering of de [vereisten voor paspoortgeldigheid](https://traveldocumentvault.com/nl/blog/passport-expiry-6-month-rule/). Je hebt nog steeds nodig:
-
-- Een geldig paspoort (minstens 3 maanden geldig)
-- Reisverzekering (aan te raden; grenswachten kunnen naar je financiële middelen en accommodatie vragen)
-- Bewijs van doorreis (retourvlucht of aansluitend ticket)
-- Bewijs van accommodatie of reisplan
-- Voldoende financiële middelen voor je verblijf
-
-Grenswachten kunnen bij aankomst nog steeds om een van deze documenten vragen, zelfs met een geldige ETIAS, want ETIAS versnelt alleen het toestemmingsproces en ontheft je niet van de standaard grenscontrole en documentatie-eisen. Houd dat in gedachten voordat je ervan uitgaat dat ETIAS alleen je door de poort loodst.
-
-De praktische taak voor vandaag: pak je paspoort erbij en controleer het aan de hand van de geldigheidsregel hierboven; dat moet bij elke aanvrager als eerste op orde zijn.
-
-**Voordat je hierop vertrouwt:** dit is een blog, geen officiële bron. Regels en details veranderen, en jouw situatie kan anders zijn. Ik controleer wat ik publiceer, maar ik kan ernaast zitten of informatie kan verouderd raken. Als iets hier belangrijk is voor je plannen, laat het dan bevestigen door de instantie die erover gaat voordat je iets doet.
-
-Officiële bronnen
-
-- [EU travel: ETIAS](https://travel-europe.europa.eu/en/etias)
-- [EU travel: Entry/Exit System (EES)](https://travel-europe.europa.eu/en/ees)
-- [European Commission: The European travel authorisation ETIAS will cost EUR 20](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en)
+- [Europese Commissie, COM(2026) 682 final, voetnoot 25 (1 december 2026)](https://home-affairs.ec.europa.eu/document/download/d918b3e6-038f-4746-994a-c01d8a9ee818_en#page=11)
+- [Europese Unie, ETIAS-informatie voor reizigers](https://travel-europe.europa.eu/en/etias)
+- [Europese Unie, veelgestelde vragen over ETIAS](https://travel-europe.europa.eu/en/etias/faq)
+- [Europese Unie, wie een aanvraag moet doen](https://travel-europe.europa.eu/etias/about-etias/who-should-apply)
+- [Europese Unie, wat je nodig hebt voor de aanvraag](https://travel-europe.europa.eu/en/etias/faq)
+- [Europese Unie, hoe ETIAS werkt](https://travel-europe.europa.eu/etias/ltr/about-etias/what-is-etias.html)
+- [Europese Unie, kosten en vrijstellingen voor ETIAS](https://travel-europe.europa.eu/en/etias/faq)
+- [Europese Unie, brochure over het inreis-uitreissysteem](https://travel-europe.europa.eu/dam/jcr%3A578477d1-2e2d-4546-80c5-040570ae2bbc/Leaflet-A5_en.pdf#page=1)
+- [EUR-Lex, Verordening (EU) 2018/1240, artikel 83](https://eur-lex.europa.eu/eli/reg/2018/1240/2026-06-12/eng)
 
 ## Veelgestelde vragen
 
-### Wanneer wordt ETIAS verplicht voor reizen naar Europa?
+### Kan ik al een aanvraag doen via het Europees reisinformatie- en -autorisatiesysteem (ETIAS)?
 
-ETIAS is nog niet verplicht geworden, en de planning is al meerdere keren uitgesteld. Het inreis-uitreissysteem (EES) wordt eerst ingevoerd, en ETIAS volgt naar verwachting zodra EES is ingeburgerd. Er kan een overgangsperiode zijn waarin ETIAS parallel loopt met paspoortstempels. Raadpleeg de officiële EU-website voor de actuele stand van zaken en vraag enkele maanden voor je geplande reis aan om rekening te houden met verwerkingstijd en eventuele vertragingen bij de invoering.
+Op 31 december 2026 zijn de aanvragen nog gesloten. De Europese Commissie mikt op het tweede kwartaal van 2027 (april tot en met juni). De Europese Unie maakt de precieze startdatum enkele maanden vooraf bekend.
 
-### Wie moet ETIAS aanvragen?
+### Wanneer wordt het Europees reisinformatie- en -autorisatiesysteem (ETIAS) verplicht?
 
-ETIAS is verplicht voor visumvrije niet-EU-burgers die een kort verblijf plannen (tot 90 dagen binnen 180 dagen). Bezoekers uit de VS, Canada, het VK en verschillende andere landen vallen hieronder. Kinderen onder 18 en volwassenen boven 70 betalen niet, maar hebben nog steeds een goedkeuring nodig. Inwoners van de EU en mensen met een langverblijfvisum hebben geen ETIAS nodig.
+Controleer vóór vertrek de officiële planning van de Europese Unie. Volgens de verordening is de toestemming de eerste zes maanden vrijwillig, met een mogelijke verlenging. Daarna volgt een respijtperiode met een beperkte uitzondering voor de eerste grensovergang.
 
-### Welke documenten heb ik nodig om ETIAS aan te vragen?
+### Welke documenten heb ik nodig om een aanvraag te doen via het Europees reisinformatie- en -autorisatiesysteem (ETIAS)?
 
-Je moet een geldig paspoort hebben dat nog meer dan drie maanden geldig is na je beoogde vertrekdatum en in de afgelopen tien jaar is afgegeven. Je hebt ook een e-mailadres nodig.
+Houd een geldig paspoort of reisdocument dat de bezochte landen erkennen, een e-mailadres en indien nodig een betaalkaart bij de hand. Volgens de algemene richtlijnen van de Europese Unie mag het document niet ouder zijn dan tien jaar en moet het nog meer dan drie maanden geldig zijn na je geplande vertrek uit de deelnemende landen. Er gelden uitzonderingen voor familieleden die aan de voorwaarden voldoen.
 
-### Wat kost ETIAS en hoelang duurt het?
+### Is er voor mijn kind een aanvraag nodig via het Europees reisinformatie- en -autorisatiesysteem (ETIAS)?
 
-De Europese Commissie publiceert de actuele ETIAS-kosten op haar officiële website. Kinderen onder 18 en aanvragers boven 70 betalen niet, maar hebben nog steeds een goedkeuring nodig. De kosten worden niet terugbetaald, ook niet als de aanvraag wordt afgewezen. De verwerkingstijd varieert, vooral in de eerste periode na lancering, dus raadpleeg de officiële informatie en vraag ruim op tijd aan in plaats van vlak voor je vertrekdatum.
+Als de verplichting voor je kind geldt, doet iemand met ouderlijk gezag of wettelijke voogdij een aparte aanvraag voor het kind. Aanvragers onder de 18 hoeven de € 20 niet te betalen.
 
-### Wat gebeurt er als mijn ETIAS-aanvraag wordt afgewezen?
+### Kan ik reizen voordat het Europees reisinformatie- en -autorisatiesysteem (ETIAS) opengaat?
 
-Wordt je aanvraag geweigerd, dan ontvang je een melding met de redenen en heb je recht op bezwaar, dat wordt behandeld door de autoriteiten van het land dat de aanvraag heeft geweigerd. Je kunt ook opnieuw aanvragen: volgens de EU leidt een eerdere weigering niet automatisch tot weigering van een nieuwe aanvraag.
-
-### Kan ik naar Europa reizen voordat ETIAS wordt gelanceerd?
-
-Ja. ETIAS is nog niet verplicht. Zolang ETIAS niet verplicht is, registreren visumvrije reizigers zich doorgaans aan de grens via het inreis-uitreissysteem (EES), met een foto en vingerafdrukken bij de eerste binnenkomst, en gaan ze door de grenscontrole. Zodra ETIAS verplicht wordt, is voor alle toekomstige reizen voorafgaande toestemming vereist. Raadpleeg de officiële EU-website voordat je boekt om de actuele stand van zaken te bevestigen.
+Ja, als je voldoet aan de regels die al voor je reis gelden. Controleer voor vertrek de toegangsvoorwaarden op je bestemming en je paspoort. Het aparte inreis-uitreissysteem (EES) is al in gebruik aan de grenzen van de Europese landen die het gebruiken.
 
 ## Gerelateerde artikelen
 

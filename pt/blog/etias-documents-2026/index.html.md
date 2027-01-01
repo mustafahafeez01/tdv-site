@@ -1,137 +1,86 @@
-# ETIAS: Que Documentos Precisa e Como Candidatar-se
-
-> O que o ETIAS exige: passaporte válido pelo menos 3 meses, email. Reino Unido, EUA e Canadá. Saiba como preparar o pedido e indicar os países a visitar.
+# Documentos para o ETIAS e como preparar a sua viagem
 
 Source: https://traveldocumentvault.com/pt/blog/etias-documents-2026/
 
 ---
 
-**ETIAS é uma autorização de viagem digital** para viajantes do Reino Unido, EUA e Canadá — necessária para a entrada sem visto no espaço Schengen assim que se tornar obrigatória
+**Aguarde pela abertura do serviço oficial de pedidos.** A 31 de dezembro de 2026, o Sistema Europeu de Informação e Autorização de Viagem (ETIAS) não aceita pedidos. Verifique já o seu passaporte e consulte o [site oficial da União Europeia sobre o ETIAS](https://travel-europe.europa.eu/en/etias) antes de viajar.
 
-## Pontos-Chave
+## Pontos principais
 
-- **Precisa de um passaporte válido por mais de 3 meses** além da sua data de saída e um endereço de email para se candidatar. O passaporte também deve ter sido emitido nos últimos dez anos.
-- O tempo de processamento varia, especialmente logo após o lançamento; **candidate-se com boa antecedência à sua viagem** e consulte o site oficial da UE para orientações atuais
-- Consulte a taxa atual no [site oficial da UE](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en); **menores de 18 e maiores de 70 não pagam** mas ainda precisam de autorização
-- **Dúvidas sobre a fiabilidade das suas respostas podem levar à recusa**, por isso divulgue tudo, mesmo que seja antigo
+- **Os pedidos estão encerrados.** A Comissão prevê atualmente o início para o segundo trimestre de 2027 (de abril a junho). A União Europeia anunciará a data exata em separado.
+- **Verifique o passaporte que vai levar.** Confirme as datas de emissão e validade tendo em conta a viagem, incluindo para as crianças.
+- **Prepare os dados do pedido.** Reúna o seu endereço de e-mail, os dados da viagem e um cartão de pagamento, se houver uma taxa a pagar.
 
-![Um passaporte num fundo azul-marinho royal com um arco solto de estrelas douradas e linhas de rota pontilhadas ténues, evocando viagens na Europa](https://traveldocumentvault.com/blog/etias-documents-2026/cover.jpg)
+![Esboço a lápis e aguarela de um adulto com o seu filho num cais de estação, com um passaporte dourado](https://traveldocumentvault.com/blog/etias-documents-2026/cover-a.jpg)
 
-Reservou uma viagem em família para Itália e ouviu dizer que o ETIAS está a caminho — um novo requisito de autorização digital para visitantes isentos de visto que se dirigem à Europa. Este guia explica o que é o ETIAS, que documentos precisa e como funciona a candidatura, para que esteja preparado antes de chegar ao formulário.
+## Quando poderá pedir uma autorização ETIAS?
 
-O Sistema Europeu de Informação e Autorização de Viagens (ETIAS) não é um visto — é uma [autorização de pré-viagem digital](https://travel-europe.europa.eu/en/etias) para visitantes de países isentos de visto. Cidadãos do Reino Unido, EUA e Canadá geralmente fazem o registo na fronteira no [Sistema de Entrada e Saída](https://travel-europe.europa.eu/en/ees) (fotografia e impressões digitais na primeira entrada) e passam por um controlo fronteiriço. Assim que o ETIAS se tornar obrigatório, esse processo muda-se para online — candidata-se antes de voar.
+Na sua [comunicação de 1 de dezembro de 2026](https://home-affairs.ec.europa.eu/document/download/d918b3e6-038f-4746-994a-c01d8a9ee818_en#page=11), a Comissão Europeia prevê que o sistema entre em funcionamento no segundo trimestre de 2027 (de abril a junho). A informação da União Europeia para viajantes continua a indicar que os pedidos estão encerrados e que a data exata será anunciada com vários meses de antecedência.
 
-## O que É ETIAS e Quem Precisa?
+Se um site se oferecer para receber o seu pedido já hoje, aguarde pela abertura do serviço oficial antes de partilhar os dados do passaporte ou efetuar um pagamento.
 
-ETIAS é um sistema de autorização digital concebido para reforçar a segurança de fronteiras e gestão de viagens em toda a área de Schengen. Aplica-se a cidadãos de países isentos de visto — significando países cujos nacionais podem atualmente entrar na Europa sem visto para estadias curtas. Isto inclui Reino Unido, EUA, Canadá, Austrália, Nova Zelândia e dezenas de outros.
+A entrada em funcionamento e o início da obrigatoriedade da autorização são momentos distintos. Volte a verificar a informação oficial perto da viagem, sobretudo se as suas datas coincidirem com uma mudança. O [artigo 83.º do regulamento da UE](https://eur-lex.europa.eu/eli/reg/2018/1240/2026-06-12/eng) prevê um período inicial de seis meses em que a utilização do sistema é facultativa, com possibilidade de prorrogação. Segue-se um período de tolerância com uma exceção limitada à primeira passagem da fronteira após a transição para quem possa beneficiar dela e cumpra as restantes condições de entrada.
 
-Se tem um visto como um visto de longa duração Schengen, visto de família Reino Unido ou outro documento de residência, não vai precisar de ETIAS — nem cidadãos da UE, noruegueses, islandeses e liechtensteinenses. Crianças menores de 18 anos e adultos maiores de 70 são isentos da taxa mas ainda necessitam de autorização sem custo.
+## Verifique se o ETIAS se aplica à sua viagem
 
-**ETIAS afeta** uma vasta gama de viajantes: turistas individuais, famílias que se candidatam separadamente para cada membro, e nómadas digitais que planeiam estadias curtas repetidas. Lembre-se de que cada pessoa da sua família precisa da sua própria candidatura ao ETIAS — incluindo crianças e pessoas mais velhas, que precisam de autorização mesmo estando isentas da taxa. Se a sua família tem uma mistura de vistos e passaportes isentos de visto, trate o ETIAS como uma questão para cada pessoa e não para a reserva inteira.
+O Sistema Europeu de Informação e Autorização de Viagem (ETIAS) é uma autorização prévia para viajantes elegíveis isentos de visto que façam estadas curtas nos países europeus participantes. Consulte os [critérios da UE](https://travel-europe.europa.eu/etias/about-etias/who-should-apply) para verificar a nacionalidade indicada no passaporte, o destino e as eventuais isenções. Se normalmente precisar de visto para a viagem, confirme os respetivos requisitos em separado.
 
-## Verifique Primeiro a Margem de Três Meses do Seu Passaporte
+Verifique os requisitos de entrada em vigor no destino, mesmo enquanto os pedidos de autorização prévia estiverem encerrados. O [Sistema de Entrada/Saída (SES, ou EES em inglês)](https://travel-europe.europa.eu/dam/jcr%3A578477d1-2e2d-4546-80c5-040570ae2bbc/Leaflet-A5_en.pdf#page=1) regista as passagens de fronteira dos viajantes abrangidos e está plenamente operacional desde 10 de abril de 2026 nos países que o utilizam.
 
-Ao contrário dos vistos tradicionais, o ETIAS não requer envio de documento físico — candidata-se inteiramente online. No entanto, vai precisar ter informações específicas prontas antes de iniciar o formulário de candidatura.
+## Confira o passaporte que pretende levar
 
-**O seu passaporte** deve ser válido por mais de três meses além da data pretendida de saída da Europa e ter sido emitido nos últimos dez anos. É fácil cair neste erro: um passaporte que expira a 30 de dezembro parece servir para uma viagem com saída a 1 de dezembro, mas a UE exige mais de três meses após a saída. Além dessa validade, tem de ser um documento de viagem reconhecido pelos países que vai visitar.
+**Use o passaporte que pretende levar** para cada viajante, incluindo as crianças. Segundo as [perguntas frequentes da União Europeia para viajantes](https://travel-europe.europa.eu/en/etias/faq), o documento deve ser reconhecido pelos países que pretende visitar, ter sido emitido há dez anos no máximo e continuar válido por mais de três meses após a data prevista de saída dos países participantes. Certos familiares de nacionais da União Europeia que cumpram os critérios têm regras documentais diferentes. Consulte a informação oficial se for o seu caso.
 
-Também vai precisar de fornecer **um endereço de email**, que funciona como o seu login para rastrear a sua candidatura durante todo o processo — ETIAS vai enviar todas as atualizações de estado, aprovações e rejeições para esta caixa de entrada, por isso use uma que verifique regularmente. Se a sua família partilha contas de email, vale a pena configurar endereços individuais para cada viajante para evitar perder notificações críticas.
+Confira as datas de emissão e validade antes de assumir compromissos para a viagem. Se for renovar o passaporte antes de partir, apresente o pedido com o novo assim que o serviço abrir. A autorização fica associada ao passaporte usado no pedido e vale até três anos ou até o passaporte caducar, consoante o que acontecer primeiro.
 
-Durante a candidatura, o formulário pergunta sobre **condenações criminais anteriores**, viagens a zonas de guerra ou conflito e eventuais decisões de regresso. O que importa é dar respostas consistentes, para evitar problemas quando o sistema cruza as informações.
+## Reúna os dados que o formulário vai pedir
 
-ETIAS vai pedir **informação de segurança e pessoal** — o seu nome completo, data de nascimento, local de nascimento, nacionalidade e detalhes de contacto — juntamente com perguntas sobre condenações criminais ou uma decisão de regresso. A honestidade é essencial: erros ou informações falsas podem levar à recusa, revogação ou anulação de uma autorização.
+Tenha à mão um documento de viagem válido, um endereço de e-mail a que tenha acesso e um cartão de pagamento se for cobrada uma taxa. A [lista da UE para preparar o pedido](https://travel-europe.europa.eu/en/etias/faq) inclui dados pessoais, contactos, dados do passaporte e informações sobre o primeiro país onde pretende ficar. Siga as indicações do formulário quando este pedir dados sobre os seus antecedentes ou a morada no destino.
 
-A lista da UE das informações pedidas no formulário inclui o seu nível de escolaridade e a sua ocupação atual, não um comprovativo de rendimento.
+## Use o serviço oficial de pedidos quando abrir
 
-Muitos candidatos erroneamente assumem que precisam de registos de vacinação, reservas de hotel ou confirmações de voo de regresso. ETIAS não requer estes na fase de candidatura. Pode precisá-los para inspeção de fronteira, mas a aprovação de ETIAS não depende deles.
+A União Europeia indica que será possível apresentar o pedido no seu site oficial do ETIAS ou na sua aplicação móvel. Copie os dados do passaporte que levará e consulte o e-mail usado no pedido para saber se já há uma decisão ou se lhe pedem mais informações. Reserve tempo para eventuais pedidos de documentos ou uma entrevista, que podem prolongar o processamento. Se a obrigação se aplicar à sua viagem, a UE aconselha a obter a autorização antes de comprar bilhetes ou reservar hotéis.
 
-## Indique no Formulário Todos os Países que Pretende Visitar
+Leve o passaporte que usou no pedido. Uma autorização válida não garante a entrada. As autoridades fronteiriças continuam a verificar se cumpre as condições de entrada.
 
-Assim que tiver reunido a sua informação, o próprio formulário online é direto — visite o portal oficial do ETIAS e inicie uma nova candidatura.
+## Prepare um pedido separado para cada criança
 
-O formulário pede os seus detalhes pessoais (nome, data de nascimento, nacionalidade), informação de passaporte (número e data de validade) e planos de viagem (destino pretendido e duração da estadia). Seja preciso: se planeia visitar três países, liste os três. Se não tem a certeza sobre datas exatas, use intervalos de meses aproximados — a inconsistência é o que desencadeia rejeições, não datas aproximadas.
+Quem exerce as responsabilidades parentais ou a tutela legal apresenta o pedido por uma criança com menos de 18 anos. A UE indica uma [taxa de 20 € por pedido](https://travel-europe.europa.eu/en/etias/faq). Os requerentes com menos de 18 ou mais de 70 anos estão isentos da taxa. Verifique os critérios para cada viajante, porque a isenção da taxa não dispensa a autorização.
 
-Responda a todas as perguntas com exatidão.
+## Fontes oficiais
 
-No final, revê a sua informação, paga a taxa apresentada no pagamento (gratuita se menores de 18 ou maiores de 70) e submete — e nesse ponto um número de confirmação é gerado imediatamente e a sua candidatura entra na fila de processamento.
+- [Comissão Europeia, COM(2026) 682 final, nota 25 (1 de dezembro de 2026)](https://home-affairs.ec.europa.eu/document/download/d918b3e6-038f-4746-994a-c01d8a9ee818_en#page=11)
+- [União Europeia, informações sobre o ETIAS para viajantes](https://travel-europe.europa.eu/en/etias)
+- [União Europeia, perguntas frequentes sobre o ETIAS](https://travel-europe.europa.eu/en/etias/faq)
+- [União Europeia, quem deve apresentar um pedido](https://travel-europe.europa.eu/etias/about-etias/who-should-apply)
+- [União Europeia, o que é necessário para apresentar um pedido](https://travel-europe.europa.eu/en/etias/faq)
+- [União Europeia, como funciona o ETIAS](https://travel-europe.europa.eu/etias/ltr/about-etias/what-is-etias.html)
+- [União Europeia, taxa do ETIAS e isenções](https://travel-europe.europa.eu/en/etias/faq)
+- [União Europeia, folheto sobre o Sistema de Entrada/Saída](https://travel-europe.europa.eu/dam/jcr%3A578477d1-2e2d-4546-80c5-040570ae2bbc/Leaflet-A5_en.pdf#page=1)
+- [EUR-Lex, Regulamento (UE) 2018/1240, artigo 83.º](https://eur-lex.europa.eu/eli/reg/2018/1240/2026-06-12/eng)
 
-## Candidate-se com a Maior Antecedência Razoável
+## Perguntas frequentes
 
-A Comissão Europeia publica orientações atualizadas sobre o tempo de processamento no seu site oficial, e vale a pena consultá-las antes de assumir que tem tempo suficiente. A elevada procura após o lançamento, possíveis atrasos nas verificações de antecedentes e o tempo para resolver uma rejeição podem prolongar a espera, por isso candidate-se com a maior antecedência razoável antes da sua viagem. Candidate-se assim que as datas da viagem estiverem fechadas, não na semana antes da partida.
+### Já posso apresentar um pedido ao Sistema Europeu de Informação e Autorização de Viagem (ETIAS)?
 
-O pedido é aprovado, recusado, ou as autoridades pedem mais informações.
+A 31 de dezembro de 2026, os pedidos estão encerrados. A Comissão Europeia prevê atualmente o início para o segundo trimestre de 2027 (de abril a junho). A União Europeia anunciará a data exata com vários meses de antecedência.
 
-Uma **aprovação** significa que é concedido um ETIAS digital ligado ao número do seu passaporte — não há nada a imprimir ou carregar, já que o sistema o reconhecerá automaticamente na fronteira. A sua aprovação permanece válida por três anos, ou até o seu passaporte expirar, o que ocorrer primeiro.
+### Quando se tornará obrigatório o Sistema Europeu de Informação e Autorização de Viagem (ETIAS)?
 
-Um **pedido de informações adicionais** pode resultar de respostas incompletas ou inconsistentes, como datas de viagem em falta, histórico de emprego contraditório ou respostas pouco claras. A UE dá-lhe mais 10 dias para fornecer o que for pedido, por isso responda prontamente.
+Consulte o calendário oficial da União Europeia antes de viajar. O regulamento prevê um período inicial de seis meses em que a autorização é facultativa, com possibilidade de prorrogação. Segue-se um período de tolerância com uma exceção limitada à primeira passagem da fronteira.
 
-Uma **recusa** vem acompanhada dos motivos e do direito de recurso, tratado pelas autoridades do país que recusou o pedido. Também pode apresentar novo pedido: a UE diz que uma recusa anterior não leva à recusa automática de uma nova candidatura.
+### De que documentos preciso para apresentar um pedido ao Sistema Europeu de Informação e Autorização de Viagem (ETIAS)?
 
-## Declare tudo, mesmo condenações antigas
+Tenha um passaporte ou documento de viagem válido reconhecido pelos países que vai visitar, um endereço de e-mail e um cartão de pagamento se houver uma taxa. As orientações gerais da União Europeia indicam que o documento deve continuar válido por mais de três meses após a saída prevista dos países participantes e ter sido emitido há dez anos no máximo. Há exceções para os familiares que cumpram os critérios.
 
-Há um ponto que vale a pena acertar antes de enviar o pedido.
+### É preciso apresentar um pedido ao Sistema Europeu de Informação e Autorização de Viagem (ETIAS) para o meu filho?
 
-**Condenações criminais não divulgadas:** se tem antecedentes criminais e não os divulga, mas o ETIAS os deteta numa verificação, a candidatura pode ser recusada. Divulgue sempre, mesmo que a condenação seja antiga ou tenha sido cancelada no seu país, porque as autoridades europeias podem ainda conservar registos. As dúvidas sobre a fiabilidade das informações prestadas são um motivo declarado de recusa, por isso divulgue tudo.
+Se o requisito se aplicar ao seu filho, quem exerce as responsabilidades parentais ou a tutela legal apresenta um pedido separado para ele. Os requerentes com menos de 18 anos estão isentos da taxa de 20 €.
 
-Reveja cuidadosamente as informações antes de submeter o pedido e responda a todas as perguntas com exatidão.
+### Posso viajar antes de o Sistema Europeu de Informação e Autorização de Viagem (ETIAS) abrir?
 
-## As Crianças Devem Candidatar-se na Mesma, Mesmo Sem Taxa
-
-Crianças menores de 18 não pagam a taxa ETIAS mas devem ainda assim candidatar-se a autorização, com pais candidatando-se em seu nome.
-
-As famílias devem apresentar um pedido por pessoa, não um único pedido para toda a família.
-
-Se o pedido for recusado e ainda precisar de viajar, pode recorrer ou apresentar novo pedido.
-
-![Diagrama que compara o EES e a ETIAS: o EES acontece na fronteira, com impressões digitais e foto, sem pedido, e está em expansão pelos pontos de entrada; a ETIAS acontece antes de voar, pedida online com uma taxa reduzida, ainda sem data obrigatória definida; vai acabar por precisar de ambos, e nenhum deles é um visto](https://traveldocumentvault.com/blog/etias-documents-2026/ees-vs-etias-figure-pt.jpg) Duas portas diferentes: o EES regista-o à chegada; a ETIAS autoriza-o antes da partida.
-
-## O Passaporte e o Seguro Continuam a Contar Depois do ETIAS
-
-Aprovação de ETIAS não substitui o seu passaporte, seguro de viagem ou [requisitos de validade de passaporte](https://traveldocumentvault.com/pt/blog/passport-expiry-6-month-rule/). Ainda vai precisar de:
-
-- Um passaporte válido (3+ meses de validade)
-- Seguro de viagem (aconselhável; os agentes fronteiriços podem perguntar sobre os seus fundos e alojamento)
-- Comprovativo de viagem continuada (voo de regresso ou bilhete continuado)
-- Comprovativo de alojamento ou itinerário de viagem
-- Fundos suficientes para a sua estadia
-
-Os oficiais de fronteira podem ainda solicitar qualquer um destes documentos após chegada, mesmo com um ETIAS válido, já que ETIAS apenas acelera o processo de autorização em vez de o isentar de inspeção padrão de fronteira e requisitos de documentação. Vale a pena ter isto presente antes de assumir que o ETIAS, por si só, o leva até à porta de embarque.
-
-A tarefa prática para hoje é pegar no passaporte e confirmá-lo com a regra de validade explicada acima; todos os candidatos precisam disto resolvido antes de tudo o resto desta lista.
-
-**Antes de confiar nisto:** isto é um blogue, não uma fonte oficial. As regras e os detalhes mudam, e a sua situação pode ser diferente. Verifico o que publico, mas posso enganar-me ou a informação pode ficar desatualizada. Se algo aqui for importante para os seus planos, confirme-o junto da autoridade competente antes de agir.
-
-Fontes oficiais
-
-- [EU travel: ETIAS](https://travel-europe.europa.eu/en/etias)
-- [EU travel: Entry/Exit System (EES)](https://travel-europe.europa.eu/en/ees)
-- [European Commission: The European travel authorisation ETIAS will cost EUR 20](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en)
-
-## Perguntas Frequentes
-
-### Quando é que o ETIAS se torna obrigatório para viajar na Europa?
-
-O ETIAS ainda não se tornou obrigatório, e o calendário já foi alterado várias vezes. O Sistema de Entrada e Saída (EES) está a ser implementado primeiro, devendo o ETIAS seguir-se assim que o EES estiver estabelecido. Poderá haver um período de transição em que o ETIAS funcione em paralelo com os selos de passaporte. Consulte o site oficial da UE para conhecer a situação atual e candidate-se vários meses antes da sua viagem planeada para contabilizar o processamento e possíveis atrasos na implementação.
-
-### Quem precisa de se candidatar a ETIAS?
-
-O ETIAS é obrigatório para cidadãos não-UE isentos de visto que viajam para visitas de curta duração (até 90 dias em 180 dias). Visitantes dos EUA, Canadá, Reino Unido e vários outros países estão incluídos. Crianças menores de 18 anos e adultos maiores de 70 não pagam mas ainda necessitam de autorização. Residentes da UE e aqueles com vistos de longa duração não precisam de ETIAS.
-
-### Que documentos preciso para me candidatar a ETIAS?
-
-Deve ter um passaporte válido por mais de três meses além da sua data de saída pretendida, emitido nos últimos dez anos. Também precisará de um endereço de email.
-
-### Quanto custa o ETIAS e quanto tempo demora?
-
-A Comissão Europeia publica a taxa atual do ETIAS no seu site oficial. Crianças menores de 18 anos e candidatos com mais de 70 anos não pagam, mas ainda precisam de autorização. A taxa é não reembolsável mesmo que a sua candidatura seja rejeitada. O tempo de processamento varia, especialmente durante a fase de lançamento inicial, por isso consulte as orientações oficiais e candidate-se com boa antecedência à sua viagem, em vez de perto da data de partida.
-
-### O que acontece se a minha candidatura a ETIAS for rejeitada?
-
-Se o pedido for recusado, receberá uma notificação com os motivos e terá direito a recurso, tratado pelas autoridades do país que recusou o pedido. Também pode apresentar novo pedido: a UE diz que uma recusa anterior não leva à recusa automática de uma nova candidatura.
-
-### Posso viajar para Europa antes de ETIAS lançar?
-
-Sim. O ETIAS ainda não é obrigatório. Enquanto não for, os viajantes isentos de visto geralmente fazem o registo na fronteira no Sistema de Entrada e Saída (fotografia e impressões digitais na primeira entrada) e passam por um controlo fronteiriço. Assim que o ETIAS se tornar obrigatório, todas as futuras viagens vão exigir autorização prévia. Consulte o site oficial da UE antes de reservar para confirmar a situação atual.
+Sim, se cumprir as regras já em vigor para a viagem. Verifique os requisitos de entrada no destino e o seu passaporte antes de partir. O Sistema de Entrada/Saída (SES, ou EES em inglês) é um sistema distinto e já funciona nas fronteiras dos países europeus que o utilizam.
 
 ## Artigos Relacionados
 

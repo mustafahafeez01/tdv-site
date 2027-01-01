@@ -1,137 +1,86 @@
-# ETIAS: Welche Dokumente Sie benötigen und wie Sie sich anmelden
-
-> Was ETIAS verlangt: Reisepass mehr als 3 Monate gültig, E-Mail-Adresse. Für UK, USA und Kanada. So bereiten Sie den Antrag und Ihre Reiseziele vor.
+# Unterlagen für ETIAS und Tipps zur Reisevorbereitung
 
 Source: https://traveldocumentvault.com/de/blog/etias-documents-2026/
 
 ---
 
-**ETIAS ist eine digitale Reisegenehmigung** für britische, US-amerikanische und kanadische Reisende – erforderlich für die visumfreie Einreise in den Schengen-Raum, sobald sie verpflichtend wird
+**Warten Sie, bis das offizielle Antragsportal öffnet.** Stand 31. Dezember 2026 nimmt das Europäische Reiseinformations- und -genehmigungssystem (ETIAS) keine Anträge an. Prüfen Sie jetzt Ihren Reisepass und informieren Sie sich vor der Reise auf der [offiziellen ETIAS-Website der Europäischen Union](https://travel-europe.europa.eu/en/etias).
 
-## Wichtigste Erkenntnisse
+## Das Wichtigste auf einen Blick
 
-- **Sie benötigen einen Reisepass, der mehr als 3 Monate** über Ihr Abreisedatum hinaus gültig ist, und eine E-Mail-Adresse zum Beantragen. Der Reisepass muss außerdem innerhalb der letzten zehn Jahre ausgestellt worden sein.
-- Die Bearbeitungszeit variiert, besonders kurz nach dem Start; **beantragen Sie rechtzeitig vor Ihrer Reise** und prüfen Sie die offizielle EU-Website für aktuelle Hinweise
-- Prüfen Sie die aktuelle Gebühr auf [der offiziellen EU-Website](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en); **unter 18-Jährige und über 70-Jährige zahlen nicht**, benötigen aber dennoch eine Genehmigung
-- **Zweifel an der Verlässlichkeit Ihrer Angaben können zur Ablehnung führen – legen Sie deshalb alles offen, auch wenn es lange zurückliegt**
+- **Die Antragstellung ist noch geschlossen.** Die Kommission plant derzeit mit dem zweiten Quartal 2027 (April bis Juni). Die Europäische Union gibt den genauen Starttermin gesondert bekannt.
+- **Prüfen Sie den Reisepass, mit dem Sie reisen.** Gleichen Sie Ausstellungsdatum und Gültigkeitsdauer mit Ihren Reisedaten ab, auch bei den Pässen Ihrer Kinder.
+- **Halten Sie die Angaben für den Antrag bereit.** Dazu gehören Ihre E-Mail-Adresse, Angaben zur Reise und, falls eine Gebühr anfällt, eine Zahlungskarte.
 
-![Ein Reisepass auf königsblauem Hintergrund mit lockeren Goldsternen und schwachen punktierten Flugrouten, die europäische Reisen evozieren](https://traveldocumentvault.com/blog/etias-documents-2026/cover.jpg)
+![Bleistift- und Aquarellskizze eines Elternteils mit Kind auf einem Bahnsteig, mit einem goldenen Reisepass](https://traveldocumentvault.com/blog/etias-documents-2026/cover-a.jpg)
 
-Sie haben eine Familienreise nach Italien gebucht und gehört, dass ETIAS unterwegs ist – eine neue digitale Genehmigungspflicht für visumfreie Besucher Europas. Dieser Leitfaden erklärt, was ETIAS ist, welche Dokumente Sie benötigen und wie der Antrag funktioniert, damit Sie vorbereitet sind, bevor Sie das Formular erreichen.
+## Ab wann können Sie ETIAS beantragen?
 
-Das European Travel Information and Authorisation System (ETIAS) ist kein Visum – es ist eine [digitale Vorabprüfung](https://travel-europe.europa.eu/en/etias) für Besucher aus visumfreien Ländern. Britische, US-amerikanische und kanadische Staatsangehörige werden in der Regel im [Einreise-/Ausreisesystem](https://travel-europe.europa.eu/en/ees) registriert – mit Foto und Fingerabdrücken bei der ersten Einreise – und durchlaufen eine Grenzkontrolle. Sobald ETIAS verpflichtend wird, verlagert sich dieser Prozess ins Internet – Sie stellen den Antrag, bevor Sie fliegen.
+In ihrer [Mitteilung vom 1. Dezember 2026](https://home-affairs.ec.europa.eu/document/download/d918b3e6-038f-4746-994a-c01d8a9ee818_en#page=11) plant die Europäische Kommission die Inbetriebnahme für das zweite Quartal 2027 (April bis Juni). Laut den Reisehinweisen der Europäischen Union können Sie noch keine Anträge stellen. Der genaue Starttermin wird mehrere Monate im Voraus bekannt gegeben.
 
-## Was ist ETIAS und wer benötigt es?
+Wenn Ihnen eine Website schon jetzt eine Antragstellung anbietet, warten Sie auf den offiziellen Dienst, bevor Sie Passdaten weitergeben oder etwas bezahlen.
 
-ETIAS ist ein digitales Autorisierungssystem zur Stärkung der Grenzsicherheit und des Reisemanagements im Schengen-Raum. Es gilt für Bürger visumfreier Länder – also Länder, deren Bürger derzeit ohne Visum zu Kurzaufenthalten nach Europa einreisen können. Dies umfasst das Vereinigte Königreich, die USA, Kanada, Australien, Neuseeland und Dutzende weitere.
+Die Inbetriebnahme und der Beginn der Genehmigungspflicht fallen auf unterschiedliche Termine. Prüfen Sie die offiziellen Angaben kurz vor der Reise erneut, vor allem wenn sie in eine Übergangsphase fällt. [Artikel 83 der EU-Verordnung](https://eur-lex.europa.eu/eli/reg/2018/1240/2026-06-12/eng) sieht zunächst einen Zeitraum von sechs Monaten vor, in dem die Nutzung freiwillig ist. Eine Verlängerung ist möglich. Darauf folgt eine Schonfrist mit einer begrenzten Ausnahme für den ersten Grenzübertritt nach dem Übergang, sofern der Reisende unter die Ausnahme fällt und die übrigen Einreisevoraussetzungen erfüllt.
 
-Wenn Sie ein Visum wie ein Schengen-Langzeitvisum, ein britisches Familienvisum oder einen anderen Aufenthaltstitel haben, benötigen Sie kein ETIAS – genauso wenig wie EU-Bürger, norwegische, isländische und liechtensteinische Bürger. Kinder unter 18 Jahren und Erwachsene über 70 Jahren sind von der Gebühr befreit, benötigen aber dennoch eine kostenlose Genehmigung.
+## Prüfen Sie, ob ETIAS für Ihre Reise gilt
 
-**ETIAS betrifft** eine breite Palette von Reisenden: einzelne Urlauber, Familien, die für jedes Mitglied separat einen Antrag stellen, und digitale Nomaden, die wiederholte Kurzaufenthalte planen. Denken Sie daran, dass jede Person in Ihrer Familie einen eigenen ETIAS-Antrag benötigt – einschließlich Kindern und älteren Erwachsenen, die trotz Gebührenbefreiung eine Genehmigung benötigen. Wenn Ihre Familie eine Mischung aus Visa und visumfreien Reisepässen hat, behandeln Sie ETIAS als Frage für jede einzelne Person, nicht für die ganze Buchung.
+Das Europäische Reiseinformations- und -genehmigungssystem (ETIAS) ist eine vor der Reise einzuholende Genehmigung für berechtigte visumbefreite Reisende, die sich kurz in teilnehmenden europäischen Ländern aufhalten. Prüfen Sie in den [Hinweisen der EU zur Antragspflicht](https://travel-europe.europa.eu/etias/about-etias/who-should-apply), welche Regeln für Ihre Staatsangehörigkeit laut Reisepass, Ihr Reiseziel und mögliche Ausnahmen gelten. Wenn Sie für Ihre Reise normalerweise ein Visum brauchen, prüfen Sie die Visabestimmungen gesondert.
 
-## Prüfen Sie zuerst den dreimonatigen Puffer Ihres Reisepasses
+Prüfen Sie die aktuellen Einreisebestimmungen Ihres Reiseziels auch während der Zeit, in der Sie die Reisegenehmigung noch nicht beantragen können. Das [Einreise-/Ausreisesystem (EES)](https://travel-europe.europa.eu/dam/jcr%3A578477d1-2e2d-4546-80c5-040570ae2bbc/Leaflet-A5_en.pdf#page=1) erfasst die Grenzübertritte der betroffenen Reisenden. In den Ländern, die es nutzen, ist es seit dem 10. April 2026 vollständig in Betrieb.
 
-Im Gegensatz zu traditionellen Visa erfordert ETIAS keine physische Dokumenteneinreichung – Sie beantragen alles online. Sie müssen jedoch spezifische Informationen bereit haben, bevor Sie mit dem Anmeldeformular beginnen.
+## Prüfen Sie den Reisepass, den Sie mitnehmen wollen
 
-**Ihr Reisepass** muss mehr als drei Monate über Ihre geplante Ausreise aus Europa hinaus gültig sein und innerhalb der letzten zehn Jahre ausgestellt worden sein. Ein Reisepass, der am 30. Dezember abläuft, kann für eine Ausreise am 1. Dezember ausreichend wirken – die EU verlangt jedoch mehr als drei Monate Restgültigkeit nach der Ausreise. Außerdem muss das Reisedokument von den Ländern anerkannt sein, die Sie besuchen.
+**Verwenden Sie den Reisepass, den Sie mitnehmen wollen.** Das gilt für alle Reisenden, auch für Kinder. Laut den [Reise-FAQ der Europäischen Union](https://travel-europe.europa.eu/en/etias/faq) müssen die Länder, die Sie besuchen, das Dokument anerkennen. Es darf höchstens zehn Jahre alt sein und muss noch mehr als drei Monate über die geplante Ausreise aus den teilnehmenden Ländern hinaus gültig sein. Für bestimmte Familienangehörige von EU-Staatsangehörigen gelten andere Dokumentenregeln. Prüfen Sie die offiziellen Hinweise, wenn das auf Sie zutreffen könnte.
 
-Sie müssen auch eine **E-Mail-Adresse** angeben, die als Ihr Login zum Verfolgen Ihres Antrags dient – ETIAS sendet alle Statusaktualisierungen, Genehmigungen und Ablehnungen an diese Mailbox, also verwenden Sie eine, die Sie regelmäßig überprüfen. Wenn Ihre Familie E-Mail-Konten teilt, ist es sinnvoll, individuelle Adressen für jeden Reisenden einzurichten, um kritische Benachrichtigungen nicht zu verpassen.
+Sehen Sie sich vor einer verbindlichen Reisebuchung das Ausstellungs- und Ablaufdatum an. Wenn Sie Ihren Pass vor der Reise erneuern, stellen Sie den Antrag nach dem Start mit dem neuen Pass. Die Genehmigung ist an den für den Antrag verwendeten Pass gebunden. Sie gilt bis zu drei Jahre oder bis der Pass abläuft, je nachdem, was früher eintritt.
 
-Im Antrag werden **frühere Strafverurteilungen, Reisen in Kriegs- oder Konfliktgebiete und etwaige Rückkehrentscheidungen** abgefragt. Geben Sie widerspruchsfreie Antworten, damit beim Abgleich Ihrer Angaben keine vermeidbaren Probleme entstehen.
+## Sammeln Sie die Angaben für das Antragsformular
 
-ETIAS fordert Sie auf, **Sicherheits- und persönliche Informationen** anzugeben – Ihren vollständigen Namen, Geburtsdatum, Geburtsort, Nationalität und Kontaktdaten – zusammen mit Fragen zu etwaigen Strafverurteilungen oder Rückkehrentscheidungen. Ehrlichkeit ist wichtig: Fehler oder falsche Angaben können zur Ablehnung, zum Widerruf oder zur Annullierung einer Genehmigung führen.
+Halten Sie ein gültiges Reisedokument und eine E-Mail-Adresse bereit, auf die Sie Zugriff haben, sowie eine Zahlungskarte, falls eine Gebühr anfällt. Die [Checkliste der EU für den Antrag](https://travel-europe.europa.eu/en/etias/faq) nennt persönliche Daten, Kontakt- und Passdaten sowie Angaben zu dem Land, in dem Sie sich zuerst aufhalten wollen. Orientieren Sie sich am Wortlaut des Formulars, wenn es nach Angaben zu Ihrer Vorgeschichte oder nach der Adresse am Reiseziel fragt.
 
-Die EU nennt in ihrer Liste der Formularangaben Ihren Bildungsstand und Ihre derzeitige berufliche Tätigkeit, keinen Einkommensnachweis.
+## Nutzen Sie den offiziellen Antragsdienst, sobald er öffnet
 
-Viele Antragsteller nehmen fälschlicherweise an, dass sie Impfnachweise, Hotelbuchungen oder Rückflugbestätigungen benötigen. ETIAS erfordert diese in der Antragsfase nicht. Sie benötigen sie möglicherweise bei der Grenzprüfung, aber die ETIAS-Genehmigung hängt nicht davon ab.
+Die Europäische Union gibt an, dass Anträge über ihre offizielle ETIAS-Website oder ihre mobile App möglich sein werden. Übernehmen Sie die Angaben aus dem Reisepass, den Sie mitnehmen, und prüfen Sie im angegebenen E-Mail-Postfach, ob die Entscheidung vorliegt oder weitere Informationen benötigt werden. Planen Sie Zeit für angeforderte Unterlagen oder ein Gespräch ein, denn das kann die Bearbeitung verlängern. Falls für Ihre Reise eine Genehmigung erforderlich ist, empfiehlt die EU, sie vor dem Ticketkauf oder der Hotelbuchung einzuholen.
 
-## Nennen Sie im Formular jedes Land, das Sie besuchen wollen
+Nehmen Sie den Reisepass mit, den Sie für den Antrag verwendet haben. Eine gültige Genehmigung garantiert keine Einreise. Die Grenzbehörden prüfen weiterhin, ob Sie die Einreisevoraussetzungen erfüllen.
 
-Nachdem Sie Ihre Informationen gesammelt haben, ist das Online-Anmeldeformular selbst unkompliziert – besuchen Sie das offizielle ETIAS-Portal und starten Sie einen neuen Antrag.
+## Bereiten Sie für jedes Kind einen eigenen Antrag vor
 
-Das Formular fragt nach Ihren persönlichen Daten (Name, Geburtsdatum, Nationalität), Reisepassinformationen (Nummer und Gültigkeitsdatum) und Ihren Reiseplänen (beabsichtigtes Ziel und Aufenthaltsdauer). Seien Sie präzise: Wenn Sie planen, drei Länder zu besuchen, listen Sie alle drei auf. Wenn Sie sich über genaue Daten nicht sicher sind, verwenden Sie ungefähre Monatsbereiche – Inkonsistenz ist das, was Ablehnungen auslöst, nicht ungefähre Daten.
+Für Kinder unter 18 Jahren stellt eine sorgeberechtigte Person oder ein gesetzlicher Vormund den Antrag. Die EU nennt eine [Antragsgebühr von 20 €](https://travel-europe.europa.eu/en/etias/faq). Wer unter 18 oder über 70 Jahre alt ist, zahlt keine Gebühr. Prüfen Sie für jede Person, ob sie die Genehmigung braucht, denn die Gebührenbefreiung allein hebt die Genehmigungspflicht nicht auf.
 
-Beantworten Sie jede Frage korrekt.
+## Offizielle Quellen
 
-Am Ende überprüfen Sie Ihre Informationen, zahlen die an der Kasse angezeigte Gebühr (kostenlos wenn unter 18 oder über 70) und reichen ein – woraufhin sofort eine Bestätigungsnummer generiert wird und Ihr Antrag die Verarbeitungswarteschlange betritt.
-
-## Beantragen Sie so früh, wie es vernünftig möglich ist
-
-Die Europäische Kommission veröffentlicht aktuelle Hinweise zur Bearbeitungszeit auf ihrer offiziellen Website, und es lohnt sich, diese zu prüfen, bevor Sie annehmen, genug Zeit zu haben. Hohe Nachfrage nach dem Start, Verzögerungen bei Hintergrundprüfungen und die Zeit zum Beheben einer Ablehnung können die Wartezeit alle verlängern, also stellen Sie Ihren Antrag so früh wie vernünftigerweise möglich vor Ihrer Reise. Beantragen Sie ihn, sobald Ihre Reisedaten feststehen, nicht erst in der Woche vor der Abreise.
-
-Ein Antrag wird genehmigt oder abgelehnt, oder die Behörden fordern weitere Informationen an.
-
-Eine **Genehmigung** bedeutet, dass Ihnen eine digitale ETIAS-Verbindung mit Ihrer Reisepassnummer gewährt wird – es gibt nichts zum Drucken oder Mitnehmen, da das System Sie automatisch an der Grenze erkennt. Ihre Genehmigung bleibt drei Jahre lang gültig oder bis Ihr Reisepass abläuft, je nachdem, was zuerst eintritt.
-
-Eine **Nachforderung von Informationen** kann auf unvollständige oder widersprüchliche Antworten folgen, etwa fehlende Reisedaten, widersprüchliche Angaben zur Beschäftigung oder unklare Antworten. Die EU gibt Ihnen 10 zusätzliche Tage, um die angeforderten Informationen vorzulegen – antworten Sie deshalb zügig.
-
-Bei einer **Ablehnung** erhalten Sie eine Begründung und haben das Recht, bei den Behörden des ablehnenden Landes Rechtsmittel einzulegen. Sie können auch einen neuen Antrag stellen: Laut EU führt eine frühere Ablehnung nicht automatisch zur Ablehnung eines neuen Antrags.
-
-## Geben Sie alles an, auch alte Verurteilungen
-
-Auf einen Punkt sollten Sie vor dem Absenden besonders achten.
-
-**Nicht offengelegte Strafverurteilungen:** Wenn Sie eine Vorstrafe haben und diese nicht offenlegen, aber ETIAS sie während einer Hintergrundprüfung findet, kann Ihr Antrag abgelehnt werden. Offenbaren Sie immer, auch wenn die Verurteilung alt ist oder in Ihrem Heimatland tilgt, denn europäische Behörden behalten möglicherweise Aufzeichnungen. Zweifel an der Verlässlichkeit Ihrer Angaben sind ein ausdrücklicher Ablehnungsgrund – legen Sie deshalb alles offen.
-
-Prüfen Sie Ihre Angaben vor dem Absenden sorgfältig und beantworten Sie jede Frage korrekt.
-
-## Auch Kinder sollten einen Antrag stellen, obwohl keine Gebühr anfällt
-
-Kinder unter 18 Jahren zahlen die ETIAS-Gebühr nicht, sollten aber dennoch eine Genehmigung beantragen, wobei Eltern im Namen ihres Kindes einen Antrag stellen.
-
-Familien müssen für jede Person einen eigenen Antrag stellen, nicht einen gemeinsamen Familienantrag.
-
-Wird Ihr Antrag abgelehnt und müssen Sie dennoch reisen, können Sie Rechtsmittel einlegen oder erneut einen Antrag stellen.
-
-![Diagramm, das EES und ETIAS vergleicht: EES erfolgt an der Grenze mit Fingerabdrücken und Foto, keine Anmeldung, und wird schrittweise an Grenzübergängen eingeführt; ETIAS erfolgt vor dem Flug, online beantragt mit geringer Gebühr, ohne bestätigtes Pflichtdatum; beides werden Sie irgendwann benötigen, und keines von beiden ist ein Visum](https://traveldocumentvault.com/blog/etias-documents-2026/ees-vs-etias-figure-de.jpg) Zwei verschiedene Tore: EES registriert Sie bei der Einreise, ETIAS gibt vorab grünes Licht.
-
-## Reisepass und Versicherung bleiben auch nach ETIAS wichtig
-
-ETIAS-Genehmigung ersetzt nicht Ihren Reisepass, Reiseversicherung oder [Reisepass-Gültigkeitsanforderungen](https://traveldocumentvault.com/de/blog/passport-expiry-6-month-rule/). Sie benötigen dennoch:
-
-- Ein gültiger Reisepass (3+ Monate Gültigkeit)
-- Reiseversicherung (empfehlenswert; Grenzbeamte können nach Ihren finanziellen Mitteln und Ihrer Unterkunft fragen)
-- Beweis der Weiterreise (Rückflug oder Weiterticket)
-- Beweis einer Unterkunft oder Reiseroute
-- Ausreichende Mittel für Ihren Aufenthalt
-
-Grenzbeamte können bei Ankunft dennoch alle diese Dokumente einfordern, auch mit gültigem ETIAS, da ETIAS lediglich den Autorisierungsprozess beschleunigt, anstatt Sie von der standardmäßigen Grenzprüfung und Dokumentanforderungen zu befreien. Das sollten Sie bedenken, bevor Sie annehmen, dass ETIAS allein Sie durch die Passkontrolle bringt.
-
-Die praktische Aufgabe für heute: Holen Sie Ihren Reisepass hervor und prüfen Sie ihn anhand der oben beschriebenen Gültigkeitsregel; jede Person, die einen Antrag stellt, muss das geklärt haben, bevor irgendetwas anderes auf dieser Liste drankommt.
-
-**Bevor Sie sich darauf verlassen:** Das ist ein Blog, keine offizielle Quelle. Regeln und Details ändern sich, und Ihre Situation kann anders sein. Ich prüfe, was ich veröffentliche. Trotzdem können sich Fehler einschleichen oder Angaben veralten. Wenn etwas davon für Ihre Pläne wichtig ist, lassen Sie es von der zuständigen Stelle bestätigen, bevor Sie handeln.
-
-Offizielle Quellen
-
-- [EU travel: ETIAS](https://travel-europe.europa.eu/en/etias)
-- [EU travel: Entry/Exit System (EES)](https://travel-europe.europa.eu/en/ees)
-- [European Commission: The European travel authorisation ETIAS will cost EUR 20](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en)
+- [Europäische Kommission, COM(2026) 682 final, Fußnote 25 (1. Dezember 2026)](https://home-affairs.ec.europa.eu/document/download/d918b3e6-038f-4746-994a-c01d8a9ee818_en#page=11)
+- [Europäische Union, ETIAS-Hinweise für Reisende](https://travel-europe.europa.eu/en/etias)
+- [Europäische Union, häufige Fragen zu ETIAS](https://travel-europe.europa.eu/en/etias/faq)
+- [Europäische Union, wer einen Antrag stellen muss](https://travel-europe.europa.eu/etias/about-etias/who-should-apply)
+- [Europäische Union, was Sie für den Antrag brauchen](https://travel-europe.europa.eu/en/etias/faq)
+- [Europäische Union, wie ETIAS funktioniert](https://travel-europe.europa.eu/etias/ltr/about-etias/what-is-etias.html)
+- [Europäische Union, ETIAS-Gebühr und Befreiungen](https://travel-europe.europa.eu/en/etias/faq)
+- [Europäische Union, Merkblatt zum Einreise-/Ausreisesystem](https://travel-europe.europa.eu/dam/jcr%3A578477d1-2e2d-4546-80c5-040570ae2bbc/Leaflet-A5_en.pdf#page=1)
+- [EUR-Lex, Verordnung (EU) 2018/1240, Artikel 83](https://eur-lex.europa.eu/eli/reg/2018/1240/2026-06-12/eng)
 
 ## Häufig gestellte Fragen
 
-### Wann wird ETIAS für Reisen nach Europa obligatorisch?
+### Kann ich schon einen Antrag beim Europäischen Reiseinformations- und -genehmigungssystem (ETIAS) stellen?
 
-ETIAS ist noch nicht verpflichtend, und der Zeitplan wurde bereits mehrfach verschoben. Zuerst wird das Entry-Exit-System (EES) eingeführt; ETIAS soll folgen, sobald das EES etabliert ist. Es kann eine Übergangsfrist geben, in der ETIAS parallel zu Passstempeln läuft. Prüfen Sie die offizielle EU-Website für den aktuellen Stand und stellen Sie Ihren Antrag mehrere Monate vor Ihrer geplanten Reise, um Zeit für die Bearbeitung und mögliche Verzögerungen bei der Einführung einzuplanen.
+Stand 31. Dezember 2026 ist die Antragstellung noch geschlossen. Die Europäische Kommission plant derzeit mit dem zweiten Quartal 2027 (April bis Juni). Die Europäische Union gibt den genauen Starttermin mehrere Monate im Voraus bekannt.
 
-### Wer muss sich für ETIAS anmelden?
+### Wann wird das Europäische Reiseinformations- und -genehmigungssystem (ETIAS) Pflicht?
 
-ETIAS ist erforderlich für visumfreie Nicht-EU-Bürger, die für Kurzaufenthalte reisen (bis zu 90 Tage in 180 Tagen). Besucher aus USA, Kanada, Vereinigtem Königreich und mehreren anderen Ländern sind einbezogen. Kinder unter 18 Jahren und Erwachsene über 70 Jahren zahlen nicht, benötigen aber dennoch eine Genehmigung. EU-Bewohner und diejenigen mit Langzeitvisa benötigen kein ETIAS.
+Prüfen Sie vor der Reise den offiziellen Zeitplan der Europäischen Union. Die Verordnung sieht einen ersten Zeitraum von sechs Monaten vor, in dem die Genehmigung freiwillig ist. Eine Verlängerung ist möglich. Danach gilt eine Schonfrist mit einer begrenzten Ausnahme für den ersten Grenzübertritt.
 
-### Welche Dokumente benötige ich für die ETIAS-Anmeldung?
+### Welche Unterlagen brauche ich für den Antrag beim Europäischen Reiseinformations- und -genehmigungssystem (ETIAS)?
 
-Sie benötigen einen Reisepass, der mehr als drei Monate über Ihr geplantes Abreisedatum hinaus gültig ist und innerhalb der letzten zehn Jahre ausgestellt wurde. Sie benötigen auch eine E-Mail-Adresse.
+Halten Sie einen gültigen Reisepass oder ein anerkanntes Reisedokument für Ihre Zielländer, eine E-Mail-Adresse und, falls eine Gebühr anfällt, eine Zahlungskarte bereit. Nach den allgemeinen Hinweisen der Europäischen Union darf das Dokument höchstens zehn Jahre alt sein und muss nach der geplanten Ausreise aus den teilnehmenden Ländern noch mehr als drei Monate gültig sein. Für Familienangehörige, die die Voraussetzungen erfüllen, gelten Ausnahmen.
 
-### Wie viel kostet ETIAS und wie lange dauert es?
+### Braucht mein Kind einen Antrag beim Europäischen Reiseinformations- und -genehmigungssystem (ETIAS)?
 
-Die Europäische Kommission veröffentlicht die aktuelle ETIAS-Gebühr auf ihrer offiziellen Website. Kinder unter 18 Jahren und Antragsteller über 70 Jahre zahlen nicht, benötigen aber dennoch eine Genehmigung. Die Gebühr ist nicht erstattbar, auch wenn Ihr Antrag abgelehnt wird. Die Bearbeitungszeit variiert, besonders während der anfänglichen Startphase, also prüfen Sie die offizielle Anleitung und stellen Sie Ihren Antrag rechtzeitig vor Ihrer Reise statt kurz vor dem Abreisedatum.
+Wenn die Pflicht für Ihr Kind gilt, stellt eine sorgeberechtigte Person oder ein gesetzlicher Vormund einen eigenen Antrag für das Kind. Antragstellende unter 18 Jahren sind von der Gebühr von 20 € befreit.
 
-### Was passiert, wenn mein ETIAS-Antrag abgelehnt wird?
+### Kann ich reisen, bevor das Europäische Reiseinformations- und -genehmigungssystem (ETIAS) startet?
 
-Wird Ihr Antrag abgelehnt, erhalten Sie eine Benachrichtigung mit den Gründen und haben das Recht, bei den Behörden des ablehnenden Landes Rechtsmittel einzulegen. Sie können auch erneut einen Antrag stellen: Laut EU führt eine frühere Ablehnung nicht automatisch zur Ablehnung eines neuen Antrags.
-
-### Kann ich nach Europa reisen, bevor ETIAS startet?
-
-Ja. ETIAS ist noch nicht verpflichtend. Solange das der Fall ist, werden visumfreie Reisende in der Regel im Einreise-/Ausreisesystem an der Grenze registriert (Foto und Fingerabdrücke bei der ersten Einreise) und durchlaufen eine Grenzkontrolle. Sobald ETIAS verpflichtend wird, benötigen alle zukünftigen Reisen eine vorherige Genehmigung. Prüfen Sie die offizielle EU-Website vor der Buchung, um den aktuellen Stand zu bestätigen.
+Ja, wenn Sie die für Ihre Reise bereits geltenden Regeln erfüllen. Prüfen Sie vor der Reise die Einreisevoraussetzungen am Ziel und Ihren Reisepass. Das eigenständige Einreise-/Ausreisesystem (EES) ist an den Grenzen der europäischen Länder, die es nutzen, bereits in Betrieb.
 
 ## Verwandte Artikel
 

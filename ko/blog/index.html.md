@@ -120,7 +120,7 @@ Source: https://traveldocumentvault.com/ko/blog/
 
 ##
 
-[비자 & 입국ETIAS: 필요한 문서와 신청 방법 ETIAS는 유럽으로 향하는 비자 면제 여행자를 위해 출시됩니다. 누가 필요한지, 제출해야 할 서류, 가장 흔한 거부 이유, 거부에 대처하는 방법을 설명합니다. 2026년 5월 8일8분 읽기](https://traveldocumentvault.com/ko/blog/etias-documents-2026/)
+[비자 및 입국ETIAS 신청 서류와 여행 준비 방법아직 ETIAS 신청을 받지 않습니다. 어떤 여권과 연락처, 여행 정보를 준비해야 하는지, 공식 시작일은 어디서 확인하는지 알아보세요.2026년 5월 8일읽는 데 4분](https://traveldocumentvault.com/ko/blog/etias-documents-2026/)
 
 ##
 

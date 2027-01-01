@@ -1192,106 +1192,69 @@ The backup includes profiles, readable scans and attachments, expiry dates, note
 
 ---
 
-# ETIAS: What Documents You Need and How to Apply
+# ETIAS documents and how to prepare for your trip
 
-> UK, US and Canadian visitors will need ETIAS for Europe. What to have ready: a passport valid 3+ months and an email address.
+> ETIAS applications are closed. Check which passport, contact and trip details to prepare, and where to confirm the official start date.
 
 Source: https://traveldocumentvault.com/blog/etias-documents-2026/
 
 ---
 
-**ETIAS is a digital travel authorisation** for UK, US, and Canadian travellers, required for visa-exempt entry to the Schengen area once it becomes mandatory
+**Wait for the official application to open.** As of 31 December 2026, the European Travel Information and Authorisation System (ETIAS) is not accepting applications. Check your passport now and use the [European Union's official ETIAS site](https://travel-europe.europa.eu/en/etias) before you travel.
 
 ## Key Takeaways
 
-- **You need a passport valid for more than 3 months** beyond your departure date and an email address to apply. It must also have been issued within the last ten years.
-- Processing time varies, especially soon after launch; **apply well ahead of your trip** and check the official EU site for current guidance
-- Check [the official EU site](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en) for the current fee; **under-18s and over-70s don't pay** but still need authorisation
-- **Doubts about the reliability of your answers can lead to refusal**, so disclose everything, even if it's old
+- **Applications are closed.** The Commission currently plans for the second quarter of 2027 (April to June) and the European Union will announce the exact start date separately.
+- **Check the passport you'll travel with.** Review its issue and expiry dates against your trip, including for children.
+- **Get your application details ready.** Gather your email address, trip details and a payment card if a fee applies.
 
-![A passport on a royal navy background with a loose arc of gold stars and faint dotted route lines, evoking European travel](https://traveldocumentvault.com/blog/etias-documents-2026/cover.jpg)
+![Pencil and watercolour sketch of a parent and child on a railway platform, with a gold passport](https://traveldocumentvault.com/blog/etias-documents-2026/cover-a.jpg)
 
-You've booked a family trip to Italy and you've heard that ETIAS is on its way, a new digital authorisation requirement for visa-exempt visitors to Europe. This guide covers what ETIAS is, what documents you need, and how the application works, so you're prepared before you reach the form.
+## When can you apply for ETIAS?
 
-The European Travel Information and Authorisation System (ETIAS) is not a [visa](https://traveldocumentvault.com/blog/visa-vs-passport/). It's a [digital pre-travel clearance](https://travel-europe.europa.eu/en/etias) for visitors from visa-exempt countries. If you're a UK, US, or Canadian citizen, you generally register at the border under [the Entry/Exit System](https://travel-europe.europa.eu/en/ees) (photo and fingerprints at first entry) and pass a border check. Once ETIAS becomes mandatory, that process moves online, and you apply before you fly.
+The European Commission's [1 December 2026 communication](https://home-affairs.ec.europa.eu/document/download/d918b3e6-038f-4746-994a-c01d8a9ee818_en#page=11) puts the planned start of operations in the second quarter of 2027 (April to June). The European Union's travel guidance still says applications are closed and the exact start date will be announced several months in advance.
 
-## What Is ETIAS and Who Needs It?
+If a website offers to take your application today, wait for the official service to open before sharing passport details or paying.
 
-ETIAS is a digital authorisation system designed to strengthen border security and travel management across the Schengen area. It applies to citizens of visa-exempt countries, meaning countries whose nationals can currently enter Europe without a visa for short stays. This includes the UK, USA, Canada, Australia, New Zealand, and dozens of others.
+The start of operations and the date the authorisation becomes mandatory are separate milestones. Check the official status again close to your trip, especially if your dates fall near a changeover. [Article 83 of the EU regulation](https://eur-lex.europa.eu/eli/reg/2018/1240/2026-06-12/eng) provides for an initial six-month period when using the system is optional, with a possible extension, followed by a grace period with a limited exception for an eligible traveller's first crossing after the transition, provided they meet the other entry conditions.
 
-If you hold a visa such as a Schengen long-stay visa, UK family visa, or other residence permit, you won't need ETIAS; nor will EU citizens, Norwegian, Icelandic, and Liechtenstein nationals. Children under 18 and adults over 70 are exempt from the fee but still require authorisation at no cost.
+## Check whether ETIAS applies to your trip
 
-ETIAS affects a wide range of travellers: individual holidaymakers, families applying separately for each member, and digital nomads planning repeated short stays. Remember that **every person in your family needs their own ETIAS application**, including children and older adults, who require authorisation even though they are exempt from the fee. If your family holds a mix of visas and visa-exempt passports, treat ETIAS as a question for each person, not for the whole booking.
+The European Travel Information and Authorisation System (ETIAS) is a pre-travel authorisation for eligible visa-exempt travellers making short visits to participating European countries. Use the EU's [eligibility guidance](https://travel-europe.europa.eu/etias/about-etias/who-should-apply) to check your passport nationality, destination and any exemption that applies to you. If you normally need a visa for your trip, check those visa requirements separately.
 
-## Check Your Passport's Three-Month Buffer First
+Check your destination's current entry requirements even while applications for the pre-travel authorisation are closed. The [Entry/Exit System (EES)](https://travel-europe.europa.eu/dam/jcr%3A578477d1-2e2d-4546-80c5-040570ae2bbc/Leaflet-A5_en.pdf#page=1) records border crossings for travellers in scope and has been fully operational since 10 April 2026 in the countries that use it.
 
-Unlike traditional visas, ETIAS requires no physical document submission. You apply entirely online instead, so have your information ready before you start the form.
+## Check the passport you plan to take
 
-**Your passport** must be valid for more than three months beyond your intended date of departure from Europe, and issued within the last ten years. It's an easy trap to fall into: a passport expiring on 30 December looks fine for a trip departing 1 December, but the EU asks for more than three months after departure. Beyond that validity window, it also needs to be a travel document recognised by the countries you visit.
+**Use the passport you plan to carry** for each traveller, including children. The [European Union's traveller FAQ](https://travel-europe.europa.eu/en/etias/faq) says the document should be recognised by the countries you plan to visit, be no more than ten years old and have more than three months left after you plan to leave the participating countries. Some qualifying family members of European Union nationals have different document rules, so check the official guidance if you might qualify.
 
-You'll also need to provide **an email address**, which doubles as your login for tracking the application. ETIAS sends all status updates, approvals, and rejections to this inbox, so use one you check regularly. If your family shares email accounts, it's worth setting up individual addresses for each traveller to avoid missing critical notifications.
+Look at the issue and expiry dates before committing to travel. If you'll renew before the trip, apply with the new passport once applications open. The approval is linked to the passport used to apply and lasts up to three years or until that passport expires, whichever comes first.
 
-During the application the form asks about **past criminal convictions**, travel to war or conflict zones and any return decision. What matters is giving consistent answers, which helps prevent problems when the system cross-checks your information.
+## Gather the details the form will ask for
 
-ETIAS will ask for **security and personal information**: your full name, date of birth, place of birth, nationality, and contact details, alongside questions about any criminal convictions or a return decision. Honesty matters here: mistakes or false information can lead to refusal, revocation or annulment of an authorisation.
+Keep a valid travel document at hand, along with an email address you can access and a payment card if a fee applies. The EU's [application checklist](https://travel-europe.europa.eu/en/etias/faq) covers personal and contact details, passport details, and information about the country where you intend to stay first. Use the form's wording as your guide when it asks for background information or the address at your destination.
 
-The EU's list of what the form asks for includes your level of education and current occupation, not proof of income.
+## Use the official application when it opens
 
-Many applicants mistakenly assume they need vaccination records, hotel bookings, or return flight confirmations. ETIAS does not require these at the application stage. You may need them for border inspection, but ETIAS approval does not depend on them.
+The European Union says applications will be available through its official ETIAS website or mobile app. Copy the details from the passport you plan to carry and check the application email for the decision or a request for more information. Allow time for requests for documents or an interview, which can extend processing. The EU advises obtaining authorisation before buying tickets or booking hotels when the requirement applies to your trip.
 
-## List Every Country You Plan to Visit on the Form
+Bring the passport you used for the application. A valid authorisation does not guarantee entry, and border authorities still check that you meet the entry conditions.
 
-Once you've gathered your information, the application itself is straightforward. Visit the official ETIAS portal and start a new application.
+## Prepare a separate application for each child
 
-The form asks for your personal details (name, date of birth, nationality), passport information (number and validity date), and your travel plans (intended destination and stay duration). Be precise: if you plan to visit three countries, list all three. If you're unsure about exact dates, use approximate month ranges, because inconsistency is what triggers rejections, not approximate dates.
+Someone with parental responsibility or legal guardianship submits the application for a child under 18. The EU lists a [€20 application fee](https://travel-europe.europa.eu/en/etias/faq). Applicants under 18 or over 70 are exempt from the fee. Check eligibility for each traveller because a fee exemption alone leaves the authorisation requirement in place.
 
-Answer every question accurately.
+## Official sources
 
-At the end, you review your information, pay the fee shown at checkout (free if under 18 or over 70), and submit. A confirmation number is generated immediately, and your application enters the processing queue.
-
-## Apply as Early as You Reasonably Can
-
-The European Commission publishes current processing time guidance on its official site, and it's worth checking that before you assume you have time. Early demand after launch, background check delays, and any need to fix a rejection can all add to the wait, so apply as early as you reasonably can before your trip. Apply the moment your travel dates are locked in, not the week before departure.
-
-The authorities grant or refuse an application, or ask for more information.
-
-An **approval** means you're granted a digital ETIAS linked to your passport number. There's nothing to print or carry, as the system will recognise you automatically at the border. Your approval remains valid for three years, or until your passport expires, whichever comes first.
-
-A **request for more information** can follow incomplete or inconsistent answers, such as missing travel dates, conflicting employment history or unclear responses. The EU gives you 10 additional days to provide what is asked, so reply promptly.
-
-A **refusal** comes with its reasons and the right to appeal, handled by the authorities of the refusing country. You can also apply again: the EU says a previous refusal does not lead to the automatic refusal of a new application.
-
-## Disclose Everything, Even Old Convictions
-
-One thing is worth getting right before you submit.
-
-**Undisclosed criminal convictions:** If you have a criminal record and don't disclose it but ETIAS finds it during a background check, your application can be refused. Always disclose, even if the conviction is old or has been expunged in your home country, because European authorities may still retain records. Doubts about the reliability of the information you give are a stated ground for refusal, so disclose everything.
-
-Review your information carefully before submitting and answer every question accurately.
-
-## Children Should Still Apply, Even Without a Fee
-
-Children under 18 don't pay the ETIAS fee but should still apply for authorisation, with parents applying on their behalf.
-
-Family groups must submit each application separately rather than as a single "family" unit.
-
-If you're refused and still need to travel, you can appeal or apply again.
-
-![Hand-drawn comparison: EES happens at the border with fingerprints and photo, no application, and is rolling out across entry points; ETIAS happens before you fly, applied for online with a small fee, with no mandatory date confirmed yet. You will eventually need both, and neither one is a visa](https://traveldocumentvault.com/blog/etias-documents-2026/ees-vs-etias-figure.jpg) Two different gates: EES registers you on arrival; ETIAS clears you before departure.
-
-## Your Passport and Insurance Still Matter After ETIAS
-
-ETIAS approval does not replace your passport, travel insurance, or [passport validity requirements](https://traveldocumentvault.com/blog/passport-expiry-6-month-rule/), so you still need:
-
-- A valid passport (3+ months of validity)
-- Travel insurance (advisable; border officers may ask about your funds and accommodation)
-- Proof of onward travel (return flight or onward ticket)
-- Proof of accommodation or travel itinerary
-- Sufficient funds for your stay
-
-Border officers may still request any of these documents upon arrival, even with a valid ETIAS, since ETIAS merely speeds up the authorisation process rather than exempting you from standard border inspection and documentation requirements. That's worth remembering before you assume ETIAS alone gets you through the gate.
-
-The practical task to do today is pull out your passport and check it against the validity rule covered above; every applicant needs that sorted before anything else on this list.
+- [European Commission, COM(2026) 682 final, footnote 25 (1 December 2026)](https://home-affairs.ec.europa.eu/document/download/d918b3e6-038f-4746-994a-c01d8a9ee818_en#page=11)
+- [European Union, ETIAS traveller guidance](https://travel-europe.europa.eu/en/etias)
+- [European Union, ETIAS frequently asked questions](https://travel-europe.europa.eu/en/etias/faq)
+- [European Union, who should apply](https://travel-europe.europa.eu/etias/about-etias/who-should-apply)
+- [European Union, what you need to apply](https://travel-europe.europa.eu/en/etias/faq)
+- [European Union, how ETIAS works](https://travel-europe.europa.eu/etias/ltr/about-etias/what-is-etias.html)
+- [European Union, ETIAS fee and exemptions](https://travel-europe.europa.eu/en/etias/faq)
+- [European Union, Entry/Exit System leaflet](https://travel-europe.europa.eu/dam/jcr%3A578477d1-2e2d-4546-80c5-040570ae2bbc/Leaflet-A5_en.pdf#page=1)
+- [EUR-Lex, Regulation (EU) 2018/1240, Article 83](https://eur-lex.europa.eu/eli/reg/2018/1240/2026-06-12/eng)
 
 Keep your own passport and visa dates on your phone, with reminders before they expire.
 
@@ -1299,39 +1262,27 @@ Keep your own passport and visa dates on your phone, with reminders before they 
 
 ![Get it on Google Play](https://traveldocumentvault.com/assets/images/google-play-badge.svg)
 
-**Before you rely on this:** it's a blog, not an official source. Rules and details change, and your situation may be different. I check what I publish, and I can still be wrong or out of date. If something here matters to your plans, confirm it with the authority that handles it before you act.
+## Frequently asked questions
 
-Official sources
+### Can I apply for the European Travel Information and Authorisation System (ETIAS) now?
 
-- [EU travel: ETIAS](https://travel-europe.europa.eu/en/etias)
-- [EU travel: Entry/Exit System (EES)](https://travel-europe.europa.eu/en/ees)
-- [European Commission: The European travel authorisation ETIAS will cost EUR 20](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en)
+Applications are closed as of 31 December 2026. The European Commission currently plans for the second quarter of 2027 (April to June). The European Union will announce the exact start date several months in advance.
 
-## Frequently Asked Questions
+### When will the European Travel Information and Authorisation System (ETIAS) become mandatory?
 
-### When does ETIAS become mandatory for European travel?
+Check the European Union's official timeline before travelling. The regulation provides for an initial six-month period when authorisation is optional, with a possible extension. A grace period follows and allows a limited first-crossing exception.
 
-ETIAS has not yet been made mandatory, and the timetable has shifted several times. The Entry-Exit System (EES) is rolling out first, with ETIAS expected to follow once EES is established. There may be a transitional period where ETIAS operates in parallel with passport stamps. Check the official EU site for the current position, and apply several months before your planned travel to account for processing and rollout delays.
+### What documents do I need to apply for the European Travel Information and Authorisation System (ETIAS)?
 
-### Who needs to apply for ETIAS?
+Have a valid passport or travel document recognised by the countries you plan to visit, an email address and a payment card if a fee applies. The European Union's standard guidance is more than three months of validity after your intended departure from the participating countries and a document no more than ten years old. Exceptions apply for qualifying family members.
 
-ETIAS is required for visa-exempt non-EU citizens travelling for short-stay visits (up to 90 days in 180 days). Visitors from the USA, Canada, UK, and several other countries are included. Children under 18 and adults over 70 do not pay but still require authorisation. EU residents and those with long-stay visas do not require ETIAS.
+### Does my child need an application for the European Travel Information and Authorisation System (ETIAS)?
 
-### What documents do I need to apply for ETIAS?
+If the requirement applies to your child, someone with parental responsibility or legal guardianship submits a separate application for the child. Applicants under 18 are exempt from the €20 fee.
 
-You must have a valid passport with more than three months of validity beyond your intended departure date, issued within the last ten years. You will also need an email address.
+### Can I travel before the European Travel Information and Authorisation System (ETIAS) opens?
 
-### How much does ETIAS cost and how long does it take?
-
-The European Commission publishes the current ETIAS fee on its official site. Children under 18 and applicants over 70 do not pay, though they still need authorisation. The fee is non-refundable even if your application is rejected. Processing time varies, especially during the initial launch phase, so check the official guidance and apply well ahead of your trip rather than close to your departure date.
-
-### What happens if my ETIAS application is rejected?
-
-If your application is refused, you will receive a notification explaining the reasons, and you have the right to appeal, handled by the authorities of the refusing country. You can also apply again: the EU says a previous refusal does not lead to the automatic refusal of a new application.
-
-### Can I travel to Europe before ETIAS launches?
-
-Yes. ETIAS is not yet mandatory. While ETIAS is not yet required, visa-exempt travellers generally register at the border under the Entry/Exit System (photo and fingerprints at first entry) and pass a border check. Once ETIAS becomes mandatory, all future trips will require prior authorisation. Check the official EU site before booking to confirm the current position.
+Yes, if you meet the rules already in force for your trip. Check the destination's entry requirements and your passport before you travel. The separate Entry/Exit System (EES) already operates at the borders of the European countries that use it.
 
 ## Related Articles
 

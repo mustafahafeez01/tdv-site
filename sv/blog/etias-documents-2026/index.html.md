@@ -1,137 +1,86 @@
-# ETIAS: vilka handlingar du behöver och hur du ansöker
-
-> Besökare från Storbritannien, USA och Kanada behöver ETIAS för resor i Europa. Pass giltigt minst 3 månader och e-postadress.
+# Handlingar för ETIAS och hur du förbereder resan
 
 Source: https://traveldocumentvault.com/sv/blog/etias-documents-2026/
 
 ---
 
-**ETIAS är ett digitalt resetillstånd** för resenärer från Storbritannien, USA och Kanada – som krävs för viseringsfri inresa till Schengenområdet när det blir obligatoriskt
+**Vänta tills den officiella ansökningstjänsten öppnar.** Den 31 december 2026 tar EU-systemet för reseuppgifter och resetillstånd (ETIAS) ännu inte emot ansökningar. Kontrollera passet nu och använd [EU:s officiella webbplats för ETIAS](https://travel-europe.europa.eu/en/etias) före resan.
 
-## Viktiga punkter
+## Det viktigaste
 
-- **Du behöver ett pass som är giltigt i mer än 3 månader** efter avresedatumet och en e-postadress för att ansöka. Passet måste också ha utfärdats under de senaste tio åren.
-- Handläggningstiden varierar, särskilt strax efter lanseringen; **ansök god tid före resan** och kontrollera EU:s officiella webbplats för aktuell information
-- Kontrollera [EU:s officiella webbplats](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en) för aktuell avgift; **personer under 18 och över 70 år betalar inget** men behöver ändå tillstånd
-- **Tveksamheter kring hur tillförlitliga dina svar är kan leda till avslag, så uppge allt, även om det är gammalt**
+- **Ansökan är stängd.** Kommissionen planerar för närvarande för andra kvartalet 2027 (april till juni). EU meddelar det exakta startdatumet separat.
+- **Kontrollera passet du ska resa med.** Jämför datum för utfärdande och sista giltighetsdag med dina resedatum, även för barnens pass.
+- **Förbered uppgifterna till ansökan.** Ta fram din e-postadress, uppgifter om resan och ett betalkort om du ska betala en avgift.
 
-![Ett pass mot en marinblå bakgrund med en lös båge av guldstjärnor och svaga prickade ruttlinjer, som för tankarna till Europaresor](https://traveldocumentvault.com/blog/etias-documents-2026/cover.jpg)
+![Blyerts- och akvarellskiss av en förälder och ett barn på en tågperrong, med ett guldfärgat pass](https://traveldocumentvault.com/blog/etias-documents-2026/cover-a.jpg)
 
-Du har bokat en familjeresa till Italien och har hört att ETIAS är på väg – ett nytt krav på digitalt tillstånd för viseringsfria besökare som reser till Europa. Den här guiden går igenom vad ETIAS är, vilka handlingar du behöver och hur ansökan fungerar, så att du är förberedd innan du når formuläret.
+## När kan du ansöka om ETIAS?
 
-European Travel Information and Authorisation System (ETIAS) är inte ett [visum](https://traveldocumentvault.com/sv/blog/visa-vs-passport/) – det är en [digital förhandsklarering](https://travel-europe.europa.eu/en/etias) för besökare från viseringsfria länder. Är du medborgare i Storbritannien, USA eller Kanada registreras du i regel vid gränsen i [in- och utresesystemet EES](https://travel-europe.europa.eu/en/ees) (foto och fingeravtryck vid första inresan) och genomgår en gränskontroll. När ETIAS blir obligatoriskt flyttas den processen online – du ansöker innan du flyger.
+I sitt [meddelande den 1 december 2026](https://home-affairs.ec.europa.eu/document/download/d918b3e6-038f-4746-994a-c01d8a9ee818_en#page=11) anger EU-kommissionen att systemet planeras starta under andra kvartalet 2027 (april till juni). Enligt EU:s reseinformation är ansökan fortfarande stängd. Det exakta datumet meddelas flera månader i förväg.
 
-## Vad är ETIAS och vem behöver det?
+Om en webbplats erbjuder sig att ta emot din ansökan redan nu, vänta tills den officiella tjänsten öppnar innan du lämnar passuppgifter eller betalar.
 
-ETIAS är ett digitalt tillståndssystem som ska stärka gränssäkerheten och resehanteringen inom Schengenområdet. Det gäller medborgare i viseringsfria länder – alltså länder vars medborgare i dag kan resa in i Europa utan visum för kortare vistelser. Det gäller bland annat Storbritannien, USA, Kanada, Australien, Nya Zeeland och ett dussintal andra länder.
+Systemet startar vid en tidpunkt och tillståndet blir obligatoriskt vid en annan. Kontrollera de officiella uppgifterna igen när resan närmar sig, särskilt om resan ligger nära en ändring. [Artikel 83 i EU-förordningen](https://eur-lex.europa.eu/eli/reg/2018/1240/2026-06-12/eng) anger en inledande sexmånadersperiod då det är frivilligt att använda systemet. Perioden kan förlängas. Därefter följer en frist med ett begränsat undantag vid första gränspassagen efter övergången för resenärer som omfattas av undantaget och uppfyller övriga inresevillkor.
 
-Har du redan ett visum, till exempel ett Schengen-långtidsvisum, ett brittiskt familjevisum eller annat uppehållstillstånd, behöver du inte ETIAS – inte heller EU-medborgare eller medborgare i Norge, Island och Liechtenstein. Barn under 18 år och vuxna över 70 år är undantagna från avgiften men behöver ändå tillstånd, utan kostnad. Har familjen en blandning av visum och viseringsfria pass, se ETIAS som en fråga för varje person, inte för hela bokningen.
+## Kontrollera om ETIAS gäller för din resa
 
-**ETIAS berör** ett brett spektrum av resenärer: enskilda semesterfirare, familjer som ansöker separat för varje medlem, och digitala nomader som planerar upprepade korta vistelser. Kom ihåg att varje person i familjen behöver en egen ETIAS-ansökan – även barn och äldre, som behöver tillstånd trots att de är befriade från avgiften.
+EU-systemet för reseuppgifter och resetillstånd (ETIAS) är ett tillstånd som berättigade visumbefriade resenärer behöver ordna före korta besök i deltagande europeiska länder. Använd [EU:s vägledning om vem som ska ansöka](https://travel-europe.europa.eu/etias/about-etias/who-should-apply) för att kontrollera medborgarskapet i passet, resmålet och eventuella undantag. Om du normalt behöver visum för resan, kontrollera visumkraven separat.
 
-## Kontrollera passets tremånadersmarginal först
+Kontrollera vilka inresekrav som gäller på resmålet även så länge ansökan om resetillstånd är stängd. [In- och utresesystemet (EES)](https://travel-europe.europa.eu/dam/jcr%3A578477d1-2e2d-4546-80c5-040570ae2bbc/Leaflet-A5_en.pdf#page=1) registrerar gränspassager för resenärer som omfattas. Systemet har varit fullt i drift sedan den 10 april 2026 i de länder som använder det.
 
-Till skillnad från traditionella visum kräver ETIAS inga fysiska handlingar – du ansöker helt online i stället. Du behöver dock ha viss information redo innan du börjar fylla i ansökningsformuläret.
+## Kontrollera passet du tänker ta med dig
 
-**Ditt pass** måste vara giltigt i mer än tre månader efter ditt planerade avresedatum från Europa och ha utfärdats under de senaste tio åren. Det är lätt att missa: ett pass som går ut den 30 december kan verka fungera för en resa som avslutas den 1 december, men EU kräver mer än tre månaders giltighet efter avresan. Utöver giltighetstiden måste resehandlingen vara erkänd av de länder du besöker.
+**Använd passet du tänker ha med dig** för varje resenär, även för barn. Enligt [EU:s frågor och svar för resenärer](https://travel-europe.europa.eu/en/etias/faq) ska handlingen vara erkänd i länderna du tänker besöka, vara högst tio år gammal och ha mer än tre månaders giltighet kvar efter att du tänker lämna de deltagande länderna. För vissa familjemedlemmar till EU-medborgare gäller andra dokumentkrav. Läs de officiella anvisningarna om du kan omfattas.
 
-Du behöver också uppge **en e-postadress**, som samtidigt fungerar som inloggning för att följa ansökan. ETIAS skickar alla statusuppdateringar, godkännanden och avslag till den här inkorgen, så använd en adress du kollar regelbundet. Delar familjen e-postkonto kan det löna sig att skapa egna adresser för varje resenär, så att viktiga meddelanden inte missas.
+Kontrollera utfärdandedatum och sista giltighetsdag innan du binder dig till resan. Om du ska förnya passet före avresan, använd det nya passet när ansökan öppnar. Tillståndet gäller för det pass du använder i ansökan och löper i upp till tre år eller tills passet går ut, beroende på vad som inträffar först.
 
-I ansökan får du frågor om **tidigare brottmålsdomar**, resor till krigs- eller konfliktområden och eventuella beslut om återvändande. Det som spelar roll är att lämna konsekventa svar, vilket hjälper till att undvika problem när systemet stämmer av dina uppgifter.
+## Samla uppgifterna till formuläret
 
-ETIAS frågar även efter **säkerhets- och personuppgifter** – fullständigt namn, födelsedatum, födelseort, medborgarskap och kontaktuppgifter – samt frågor om eventuella brottmålsdomar eller beslut om återvändande. Ärlighet är viktigt här: misstag eller falska uppgifter kan leda till avslag, återkallande eller ogiltigförklaring av ett tillstånd.
+Ha en giltig resehandling till hands, en e-postadress du kommer åt och ett betalkort om en avgift ska betalas. [EU:s checklista för ansökan](https://travel-europe.europa.eu/en/etias/faq) tar upp person- och kontaktuppgifter, passuppgifter och information om det första landet där du tänker vistas. Följ formulärets anvisningar när det frågar efter bakgrundsuppgifter eller adressen på resmålet.
 
-EU:s lista över vad formuläret frågar efter omfattar din utbildningsnivå och nuvarande sysselsättning, inte inkomstbevis.
+## Använd den officiella ansökningstjänsten när den öppnar
 
-Många sökande antar felaktigt att de behöver vaccinationsbevis, hotellbokningar eller returbiljetter. ETIAS kräver inte detta i ansökningsskedet. Du kan behöva det vid gränskontroll, men ETIAS-godkännandet är inte beroende av det.
+EU uppger att du kommer att kunna ansöka på den officiella ETIAS-webbplatsen eller i den officiella mobilappen. Skriv av uppgifterna från passet du ska ha med dig och kontrollera e-posten du angav för att se beslutet eller en begäran om fler uppgifter. Räkna med tid för eventuella kompletterande handlingar eller en intervju, eftersom det kan förlänga handläggningen. EU råder dig att skaffa tillståndet innan du köper biljetter eller bokar hotell om kravet gäller din resa.
 
-## Ange varje land du planerar att besöka i formuläret
+Ta med passet du använde vid ansökan. Ett giltigt tillstånd garanterar inte inresa, och gränsmyndigheterna kontrollerar fortfarande att du uppfyller inresevillkoren.
 
-När du har samlat ihop din information är själva ansökan enkel. Besök den officiella ETIAS-portalen och starta en ny ansökan.
+## Förbered en separat ansökan för varje barn
 
-Formuläret frågar efter dina personuppgifter (namn, födelsedatum, medborgarskap), passuppgifter (nummer och giltighetsdatum) och dina reseplaner (planerat resmål och vistelsens längd). Var noggrann: planerar du att besöka tre länder, lista alla tre. Är du osäker på exakta datum, använd ungefärliga månadsintervall – det är motstridiga uppgifter som utlöser avslag, inte ungefärliga datum.
+En vårdnadshavare eller förmyndare lämnar in ansökan för ett barn under 18 år. Enligt EU är [ansökningsavgiften 20 euro](https://travel-europe.europa.eu/en/etias/faq). Sökande under 18 eller över 70 år behöver inte betala avgiften. Kontrollera vad som gäller för varje resenär, eftersom befrielse från avgiften inte i sig betyder befrielse från tillståndskravet.
 
-Besvara varje fråga korrekt.
+## Officiella källor
 
-Till sist granskar du dina uppgifter, betalar avgiften som visas i kassan (kostnadsfritt om du är under 18 eller över 70), och skickar in ansökan. Ett bekräftelsenummer genereras direkt, och din ansökan går in i handläggningskön.
-
-## Ansök så tidigt du rimligen kan
-
-Europeiska kommissionen publicerar aktuell information om handläggningstid på sin officiella webbplats, och det är värt att kontrollera innan du förutsätter att du har gott om tid. Hög efterfrågan strax efter lanseringen, fördröjningar vid bakgrundskontroller och eventuell rättning av ett avslag kan alla förlänga väntetiden, så ansök så tidigt som rimligt är innan resan. Ansök i samma stund som resdatumen är spikade, inte veckan före avresan.
-
-Ansökan beviljas, avslås eller så begär myndigheterna mer information.
-
-Ett **godkännande** innebär att du beviljas ett digitalt ETIAS kopplat till ditt passnummer – det finns inget att skriva ut eller ha med sig, eftersom systemet känner igen dig automatiskt vid gränsen. Ditt godkännande gäller i tre år, eller tills passet går ut, beroende på vad som inträffar först.
-
-En **begäran om mer information** kan följa på ofullständiga eller motstridiga svar, som saknade resedatum, motstridiga uppgifter om anställningar eller otydliga svar. EU ger dig ytterligare 10 dagar att lämna det som begärs, så svara snabbt.
-
-Ett **avslag** kommer med en motivering och rätt att överklaga hos myndigheterna i det land som avslog ansökan. Du kan också ansöka igen: enligt EU leder ett tidigare avslag inte automatiskt till avslag på en ny ansökan.
-
-## Uppge allt, även gamla domar
-
-En sak är värd att få rätt innan du skickar in ansökan.
-
-**Odeklarerade brottsregister:** Har du ett brottsregister och inte uppger det, men ETIAS upptäcker det vid en bakgrundskontroll, kan ansökan avslås. Uppge alltid detta, även om domen är gammal eller strukits i ditt hemland, eftersom europeiska myndigheter ändå kan ha kvar uppgifterna. Tveksamheter kring de lämnade uppgifternas tillförlitlighet är ett uttryckligt skäl för avslag, så uppge allt.
-
-Granska dina uppgifter noggrant innan du skickar in ansökan och besvara varje fråga korrekt.
-
-## Barn bör ändå ansöka, även utan avgift
-
-Barn under 18 år betalar inte ETIAS-avgiften men bör ändå ansöka om tillstånd, med föräldrar som ansöker för deras räkning.
-
-Familjer måste skicka in en separat ansökan för varje person, inte en gemensam familjeansökan.
-
-Blir du nekad och behöver ändå resa kan du överklaga eller ansöka på nytt.
-
-![Diagram som jämför EES och ETIAS: EES sker vid gränsen med fingeravtryck och foto, ingen ansökan, och rullas ut vid fler gränsövergångar; ETIAS sker innan du flyger, ansöks online mot en liten avgift, inget obligatoriskt datum bekräftat än; du kommer till slut behöva båda, och ingen av dem är ett visum](https://traveldocumentvault.com/blog/etias-documents-2026/ees-vs-etias-figure-sv.jpg) Två olika grindar: EES registrerar dig vid ankomst, ETIAS klarerar dig före avresa.
-
-## Pass och försäkring spelar fortfarande roll efter ETIAS
-
-Ett ETIAS-godkännande ersätter inte ditt pass, din reseförsäkring eller [kraven på passets giltighetstid](https://traveldocumentvault.com/sv/blog/passport-expiry-6-month-rule/). Du behöver fortfarande:
-
-- Ett giltigt pass (minst 3 månaders giltighet)
-- Reseförsäkring (rekommenderas; gränspersonal kan fråga om dina ekonomiska medel och ditt boende)
-- Bevis på vidare resa (returbiljett eller anslutande biljett)
-- Bevis på boende eller resplan
-- Tillräckliga medel för vistelsen
-
-Gränspoliser kan fortfarande begära att få se någon av dessa handlingar vid ankomst, även med ett giltigt ETIAS, eftersom ETIAS bara snabbar upp tillståndsprocessen i stället för att befria dig från vanlig gränskontroll och dokumentationskrav. Det är värt att komma ihåg innan du utgår från att ETIAS ensamt tar dig genom grinden.
-
-Det praktiska att göra i dag är att ta fram passet och kontrollera det mot giltighetsregeln ovan; varje sökande behöver ha det på plats före allt annat på den här listan.
-
-**Innan du förlitar dig på det här:** det här är en blogg, inte en officiell källa. Regler och detaljer ändras, och din situation kan se annorlunda ut. Jag kontrollerar det jag publicerar, men uppgifter kan ändå vara fel eller inaktuella. Om något här har betydelse för dina planer, bekräfta det med ansvarig myndighet innan du gör något.
-
-Officiella källor
-
-- [EU travel: ETIAS](https://travel-europe.europa.eu/en/etias)
-- [EU travel: Entry/Exit System (EES)](https://travel-europe.europa.eu/en/ees)
-- [European Commission: The European travel authorisation ETIAS will cost EUR 20](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en)
+- [EU-kommissionen, COM(2026) 682 final, fotnot 25 (1 december 2026)](https://home-affairs.ec.europa.eu/document/download/d918b3e6-038f-4746-994a-c01d8a9ee818_en#page=11)
+- [Europeiska unionen, ETIAS-information till resenärer](https://travel-europe.europa.eu/en/etias)
+- [Europeiska unionen, vanliga frågor om ETIAS](https://travel-europe.europa.eu/en/etias/faq)
+- [Europeiska unionen, vem som ska ansöka](https://travel-europe.europa.eu/etias/about-etias/who-should-apply)
+- [Europeiska unionen, vad du behöver för att ansöka](https://travel-europe.europa.eu/en/etias/faq)
+- [Europeiska unionen, så fungerar ETIAS](https://travel-europe.europa.eu/etias/ltr/about-etias/what-is-etias.html)
+- [Europeiska unionen, ETIAS-avgift och undantag](https://travel-europe.europa.eu/en/etias/faq)
+- [Europeiska unionen, broschyr om in- och utresesystemet](https://travel-europe.europa.eu/dam/jcr%3A578477d1-2e2d-4546-80c5-040570ae2bbc/Leaflet-A5_en.pdf#page=1)
+- [EUR-Lex, förordning (EU) 2018/1240, artikel 83](https://eur-lex.europa.eu/eli/reg/2018/1240/2026-06-12/eng)
 
 ## Vanliga frågor
 
-### När blir ETIAS obligatoriskt för resor i Europa?
+### Kan jag ansöka hos EU-systemet för reseuppgifter och resetillstånd (ETIAS) nu?
 
-ETIAS har ännu inte blivit obligatoriskt, och tidsplanen har flyttats fram flera gånger. In- och utresesystemet EES införs först, och ETIAS väntas följa efter när EES är etablerat. Det kan finnas en övergångsperiod då ETIAS fungerar parallellt med passtämplar. Kontrollera EU:s officiella webbplats för aktuellt läge, och ansök flera månader före din planerade resa för att ha marginal för handläggningstid och eventuella förseningar i införandet.
+Den 31 december 2026 är ansökan stängd. EU-kommissionen planerar för närvarande för andra kvartalet 2027 (april till juni). EU meddelar det exakta startdatumet flera månader i förväg.
 
-### Vem behöver ansöka om ETIAS?
+### När blir EU-systemet för reseuppgifter och resetillstånd (ETIAS) obligatoriskt?
 
-ETIAS krävs för viseringsfria medborgare utanför EU som reser för korta vistelser (upp till 90 dagar under en period på 180 dagar). Besökare från USA, Kanada, Storbritannien och flera andra länder omfattas. Barn under 18 år och vuxna över 70 år betalar inget men behöver ändå tillstånd. EU-medborgare och personer med långtidsvisum behöver inte ETIAS.
+Kontrollera EU:s officiella tidsplan före resan. Enligt förordningen är tillståndet frivilligt under en inledande sexmånadersperiod som kan förlängas. Därefter följer en frist med ett begränsat undantag vid första gränspassagen.
 
-### Vilka handlingar behöver jag för att ansöka om ETIAS?
+### Vilka handlingar behöver jag för att ansöka hos EU-systemet för reseuppgifter och resetillstånd (ETIAS)?
 
-Du måste ha ett giltigt pass med mer än tre månaders giltighet efter ditt planerade avresedatum, utfärdat under de senaste tio åren. Du behöver också en e-postadress.
+Ha ett giltigt pass eller en resehandling som erkänns i länderna du ska besöka, en e-postadress och ett betalkort om en avgift ska betalas. EU:s allmänna vägledning anger att handlingen ska vara högst tio år gammal och giltig i mer än tre månader efter att du planerar att lämna de deltagande länderna. Undantag gäller för familjemedlemmar som uppfyller villkoren.
 
-### Vad kostar ETIAS och hur lång tid tar det?
+### Behöver mitt barn en ansökan hos EU-systemet för reseuppgifter och resetillstånd (ETIAS)?
 
-Europeiska kommissionen publicerar den aktuella ETIAS-avgiften på sin officiella webbplats. Barn under 18 år och sökande över 70 år betalar inget, men behöver ändå tillstånd. Avgiften återbetalas inte även om ansökan avslås. Handläggningstiden varierar, särskilt under den inledande lanseringsfasen, så kontrollera den officiella informationen och ansök god tid före resan i stället för strax innan avresa.
+Om kravet gäller ditt barn lämnar en vårdnadshavare eller förmyndare in en separat ansökan för barnet. Sökande under 18 år behöver inte betala avgiften på 20 euro.
 
-### Vad händer om min ETIAS-ansökan avslås?
+### Kan jag resa innan EU-systemet för reseuppgifter och resetillstånd (ETIAS) öppnar?
 
-Om ansökan avslås får du ett meddelande med skälen och har rätt att överklaga hos myndigheterna i det land som avslog ansökan. Du kan också ansöka igen: enligt EU leder ett tidigare avslag inte automatiskt till avslag på en ny ansökan.
-
-### Kan jag resa till Europa innan ETIAS lanseras?
-
-Ja. ETIAS är ännu inte obligatoriskt. Så länge det inte är det registreras viseringsfria resenärer i regel vid gränsen i in- och utresesystemet EES (foto och fingeravtryck vid första inresan) och genomgår en gränskontroll. När ETIAS blir obligatoriskt kommer alla framtida resor att kräva tillstånd i förväg. Kontrollera EU:s officiella webbplats innan du bokar för att bekräfta det aktuella läget.
+Ja, om du uppfyller de regler som redan gäller för resan. Kontrollera inresekraven på resmålet och ditt pass innan du reser. Det separata in- och utresesystemet (EES) används redan vid gränserna i de europeiska länder som har infört det.
 
 ## Relaterade artiklar
 

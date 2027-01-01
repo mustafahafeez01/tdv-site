@@ -120,7 +120,7 @@ Source: https://traveldocumentvault.com/it/blog/
 
 ##
 
-[Visti e ingressiETIAS: Quali documenti ti servono e come richiedere ETIAS è l'autorizzazione per chi viaggia in Europa senza visto. Chi deve richiederla, quali documenti inviare, i motivi di rifiuto più comuni e cosa fare se la domanda viene respinta. 8 mag 20268 min di lettura](https://traveldocumentvault.com/it/blog/etias-documents-2026/)
+[Visti e ingressoDocumenti per l’ETIAS e come prepararsi al viaggioLe domande ETIAS sono chiuse. Scopri quale passaporto, quali recapiti e quali dati del viaggio preparare, e dove verificare la data ufficiale di avvio.8 mag 20264 min di lettura](https://traveldocumentvault.com/it/blog/etias-documents-2026/)
 
 ##
 

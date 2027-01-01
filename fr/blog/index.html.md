@@ -120,7 +120,7 @@ Source: https://traveldocumentvault.com/fr/blog/
 
 ##
 
-[Visas & EntréeETIAS : Quels documents vous devez avoir et comment demander ETIAS est lancé pour les voyageurs dispensés de visa qui se dirigent vers l'Europe. Voici qui en a besoin, quels documents envoyer, les raisons de rejet les plus courantes et comment gérer un refus. 8 mai 20268 min de lecture](https://traveldocumentvault.com/fr/blog/etias-documents-2026/)
+[Visas et EntréeDocuments ETIAS et préparation de votre voyageLes demandes ETIAS sont closes. Vérifiez quel passeport, quels contacts et détails du voyage préparer et où trouver la date officielle de lancement.8 mai 20264 min de lecture](https://traveldocumentvault.com/fr/blog/etias-documents-2026/)
 
 ##
 

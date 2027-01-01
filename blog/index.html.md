@@ -120,7 +120,7 @@ Source: https://traveldocumentvault.com/blog/
 
 ##
 
-[Visas & Entry ETIAS: What Documents You Need and How to Apply UK, US and Canadian visitors will need ETIAS for Europe. What to have ready: a passport valid 3+ months and an email address. May 8, 20268 min read](https://traveldocumentvault.com/blog/etias-documents-2026/)
+[Visas and EntryETIAS documents and how to prepare for your tripETIAS applications are closed. Check which passport, contact and trip details to prepare, and where to confirm the official start date.May 8, 20264 min read](https://traveldocumentvault.com/blog/etias-documents-2026/)
 
 ##
 

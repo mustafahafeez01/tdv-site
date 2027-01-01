@@ -120,7 +120,7 @@ Source: https://traveldocumentvault.com/id/blog/
 
 ##
 
-[Visa & Masuk ETIAS: Dokumen yang Anda Butuhkan dan Cara Mengajukan Permohonan Pengunjung dari Inggris, AS, dan Kanada memerlukan ETIAS mulai 2026. Paspor berlaku minimal 3 bulan, alamat email. Periksa situs resmi UE untuk biaya dan jadwal terkini. 8 Mei 20268 menit baca](https://traveldocumentvault.com/id/blog/etias-documents-2026/)
+[Visa dan MasukDokumen ETIAS dan cara mempersiapkan perjalananPengajuan ETIAS belum dibuka. Periksa paspor, data kontak, dan rincian perjalanan yang perlu disiapkan, serta tempat mengecek tanggal resmi peluncurannya.8 Mei 20264 menit baca](https://traveldocumentvault.com/id/blog/etias-documents-2026/)
 
 ##
 

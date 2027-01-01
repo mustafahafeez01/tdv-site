@@ -120,7 +120,7 @@ Source: https://traveldocumentvault.com/ja/blog/
 
 ##
 
-[ビザ・入国 ETIAS: 必要な書類と申請方法 ETIAS はヨーロッパへ向かうビザ免除旅行者向けにリリースされます。誰が必要か、どの書類を提出する必要があるか、最も一般的な拒否理由、そして拒否に対処する方法です。 2026年5月8日8分で読める](https://traveldocumentvault.com/ja/blog/etias-documents-2026/)
+[ビザと入国ETIASの申請に必要な書類と渡航前の準備ETIASの申請受付は始まっていません。用意するパスポートや連絡先、渡航情報と、正式な開始日を確認できる場所を紹介します。2026年5月8日読了の目安：4分](https://traveldocumentvault.com/ja/blog/etias-documents-2026/)
 
 ##
 

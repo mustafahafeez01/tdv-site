@@ -120,7 +120,7 @@ Source: https://traveldocumentvault.com/sv/blog/
 
 ##
 
-[Visum & Inresa ETIAS: vilka handlingar du behöver och hur du ansöker Besökare från Storbritannien, USA och Kanada behöver ETIAS från 2026. Pass giltigt i minst 3 månader, e-postadress. Kontrollera EU:s officiella webbplats för aktuell avgift och tidplan. 8 maj 20268 min läsning](https://traveldocumentvault.com/sv/blog/etias-documents-2026/)
+[Visum och inresaHandlingar för ETIAS och hur du förbereder resanETIAS tar ännu inte emot ansökningar. Se vilket pass och vilka kontakt- och reseuppgifter du behöver, och var du hittar det officiella startdatumet.8 maj 20264 min läsning](https://traveldocumentvault.com/sv/blog/etias-documents-2026/)
 
 ##
 

@@ -120,7 +120,7 @@ Source: https://traveldocumentvault.com/pt/blog/
 
 ##
 
-[Vistos e EntradaETIAS: Que Documentos Precisa e Como Candidatar-se ETIAS está sendo lançado para viajantes isentos de visto que se dirigem à Europa. Aqui está quem precisa, que documentos enviar, os motivos de rejeição mais comuns e como lidar com uma rejeição. 8 de mai 20268 min de leitura](https://traveldocumentvault.com/pt/blog/etias-documents-2026/)
+[Vistos e EntradaDocumentos para o ETIAS e como preparar a sua viagemOs pedidos de ETIAS estão encerrados. Veja que passaporte, contactos e dados da viagem deve preparar e onde confirmar a data oficial de início.8 de mai 20264 min de leitura](https://traveldocumentvault.com/pt/blog/etias-documents-2026/)
 
 ##
 

@@ -1,137 +1,86 @@
-# ETIAS: hvilke dokumenter du skal bruge, og hvordan du ansøger
-
-> Besøgende fra Storbritannien, USA og Canada får brug for ETIAS i Europa. Pas gyldigt mindst 3 måneder og e-mailadresse.
+# Dokumenter til ETIAS, og sådan forbereder du din rejse
 
 Source: https://traveldocumentvault.com/da/blog/etias-documents-2026/
 
 ---
 
-**ETIAS er en digital rejsetilladelse** for rejsende fra Storbritannien, USA og Canada – nødvendig for visumfri indrejse i Schengenområdet, når den bliver obligatorisk
+**Vent, til den officielle ansøgning åbner.** Pr. 31. december 2026 tager det europæiske system vedrørende rejseinformation og rejsetilladelse (ETIAS) ikke imod ansøgninger. Tjek dit pas nu, og brug [EU's officielle ETIAS-websted](https://travel-europe.europa.eu/en/etias), inden du rejser.
 
-## Vigtigste punkter
+## Det vigtigste
 
-- **Du skal have et pas, der er gyldigt i mere end 3 måneder** efter din afrejsedato, samt en e-mailadresse for at ansøge. Passet skal også være udstedt inden for de seneste ti år.
-- Sagsbehandlingstiden varierer, især kort efter lanceringen; **ansøg i god tid før din rejse**, og tjek EU's officielle hjemmeside for aktuel vejledning
-- Tjek [EU's officielle hjemmeside](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en) for det aktuelle gebyr; **personer under 18 og over 70 år betaler ikke**, men skal stadig have tilladelse
-- **Tvivl om dine svars pålidelighed kan føre til afvisning, så oplys alt, også hvis det er gammelt**
+- **Der er lukket for ansøgninger.** Kommissionen regner lige nu med andet kvartal af 2027 (april til juni). EU offentliggør den præcise startdato særskilt.
+- **Tjek det pas, du skal rejse med.** Sammenhold udstedelses- og udløbsdatoen med rejsedatoerne. Det gælder også børnenes pas.
+- **Find oplysningerne til ansøgningen frem.** Hav din e-mailadresse, rejseoplysninger og et betalingskort klar, hvis du skal betale et gebyr.
 
-![Et pas på en kongeblå baggrund med en løs bue af guldstjerner og svage prikkede rutelinjer, der leder tankerne hen på Europarejser](https://traveldocumentvault.com/blog/etias-documents-2026/cover.jpg)
+![Blyants- og akvarelskitse af en forælder og et barn på en togperron med et guldfarvet pas](https://traveldocumentvault.com/blog/etias-documents-2026/cover-a.jpg)
 
-Du har booket en familierejse til Italien og har hørt, at ETIAS er på vej – et nyt krav om digital tilladelse for visumfrie besøgende, der rejser til Europa. Denne guide forklarer, hvad ETIAS er, hvilke dokumenter du skal bruge, og hvordan ansøgningen fungerer, så du er forberedt, før du når formularen.
+## Hvornår kan du søge om ETIAS?
 
-European Travel Information and Authorisation System (ETIAS) er ikke et [visum](https://traveldocumentvault.com/da/blog/visa-vs-passport/) – det er en [digital forhåndsgodkendelse](https://travel-europe.europa.eu/en/etias) til besøgende fra visumfrie lande. Er du statsborger i Storbritannien, USA eller Canada, bliver du som regel registreret ved grænsen i [ind- og udrejsesystemet EES](https://travel-europe.europa.eu/en/ees) (foto og fingeraftryk ved første indrejse) og gennemgår en grænsekontrol. Når ETIAS bliver obligatorisk, flytter den proces online – du ansøger, før du flyver.
+Europa-Kommissionens [meddelelse af 1. december 2026](https://home-affairs.ec.europa.eu/document/download/d918b3e6-038f-4746-994a-c01d8a9ee818_en#page=11) angiver andet kvartal af 2027 (april til juni) som den planlagte start. EU's rejsevejledning siger fortsat, at der er lukket for ansøgninger, og at den præcise startdato bliver meldt ud flere måneder i forvejen.
 
-## Hvad er ETIAS, og hvem skal bruge det?
+Hvis et websted vil modtage din ansøgning allerede i dag, så vent med at dele dine pasoplysninger eller betale, til den officielle tjeneste åbner.
 
-ETIAS er et digitalt tilladelsessystem, der skal styrke grænsesikkerheden og rejsestyringen i Schengenområdet. Det gælder statsborgere fra visumfrie lande – altså lande, hvis borgere i dag kan rejse ind i Europa uden visum til korte ophold. Det omfatter blandt andet Storbritannien, USA, Canada, Australien, New Zealand og en snes andre lande.
+Systemet starter på ét tidspunkt, og kravet om tilladelse træder i kraft på et andet. Tjek de officielle oplysninger igen tættere på afrejsen, især hvis din rejse ligger omkring et skift. [Artikel 83 i EU-forordningen](https://eur-lex.europa.eu/eli/reg/2018/1240/2026-06-12/eng) fastlægger en indledende periode på seks måneder, hvor det er frivilligt at bruge systemet, med mulighed for forlængelse. Derefter følger en frist med en begrænset undtagelse ved første grænsepassage efter overgangen for rejsende, der er omfattet af undtagelsen og opfylder de øvrige indrejsebetingelser.
 
-Har du allerede et visum, fx et Schengen-langtidsvisum, et britisk familievisum eller en anden opholdstilladelse, skal du ikke bruge ETIAS – det gælder heller ikke EU-borgere eller statsborgere fra Norge, Island og Liechtenstein. Børn under 18 år og voksne over 70 år er fritaget for gebyret, men skal stadig have tilladelse uden beregning.
+## Tjek, om ETIAS gælder for din rejse
 
-**ETIAS berører** mange forskellige rejsende: individuelle feriegæster, familier, der søger separat for hvert medlem, og digitale nomader, der planlægger gentagne korte ophold. Husk, at hver person i familien skal have sin egen ETIAS-ansøgning – også børn og ældre, som skal have tilladelse, selvom de er fritaget for gebyret. Har din familie en blanding af visa og visumfritagne pas, så se ETIAS som et spørgsmål for hver enkelt person, ikke for hele bookingen.
+Det europæiske system vedrørende rejseinformation og rejsetilladelse (ETIAS) er en tilladelse, som berettigede visumfritagne rejsende skal indhente inden korte ophold i de deltagende europæiske lande. Brug [EU's vejledning om, hvem der skal søge](https://travel-europe.europa.eu/etias/about-etias/who-should-apply) til at tjekke statsborgerskabet i passet, destinationen og eventuelle undtagelser. Hvis du normalt skal have visum til rejsen, så tjek visumkravene særskilt.
 
-## Tjek først dit pas' tremåneders margin
+Tjek de aktuelle indrejsekrav for dit rejsemål, også mens der er lukket for ansøgninger om forhåndstilladelse. [Ind- og udrejsesystemet (EES)](https://travel-europe.europa.eu/dam/jcr%3A578477d1-2e2d-4546-80c5-040570ae2bbc/Leaflet-A5_en.pdf#page=1) registrerer grænsepassager for de rejsende, der er omfattet. Det har været i fuld drift siden 10. april 2026 i de lande, der bruger det.
 
-I modsætning til traditionelle visa kræver ETIAS ingen fysiske dokumenter – du ansøger udelukkende online. Du skal dog have visse oplysninger klar, før du går i gang med ansøgningsformularen.
+## Tjek det pas, du vil have med
 
-**Dit pas** skal være gyldigt i mere end tre måneder efter din planlagte afrejsedato fra Europa og være udstedt inden for de seneste ti år. Det er en let fælde at gå i: et pas, der udløber den 30. december, kan virke fint til en rejse, der slutter den 1. december, men EU kræver mere end tre måneder efter afrejse. Ud over gyldighedsperioden skal det også være et rejsedokument, der anerkendes af de lande, du besøger.
+**Brug det pas, du vil have med** for hver rejsende, også børn. Ifølge [EU's spørgsmål og svar til rejsende](https://travel-europe.europa.eu/en/etias/faq) skal dokumentet være anerkendt af de lande, du vil besøge, være højst ti år gammelt og være gyldigt i mere end tre måneder efter din planlagte udrejse fra de deltagende lande. Nogle familiemedlemmer til EU-borgere er omfattet af andre dokumentregler. Tjek den officielle vejledning, hvis du kan være omfattet.
 
-Du skal også oplyse **en e-mailadresse**, som samtidig fungerer som dit login til at følge ansøgningen. ETIAS sender alle statusopdateringer, godkendelser og afvisninger til denne indbakke, så brug en adresse, du tjekker regelmæssigt. Deler familien e-mailkonti, kan det betale sig at oprette individuelle adresser til hver rejsende for at undgå at gå glip af vigtige meddelelser.
+Se på udstedelses- og udløbsdatoen, før du binder dig til rejsen. Hvis du fornyer passet inden afrejse, så brug det nye pas, når ansøgningen åbner. Tilladelsen er knyttet til det pas, du søger med, og gælder i op til tre år eller indtil passet udløber, alt efter hvad der kommer først.
 
-Under ansøgningen spørger formularen om **tidligere strafferetlige domme**, rejser til krigs- eller konfliktområder og eventuelle afgørelser om tilbagesendelse. Det, der betyder noget, er at give konsekvente svar, hvilket hjælper med at undgå problemer, når systemet krydstjekker dine oplysninger.
+## Saml de oplysninger, formularen beder om
 
-ETIAS vil bede om **sikkerheds- og personoplysninger** – dit fulde navn, fødselsdato, fødested, nationalitet og kontaktoplysninger – samt spørgsmål om eventuelle strafferetlige domme eller en afgørelse om tilbagesendelse. Ærlighed betyder noget her: fejl eller falske oplysninger kan føre til afslag, tilbagekaldelse eller annullering af en tilladelse.
+Hav et gyldigt rejsedokument, en e-mailadresse, du har adgang til, og et betalingskort klar, hvis der er et gebyr. [EU's tjekliste til ansøgningen](https://travel-europe.europa.eu/en/etias/faq) omfatter person- og kontaktoplysninger, pasoplysninger og oplysninger om det land, hvor du vil opholde dig først. Følg formularens ordlyd, når den spørger om din baggrund eller adressen på dit rejsemål.
 
-EU’s liste over oplysninger i formularen omfatter dit uddannelsesniveau og din nuværende beskæftigelse, ikke indkomstbevis.
+## Brug den officielle ansøgning, når den åbner
 
-Mange ansøgere antager fejlagtigt, at de skal bruge vaccinationsattester, hotelbookinger eller returflybilletter. ETIAS kræver ikke dette i ansøgningsfasen. Du kan få brug for dem ved grænsekontrol, men ETIAS-godkendelsen afhænger ikke af dem.
+EU oplyser, at du kan ansøge via det officielle ETIAS-websted eller den officielle mobilapp. Kopiér oplysningerne fra det pas, du skal have med, og hold øje med din e-mail for at få svar eller besked om, at der mangler oplysninger. Sæt tid af til eventuelle ekstra dokumenter eller et interview, da det kan forlænge sagsbehandlingen. EU anbefaler at få tilladelsen, før du køber billetter eller booker hotel, hvis din rejse er omfattet af kravet.
 
-## Opgiv alle lande, du planlægger at besøge, i formularen
+Medbring det pas, du brugte i ansøgningen. En gyldig tilladelse garanterer ikke indrejse, og grænsemyndighederne tjekker fortsat, at du opfylder indrejsebetingelserne.
 
-Når du har samlet dine oplysninger, er selve ansøgningen ligetil. Besøg den officielle ETIAS-portal, og start en ny ansøgning.
+## Forbered en særskilt ansøgning for hvert barn
 
-Formularen beder om dine personlige oplysninger (navn, fødselsdato, nationalitet), pasoplysninger (nummer og udløbsdato) og dine rejseplaner (påtænkt destination og opholdets varighed). Vær præcis: planlægger du at besøge tre lande, skal du liste alle tre. Er du i tvivl om præcise datoer, brug omtrentlige månedsintervaller – det er inkonsekvens, der udløser afvisninger, ikke omtrentlige datoer.
+En forældremyndighedsindehaver eller værge ansøger for et barn under 18 år. EU oplyser, at [ansøgningsgebyret er 20 euro](https://travel-europe.europa.eu/en/etias/faq). Ansøgere under 18 eller over 70 år er fritaget for gebyret. Tjek reglerne for hver rejsende, da fritagelse for gebyret ikke i sig selv fritager for tilladelseskravet.
 
-Besvar alle spørgsmål korrekt.
+## Officielle kilder
 
-Til sidst gennemgår du dine oplysninger, betaler gebyret, der vises ved kassen (gratis, hvis du er under 18 eller over 70), og indsender ansøgningen. Et bekræftelsesnummer genereres med det samme, og din ansøgning går ind i sagsbehandlingskøen.
-
-## Ansøg så tidligt, som du rimeligt kan
-
-EU-Kommissionen offentliggør aktuel vejledning om sagsbehandlingstid på sin officielle hjemmeside, og det er værd at tjekke, før du antager, at du har god tid. Stor efterspørgsel lige efter lanceringen, forsinkelser ved baggrundstjek og eventuel rettelse af en afvisning kan alle forlænge ventetiden, så ansøg så tidligt som rimeligt før din rejse. Ansøg, så snart dine rejsedatoer ligger fast, ikke ugen før afrejse.
-
-En ansøgning bliver godkendt eller afvist, eller myndighederne beder om flere oplysninger.
-
-En **godkendelse** betyder, at du får tildelt et digitalt ETIAS knyttet til dit pasnummer – der er intet at printe eller have med, da systemet automatisk genkender dig ved grænsen. Din godkendelse er gyldig i tre år, eller indtil dit pas udløber, alt efter hvad der kommer først.
-
-En **anmodning om flere oplysninger** kan følge efter ufuldstændige eller inkonsekvente svar, fx manglende rejsedatoer, modstridende ansættelseshistorik eller uklare svar. EU giver dig yderligere 10 dage til at levere det, der efterspørges, så svar hurtigt.
-
-Et **afslag** kommer med en begrundelse og ret til at klage til myndighederne i det land, der gav afslaget. Du kan også ansøge igen: EU siger, at et tidligere afslag ikke automatisk fører til afslag på en ny ansøgning.
-
-## Oplys alt, også gamle domme
-
-Én ting er værd at få styr på, før du sender ansøgningen.
-
-**Udeholdte strafferetlige domme:** Har du en strafferetlig dom og ikke oplyser den, men ETIAS finder den ved et baggrundstjek, kan din ansøgning blive afvist. Oplys altid, selv hvis dommen er gammel eller er slettet i dit hjemland, da europæiske myndigheder stadig kan have oplysningerne registreret. Tvivl om pålideligheden af dine oplysninger er en udtrykkelig grund til afslag, så oplys alt.
-
-Gennemgå dine oplysninger grundigt, før du indsender ansøgningen, og besvar alle spørgsmål korrekt.
-
-## Børn skal stadig ansøge, selv uden gebyr
-
-Børn under 18 år betaler ikke ETIAS-gebyret, men bør stadig ansøge om tilladelse, hvor forældre ansøger på deres vegne.
-
-Familier skal indsende en separat ansøgning for hver person, ikke én fælles familieansøgning.
-
-Bliver du afvist og skal stadig rejse, kan du klage eller ansøge igen.
-
-![Diagram, der sammenligner EES og ETIAS: EES sker ved grænsen med fingeraftryk og foto uden ansøgning og rulles gradvist ud ved indrejsesteder, mens ETIAS sker, før du flyver, med online ansøgning og et lille gebyr, uden at der endnu er fastsat en obligatorisk dato; du får i sidste ende brug for begge, og ingen af dem er et visum](https://traveldocumentvault.com/blog/etias-documents-2026/ees-vs-etias-figure-da.jpg) To forskellige porte: EES registrerer dig ved ankomst, ETIAS godkender dig før afrejse.
-
-## Dit pas og din forsikring betyder stadig noget efter ETIAS
-
-En ETIAS-godkendelse erstatter ikke dit pas, din rejseforsikring eller [kravene til passets gyldighed](https://traveldocumentvault.com/da/blog/passport-expiry-6-month-rule/). Du skal stadig have:
-
-- Et gyldigt pas (mindst 3 måneders gyldighed)
-- Rejseforsikring (anbefales; grænsevagter kan spørge til dine midler og din indkvartering)
-- Dokumentation for videre rejse (returflybillet eller tilslutningsbillet)
-- Dokumentation for indkvartering eller rejseplan
-- Tilstrækkelige midler til opholdet
-
-Grænsevagter kan stadig bede om at se alle disse dokumenter ved ankomsten, selv med en gyldig ETIAS, da ETIAS blot fremskynder tilladelsesprocessen frem for at fritage dig fra almindelig grænsekontrol og dokumentationskrav. Det er værd at huske, før du antager, at ETIAS alene får dig gennem gaten.
-
-Den praktiske opgave i dag er at finde dit pas frem og tjekke det mod gyldighedsreglen ovenfor; alle ansøgere skal have det på plads, før noget andet på denne liste.
-
-**Før du stoler på det her:** det er en blog, ikke en officiel kilde. Regler og detaljer ændrer sig, og din situation kan være en anden. Jeg tjekker det, jeg udgiver, men oplysninger kan stadig være forkerte eller forældede. Hvis noget her har betydning for dine planer, så få det bekræftet hos den ansvarlige myndighed, før du gør noget.
-
-Officielle kilder
-
-- [EU travel: ETIAS](https://travel-europe.europa.eu/en/etias)
-- [EU travel: Entry/Exit System (EES)](https://travel-europe.europa.eu/en/ees)
-- [European Commission: The European travel authorisation ETIAS will cost EUR 20](https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en)
+- [Europa-Kommissionen, COM(2026) 682 final, fodnote 25 (1. december 2026)](https://home-affairs.ec.europa.eu/document/download/d918b3e6-038f-4746-994a-c01d8a9ee818_en#page=11)
+- [Den Europæiske Union, ETIAS-vejledning til rejsende](https://travel-europe.europa.eu/en/etias)
+- [Den Europæiske Union, ofte stillede spørgsmål om ETIAS](https://travel-europe.europa.eu/en/etias/faq)
+- [Den Europæiske Union, hvem der skal ansøge](https://travel-europe.europa.eu/etias/about-etias/who-should-apply)
+- [Den Europæiske Union, hvad du skal bruge for at ansøge](https://travel-europe.europa.eu/en/etias/faq)
+- [Den Europæiske Union, sådan fungerer ETIAS](https://travel-europe.europa.eu/etias/ltr/about-etias/what-is-etias.html)
+- [Den Europæiske Union, ETIAS-gebyr og fritagelser](https://travel-europe.europa.eu/en/etias/faq)
+- [Den Europæiske Union, folder om ind- og udrejsesystemet](https://travel-europe.europa.eu/dam/jcr%3A578477d1-2e2d-4546-80c5-040570ae2bbc/Leaflet-A5_en.pdf#page=1)
+- [EUR-Lex, forordning (EU) 2018/1240, artikel 83](https://eur-lex.europa.eu/eli/reg/2018/1240/2026-06-12/eng)
 
 ## Ofte stillede spørgsmål
 
-### Hvornår bliver ETIAS obligatorisk for rejser i Europa?
+### Kan jeg allerede ansøge via det europæiske system vedrørende rejseinformation og rejsetilladelse (ETIAS)?
 
-ETIAS er endnu ikke blevet obligatorisk, og tidsplanen er blevet udskudt flere gange. Ind- og udrejsesystemet EES indføres først, og ETIAS forventes at følge, når EES er etableret. Der kan komme en overgangsperiode, hvor ETIAS kører parallelt med paskontrol. Tjek EU's officielle hjemmeside for den aktuelle status, og ansøg flere måneder før din planlagte rejse for at have plads til sagsbehandlingstid og eventuelle forsinkelser i udrulningen.
+Pr. 31. december 2026 er der lukket for ansøgninger. Europa-Kommissionen regner lige nu med andet kvartal af 2027 (april til juni). EU offentliggør den præcise startdato flere måneder i forvejen.
 
-### Hvem skal ansøge om ETIAS?
+### Hvornår bliver det europæiske system vedrørende rejseinformation og rejsetilladelse (ETIAS) obligatorisk?
 
-ETIAS kræves for visumfrie borgere uden for EU, der rejser på korte ophold (op til 90 dage inden for 180 dage). Besøgende fra USA, Canada, Storbritannien og flere andre lande er omfattet. Børn under 18 år og voksne over 70 år betaler ikke, men skal stadig have tilladelse. EU-borgere og personer med langtidsvisum skal ikke bruge ETIAS.
+Tjek EU's officielle tidsplan før rejsen. Ifølge forordningen er tilladelsen frivillig i en indledende periode på seks måneder, som kan forlænges. Derefter følger en frist med en begrænset undtagelse ved første grænsepassage.
 
-### Hvilke dokumenter skal jeg bruge for at ansøge om ETIAS?
+### Hvilke dokumenter skal jeg bruge for at ansøge via det europæiske system vedrørende rejseinformation og rejsetilladelse (ETIAS)?
 
-Du skal have et gyldigt pas med mere end tre måneders gyldighed efter din planlagte afrejsedato, udstedt inden for de seneste ti år. Du skal også bruge en e-mailadresse.
+Hav et gyldigt pas eller rejsedokument, som landene på din rejse anerkender, en e-mailadresse og et betalingskort klar, hvis der er et gebyr. EU's almindelige vejledning siger, at dokumentet skal være højst ti år gammelt og stadig gælde i mere end tre måneder efter din planlagte udrejse fra de deltagende lande. Der er undtagelser for familiemedlemmer, der opfylder betingelserne.
 
-### Hvad koster ETIAS, og hvor lang tid tager det?
+### Skal mit barn have en ansøgning via det europæiske system vedrørende rejseinformation og rejsetilladelse (ETIAS)?
 
-EU-Kommissionen offentliggør det aktuelle ETIAS-gebyr på sin officielle hjemmeside. Børn under 18 år og ansøgere over 70 år betaler ikke, men skal stadig have tilladelse. Gebyret refunderes ikke, selv hvis ansøgningen afvises. Sagsbehandlingstiden varierer, især i den indledende lanceringsfase, så tjek den officielle vejledning, og ansøg i god tid før rejsen frem for lige inden afrejse.
+Hvis kravet gælder dit barn, sender en forældremyndighedsindehaver eller værge en særskilt ansøgning for barnet. Ansøgere under 18 år er fritaget for gebyret på 20 euro.
 
-### Hvad sker der, hvis min ETIAS-ansøgning bliver afvist?
+### Kan jeg rejse, før det europæiske system vedrørende rejseinformation og rejsetilladelse (ETIAS) åbner?
 
-Bliver din ansøgning afvist, modtager du en meddelelse med begrundelsen, og du har ret til at klage til myndighederne i det land, der gav afslaget. Du kan også ansøge igen: EU siger, at et tidligere afslag ikke automatisk fører til afslag på en ny ansøgning.
-
-### Kan jeg rejse til Europa, før ETIAS lanceres?
-
-Ja. ETIAS er endnu ikke obligatorisk. Så længe det ikke er det, bliver visumfrie rejsende som regel registreret ved grænsen i ind- og udrejsesystemet EES (foto og fingeraftryk ved første indrejse) og gennemgår en grænsekontrol. Når ETIAS bliver obligatorisk, vil alle fremtidige rejser kræve forhåndstilladelse. Tjek EU's officielle hjemmeside, før du booker, for at bekræfte den aktuelle status.
+Ja, hvis du opfylder de regler, der allerede gælder for din rejse. Tjek indrejsekravene for dit rejsemål og dit pas, før du rejser. Det særskilte ind- og udrejsesystem (EES) er allerede i drift ved grænserne i de europæiske lande, der bruger det.
 
 ## Relaterede artikler
 
